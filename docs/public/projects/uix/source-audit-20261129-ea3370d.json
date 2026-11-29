@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-11-29",
+  "from_revision": "70645b9d066635f3023f9535df62582e017707ea",
+  "revision": "ea3370d69221e169281f4d6f314d298194862139",
+  "source_branch": "dev",
+  "source_version": "9.2.0-beta.3",
+  "stable_baseline": "9.1.0",
+  "changed_markdown": ["concepts/context.md"],
+  "unchanged_markdown_after_line_ending_normalization": 68,
+  "review": [
+    "Both canonical availability notices translated: full context host/element paths require 9.2.0-beta.4 or later.",
+    "More-info group example explicitly marked as requiring 9.2.0-beta.4 or later.",
+    "All eleven canonical code blocks remain identical in English, German and French.",
+    "Only availability notes changed; prior host-scope semantics and example explanations preserved.",
+    "Canonical package version at this revision remains 9.2.0-beta.3; beta.4 feature availability is recorded separately. Stable 9.1.0 metadata preserved."
+  ],
+  "limitations": "Documentation/source comparison and documentation checks only; no Home Assistant runtime test."
+}

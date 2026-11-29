@@ -278,10 +278,10 @@ const UgsoLayout = defineComponent({
                   h(
                     'span',
                     isEnglish
-                      ? 'Stable baseline: UIX 9.1.0, Home Assistant 2026.11.0 minimum, release ca36726. All 69 canonical pages compared on 2026-11-29 through dev 70645b9: context anchor paths updated; the other 68 page bodies are unchanged from the previous review. Extended context paths, strategies and the three new Sparks describe the development version, not stable availability. The English original remains authoritative.'
+                      ? 'Stable baseline: UIX 9.1.0, Home Assistant 2026.11.0 minimum, release ca36726. All 69 canonical pages compared on 2026-11-29 through dev ea3370d: beta.4 availability notices added to context anchor paths; the other 68 page bodies are unchanged from the previous review. Full context host/element paths and the group example require 9.2.0-beta.4 or later. Strategies and the three new Sparks describe the development version, not stable availability. The English original remains authoritative.'
                       : isFrench
-                      ? 'Base stable : UIX 9.1.0, HA 2026.11.0 minimum, révision ca36726. Comparaison des 69 pages au 2026-11-29 avec dev 70645b9 : chemins d’ancre de contexte actualisés ; les 68 autres contenus restent inchangés depuis la dernière vérification. Chemins de contexte étendus, stratégies et nouveaux Sparks décrivent la version de développement, pas une disponibilité stable. L’original anglais fait autorité.'
-                      : 'Stabile Basis: UIX 9.1.0, HA ab 2026.11.0, Release ca36726. Alle 69 Quellseiten am 2026-11-29 bis dev 70645b9 verglichen: Kontext-Ankerpfade aktualisiert, die übrigen 68 Seiteninhalte gegenüber dem letzten Abgleich unverändert. Erweiterte Kontextpfade, Strategien und die drei neuen Sparks beschreiben den Entwicklungsstand, keine stabile Freigabe. Maßgeblich bleibt das englische Original.'
+                      ? 'Base stable : UIX 9.1.0, HA 2026.11.0 minimum, révision ca36726. Comparaison des 69 pages au 2026-11-29 avec dev ea3370d : disponibilité à partir de beta.4 précisée pour les chemins de contexte ; les 68 autres contenus restent inchangés depuis la dernière vérification. Les chemins de contexte complets et l’exemple de groupe nécessitent 9.2.0-beta.4 ou une version ultérieure. Stratégies et nouveaux Sparks décrivent la version de développement, pas une disponibilité stable. L’original anglais fait autorité.'
+                      : 'Stabile Basis: UIX 9.1.0, HA ab 2026.11.0, Release ca36726. Alle 69 Quellseiten am 2026-11-29 bis dev ea3370d verglichen: Beta.4-Versionshinweise für Kontext-Ankerpfade ergänzt, die übrigen 68 Seiteninhalte gegenüber dem letzten Abgleich unverändert. Vollständige Kontext-Pfade und das Gruppenbeispiel benötigen mindestens 9.2.0-beta.4. Strategien und die drei neuen Sparks beschreiben den Entwicklungsstand, keine stabile Freigabe. Maßgeblich bleibt das englische Original.'
                   ),
                   h('span', [
                     h('a', { href: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical English documentation' : isFrench ? 'Documentation originale en anglais' : 'Englische Originaldoku'),
@@ -298,7 +298,7 @@ const UgsoLayout = defineComponent({
                     ' · ',
                     h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/ca3672619a11858bbc7f9165db999c0aaa7cef00', target: '_blank', rel: 'noopener' }, isEnglish ? 'Release revision ca36726' : isFrench ? 'Révision publiée ca36726' : 'Release-Revision ca36726'),
                     ' · ',
-                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/70645b9d066635f3023f9535df62582e017707ea', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs 70645b9' : isFrench ? 'Sources documentaires 70645b9' : 'Quellabgleich 70645b9'),
+                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/ea3370d69221e169281f4d6f314d298194862139', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs ea3370d' : isFrench ? 'Sources documentaires ea3370d' : 'Quellabgleich ea3370d'),
                     ' · ',
                     h('a', { href: isEnglish ? '/en/projects/uix/translation-status' : isFrench ? '/fr/projects/uix/translation-status' : '/projects/uix/translation-status' }, isEnglish ? 'Translation status' : isFrench ? 'État de la traduction' : 'Übersetzungsstatus')
                   ]),

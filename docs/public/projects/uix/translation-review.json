@@ -1,6 +1,6 @@
 {
   "reviewed_at": "2026-11-29",
-  "source_revision": "70645b9d066635f3023f9535df62582e017707ea",
+  "source_revision": "ea3370d69221e169281f4d6f314d298194862139",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
   "pages": [
@@ -138,11 +138,11 @@
     },
     {
       "path": "concepts/context.md",
-      "source_sha256": "20174b0747cc1a7feafa43401ab52b1a8dea24336b056ba972566eddc1dcff81",
+      "source_sha256": "9b7c6ab1dee95d8cac51d21e87d744bde7845ee8b6492f45d2325b17e19065f7",
       "table_identifiers": [],
-      "de_sha256": "340256b44ab25bbb874f76e027617953c14ca866bb3999055645e435f4fd3648",
+      "de_sha256": "9320f11de3cc699d669e349327762c117ecbf97ea0dd7a3eac774c74ae9d3d3d",
       "de_example_blocks": 11,
-      "fr_sha256": "147b8cf9668bf297aa1f509eaa096eb6f4dc64a5b42e64ed54f7d0e9847263a7",
+      "fr_sha256": "87de1023af45d8d3cf4333c27c2edf65a9f31cb9cb7daaa1366510a5724d5a8d",
       "fr_example_blocks": 11
     },
     {

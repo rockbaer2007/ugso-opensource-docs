@@ -3,7 +3,7 @@ description: Use the attribute spark to replace or remove an HTML attribute on a
 icon: material/label-outline
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [70645b9](https://github.com/Lint-Free-Technology/uix/commit/70645b9d066635f3023f9535df62582e017707ea), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [ea3370d](https://github.com/Lint-Free-Technology/uix/commit/ea3370d69221e169281f4d6f314d298194862139), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Attribute spark
 

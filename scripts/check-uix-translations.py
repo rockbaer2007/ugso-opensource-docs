@@ -57,6 +57,8 @@ def main():
                     raise SystemExit(f"Context examples differ from canonical English: {locale}/{path}")
                 if "&{.parentNode.host._entry.platform='group'} ha-more-info-info $" not in text or '`hass`' not in text:
                     raise SystemExit(f"Missing context host path or hass prerequisite: {locale}/{path}")
+                if text.count('::: info\n') < 2 or text.count('9.2.0-beta.4') < 2:
+                    raise SystemExit(f"Missing beta.4 availability notices: {locale}/{path}")
             if path == "broker/rules.md":
                 # These canonical examples use indented code, not fenced blocks.
                 # Guard keys and values independently of translated prose/hash approval.

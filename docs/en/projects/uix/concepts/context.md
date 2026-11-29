@@ -2,13 +2,18 @@
 description: Learn how UIX contexts apply structured, scoped behavior to Home Assistant UI areas.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [70645b9](https://github.com/Lint-Free-Technology/uix/commit/70645b9d066635f3023f9535df62582e017707ea), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [ea3370d](https://github.com/Lint-Free-Technology/uix/commit/ea3370d69221e169281f4d6f314d298194862139), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX contexts
 
 UIX contexts apply structured behaviour to a UIX host and everything below it. They are a way to make a UI area aware of where it appears without adding selection rules to every consumer.
 
 ## Defining a context
+
+::: info
+Full context host/element paths available in 9.2.0-beta.4.
+
+:::
 
 Theme context bindings use `uix-<thing>-context-yaml` on any UIX target. The value is a YAML list of bindings. The `anchor` uses the same [host/element path selection](dom.md#hostelement-path-selection) syntax as UIX styling. A host-only anchor matches the UIX host or an ancestor and applies to the UIX host. A path following the host filter selects descendant scope hosts, with a final `$` selecting the shadow root's host. The first matching binding for each scope host is used. A selected scope host must accept a `hass` property so UIX can deliver the context.
 
@@ -37,6 +42,11 @@ my-uix-theme:
 The example changes Energy dashboard labels from the parent-device and device parts to the entity part only.
 
 ### More-info group example
+
+::: info
+This example uses full host/element context path and will only work in 9.2.0-beta.4 or greater.
+
+:::
 
 To remove device names from group members in a more-info dialog, filter the dialog by its registry entry and select the info content.
 
