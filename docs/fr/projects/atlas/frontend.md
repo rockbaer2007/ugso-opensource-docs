@@ -14,7 +14,7 @@ d’adresse sont décrits dans le [guide de sauvegarde](../atlas-plugins/file-st
 les données locales du navigateur nécessitent toujours leur propre export.
 
 ATLAS doit déjà fonctionner comme application/add-on, conteneur Docker ou
-[service Linux/systemd](/fr/projects/atlas/linux). HACS installe l’intégration HA ;
+[service Linux/systemd](/fr/projects/atlas/linux). Marketplace installe l’intégration HA ;
 le serveur Node et les plugins externes restent dans leur Runtime existant.
 L’entrée Ingress existante de l’add-on n’est pas remplacée.
 
@@ -29,9 +29,9 @@ chiffrés manquent dans le panneau, utilisez **Ouvrir séparément** à l’adre
 précédente et exportez-les ; l’intégration ne déplace ni ne supprime ces données.
 [Référence sur le partitionnement du stockage](https://privacysandbox.google.com/cookies/storage-partitioning).
 
-## Installation HACS
+## Installation Marketplace
 
-1. Ouvrez HACS et ses dépôts personnalisés.
+1. Ouvrez Marketplace et ses dépôts personnalisés.
 2. Ajoutez `https://github.com/rockbaer2007/atlas` avec le type **Intégration**.
 3. Téléchargez **ATLAS Runtime** et redémarrez Home Assistant.
 4. Ouvrez **Paramètres → Appareils et services → Ajouter une intégration → ATLAS Runtime**.
@@ -43,17 +43,17 @@ reste configurée dans l’Administration ATLAS. Le panneau ne transmet ni
 authentification HA ni données d’entités à la fenêtre intégrée. Les mises à jour
 ordinaires des états HA ne la rechargent pas.
 
-Il s’agit d’un dépôt HACS personnalisé ; aucune inclusion au catalogue général
-HACS n’est annoncée. Choisissez **Intégration**, pas Dashboard. Les packages
-de cartes HACS exportés restent un processus distinct.
+Il s’agit d’un dépôt Marketplace personnalisé ; aucune inclusion au catalogue général
+Marketplace n’est annoncée. Choisissez **Intégration**, pas Dashboard. Les packages
+de cartes Marketplace exportés restent un processus distinct.
 
-### HACS affiche « Unknown error »
+### Marketplace affiche « Unknown error »
 
 Consultez l’entrée correspondante dans **Paramètres → Système → Journaux**.
 Lors du premier téléchargement sur Proxmox, `hacs_repository_download` a signalé
-`AttributeError: 'NoneType' object has no attribute 'data'` : HACS ne retrouvait
+`AttributeError: 'NoneType' object has no attribute 'data'` : Marketplace ne retrouvait
 pas son entrée de dépôt, avant même le téléchargement du package. Rechargez
-la page HACS, ouvrez à nouveau **ATLAS Runtime** et relancez le téléchargement.
+la page Marketplace, ouvrez à nouveau **ATLAS Runtime** et relancez le téléchargement.
 Dans le cas vérifié, le statut est ensuite passé à **Redémarrage en attente**.
 Cela confirme le téléchargement ; la configuration après le redémarrage HA
 reste une étape distincte. Les autres causes de « Unknown error » nécessitent
@@ -63,7 +63,7 @@ leur entrée de journal correspondante.
 
 L’application/Ingress et le Runtime peuvent conserver dépôts, métadonnées des
 plugins importés et états d’activation sur le même serveur ATLAS. Mettez d’abord
-**l’application/le Runtime ATLAS** à jour vers 0.1.300 ; une mise à jour HACS
+**l’application/le Runtime ATLAS** à jour vers 0.1.300 ; une mise à jour Marketplace
 seule ne suffit pas.
 
 1. Ouvrez l’**accès habituel de l’application ATLAS**, contenant tous vos plugins.
@@ -130,7 +130,7 @@ Copiez uniquement `custom_components/atlas_frontend` depuis le dépôt vers
 de le remplacer et conservez les autres composants. Redémarrez HA et ajoutez
 l’intégration comme indiqué. `manifest.json` contient la version.
 
-Pour une mise à jour HACS, actualisez cette intégration et redémarrez HA.
+Pour une mise à jour Marketplace, actualisez cette intégration et redémarrez HA.
 L’adresse du Runtime reste dans l’entrée de configuration HA. Actualisez le
 serveur ATLAS séparément par son mode de déploiement existant. **Configurer**
 permet de changer l’adresse ; exportez les données ATLAS avant un changement
@@ -171,11 +171,11 @@ ce n’est pas une ressource Lovelace supplémentaire sous `/hacsfiles/atlas/`.
 Les vérifications isolées utilisent Home Assistant Core **2026.10.1**, un Runtime
 ATLAS séparé et des données de test. Elles couvrent configuration/options,
 panneau administrateur, rechargement, redémarrage, module statique et conservation
-des autres panneaux. Installation HACS et affichage intégré sont vérifiés sur
+des autres panneaux. Installation Marketplace et affichage intégré sont vérifiés sur
 Proxmox/x86_64 et Pi 5/ARM64. Le cycle isolé **0.1.301 → 0.1.306**, retour à
 0.1.301 puis nouvelle mise à jour conserve l’entrée et les autres panneaux après
 de vrais redémarrages HA. Un format de test inconnu est refusé sans modifier
-l’entrée. Sur Pi 5 et Proxmox, mise à jour HACS vers 0.1.306, redémarrage HA,
+l’entrée. Sur Pi 5 et Proxmox, mise à jour Marketplace vers 0.1.306, redémarrage HA,
 panneau, entités en direct et conservation des données sont vérifiés.
 L’App ATLAS séparée reste en 0.1.305 pendant cette vérification de l’intégration.
 
@@ -186,20 +186,20 @@ Hub, Administration et Editor intégrés, détection authentifiée de la version
 et sélection d’entités en direct. L’entrée, les autres panneaux, le projet de
 test, les données du plugin et le fichier de configuration sont conservés.
 Pi 5 et Proxmox restent inchangés pour cette vérification supplémentaire.
-Téléchargement HACS, Supervisor, ARM64 et retour à une ancienne intégration
+Téléchargement Marketplace, Supervisor, ARM64 et retour à une ancienne intégration
 n’ont pas été revérifiés sous 2026.9.4.
 
 Le **21/10/2026**, la combinaison exacte **HA 2026.10.2**, **intégration 0.1.306 /
 App 0.1.327** est également vérifiée sur le clone de test **[Système de test 2 (64)](/fr/collection/test-systems#testsystem-2)** : Hub,
 Administration et Editor intégrés, connexion/recherche d’entités en direct,
-enregistrement local/rechargement et paquets HACS JSON/YAML avec **112/112**
+enregistrement local/rechargement et paquets Marketplace JSON/YAML avec **112/112**
 chacun et export/import/réexport identiques octet par octet. Après un véritable
 redémarrage de HA Core, l’éditeur ouvert se reconnecte automatiquement sans
 rechargement. L’éditeur initial, sept projets serveur, six plugins et les
 paramètres/fichiers capturés sont conservés ; l’URL temporaire du Runtime est
 rétablie. **[système de test ARM (Pi 5)](/fr/collection/test-systems#testsystem-arm) reste inchangé et n’a pas été contacté.** Trois sauvegardes
 complètes restent sur Système de test 2 (64). Ce test ne constitue ni une mise à jour HA, ni une
-conversion de schéma, ni une nouvelle validation d’installation HACS/ARM64.
+conversion de schéma, ni une nouvelle validation d’installation Marketplace/ARM64.
 HA conserve l’URL initiale comme option explicite ; seuls les horodatages
 administratifs changent par ailleurs.
 
@@ -213,4 +213,24 @@ localement dans le conteneur officiel sans réseau. Voir la
 pour le détail et les limites.
 
 Références : [panneaux personnalisés HA](https://developers.home-assistant.io/docs/frontend/custom-ui/creating-custom-panels/)
-et [structure des intégrations HACS](https://www.hacs.xyz/docs/publish/integration/).
+et [structure des intégrations Marketplace](https://www.hacs.xyz/docs/publish/integration/).
+
+## Ouverture directe des plugins avec Ingress à partir de 0.1.336
+
+**ATLAS App 0.1.336** et **l’intégration ATLAS Runtime 0.1.307** permettent d’ouvrir les plugins depuis la barre latérale HA sans ouvrir ATLAS auparavant. Le lanceur utilise votre connexion HA existante, recherche l’adresse Ingress actuelle et établit la session avant de charger le plugin. Il renouvelle les sessions expirées sans recharger un éditeur ouvert. Aucun jeton d’accès HA n’est placé dans les URL ni transmis aux plugins.
+
+1. Mettre à jour ATLAS App et installer ou mettre à jour **l’intégration ATLAS Runtime 0.1.307** via Marketplace. Redémarrer HA après une installation normale de l’intégration. Les options existantes sont conservées.
+2. Dans **Plugin Hub → aide de la barre latérale**, vérifier l’identifiant de l’application. Il est détecté dans HA, même au retour d’un plugin. Sinon, saisir l’identifiant indiqué sur la page d’informations de l’application HA, par exemple `local_atlas`.
+3. **Copier l’URL** et remplacer uniquement l’URL du tableau de bord Page Web existant. Conserver le titre, le chemin, la visibilité et les permissions. Un nouvel élément peut aussi utiliser le bloc `panel_iframe` proposé.
+
+Exemple à adapter avec votre adresse HA et votre identifiant :
+
+```text
+https://homeassistant.example/atlas_frontend/frontend/atlas-sidebar.html?addon=local_atlas&plugin=atlas.plugin.icon-library&language=de&theme=auto
+```
+
+Le lanceur doit être intégré dans Home Assistant et respecte les droits existants. Il ne connecte pas un utilisateur sans connexion HA et ne démarre pas une application arrêtée. En cas d’erreur, il propose un nouvel essai et l’entrée ATLAS habituelle. Remplacer les anciens liens fixes `/api/hassio_ingress/`, qui peuvent encore répondre 401 sans session. Les accès Standalone/Docker conservent leur adresse, leur port et leur préfixe de proxy inverse.
+
+Le **29/11/2026**, les six ouvertures ont été vérifiées sur **.193, HA 2026.11.3 sur le port 80** : `homeassistant-card-editor`, `file-studio`, `automation-exporter-editor`, `terminal`, `icon-library` et `icon-studio`. La bibliothèque s’est ouverte directement, sans ouverture préalable d’ATLAS, et a chargé 7 447 icônes. Le Hub et l’Administration génèrent les nouveaux liens pour les six plugins. Aucune commande de terminal n’a été exécutée. Les nouveaux fichiers frontend ont été testés avec le backend App 0.1.335 existant ; sa version en cours d’exécution n’a pas été modifiée. Le renouvellement après expiration est également couvert par des tests automatisés.
+
+Les sources PC et les fichiers modifiés ont été sauvegardés avant le test, avec une sauvegarde HA complète de 314,39 Mo. Les réglages des plugins, les projets partagés et les tableaux de bord existants ne sont ni migrés ni remplacés ; un tableau de bord séparé **ATLAS Pluginstart Test** sert au test.

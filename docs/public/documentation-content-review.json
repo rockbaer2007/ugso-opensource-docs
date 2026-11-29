@@ -1311,8 +1311,8 @@
       "target": "en/projects/atlas/frontend.md",
       "locale": "en",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "bbb4ebe75a5d23cb2feb8a87d0da4139cfd650ad93b7e80c9daa0d88b7a2c7fb",
-      "target_sha256": "267c1b0b2492ccb14986bcdeffe1f05dccfbea3065f3a19ddad2fb3a608936d8",
+      "source_sha256": "dc5a8c2dfb8f3b6da34795ee14b1042a4582493c890b1c1264230e32a210bb08",
+      "target_sha256": "9bd67ebf28fc594e3020e7595cd1c34136e781054320bf50c7231e94ee1df223",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -1328,8 +1328,8 @@
       "target": "fr/projects/atlas/frontend.md",
       "locale": "fr",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "bbb4ebe75a5d23cb2feb8a87d0da4139cfd650ad93b7e80c9daa0d88b7a2c7fb",
-      "target_sha256": "1c860027885139c3a0b9a1dc52776014ed04a96b912ece1baf5338bd90d58ed8",
+      "source_sha256": "dc5a8c2dfb8f3b6da34795ee14b1042a4582493c890b1c1264230e32a210bb08",
+      "target_sha256": "7d419bf815a3bff793f05df7fa2e49c9bea327e7975afc93e6ec136ab7bb5174",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -1455,8 +1455,8 @@
       "target": "en/projects/atlas/plugins.md",
       "locale": "en",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "5ec0c0d0b5b7503fea5ae791d4949d918ba1d41f40ad0a610f3d9d5a867cc1ce",
-      "target_sha256": "d4739e1c7b71fa8b82312a03308f2da888f72e6be4856508799d2c8e2795b2a4",
+      "source_sha256": "eac0c3454f328f4a506cdae9cfa99b5b9a50c1b134694547fad0e713a1066755",
+      "target_sha256": "d9a4afce24928d7da27ef4607838d7cf94b419afbaeb0e34d5cc1027e9744352",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -1472,8 +1472,8 @@
       "target": "fr/projects/atlas/plugins.md",
       "locale": "fr",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "5ec0c0d0b5b7503fea5ae791d4949d918ba1d41f40ad0a610f3d9d5a867cc1ce",
-      "target_sha256": "ade18396f04da5aefbc2c4faa4dd32b14dff0233f89b4be3cf97faf877c7c9f2",
+      "source_sha256": "eac0c3454f328f4a506cdae9cfa99b5b9a50c1b134694547fad0e713a1066755",
+      "target_sha256": "84f85eeed07b7ac48e18cd57cb42a907f9ac1d9254c5ab6028fa71ce66495064",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {

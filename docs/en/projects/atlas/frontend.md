@@ -13,7 +13,7 @@ App. Full HAOS recovery and deliberate address changes are covered in the
 [backup guide](../atlas-plugins/file-studio); browser-local data still needs its own export.
 
 ATLAS must already run as an App/Add-on, Docker container or
-[Linux/systemd service](/en/projects/atlas/linux). HACS installs the HA integration;
+[Linux/systemd service](/en/projects/atlas/linux). Marketplace installs the HA integration;
 the Node server and external plugins stay in their existing runtime.
 The add-on's existing Ingress entry is not replaced.
 
@@ -28,9 +28,9 @@ are absent in the panel, use **Open separately** at the previous address
 and export them there; the integration does not move or delete those data.
 [Storage partitioning reference](https://privacysandbox.google.com/cookies/storage-partitioning).
 
-## HACS installation
+## Marketplace installation
 
-1. Open HACS and its custom repositories.
+1. Open Marketplace and its custom repositories.
 2. Add `https://github.com/rockbaer2007/atlas` with type **Integration**.
 3. Download **ATLAS Runtime** and restart Home Assistant.
 4. Open **Settings → Devices & services → Add integration → ATLAS Runtime**.
@@ -41,16 +41,16 @@ The integration does not request HA tokens or provider keys. Configure the HA
 connection in ATLAS Administration. Panel code does not send HA authentication
 or entity data to the embedded window. Ordinary HA state updates do not reload it.
 
-This is a custom HACS repository; general HACS catalog inclusion is not claimed.
-Select repository type **Integration**, not Dashboard. Exported HACS card
+This is a custom Marketplace repository; general Marketplace catalog inclusion is not claimed.
+Select repository type **Integration**, not Dashboard. Exported Marketplace card
 packages remain a separate workflow.
 
-### HACS reports “Unknown error”
+### Marketplace reports “Unknown error”
 
 Check the corresponding entry in **Settings → System → Logs**. During the first
 Proxmox download, `hacs_repository_download` raised
-`AttributeError: 'NoneType' object has no attribute 'data'`: HACS could not find
-its repository entry before the package download began. Reload the HACS page,
+`AttributeError: 'NoneType' object has no attribute 'data'`: Marketplace could not find
+its repository entry before the package download began. Reload the Marketplace page,
 open **ATLAS Runtime** again and retry the download. In the verified case,
 the status then changed to **Pending restart**. This confirms the download;
 setup after restarting HA is a separate step. Other “Unknown error” causes
@@ -60,7 +60,7 @@ require their corresponding log entry.
 
 App/Ingress and Runtime can store repository lists, imported plugin metadata and
 activation state in the same ATLAS server. Update the **ATLAS App/runtime** to
-0.1.300 first; updating only the HACS integration is insufficient.
+0.1.300 first; updating only the Marketplace integration is insufficient.
 
 1. Open the original **ATLAS App access** containing all your plugins.
 2. Open Administration → Plugin Manager → **Shared plugin management**.
@@ -119,7 +119,7 @@ Copy only `custom_components/atlas_frontend` from the repository into
 replacing it; retain other components. Restart HA and add the integration as above.
 `manifest.json` contains the version.
 
-For HACS updates, update this integration and restart HA. Its runtime URL remains
+For Marketplace updates, update this integration and restart HA. Its runtime URL remains
 in the HA config entry. Update the ATLAS server independently through its existing
 deployment path. The integration's **Configure** action changes the address;
 export ATLAS data before a deliberate address change. Removing the integration
@@ -155,11 +155,11 @@ Lovelace resource under `/hacsfiles/atlas/`.
 
 Isolated checks use Home Assistant Core **2026.10.1**, a separate ATLAS runtime
 and fixture data. They cover config/options flows, the admin panel, reload,
-restart, static module and preservation of unrelated panels. HACS setup and
+restart, static module and preservation of unrelated panels. Marketplace setup and
 embedding are verified on Proxmox/x86_64 and Pi 5/ARM64. The isolated integration
 cycle **0.1.301 → 0.1.306**, rollback to 0.1.301 and re-update preserve the same
 config entry and unrelated panels across real HA restarts. An unknown fixture
-schema is rejected without modifying its entry. On Pi 5 and Proxmox, the HACS
+schema is rejected without modifying its entry. On Pi 5 and Proxmox, the Marketplace
 update to 0.1.306, HA restart, panel, live entities and data preservation pass.
 The separate ATLAS App stays on 0.1.305 during this integration qualification.
 
@@ -168,18 +168,18 @@ The additional stable version **2026.9.4** is verified with integration and runt
 reload, full HA restart, embedded Hub, Administration and Editor, authenticated
 version discovery and live entity selection. The config entry, unrelated panels,
 fixture project, plugin data and configuration file are preserved. Pi 5 and
-Proxmox were unchanged for this additional check. HACS download, Supervisor,
+Proxmox were unchanged for this additional check. Marketplace download, Supervisor,
 ARM64 and integration rollback were not repeated on 2026.9.4.
 
 On **2026-10-21**, the exact **HA 2026.10.2**, **integration 0.1.306 / App
 0.1.327** combination is also qualified on test clone **[Test system 2 (64)](/en/collection/test-systems#testsystem-2)**: embedded Hub,
 Administration and Editor, live connection/entity search, browser-local
-save/reload and JSON/YAML HACS bundles with **112/112** each and byte-identical
+save/reload and JSON/YAML Marketplace bundles with **112/112** each and byte-identical
 export/import/re-export. After a real HA Core restart, the open Editor reconnects
 automatically without reloading. The original Editor, seven server projects,
 six plugins and captured settings/files are preserved; the temporary Runtime
 URL is restored. **[ARM test system (Pi 5)](/en/collection/test-systems#testsystem-arm) is unchanged and was not accessed.** Three full backups
-remain on Test system 2 (64). This is not an HA update, schema conversion or repeated HACS
+remain on Test system 2 (64). This is not an HA update, schema conversion or repeated Marketplace
 repository-installation/ARM64 qualification. HA retains the original URL as an
 explicit option; only administrative timestamps change otherwise.
 
@@ -193,4 +193,24 @@ container with networking disabled. See the
 for details and boundaries.
 
 References: [HA custom panels](https://developers.home-assistant.io/docs/frontend/custom-ui/creating-custom-panels/)
-and [HACS integration structure](https://www.hacs.xyz/docs/publish/integration/).
+and [Marketplace integration structure](https://www.hacs.xyz/docs/publish/integration/).
+
+## Direct Ingress plugin launch from 0.1.336
+
+**ATLAS App 0.1.336** and **ATLAS Runtime integration 0.1.307** let plugins open directly from the HA sidebar without first opening the main ATLAS page. The launcher uses your existing HA sign-in, resolves the current Ingress address and establishes the session before loading the plugin. It renews expired sessions without reloading an open plugin editor. HA access tokens are never placed in URLs or forwarded to plugins.
+
+1. Update the ATLAS App and install or update **ATLAS Runtime integration 0.1.307** through Marketplace. Restart HA after a regular integration installation. Existing integration options are retained.
+2. In **Plugin Hub → sidebar dialog**, check the app slug. It is detected inside HA, including when returning from a plugin. Otherwise enter the slug from the HA app information page, for example `local_atlas`.
+3. **Copy URL** and replace only the URL of an existing Webpage dashboard. Keep its title, dashboard path, sidebar visibility and permissions. Alternatively, create a new entry using the provided `panel_iframe` block.
+
+Example; replace the HA address and app slug:
+
+```text
+https://homeassistant.example/atlas_frontend/frontend/atlas-sidebar.html?addon=local_atlas&plugin=atlas.plugin.icon-library&language=de&theme=auto
+```
+
+The launcher must be embedded inside Home Assistant and respects existing access permissions. It does not sign in users without an HA login or start stopped apps. Errors offer a retry and the regular ATLAS entry. Replace old fixed `/api/hassio_ingress/` links; they may still return 401 without a session. Standalone/Docker access retains its existing address, mapped port and reverse-proxy prefix.
+
+On **2026-11-29**, all six plugin launches passed on **.193, HA 2026.11.3 on port 80**: `homeassistant-card-editor`, `file-studio`, `automation-exporter-editor`, `terminal`, `icon-library` and `icon-studio`. The library opened directly without first opening ATLAS and loaded 7,447 icons. Hub and Administration generate the new links for all six plugins. No terminal command was executed. Testing used the new frontend files on the existing App backend 0.1.335; its running backend version was not rewritten. Expired-session renewal is additionally covered by automated tests.
+
+PC sources and modified files were backed up first, along with a complete 314.39 MB HA backup. Existing plugin settings, shared projects and dashboards are not migrated or replaced; the test uses a separate **ATLAS Pluginstart Test** dashboard.
