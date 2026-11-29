@@ -285,10 +285,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "a928d007f1f96fd3866ffa5fc356f960822561f137e3cf3e16ddd849e0db3051",
-      "target_sha256": "23b560a13f69edc714904b9e1c1255d25af97979587ea2eca59c7945ca9f8422",
+      "target_sha256": "0cfad917603df3fc3de8c4799dbf5bf13d7a47c92b859acf9c4a1d85572c56b5",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/broker.md",
@@ -330,11 +330,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "d9aeac33a271cbcaac58ff090a6a9299c8e56be5aa52636ebc688cddf3359012",
-      "target_sha256": "5dda4522ba2b9122a97a4e56fcb89f3454318f85da1133ddaaf9328994c3b8b4",
+      "target_sha256": "c1279ac570bcc494543123827635df7d6b39647ede69731be7cce9d92300aeb1",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/directives.md",
@@ -373,11 +373,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "1cf39de073216fdcf220715f40233fafaea30b242f50ad03dbae26d425485ce7",
-      "target_sha256": "93e53f35473945342ea7a724458c2b4a5b4de70c4e5b1cb76a0ceb11ce3ee846",
+      "target_sha256": "d7d4cc4301a8e6e59e74a66d4a2583805792d3560bcce6a424882e0b5206fb6b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/examples.md",
@@ -415,10 +415,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "229f9b710004cdba79778873c3965daf255d42b21090ddc8955836d72d233f75",
-      "target_sha256": "90a32a45894d5c92812ca5501c8d7ff1d47e98f6579ad79bd0e5139232af93ba",
+      "target_sha256": "b4c03225948b32f4f5a7836161f629e73e180d264cc042e03fc65810ec279ab9",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/index.md",
@@ -454,10 +454,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "ac81410047813f76e35af9d014b962c80eaaafaadba38604b5b08ef7deb12c01",
-      "target_sha256": "1fa11a6665b3342a18f821c387e28e40697650626d7c5e95afa0cc6cc52f3e42",
+      "target_sha256": "b2d83bee7bebeb35e07671b533b166b9c7ce87a3bf9224f69ef558d047958bb2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/interaction-anchors.md",
@@ -495,11 +495,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "bb540671907b202280d2deb2d13e4db09f6d9375975ee854932f5976b8949268",
-      "target_sha256": "95a300d5038a83d2bc8bf40d2fad11815969fe2d8b32a2527e3f95df6892d5e0",
+      "target_sha256": "a120fbd4959800f8db18eaa9cc4ae13efc2fb89880a2eb88eeab7203466a7ddc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/realms.md",
@@ -540,11 +540,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "25c6b48eff8acee52e149676162e6de16d2f8ad95f105063fcfcf75a27154c6d",
-      "target_sha256": "0a6cdab8bd67eed45d8219e8fb5cacbd026ae39a4ba1286c7d45d1a8078d4dd2",
+      "target_sha256": "e5027bf132f56b535e7a71fb8a87ef048496c319b5011dc4dc4355f0ed138771",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/broker/rules.md",
@@ -583,11 +583,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "4b1ab46d5c13ea92d41a7b247267c00a98942d9f7c0cb618671194da307135e5",
-      "target_sha256": "06283aa4f582f98f5df1cfb0f7dd0b6129cb94d920c668da4079907e7dad4685",
+      "target_sha256": "fab2f6204e28a1abbca31954543882689c3a6b517e2bfdc181c4a2cc926f02a4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/concepts/application.md",
@@ -624,11 +624,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "cd9ab5cd7918868a13116fe04fadb7d90350cd1280e9a00dd85f3964c36e98fc",
-      "target_sha256": "61c3bee72991c73c3ba2b10d5e5e96bafe95849d076ce1e932ef3df6d91a2f56",
+      "target_sha256": "01d458c9acc5d07da7611a1da9eaac43ea651e8d1e771f83c3ff51ec286eb833",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/concepts/dom.md",
@@ -666,10 +666,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
-      "target_sha256": "911e0e80e7353204ba252b92e8d32cca32de489fb0ffd21d15a3f395445ab05c",
+      "target_sha256": "8fdf79159bf9c600d041bd59902138d794f0a66aaa8e51520910f60208e98aad",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/contributing.md",
@@ -691,11 +691,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "863123c45a9e1ae5562993ccdffa6d97ac8742e50dc9d01b2f066ca232772d92",
-      "target_sha256": "96571302816985ca2a6e6b96411949734fa172c7ac58f929ed25c99183249648",
+      "target_sha256": "30aa6d49a9612bc45882c6f5b4792f606ed3ef78d6e9dfc18c5f2bd6ada29acb",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/contributing.md",
@@ -736,10 +736,10 @@
       "disposition": "corrected",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "d1d50ace07e6941040ca56b1e550e56f350dc6674ca3a460be72f819b0686bf5",
-      "target_sha256": "be8e922dc4410669e9c48d64fde5570186c8b779779f448aabbecd835cd91119",
+      "target_sha256": "37c10045062472eaad8bb67c411453f07638bd99f334eddfda503f97fa8e4779",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/debugging/cache.md",
@@ -776,10 +776,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
-      "target_sha256": "23ce6bc2b76ba630066e7a152bcb8219f5eb12b1d7bc6f263cc296ffdf79fe2b",
+      "target_sha256": "8969a27542c66f12cfc96714976022aedde1d55fc3287aad2cae3fb89e91d141",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/debugging/index.md",
@@ -798,10 +798,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "a75fd03b502b74a24bd524269f36cff4b61ff538d276a2e91f040e61d0267529",
-      "target_sha256": "51488860b05b4e8c6b2ef9891c73aea044b67be10f23ec235316aee96df92b45",
+      "target_sha256": "55962186a4984fad1c69f970eba9e45226c0f9a0fea870677fa6ce5cec4e5e89",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/debugging/templates.md",
@@ -820,10 +820,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "88f722aa0105346ef57bcc980f443295536770d4e7f1eb0082423bb43207ed95",
-      "target_sha256": "7f243a0c321edea0de74b2619456bcfdb322ad4c72dc1c855ce894c3e7c98613",
+      "target_sha256": "83f740b0f31f80d812d83a556f566d8ffcf3898d7e724bc6bfe117b5fe44fda9",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/debugging/templates.md",
@@ -860,11 +860,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
-      "target_sha256": "4ca64acbc701c028b09df7b45e87e05fe3a21d02b053ee78771ea75560d618b6",
+      "target_sha256": "742224ab678bdf1ebbbef10ada73f7d4a9146a50a1ba0930e09e6e40b5e6d51f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/developers/index.md",
@@ -883,10 +883,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
-      "target_sha256": "9bbe01c1e52fcb055743f9981a36f8e460936ae8c211b087eb457640752eca8e",
+      "target_sha256": "d0a33958860eedb57896c3ae6977a4b3fb8fe07ab1f0eadd2c134821791396b7",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/developers/themes.md",
@@ -905,10 +905,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
-      "target_sha256": "add8206a9b1b2df19d3faa7ca983b67ebe495b0d28dab9fe88a60fc18be31417",
+      "target_sha256": "444b46b678011e54c8d57c44e0709eb9d93255737502dc4f20163b337ea70eb3",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/developers/themes.md",
@@ -945,10 +945,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "2511ebb270f1d7a88a0674c9de258ae43f8f155e9abd9191efddf074d2dd7be4",
-      "target_sha256": "a26dfbd76cf3c755367b0b091bddcb30adece061822aa29a7a02ac868ca68adf",
+      "target_sha256": "de291d0553e66d984dc443ad442dd67cf4805dab6adffaded80a91df568d870d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/always-patch-ha-card.md",
@@ -985,11 +985,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
-      "target_sha256": "426afb40e58124fa4f49b05c408c8de39c9c39712eea3b58921caf32efa620f5",
+      "target_sha256": "cf64aa75c403a1479b76ff08942d604634e88a1b6d31b8c72773a70227683c49",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/dialog-styling-delay.md",
@@ -1026,11 +1026,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "c3c38f972956669cd6ea8b07ae8b611af87bfecd3bd8f467fd7b173fd41709be",
-      "target_sha256": "91acfead15be993fb0d53247ec8610ea79ec0d6a855249d281e40bf971a5536d",
+      "target_sha256": "b77c3e1539ecf8c50ec4ac3d6ed9793433fc805a9af5e52bcb17667867964230",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/disable-entity-picture-image-override.md",
@@ -1067,10 +1067,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "cde67ad767edbaea46806437a283121eab6cd690a8bc8e98d046fe60dff793df",
-      "target_sha256": "67b68fdefac053acce885f120c07f264133063fe3ca6a7aa3871dabc9a93d910",
+      "target_sha256": "e9522b8505faf01b46438931f3cb0fbff9e3d490bc4cf855f1df3838797ac03f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/disable-icon-styling.md",
@@ -1105,11 +1105,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "b764548bb404ede6defd8ad00af703665bcecaff52a0e0e40d0a075fe2395d83",
-      "target_sha256": "e2bc70e336bad49714ddcf75041eeaa4f1165325858486d9514fb1a7ab984bc7",
+      "target_sha256": "354c8fc009577bf35357da413b9d395caa79acb269383f97bd6748603e2ca63e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/frontend-states-throttling.md",
@@ -1146,10 +1146,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
-      "target_sha256": "0da7e85a0bb5af612f2e98c7b724dadf505a1bd54800ad8067a56ceeafa83f4b",
+      "target_sha256": "ba385798160840afbeae7e4e8b5415f26b0dc7ee1f1448dddf1b7737e5aeba3f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/index.md",
@@ -1168,10 +1168,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "7f3146dc75724966fbc62bf433f629c915c09fcc95aefbaa42a1f767234d41d3",
-      "target_sha256": "bec26cf40961753889f168363606dfc409afb82d6ef2e5ea8522002abf002566",
+      "target_sha256": "615dc0e44f2e3690bcac8f31884041002a3349df32cd42da88c9c1fcff729774",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/index.md",
@@ -1205,10 +1205,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
-      "target_sha256": "be7ad6cb0bb180af5c61bfcc2c0382766d0cdb78502508f158ee654256b5ef9f",
+      "target_sha256": "be3bf51a11c545e28097d332cd7d7cca50b537ca59b971e152b599cb0ae5399b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/uix-actions.md",
@@ -1228,11 +1228,11 @@
       "disposition": "corrected",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "5048919dd31543b2ba68e6a4229bb3bdf1aeb9bf2839a5bac64ef848cb0d90a0",
-      "target_sha256": "ca14e1e09020ef4b377353c6f9971ae372423e969a66f68ed827aab4573e3acf",
+      "target_sha256": "27bc7aed8f64c0234cdd9fe3d1a05048127e3dc343b9087fa04a4bdf4f098cb2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/extras/uix-actions.md",
@@ -1275,11 +1275,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "24c6030afdb3e436c9fe2d31afdf2ca72ebdae82bad78ee24f17fd15c7efe293",
-      "target_sha256": "8fce9aa0491056e679b0032551d8258916edfe16bab7a25f891ed6e8e0d502ab",
+      "target_sha256": "fbd56692d96a51081089f6f1bb3623ae3f308e8e141a4248d1e01b5b619eb7eb",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/faq.md",
@@ -1318,11 +1318,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "d7870ddd832273f0eccb5e9791781b28594a0f31b85f6d3bd5a967b9bf2cdffe",
-      "target_sha256": "f324c4360fe24c3aabeb56ab653a7d70fdee1eddef8b2da6495fa4679ef8deba",
+      "target_sha256": "4c8c104c6562ec03ab52dfdeeef1891372de4efb813dab59586ec4812393af39",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/forge.md",
@@ -1358,11 +1358,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "637fe713de895d1ae73956cc01cc080f2e0dea5ff86259c7f8fe8c728b66d139",
-      "target_sha256": "753bbaa34a2255df8ec6ec365cb22f3e344a32032f38e539d58d5757e4054f1f",
+      "target_sha256": "bb986be88bfd1dace4f605a4ef25b8e5dff55c8a31610405c300e5e9a726a51b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/foundries.md",
@@ -1403,11 +1403,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "92d7fabb2f86e2ab19e2b1e5e2ae0e6f65c94c0224679fb6e918f6d6275cd1f3",
-      "target_sha256": "967fabca47c41d87d16d3eec3084f2e34119cc8e291163f4f54c0b9b7d13223b",
+      "target_sha256": "55cdd3eaef411ff375e92d6d1b4658a3624ca41b94bcf0c461b0261b980071c9",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/index.md",
@@ -1445,10 +1445,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "108c2c0c9ac1520b19e893f5125dbc485575616aeb2de6e85025cc4533113f94",
-      "target_sha256": "d0a97a67353d2de4fe728f77b9b4015a297c44c1e5bebf962bb5772ddf0b930e",
+      "target_sha256": "54a69eda8fe6db2bb407675f3fa29ab01bf7bd0a8178c2d8edbe25bcd9e4f694",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/attribute.md",
@@ -1483,11 +1483,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
-      "target_sha256": "2f3a6166cfe69ea7d8c8bcd7328b5c5b9e25d5d06f0b00af1bd8ed452a2a7b09",
+      "target_sha256": "7411801e76643d6986aca919eb72de90f3460ccf326d5c6fcf62875422de6c9d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/background.md",
@@ -1523,11 +1523,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "5c9e0ea589c64129e15c42aa92824b6158473f48c727ab1d6ca04baaee8539c2",
-      "target_sha256": "28daed3f5bf2f10e7971b3ae055e907af3a4b4be0af98bf5bf5c4b8a3374c905",
+      "target_sha256": "16891470d9f14cf3b8737e7243cd340ea9f1eb0179c40664a368439700a54f90",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/button.md",
@@ -1548,11 +1548,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "e7b3c7b00c9951351861676ef6fde3d658b257c768e83a4fa7523b90312fed4f",
-      "target_sha256": "60821f0dcd6f597240f5a633524c541ee0ff63673c93d82bff0e8fb73bddbd83",
+      "target_sha256": "1120ba1be04a128861477f0b841ac2bb5d45531a68a67dec8834264de5d0d252",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/button.md",
@@ -1591,10 +1591,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
-      "target_sha256": "e7c878eca5168de2f446ca8407d0be0312f65f563dc3576894321d181d8643e7",
+      "target_sha256": "2197a7b670c197e5a7df59650883f4edfe5184028a8ddfbc494a2f84d1f396dd",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/event.md",
@@ -1631,11 +1631,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "2806e78a57920b97ac0903126c659ca1c9cd97e5e5924f8dfb9f2f9220bb8561",
-      "target_sha256": "2b6ae6da2b66274b0140103d2f581abe101ec5d6c065217d839d308aa5e2c332",
+      "target_sha256": "5b2ba5eaca5ed2263efd46018fed1514845786e07ccc73463f45d9315c2b2884",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/grid.md",
@@ -1654,11 +1654,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
-      "target_sha256": "9d5e900ef2d351d3864159ffb9ee001e6c80f44436ffff2ad1ff0e005bb67202",
+      "target_sha256": "98a8f6e9bdac2f083c4e0cf95c733648ad76fd06f1db3ae13965c4f90a26b98e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/grid.md",
@@ -1695,11 +1695,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "b5aa225532519528066a01bd6140a20d9bdb79f8fd8c8e5eef8f5f9b5f62e1f2",
-      "target_sha256": "5126789b8d5a4239c99e74abef927d65924ca8ab439ce19d873225b7c08c3efc",
+      "target_sha256": "7d4981195353d8974a10858fb5c5b69c43c1b65d53194cfb4b6044e89ab1adfc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/index.md",
@@ -1735,11 +1735,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "c14db7e713725375f615e5942d3c7007b609d0dd0ea39a7329588a43f97137a2",
-      "target_sha256": "8188d283c346c54e6311659db9036d71fdf6672eb1177f239dfe6f96be872567",
+      "target_sha256": "ad91005c468c9da10c2b6d6d178a8997da25a9f2ea8d1245f178c0551c4b0401",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
@@ -1761,11 +1761,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
-      "target_sha256": "355a475ce69cfba319b2295f18a84c97da5f6e188d4299247b56af06d8eb3f2a",
+      "target_sha256": "2496031ec7f044a23b8d403909aa0da7eebda0da8a78aacf77b0ef7ffd07a139",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
@@ -1802,11 +1802,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
-      "target_sha256": "83110f3101f2c5b26c31c889d23a817008e2e1bdfb2d0f043e19a4511764804a",
+      "target_sha256": "3ecdaaf400f198cc36e99d0086b34bb426a163c312182090b2b4e3b324a85033",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/more-info.md",
@@ -1843,11 +1843,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
-      "target_sha256": "c230b503ea21b035ce7b44ad234b836844513d45ec488cf1525a20d7c3c9f05e",
+      "target_sha256": "9fcaced4369e52b1ab584fb5d6c2f38e231f6f487649e38f138777567ca80ca2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/overlay-icon.md",
@@ -1884,11 +1884,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
-      "target_sha256": "d01e824bf60a56d211db9de31d9c8270d21817db602f83d5d48f0cfc5b72c86f",
+      "target_sha256": "e5b672998acfcb82cf90fef7f65de6baad635a381714709a786e7ea9757689c4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/search.md",
@@ -1925,11 +1925,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
-      "target_sha256": "b652ed840200ab8b7d81357641b0250e64133ceee7d2ac3f2cf893f70c17116b",
+      "target_sha256": "4a99d8c72f259e16b2e21f276c70b4d5d1f2b65d3398102da1162b28814b8a7e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/state-badge.md",
@@ -1966,11 +1966,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
-      "target_sha256": "8d705285b428901f5be415e2443f0ae208e3e46b19ef014b3d3c10712c1f5248",
+      "target_sha256": "55c01d93c108920eedc192e122f2eafd2bef75f21057df2f2ca7d053c1114f6c",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/tile-icon.md",
@@ -1989,11 +1989,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "b2adcabe38edca24f93a860c3511adc087f3f24b2e36babd0ce2ba88698a074c",
-      "target_sha256": "adf2ed0ed7d0b994cbdc071387c4251cc4ed11a5470b0743a56acbf786d824f4",
+      "target_sha256": "2c055637ae938d88fb80d661708b540ed909461872d85126cccb13f6c38e17ca",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/tile-icon.md",
@@ -2034,10 +2034,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
-      "target_sha256": "1841560bb7df086c5115a5787b1c7cde2637b7c1f213b2c1f560f1fbd2c0ca38",
+      "target_sha256": "734838e8a79e404c1de3b2d28558a73de29c2cc4ac1b5c8ecb7cc111ca6a1544",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/forge/sparks/tooltip.md",
@@ -2079,10 +2079,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
-      "target_sha256": "b71cf1759fb89fa9e9f4db59da93b672e7789342c57159ddc6175420f0453de6",
+      "target_sha256": "64f74df94dd87e66858f235d041013b8209ba06a6af156f8cb9d10bb0bc2950d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/index.md",
@@ -2101,11 +2101,11 @@
       "disposition": "intentional-difference",
       "reason": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
       "source_sha256": "398241ed37abd352aa914a600844cc76778c83c7c179d5abe62998c28de52e5a",
-      "target_sha256": "412c9d385a5fc326a7ff3f222913f8b41805a1b3930fc36293398d69fc901eba",
+      "target_sha256": "201114896836efaae958df1ff09b5ca27acd5f749357d63daef0843cd6bc92d4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/license.md",
@@ -2124,11 +2124,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
-      "target_sha256": "df7b842574bd651c2e6a4a1a4215c7969cfb4649d535d7d6c2c2dd5d208e5d1f",
+      "target_sha256": "10bcc1566c57e937ec8ebb5993823351b3d9d4757cb4f9b7da44ae1225f30b60",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/quick-start.md",
@@ -2148,11 +2148,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "1b69b0bc217bccdc14d806ee19f7c9923a79588b0e79d516e813ad991a9eb81a",
-      "target_sha256": "73cf63c51e3d6bd7ebb3081450725d87faf3ba23f82ee58f89ca4b02149c4f1b",
+      "target_sha256": "ed6737b3dab801440a64d0818e4816fb851ebed966f18eca52c890f2427a9674",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/quick-start.md",
@@ -2244,10 +2244,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
-      "target_sha256": "a48db96fc0dc7f2c24a541664aafa241fa68063740bdcad1425b5b3cc295517a",
+      "target_sha256": "ef53790fd05c9bbf564798b7f0bd7df238b56051c86032c50384b59e7416a41b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/cards.md",
@@ -2266,10 +2266,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "06986eb53e48ffc51cfc3538d1a8d76169a0c3955fcfd0f2e3597c7893004c72",
-      "target_sha256": "b18d67d2b7339f4ad4056beb9c88524b890256f5599a1f7a089a9cf31f9de794",
+      "target_sha256": "2509cb0f4969fc8590a7e3ecae5c97cb69ae9acc2757976751e342dd0b5722fc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/cards.md",
@@ -2304,10 +2304,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
-      "target_sha256": "ad3a1b5ab4ec7cbfefbfe82b351249c389aeb0af7a3e255f01ae559ad2c079c8",
+      "target_sha256": "635d8af9f8996046bfdc67a5604a0d7e18d2c1cdbee78194912cbc4c6729cf98",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/entities.md",
@@ -2326,10 +2326,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
-      "target_sha256": "7de7f9c0773e3642cc950117bb057bc9b8b168a54c5faa78e6918730a63209f9",
+      "target_sha256": "b2a85a77352d9d4b9bd5d1c2b3850c22f1c7be08c65b57775ec2ddede3871d32",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/icons.md",
@@ -2348,10 +2348,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
-      "target_sha256": "64078f377cf7d178b1b8a41f7deaf3e4edf4ad52395c4173b60188cc8d25a554",
+      "target_sha256": "90e902f108f740735fce07366cf574baacb1b048394f6bc36643e757ec67e675",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/images.md",
@@ -2370,10 +2370,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "4e52f829877d9d4de105d4ddae4b1251a784c85468c92cb04a1b39931f21e187",
-      "target_sha256": "165ad9396a7f6e1a4cfc1e7cc9bf77e6aab686dee69754d08a7b708f3726bcf0",
+      "target_sha256": "77fff0298d967144aefcc48d0bc931eefced1d0de6e461f133324a32d9b06d65",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/index.md",
@@ -2392,10 +2392,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
-      "target_sha256": "11a3c3e64bbce623506f7e7acdc1c8163ba500c8f7b2ecc99d038e04bba71212",
+      "target_sha256": "9e9964ce8fffc03a795ef17dfb4bfc303895bab8d855008bf6a9e62dc288480a",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/index.md",
@@ -2432,10 +2432,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
-      "target_sha256": "c9e4e2b5cbd0025af18e89ea5bc0363bbddd152f73d510d67091023fd88d6de2",
+      "target_sha256": "6dcd13fbb18212062a744f7c9b468cb74ebec281652eb8b342f8e5359950280d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/section-backgrounds.md",
@@ -2454,10 +2454,10 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
-      "target_sha256": "dd6ddd1fa1857be4ecad27a50ab2b31ab5c71ef29f2d57a7592a9a68e8890cda",
+      "target_sha256": "254d9198d1400cda8c1e19bd249095147d734a7663ae41960f68918967173150",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/templates.md",
@@ -2476,11 +2476,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "e1514716f9a006dd2a3ae765cfc26e2680aac2c3289c8dee7dc900dc6ac45799",
-      "target_sha256": "62ecda324178690faf9a3c557e079485003058a4a852c919b94c2119301d1364",
+      "target_sha256": "a38e491b9e8f67faa90a68722f28f2ac9efd7daefb68daecb99206d4dfdace7d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/themes.md",
@@ -2499,11 +2499,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "191301115565f03130b64578036d6ca5e614ba21afafa0269dfeb1e9ecced9f1",
-      "target_sha256": "65b5ffde4f4f035cb19cc8f2d1caec28499b03ab19cbc69850051a4f0f9ef335",
+      "target_sha256": "d7fcd16dfb42a983f69dcbc079fbe0beef561b34aabce6785e95b56945654bb4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "projects/uix/using/themes.md",
@@ -2540,11 +2540,11 @@
       "disposition": "intentional-difference",
       "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
       "source_sha256": "79c0a141c7fc02129268350755121db2ae6e5a4bbd3bccc9df6c190271f89015",
-      "target_sha256": "e1cec39a4e677d54e4c439e7ee9c3a1643ee7d7f773fd6333d17e779f228667a",
+      "target_sha256": "43eafbf68ab0b84bc3de54f9be1a4f8cc3bf70cb57812d437ae5592c95d3cadb",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-11-29"
     },
     {
       "source": "sammlung/ha-apps.md",

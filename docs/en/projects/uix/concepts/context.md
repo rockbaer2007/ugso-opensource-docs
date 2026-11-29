@@ -2,7 +2,7 @@
 description: Learn how UIX contexts apply structured, scoped behavior to Home Assistant UI areas.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [6a2bad2](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8), reviewed 2026-11-27. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [70645b9](https://github.com/Lint-Free-Technology/uix/commit/70645b9d066635f3023f9535df62582e017707ea), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX contexts
 
@@ -10,7 +10,7 @@ UIX contexts apply structured behaviour to a UIX host and everything below it. T
 
 ## Defining a context
 
-Theme context bindings use `uix-<thing>-context-yaml` on any UIX target. The value is a YAML list of bindings. The `anchor` selects where a binding applies; use the same [host/element selector](dom.md#hostelement-path-selection) syntax as UIX styling. The first matching binding is used.
+Theme context bindings use `uix-<thing>-context-yaml` on any UIX target. The value is a YAML list of bindings. The `anchor` uses the same [host/element path selection](dom.md#hostelement-path-selection) syntax as UIX styling. A host-only anchor matches the UIX host or an ancestor and applies to the UIX host. A path following the host filter selects descendant scope hosts, with a final `$` selecting the shadow root's host. The first matching binding for each scope host is used. A selected scope host must accept a `hass` property so UIX can deliver the context.
 
 An element that already accepts a `uix:` configuration can define a context directly with `uix.context`. Direct configuration takes precedence over a matching theme binding on the same host.
 
@@ -35,6 +35,26 @@ my-uix-theme:
 ```
 
 The example changes Energy dashboard labels from the parent-device and device parts to the entity part only.
+
+### More-info group example
+
+To remove device names from group members in a more-info dialog, filter the dialog by its registry entry and select the info content.
+
+```yaml
+my-uix-theme:
+  uix-theme: my-uix-theme
+  uix-more-info-context-yaml: |
+    - anchor: "&{.parentNode.host._entry.platform='group'} ha-more-info-info $"
+      entity_name:
+        rules:
+          - when:
+              - request: default
+              - request: [device, entity]
+              - request: [device]
+            use: [entity]
+```
+
+The anchor limits the rule to entities whose registry platform is `group`, using the dialog's registry entry. The path then selects the info element as the scope host. Home Assistant can request only the device name when group members share an entity name, so the example also replaces `[device]` with `[entity]`. This affects matching name requests throughout the info content. The dialog title is outside this context. Custom display names are preserved.
 
 ### View example
 

@@ -1,0 +1,18 @@
+{
+  "reviewed_at": "2026-11-29",
+  "from_revision": "6a2bad250e1af75b058353a22371154df23474c8",
+  "revision": "70645b9d066635f3023f9535df62582e017707ea",
+  "source_branch": "dev",
+  "stable_baseline": "9.1.0",
+  "changed_markdown": ["concepts/context.md"],
+  "unchanged_markdown_after_line_ending_normalization": 68,
+  "review": [
+    "Host-only anchors match the UIX host or ancestor and apply to the UIX host.",
+    "Paths after a host filter select descendant scope hosts; final $ selects the shadow root host.",
+    "First matching binding is chosen per scope host; selected host must accept hass.",
+    "More-info group example preserves the exact registry-platform filter and default, device/entity and device-only request cases.",
+    "Rule affects matching requests throughout info content; dialog title excluded and custom display names preserved.",
+    "All eleven canonical context code blocks are identical in English, German and French."
+  ],
+  "limitations": "Documentation/source comparison and local documentation checks only. No Home Assistant or device runtime tests; stable release metadata remains unchanged."
+}

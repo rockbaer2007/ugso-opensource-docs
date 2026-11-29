@@ -278,10 +278,10 @@ const UgsoLayout = defineComponent({
                   h(
                     'span',
                     isEnglish
-                      ? 'Stable baseline: UIX 9.1.0, Home Assistant 2026.11.0 minimum, release ca36726. All 69 canonical pages compared on 2026-11-27 through dev 6a2bad2: three added, eight changed, 58 unchanged. Strategies and the three new Sparks describe dev 9.2.0-beta.3, not stable availability. The English original remains authoritative.'
+                      ? 'Stable baseline: UIX 9.1.0, Home Assistant 2026.11.0 minimum, release ca36726. All 69 canonical pages compared on 2026-11-29 through dev 70645b9: context anchor paths updated; the other 68 page bodies are unchanged from the previous review. Extended context paths, strategies and the three new Sparks describe the development version, not stable availability. The English original remains authoritative.'
                       : isFrench
-                      ? 'Base stable : UIX 9.1.0, HA 2026.11.0 minimum, révision ca36726. Comparaison des 69 pages au 2026-11-27 avec dev 6a2bad2 : trois ajoutées, huit modifiées, 58 inchangées. Stratégies et nouveaux Sparks décrivent dev 9.2.0-beta.3, pas une disponibilité stable. L’original anglais fait autorité.'
-                      : 'Stabile Basis: UIX 9.1.0, HA ab 2026.11.0, Release ca36726. Alle 69 Quellseiten am 2026-11-27 bis dev 6a2bad2 verglichen: drei neu, acht geändert, 58 unverändert. Strategien und die drei neuen Sparks beschreiben dev 9.2.0-beta.3, keine stabile Freigabe. Maßgeblich bleibt das englische Original.'
+                      ? 'Base stable : UIX 9.1.0, HA 2026.11.0 minimum, révision ca36726. Comparaison des 69 pages au 2026-11-29 avec dev 70645b9 : chemins d’ancre de contexte actualisés ; les 68 autres contenus restent inchangés depuis la dernière vérification. Chemins de contexte étendus, stratégies et nouveaux Sparks décrivent la version de développement, pas une disponibilité stable. L’original anglais fait autorité.'
+                      : 'Stabile Basis: UIX 9.1.0, HA ab 2026.11.0, Release ca36726. Alle 69 Quellseiten am 2026-11-29 bis dev 70645b9 verglichen: Kontext-Ankerpfade aktualisiert, die übrigen 68 Seiteninhalte gegenüber dem letzten Abgleich unverändert. Erweiterte Kontextpfade, Strategien und die drei neuen Sparks beschreiben den Entwicklungsstand, keine stabile Freigabe. Maßgeblich bleibt das englische Original.'
                   ),
                   h('span', [
                     h('a', { href: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical English documentation' : isFrench ? 'Documentation originale en anglais' : 'Englische Originaldoku'),
@@ -298,7 +298,7 @@ const UgsoLayout = defineComponent({
                     ' · ',
                     h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/ca3672619a11858bbc7f9165db999c0aaa7cef00', target: '_blank', rel: 'noopener' }, isEnglish ? 'Release revision ca36726' : isFrench ? 'Révision publiée ca36726' : 'Release-Revision ca36726'),
                     ' · ',
-                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs 6a2bad2' : isFrench ? 'Sources documentaires 6a2bad2' : 'Quellabgleich 6a2bad2'),
+                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/70645b9d066635f3023f9535df62582e017707ea', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs 70645b9' : isFrench ? 'Sources documentaires 70645b9' : 'Quellabgleich 70645b9'),
                     ' · ',
                     h('a', { href: isEnglish ? '/en/projects/uix/translation-status' : isFrench ? '/fr/projects/uix/translation-status' : '/projects/uix/translation-status' }, isEnglish ? 'Translation status' : isFrench ? 'État de la traduction' : 'Übersetzungsstatus')
                   ]),

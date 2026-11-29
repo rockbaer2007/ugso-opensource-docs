@@ -51,6 +51,12 @@ def main():
         item = {"path": path, "source_sha256": entry["sha256"], "table_identifiers": table_keys(english)}
         for locale, base in (("de", "projects/uix"), ("fr", "fr/projects/uix")):
             text = (DOCS / base / path).read_text(encoding="utf-8")
+            if path == "concepts/context.md":
+                examples = lambda value: re.findall(r"(?ms)^```[^\n]*\n(.*?)^```", value)
+                if examples(text) != examples(english):
+                    raise SystemExit(f"Context examples differ from canonical English: {locale}/{path}")
+                if "&{.parentNode.host._entry.platform='group'} ha-more-info-info $" not in text or '`hass`' not in text:
+                    raise SystemExit(f"Missing context host path or hass prerequisite: {locale}/{path}")
             if path == "broker/rules.md":
                 # These canonical examples use indented code, not fenced blocks.
                 # Guard keys and values independently of translated prose/hash approval.

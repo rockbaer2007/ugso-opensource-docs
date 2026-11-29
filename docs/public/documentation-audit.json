@@ -11486,7 +11486,7 @@
         "en": {
           "path": "en/projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "23b560a13f69edc714904b9e1c1255d25af97979587ea2eca59c7945ca9f8422",
+          "sha256": "0cfad917603df3fc3de8c4799dbf5bf13d7a47c92b859acf9c4a1d85572c56b5",
           "words": 966,
           "headings": 7,
           "examples": 6,
@@ -11516,7 +11516,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Eight interaction options/defaults, ordered block behavior, browser-only listen lists, reentrancy scope, ready event on every reload, files-before-UI/config include/secret paths, synchronous rule/block versus50ms/two-second async retry and state_changed helper reactivity agree. French file-error reporting mistranslation and broken extra bracket repaired."
           }
         },
@@ -11571,7 +11571,7 @@
         "en": {
           "path": "en/projects/uix/broker/directives.md",
           "status": "content-present",
-          "sha256": "5dda4522ba2b9122a97a4e56fcb89f3454318f85da1133ddaaf9328994c3b8b4",
+          "sha256": "c1279ac570bcc494543123827635df7d6b39647ede69731be7cce9d92300aeb1",
           "words": 4187,
           "headings": 20,
           "examples": 42,
@@ -11603,7 +11603,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "All15directives compared in full localechunks: syncblock first/anchor-readiness,10directiveanchor defaults, copiedtypedwholevalues/notinterpolation, deepmerge/noarraymerge,callthisbinding, badgeparent placement,previous/textslots,action-handler ownership,templatebrowsercache/ms/JSONkey and synchronousJS-versusawaitedactionPromise agree. DEFR incompleteanchor lists restored, FRallrules prerequisite/cacheage/no-cache rerender/brackets and configdirective namespace corrected; encoded Jinja inline repaired. UIX 6597c4d update reviewed on 2026-11-23: retry/failed event semantics, payloads, threshold count and YAML preserved; dev availability distinguished from stable baseline. UIX 9528baa reviewed 2026-11-23: retry/failed actions replace events; recursive exact-token data substitutions preserve types; retry-before-failed ordering; canonical Notify YAML/Jinja preserved; dev 9.2.0-beta.1 distinguished from stable 9.1.0."
           }
         },
@@ -11659,7 +11659,7 @@
         "en": {
           "path": "en/projects/uix/broker/examples.md",
           "status": "content-present",
-          "sha256": "93e53f35473945342ea7a724458c2b4a5b4de70c4e5b1cb76a0ceb11ce3ee846",
+          "sha256": "d7d4cc4301a8e6e59e74a66d4a2583805792d3560bcce6a424882e0b5206fb6b",
           "words": 944,
           "headings": 6,
           "examples": 6,
@@ -11686,7 +11686,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Five current broker examples and marked historical YAML-mode archive read; anchors, admin-only guard, synchronous block/event deepmerge, trigger-only filter, server helper/custombrowser event and exact matchIDs agree. FR accordion translated as extension/module corrected to foldout panels; toggle incorrectly turn-on corrected, home-assistant technical tag restored. DE frozen9.1 review label reconciled."
           }
         },
@@ -11739,7 +11739,7 @@
         "en": {
           "path": "en/projects/uix/broker/index.md",
           "status": "content-present",
-          "sha256": "90a32a45894d5c92812ca5501c8d7ff1d47e98f6579ad79bd0e5139232af93ba",
+          "sha256": "b4c03225948b32f4f5a7836161f629e73e180d264cc042e03fc65810ec279ab9",
           "words": 320,
           "headings": 2,
           "examples": 2,
@@ -11769,7 +11769,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Three event realms, select/rule/directive flow, synchronous block exception, all sixteen directives, six guide links and Browser Mod identity prerequisite agree with canonical EN. German9.0 introduction is a historical feature baseline, not a claim of latest UIX release."
           }
         },
@@ -11822,7 +11822,7 @@
         "en": {
           "path": "en/projects/uix/broker/interaction-anchors.md",
           "status": "content-present",
-          "sha256": "1fa11a6665b3342a18f821c387e28e40697650626d7c5e95afa0cc6cc52f3e42",
+          "sha256": "b2d83bee7bebeb35e07671b533b166b9c7ce87a3bf9224f69ef558d047958bb2",
           "words": 521,
           "headings": 10,
           "examples": 8,
@@ -11852,7 +11852,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Four compact selection forms, right-to-left composed path, browser/shortcut versus select-tree-only server, synchronous block,50ms/two-second retry, relative/absolute overrides and console helpers agree. French Shadow Root/Light DOM terminology and relative-anchor grammar clarified."
           }
         },
@@ -11905,7 +11905,7 @@
         "en": {
           "path": "en/projects/uix/broker/realms.md",
           "status": "content-present",
-          "sha256": "95a300d5038a83d2bc8bf40d2fad11815969fe2d8b32a2527e3f95df6892d5e0",
+          "sha256": "a120fbd4959800f8db18eaa9cc4ae13efc2fb89880a2eb88eeab7203466a7ddc",
           "words": 1037,
           "headings": 8,
           "examples": 5,
@@ -11935,7 +11935,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Browser capture/detail roots, shortcut Tinykeys input conflicts, server select-tree only, synchronous block limits and three UIX lifecycle events/updateComplete sequencing agree. Missing distinct-enabled-event shared listener/subscription explanation restored in DE/FR. French keyboard key terminology and grammar repaired."
           }
         },
@@ -11990,7 +11990,7 @@
         "en": {
           "path": "en/projects/uix/broker/rules.md",
           "status": "content-present",
-          "sha256": "0a6cdab8bd67eed45d8219e8fb5cacbd026ae39a4ba1286c7d45d1a8078d4dd2",
+          "sha256": "e5027bf132f56b535e7a71fb8a87ef048496c319b5011dc4dc4355f0ed138771",
           "words": 1067,
           "headings": 11,
           "examples": 12,
@@ -12022,7 +12022,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Seven typed rules, name/ID versus unavailable login, positiveOR/negativeboth exclusions, hostundefined-versus-absent, captured roots/bracket paths/operators and async-panelblock incompatibility agree. DE absolute/relative rule anchor explanation restored. FR indented unfenced YAML had translated type/user keys: repaired and regression checks added; earlier fenced-only technical comparison did not detect these. French user matching prose repaired. No runtime test."
           }
         },
@@ -12076,7 +12076,7 @@
         "en": {
           "path": "en/projects/uix/concepts/application.md",
           "status": "content-present",
-          "sha256": "06283aa4f582f98f5df1cfb0f7dd0b6129cb94d920c668da4079907e7dad4685",
+          "sha256": "fab2f6204e28a1abbca31954543882689c3a6b517e2bfdc181c4a2cc926f02a4",
           "words": 577,
           "headings": 4,
           "examples": 6,
@@ -12104,7 +12104,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Three patch/apply/ignore definitions, standard/custom/streamline structures and dual-selector/theme examples agree with canonical EN. Missing lifecycle-events navigation restored in DE/FR. Canonical uppercase UIX-card typo corrected to case-sensitive uix-card using a source-bound sync correction; no code examples changed."
           }
         },
@@ -12143,10 +12143,10 @@
         "de": {
           "path": "projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "e7fd54e3fdb7d3ca0c72822009cd3d0abf4fc5862a117c3f1f40c79d20a81b03",
-          "words": 485,
-          "headings": 10,
-          "examples": 10,
+          "sha256": "340256b44ab25bbb874f76e027617953c14ca866bb3999055645e435f4fd3648",
+          "words": 651,
+          "headings": 11,
+          "examples": 11,
           "versions": [
             "2026.11.0",
             "9.1.0"
@@ -12156,10 +12156,10 @@
         "en": {
           "path": "en/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "c3f4090e377620c97dc09477f77aad5db2bb7cf4c5e4dbdf71bdc01595b8cb3c",
-          "words": 552,
-          "headings": 10,
-          "examples": 10,
+          "sha256": "d3339f6a527fc257a74f0cec20aed3995675abfa99127e7710b8559818ad7176",
+          "words": 704,
+          "headings": 11,
+          "examples": 11,
           "versions": [
             "2026.11.0",
             "9.1.0",
@@ -12177,23 +12177,23 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-27",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Compared context documentation against canonical dev 70645b9: host-only versus descendant path scope, final shadow-root host selection, first binding per scope host and hass prerequisite. Exact More-info group YAML with registry filter and all three request cases preserved; whole-info scope, excluded dialog title and preserved custom display names explicitly translated. All eleven examples identical across EN/DE/FR; development scope distinguished from stable 9.1.0.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
-            "assessment": "First matching theme anchor, direct same-host precedence, inherited subtree/specific exceptions, user display names preserved, five exact allowed name parts, grouped requests, punctuation control and inspector/debug helpers agree against frozen canonical EN. All energy/view/card/direct examples retain their purposes."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Compared context documentation against canonical dev 70645b9: host-only versus descendant path scope, final shadow-root host selection, first binding per scope host and hass prerequisite. Exact More-info group YAML with registry filter and all three request cases preserved; whole-info scope, excluded dialog title and preserved custom display names explicitly translated. All eleven examples identical across EN/DE/FR; development scope distinguished from stable 9.1.0."
           }
         },
         "fr": {
           "path": "fr/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "b6ee1ade5289b783e877a2de056aedbb4a99ef96af98a92ee9ff79d143624e53",
-          "words": 580,
-          "headings": 10,
-          "examples": 10,
+          "sha256": "147b8cf9668bf297aa1f509eaa096eb6f4dc64a5b42e64ed54f7d0e9847263a7",
+          "words": 800,
+          "headings": 11,
+          "examples": 11,
           "versions": [
             "2026.11.0",
             "9.1.0"
@@ -12208,14 +12208,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Compared context documentation against canonical dev 70645b9: host-only versus descendant path scope, final shadow-root host selection, first binding per scope host and hass prerequisite. Exact More-info group YAML with registry filter and all three request cases preserved; whole-info scope, excluded dialog title and preserved custom display names explicitly translated. All eleven examples identical across EN/DE/FR; development scope distinguished from stable 9.1.0.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "First matching theme anchor, direct same-host precedence, inherited subtree/specific exceptions, user display names preserved, five exact allowed name parts, grouped requests, punctuation control and inspector/debug helpers agree against frozen canonical EN. All energy/view/card/direct examples retain their purposes."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Compared context documentation against canonical dev 70645b9: host-only versus descendant path scope, final shadow-root host selection, first binding per scope host and hass prerequisite. Exact More-info group YAML with registry filter and all three request cases preserved; whole-info scope, excluded dialog title and preserved custom display names explicitly translated. All eleven examples identical across EN/DE/FR; development scope distinguished from stable 9.1.0."
           }
         }
       }
@@ -12238,7 +12238,7 @@
         "en": {
           "path": "en/projects/uix/concepts/dom.md",
           "status": "content-present",
-          "sha256": "61c3bee72991c73c3ba2b10d5e5e96bafe95849d076ce1e932ef3df6d91a2f56",
+          "sha256": "01d458c9acc5d07da7611a1da9eaac43ea651e8d1e771f83c3ff51ec286eb833",
           "words": 2530,
           "headings": 12,
           "examples": 31,
@@ -12265,7 +12265,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "FullDEENFR selector tutorial/18hostpropertytokens, first-versus-all and trailing$ chain behavior, $$midpath/retrycost, bareundefined/missing/null distinction, arrayindices and fiveDOMhelpers agree. DE outdatedthreehelper count removed; remaining FR English headings/tablefragment translated. No mutation/execution of user's dashboards."
           }
         },
@@ -12322,7 +12322,7 @@
         "en": {
           "path": "en/projects/uix/concepts/index.md",
           "status": "content-present",
-          "sha256": "911e0e80e7353204ba252b92e8d32cca32de489fb0ffd21d15a3f395445ab05c",
+          "sha256": "8fdf79159bf9c600d041bd59902138d794f0a66aaa8e51520910f60208e98aad",
           "words": 154,
           "headings": 2,
           "examples": 0,
@@ -12350,7 +12350,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "DOM/application/context destinations and UIX styling-node concept agree with the canonical English overview. French practical quick-start/Styling/Forge links added from the German local guidance; canonical English retains its original guide-oriented introduction."
           }
         },
@@ -12404,7 +12404,7 @@
         "en": {
           "path": "en/projects/uix/contributing.md",
           "status": "content-present",
-          "sha256": "96571302816985ca2a6e6b96411949734fa172c7ac58f929ed25c99183249648",
+          "sha256": "30aa6d49a9612bc45882c6f5b4792f606ed3ef78d6e9dfc18c5f2bd6ada29acb",
           "words": 1824,
           "headings": 11,
           "examples": 6,
@@ -12438,7 +12438,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Original integration/frontend versus unofficial docs, versionbuild/restart/no bundlecommit, MITcode versusCCBYprose/grandfatheredMIT, Zensical workflow/translationfork directories and metadata contracts agree. Missing DE integration/frontend consistency and licensing scope restored. Canonical66page reference unchanged; all curator optin/preview/no public posting effects, prerelease compatibility window and warn-notfail health-check boundaries retained. Omitted canonical EN registration section reread in full."
           }
         },
@@ -12494,7 +12494,7 @@
         "en": {
           "path": "en/projects/uix/debugging/cache.md",
           "status": "content-present",
-          "sha256": "be8e922dc4410669e9c48d64fde5570186c8b779779f448aabbecd835cd91119",
+          "sha256": "37c10045062472eaad8bb67c411453f07638bd99f334eddfda503f97fa8e4779",
           "words": 206,
           "headings": 1,
           "examples": 0,
@@ -12522,7 +12522,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Cache Storage deletion/reload versus preserved localStorage/BrowserMod ID agree and retain the implementation-based correction. French cache symptoms/reload order added from German advice; no recommendation to erase all browser/app data."
           }
         },
@@ -12571,7 +12571,7 @@
         "en": {
           "path": "en/projects/uix/debugging/cards.md",
           "status": "content-present",
-          "sha256": "23ce6bc2b76ba630066e7a152bcb8219f5eb12b1d7bc6f263cc296ffdf79fe2b",
+          "sha256": "8969a27542c66f12cfc96714976022aedde1d55fc3287aad2cae3fb89e91d141",
           "words": 544,
           "headings": 2,
           "examples": 4,
@@ -12599,7 +12599,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Inspector chain/string-versus-object/input/children/parent workflow and both type/class debug variables agree. French raw MkDocs warning converted to a rendered warning; misleading final exclusion of card-local themes corrected: active HA theme may be local, but UIX config alone is not a theme variable."
           }
         },
@@ -12649,7 +12649,7 @@
         "en": {
           "path": "en/projects/uix/debugging/index.md",
           "status": "content-present",
-          "sha256": "51488860b05b4e8c6b2ef9891c73aea044b67be10f23ec235316aee96df92b45",
+          "sha256": "55962186a4984fad1c69f970eba9e45226c0f9a0fea870677fa6ce5cec4e5e89",
           "words": 119,
           "headings": 1,
           "examples": 0,
@@ -12677,7 +12677,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "All three debugging topics and five DOM helpers retained. French missing introductory troubleshooting context and cache/resources/selectors/delayed-render causes restored; English is the compact canonical index."
           }
         },
@@ -12727,7 +12727,7 @@
         "en": {
           "path": "en/projects/uix/debugging/templates.md",
           "status": "content-present",
-          "sha256": "7f243a0c321edea0de74b2619456bcfdb322ad4c72dc1c855ce894c3e7c98613",
+          "sha256": "83f740b0f31f80d812d83a556f566d8ffcf3898d7e724bc6bfe117b5fe44fda9",
           "words": 156,
           "headings": 1,
           "examples": 0,
@@ -12755,7 +12755,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Canonical debug marker, five lifecycle events and20-second subscription cooldown preserved. French four-step fixed-value/CSS/condition/type workflow, common entity/none/YAML causes and CSS fallback explanation restored from German local guidance. Canonical EN deliberately remains the original compact API explanation."
           }
         },
@@ -12804,7 +12804,7 @@
         "en": {
           "path": "en/projects/uix/developers/cards.md",
           "status": "content-present",
-          "sha256": "4ca64acbc701c028b09df7b45e87e05fe3a21d02b053ee78771ea75560d618b6",
+          "sha256": "742224ab678bdf1ebbbef10ada73f7d4a9146a50a1ba0930e09e6e40b5e6d51f",
           "words": 367,
           "headings": 2,
           "examples": 4,
@@ -12832,7 +12832,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Automatic hui-card/ha-card cases and missing-config fallback now have explicit AND/OR nesting in German matching EN/FR. Four optional config fields, local theme application and custom-card/YAML/theme purpose agree. Frozen EN first JS example had missing comma/callback delimiters, repaired with visible editorial note, original hashes retained and source-bound sync guard; all DE/EN/FR JS examples parse with node --check. French remaining English theme/alt labels translated. No browser runtime test claimed."
           }
         },
@@ -12882,7 +12882,7 @@
         "en": {
           "path": "en/projects/uix/developers/index.md",
           "status": "content-present",
-          "sha256": "9bbe01c1e52fcb055743f9981a36f8e460936ae8c211b087eb457640752eca8e",
+          "sha256": "d0a33958860eedb57896c3ae6977a4b3fb8fe07ab1f0eadd2c134821791396b7",
           "words": 115,
           "headings": 1,
           "examples": 0,
@@ -12910,7 +12910,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Custom-card/theme/integration audience and both developer guides agree. German stable-DOM advice added to French; canonical English keeps its concise navigational introduction."
           }
         },
@@ -12960,7 +12960,7 @@
         "en": {
           "path": "en/projects/uix/developers/themes.md",
           "status": "content-present",
-          "sha256": "add8206a9b1b2df19d3faa7ca983b67ebe495b0d28dab9fe88a60fc18be31417",
+          "sha256": "444b46b678011e54c8d57c44e0709eb9d93255737502dc4f20163b337ea70eb3",
           "words": 175,
           "headings": 1,
           "examples": 0,
@@ -12988,7 +12988,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "No bundling UIX in themes, quick-start dependency requirement, manifest.json dependency for integrations and discussion destination retained. Four German theme recommendations and example are present in French; canonical English focuses on integration-distribution rules."
           }
         },
@@ -13045,7 +13045,7 @@
         "en": {
           "path": "en/projects/uix/extras/always-patch-ha-card.md",
           "status": "content-present",
-          "sha256": "a26dfbd76cf3c755367b0b091bddcb30adece061822aa29a7a02ac868ca68adf",
+          "sha256": "de291d0553e66d984dc443ad442dd67cf4805dab6adffaded80a91df568d870d",
           "words": 263,
           "headings": 3,
           "examples": 0,
@@ -13075,7 +13075,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Default unset, ancestor-config condition, experimental scope, config/custom panels, uix-card(-yaml), type-generic-card and immediate availability with possible reload agree with canonical EN. French translated labels retain identical meaning."
           }
         },
@@ -13129,7 +13129,7 @@
         "en": {
           "path": "en/projects/uix/extras/custom-sidebar-panels.md",
           "status": "content-present",
-          "sha256": "3f3c8c1deac727c05f27e8cd044deb7849f0af3edb266fa428c6d7edb9f65309",
+          "sha256": "2c049250aa75b5d8e01636df4abf136203a63d1c3a083eec3dcdffb93265e785",
           "words": 408,
           "headings": 1,
           "examples": 0,
@@ -13150,13 +13150,13 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Stable9.1/HA2026.11 prerequisite, supported target schemes, admin restriction, desktop internal new-tab versus Companion navigation, popup fallback, stable internal URL/edit/delete/order and history-replacing redirect agree with canonical EN. External URLs not falsely offered inside Companion."
           }
         },
@@ -13209,7 +13209,7 @@
         "en": {
           "path": "en/projects/uix/extras/dialog-styling-delay.md",
           "status": "content-present",
-          "sha256": "426afb40e58124fa4f49b05c408c8de39c9c39712eea3b58921caf32efa620f5",
+          "sha256": "cf64aa75c403a1479b76ff08942d604634e88a1b6d31b8c72773a70227683c49",
           "words": 618,
           "headings": 11,
           "examples": 4,
@@ -13237,7 +13237,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Default off, after-show rather than mid-animation, immediate integration setting, per-session true/false/null priority, Browser Mod/default action and button-card examples agree. German hard-reload test step contradicted temporary override behavior; now reopen without reload. French comparison workflow restored; canonical EN intentionally shorter reference."
           }
         },
@@ -13292,7 +13292,7 @@
         "en": {
           "path": "en/projects/uix/extras/disable-entity-picture-image-override.md",
           "status": "content-present",
-          "sha256": "91acfead15be993fb0d53247ec8610ea79ec0d6a855249d281e40bf971a5536d",
+          "sha256": "b77c3e1539ecf8c50ec4ac3d6ed9793433fc805a9af5e52bcb17667867964230",
           "words": 255,
           "headings": 3,
           "examples": 0,
@@ -13320,7 +13320,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Five affected badge/marker elements, image variables, unset default, immediate effect without reload and preserved other styling agree. German vague menu step replaced with canonical Performance settings."
           }
         },
@@ -13369,7 +13369,7 @@
         "en": {
           "path": "en/projects/uix/extras/disable-icon-styling.md",
           "status": "content-present",
-          "sha256": "67b68fdefac053acce885f120c07f264133063fe3ca6a7aa3871dabc9a93d910",
+          "sha256": "e9522b8505faf01b46438931f3cb0fbff9e3d490bc4cf855f1df3838797ac03f",
           "words": 255,
           "headings": 3,
           "examples": 0,
@@ -13397,7 +13397,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Three affected icon elements, icon/color/dim/entity-specific overrides, default unset, immediate no-reload performance option and other styling retained agree with canonical EN."
           }
         },
@@ -13446,7 +13446,7 @@
         "en": {
           "path": "en/projects/uix/extras/frontend-states-throttling.md",
           "status": "content-present",
-          "sha256": "e2bc70e336bad49714ddcf75041eeaa4f1165325858486d9514fb1a7ab984bc7",
+          "sha256": "354c8fc009577bf35357da413b9d395caa79acb269383f97bd6748603e2ca63e",
           "words": 825,
           "headings": 12,
           "examples": 4,
@@ -13474,7 +13474,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Only hass.states versus unaffected backend, default200/range50-10000, interval+50ms after last suppressed update/cancel on natural update and session versus global precedence compared with frozen canonical EN and coordinator connection.ts. DE/FR obsolete numeric API calls corrected to object enable/ms; null restores defaults rather than always disabling. No-reload comparison clarified; canonical examples unchanged with explicit editorial null clarification."
           }
         },
@@ -13523,7 +13523,7 @@
         "en": {
           "path": "en/projects/uix/extras/hash-template-variable-updates.md",
           "status": "content-present",
-          "sha256": "0da7e85a0bb5af612f2e98c7b724dadf505a1bd54800ad8067a56ceeafa83f4b",
+          "sha256": "ba385798160840afbeae7e4e8b5415f26b0dc7ee1f1448dddf1b7737e5aeba3f",
           "words": 286,
           "headings": 3,
           "examples": 0,
@@ -13551,7 +13551,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Disabled-by-default option, four configuration steps, immediate all-session effect, removal of hash and prevention of template/Forge hash updates agree with canonical source. French event names restored and broken MkDocs warning/escaped Jinja converted to readable VitePress markup without changing the expressions."
           }
         },
@@ -13601,7 +13601,7 @@
         "en": {
           "path": "en/projects/uix/extras/index.md",
           "status": "content-present",
-          "sha256": "bec26cf40961753889f168363606dfc409afb82d6ef2e5ea8522002abf002566",
+          "sha256": "615dc0e44f2e3690bcac8f31884041002a3349df32cd42da88c9c1fcff729774",
           "words": 170,
           "headings": 0,
           "examples": 0,
@@ -13629,7 +13629,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "All nine settings destinations and both explicit experimental labels agree. Canonical EN/FR use a compact index rather than German editorial headings; no functional omission."
           }
         },
@@ -13751,7 +13751,7 @@
         "en": {
           "path": "en/projects/uix/extras/style-frame-panels.md",
           "status": "content-present",
-          "sha256": "be7ad6cb0bb180af5c61bfcc2c0382766d0cdb78502508f158ee654256b5ef9f",
+          "sha256": "be3bf51a11c545e28097d332cd7d7cca50b537ca59b971e152b599cb0ae5399b",
           "words": 484,
           "headings": 3,
           "examples": 0,
@@ -13780,7 +13780,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Experimental default off, same-origin frames versus unaffected host styling, Lit/non-Lit fallback CSS-only limitation, per-app validation, immediate setting with possible reload, target slug precedence and only matching theme target agree with canonical EN. Console version is illustrative, not a current-version assertion."
           }
         },
@@ -13839,7 +13839,7 @@
         "en": {
           "path": "en/projects/uix/extras/uix-actions.md",
           "status": "content-present",
-          "sha256": "ca14e1e09020ef4b377353c6f9971ae372423e969a66f68ed827aab4573e3acf",
+          "sha256": "27bc7aed8f64c0234cdd9fe3d1a05048127e3dc343b9087fa04a4bdf4f098cb2",
           "words": 2010,
           "headings": 15,
           "examples": 12,
@@ -13872,7 +13872,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Sixbrowseractions,fire-dom-event support,clearcache/localStorage,defaultwindow versus brokerplacementevent,formdata transfer, sixmoreinfoviews,toast4000/-1, popovertimeoutbounds/headerfooter/buttons and sessionlockmatching/retryids agree. DE missing localStorage retention/aliases made explicit. FR detail/field-name wording retains technical keys. Frontendguard distinct from HAauthorization. UIX 6597c4d update reviewed on 2026-11-23: retry/failed event semantics, payloads, threshold count and YAML preserved; dev availability distinguished from stable baseline. UIX 9528baa reviewed 2026-11-23: retry/failed actions replace events; recursive exact-token data substitutions preserve types; retry-before-failed ordering; canonical Notify YAML/Jinja preserved; dev 9.2.0-beta.1 distinguished from stable 9.1.0."
           }
         },
@@ -13934,7 +13934,7 @@
         "en": {
           "path": "en/projects/uix/faq.md",
           "status": "content-present",
-          "sha256": "8fce9aa0491056e679b0032551d8258916edfe16bab7a25f891ed6e8e0d502ab",
+          "sha256": "fbd56692d96a51081089f6f1bb3623ae3f308e8e141a4248d1e01b5b619eb7eb",
           "words": 1113,
           "headings": 11,
           "examples": 0,
@@ -13971,7 +13971,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Card-mod4.2.1 compatibility versus no parallel resources, Minimalist load-order conflict, precedence, CAST/version resources,60s reload and server-restart requirement, uninstall service/config versus preserved YAML agree with frozen canonical EN. Missing DE six key/debug differences restored; FR obsolete beta preview label made historical. Full DE reread after truncation."
           }
         },
@@ -14033,7 +14033,7 @@
         "en": {
           "path": "en/projects/uix/forge/forge.md",
           "status": "content-present",
-          "sha256": "f324c4360fe24c3aabeb56ab653a7d70fdee1eddef8b2da6495fa4679ef8deba",
+          "sha256": "4c8c104c6562ec03ab52dfdeeef1891372de4efb813dab59586ec4812393af39",
           "words": 7796,
           "headings": 44,
           "examples": 40,
@@ -14062,7 +14062,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Full visualfivepanel/nativebase/disabledpath/null/sourcepreservation/reference in DEENFR read plus sevenmolds/sevencrossmolds/9options/footer/table/billets/nesting. DE falsemacro-nesting support corrected, Jinja-in-billet exception andcardfeaturecontext restored. DEFR runtime-default exceptions, invalidYAML outerSave gate/tabdiscard/inheritedsparkresumption and nullvalue-versus-keydeletion clarified. FR HTMLencoded inlineJinja rendered literally fixed to protectedcode; canonicalENcodeunchanged."
           }
         },
@@ -14124,7 +14124,7 @@
         "en": {
           "path": "en/projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "753bbaa34a2255df8ec6ec365cb22f3e344a32032f38e539d58d5757e4054f1f",
+          "sha256": "bb986be88bfd1dace4f605a4ef25b8e5dff55c8a31610405c300e5e9a726a51b",
           "words": 1798,
           "headings": 35,
           "examples": 28,
@@ -14152,7 +14152,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "FullDEENFR global/mold/named/local mergeorder, UIoverfile/latestregisteredfile, arrayclear and sameid+type sparkmerge, nativebase/type/no-local-disabledpaths, quotedUI versus unquotedfile includes/secrets, typedreturns and billetnull fallback agree. DE oldercitation updated frozen9.1, originalEN examples retained. No liveHA operation."
           }
         },
@@ -14213,7 +14213,7 @@
         "en": {
           "path": "en/projects/uix/forge/index.md",
           "status": "content-present",
-          "sha256": "967fabca47c41d87d16d3eec3084f2e34119cc8e291163f4f54c0b9b7d13223b",
+          "sha256": "55cdd3eaef411ff375e92d6d1b4658a3624ca41b94bcf0c461b0261b980071c9",
           "words": 753,
           "headings": 2,
           "examples": 0,
@@ -14243,7 +14243,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Seven molds/cross-context, preserved element_base versus changed element, local disabled paths, Foundry source/export preservation and optional sparks agree. Missing Badge destination restored in DE/FR; More-info local navigation added. EN remains the frozen canonical overview and links its separate complete spark index."
           }
         },
@@ -14299,7 +14299,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/attribute.md",
           "status": "content-present",
-          "sha256": "d0a97a67353d2de4fe728f77b9b4015a297c44c1e5bebf962bb5772ddf0b930e",
+          "sha256": "54a69eda8fe6db2bb407675f3fa29ab01bf7bd0a8178c2d8edbe25bcd9e4f694",
           "words": 417,
           "headings": 6,
           "examples": 3,
@@ -14327,7 +14327,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Five fields/defaults, first-match semantics, Blank Card selector, shadow-root crossing, templated value and empty attribute versus remove agree. Three example purposes retained; German Tooltip alternative is an editorial suggestion rather than different API behavior."
           }
         },
@@ -14376,7 +14376,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/background.md",
           "status": "content-present",
-          "sha256": "2f3a6166cfe69ea7d8c8bcd7328b5c5b9e25d5d06f0b00af1bd8ed452a2a7b09",
+          "sha256": "7411801e76643d6986aca919eb72de90f3460ccf326d5c6fcf62875422de6c9d",
           "words": 1994,
           "headings": 24,
           "examples": 16,
@@ -14404,7 +14404,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Fiveprioritysources,16configfields,cache20s connectedholder/samedimensions,media_source resolution,ha-card/section adapters/restorepadding and stringreplacement-versus-object overrides reviewed. DE supplemental dissolve_target examples used invalid stringlist/opacity(0.5); confirmed against frozen uix-spark-background.ts _applyDissolveTarget then corrected DE and matchingFR supplements to CSSmapping/opacity_50 with expliciterrata. CanonicalEnglish examples unchanged. DE priority/z-index restored."
           }
         },
@@ -14461,7 +14461,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/badge.md",
           "status": "content-present",
-          "sha256": "28daed3f5bf2f10e7971b3ae055e907af3a4b4be0af98bf5bf5c4b8a3374c905",
+          "sha256": "16891470d9f14cf3b8737e7243cd340ea9f1eb0179c40664a368439700a54f90",
           "words": 1787,
           "headings": 12,
           "examples": 7,
@@ -14488,7 +14488,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Elevenconfigrows/twentyCSSvariables, only ha-button/ha-tile-icon automatic top-end, contents-wrapper recognition, other targets parent not measured, twelve placements/percentage offsets and text-notHTML agree. Six example purposes and pulse-static-shadow/hover/directpointer rules retained. DEFR attribution now references frozen9.1.0 comparison rather than former8.4 source link."
           }
         },
@@ -14542,7 +14542,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/button.md",
           "status": "content-present",
-          "sha256": "60821f0dcd6f597240f5a633524c541ee0ff63673c93d82bff0e8fb73bddbd83",
+          "sha256": "1120ba1be04a128861477f0b841ac2bb5d45531a68a67dec8834264de5d0d252",
           "words": 1347,
           "headings": 7,
           "examples": 7,
@@ -14572,7 +14572,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Sixteenoptions/sevenCSSvariables, icon-over-label/neutralplain versus labelledbrandaccent, isolatedtileactions and five example purposes agree. Frozen button.ts reveals after-target lookup plus before insertion/Blankdefault pitfall like more-info; misleading empty-after workaround replaced in all locales with source-bound editorial warning. Outlined omitted from ENFR closing prose restored; canonical code unchanged."
           }
         },
@@ -14627,7 +14627,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/config.md",
           "status": "content-present",
-          "sha256": "a55777e03f4ddae95325f958da78ce323e55cd706e14224db0c8ae5e53e5b3d9",
+          "sha256": "f6ad406068cca78deea23148c39c735fed867288d23c9f299bd10c7d4a56b461",
           "words": 2280,
           "headings": 17,
           "examples": 15,
@@ -14646,7 +14646,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Reviewed prerequisite 9.2.0-beta.3, stable baseline 9.1.0, options and defaults, filters and query-only limitations, patch/strategy/update behavior, editor scope, inspectors, original examples and image/link targets. French is an explicitly identified editorial summary with unchanged examples; English is a canonical adaptation."
           }
         },
@@ -14698,7 +14698,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/entities.md",
           "status": "content-present",
-          "sha256": "7b1465b0b4ff142f19e542b3d8d0de9d6ac6acc1d3adda0a9e81fd59e89e9e5d",
+          "sha256": "6903f8dc43248b8e1dd9b3ac1791d9d6333a5b51fe31f666ca4fbe301a77daa3",
           "words": 1299,
           "headings": 14,
           "examples": 12,
@@ -14717,7 +14717,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Reviewed prerequisite 9.2.0-beta.3, stable baseline 9.1.0, options and defaults, filters and query-only limitations, patch/strategy/update behavior, editor scope, inspectors, original examples and image/link targets. French is an explicitly identified editorial summary with unchanged examples; English is a canonical adaptation."
           }
         },
@@ -14765,7 +14765,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/event.md",
           "status": "content-present",
-          "sha256": "e7c878eca5168de2f446ca8407d0be0312f65f563dc3576894321d181d8643e7",
+          "sha256": "2197a7b670c197e5a7df59650883f4edfe5184028a8ddfbc494a2f84d1f396dd",
           "words": 722,
           "headings": 10,
           "examples": 14,
@@ -14793,7 +14793,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Local DOM merge/replace behavior, own versus external namespace, optional identifiers, first-event defaults, one/multiple consumers and17 supplemental example purposes agree. French local-only/nonpersistent boundary restored with HA helper/entity guidance for shared durable state. No new runtime test."
           }
         },
@@ -14850,7 +14850,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/form.md",
           "status": "content-present",
-          "sha256": "2b6ae6da2b66274b0140103d2f581abe101ec5d6c065217d839d308aa5e2c332",
+          "sha256": "5b2ba5eaca5ed2263efd46018fed1514845786e07ccc73463f45d9315c2b2884",
           "words": 1381,
           "headings": 14,
           "examples": 9,
@@ -14877,7 +14877,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Fullreference8topkeys/7submit/6clear/3densities/12CSS tokens agree: unique schema names, overwrite staticdata withformvalues, JavaScriptvariables/eventdetail,optionalpopoverfooter,clearalways-empty notresetdefaults,24/16/8pxgaps and56pxhittargetretention. DEFR frozenrevisioncitation updated; canonicalcodeunchanged."
           }
         },
@@ -14929,7 +14929,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/grid.md",
           "status": "content-present",
-          "sha256": "9d5e900ef2d351d3864159ffb9ee001e6c80f44436ffff2ad1ff0e005bb67202",
+          "sha256": "98a8f6e9bdac2f083c4e0cf95c733648ad76fd06f1db3ae13965c4f90a26b98e",
           "words": 980,
           "headings": 6,
           "examples": 7,
@@ -14957,7 +14957,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Nineteenbasefields/mediaquerysubset, numericrepeat/pixels versus rawstrings, directchildDOMorder/areas and firstcontainer troubleshooting agree. DE inline versus scopedstyle cleanup and breakpoint-independent element assignment restored. French raw nested MkDocs tip converted to readable advice; canonical examples unchanged."
           }
         },
@@ -15016,7 +15016,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/home-summary.md",
           "status": "content-present",
-          "sha256": "82ba41f6e64cd3582768d340b5bc16b9b6dd03b7385368962267bdc7dc565e6f",
+          "sha256": "af32145d90b9f0cd9b00c90d3d98977a204943d9806aef75d9a9b3c040949314",
           "words": 502,
           "headings": 6,
           "examples": 3,
@@ -15035,7 +15035,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Reviewed prerequisite 9.2.0-beta.3, stable baseline 9.1.0, options and defaults, filters and query-only limitations, patch/strategy/update behavior, editor scope, inspectors, original examples and image/link targets. French is an explicitly identified editorial summary with unchanged examples; English is a canonical adaptation."
           }
         },
@@ -15085,7 +15085,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/index.md",
           "status": "content-present",
-          "sha256": "5126789b8d5a4239c99e74abef927d65924ca8ab439ce19d873225b7c08c3efc",
+          "sha256": "7d4981195353d8974a10858fb5c5b69c43c1b65d53194cfb4b6044e89ab1adfc",
           "words": 527,
           "headings": 1,
           "examples": 0,
@@ -15112,7 +15112,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "All sixteen spark destinations and optional forge.sparks/type purpose agree. Canonical EN button summary corrected to before OR after, matching the frozen canonical button page; no code change. German intentionally compact index and French equivalent descriptions retained."
           }
         },
@@ -15166,7 +15166,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/lock.md",
           "status": "content-present",
-          "sha256": "8188d283c346c54e6311659db9036d71fdf6672eb1177f239dfe6f96be872567",
+          "sha256": "ad91005c468c9da10c2b6d6d178a8997da25a9f2ea8d1245f178c0551c4b0401",
           "words": 2324,
           "headings": 27,
           "examples": 18,
@@ -15194,7 +15194,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Matching/users/admin additive/except/inactivefallback/permissive defaults and badgeleft24 fullreplacement agree. DE inline-row restriction/DOMselector support restored. FR matching-active qualification and per-user inactive fallback clarified, explicitusers exception added to admins row consistent with ownmatchingtable.14topkeys/10entrykeys/22CSSvariables and 3000/30000ms retained. No serverauthorization claim. UIX 6597c4d update reviewed on 2026-11-23: retry/failed event semantics, payloads, threshold count and YAML preserved; dev availability distinguished from stable baseline. UIX 105c514 update reviewed on 2026-11-23: persistent-notification automation and Jinja preserved, event trigger setup, retry-before-failed order, duplicate-alert warning and optional browser_id documented. UIX 9528baa reviewed 2026-11-23: retry/failed actions replace events; recursive exact-token data substitutions preserve types; retry-before-failed ordering; canonical Notify YAML/Jinja preserved; dev 9.2.0-beta.1 distinguished from stable 9.1.0."
           }
         },
@@ -15250,7 +15250,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/map.md",
           "status": "content-present",
-          "sha256": "355a475ce69cfba319b2295f18a84c97da5f6e188d4299247b56af06d8eb3f2a",
+          "sha256": "2496031ec7f044a23b8d403909aa0da7eebda0da8a78aacf77b0ef7ffd07a139",
           "words": 2478,
           "headings": 18,
           "examples": 9,
@@ -15281,7 +15281,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Fivemodes/allconfigrows and42CSSoptions compared; map engine fallback, numericmillisecond period,40pxdefaultsharedrow,POI entitymembership, lastentity guard/show_all/filterrestart agree. MissingDE memory suppression duringtour and skipinitialunready restoration restored. FR fullincludingtail/ENhead separatelyreread after initial truncation; examples preserved."
           }
         },
@@ -15339,7 +15339,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/more-info.md",
           "status": "content-present",
-          "sha256": "83110f3101f2c5b26c31c889d23a817008e2e1bdfb2d0f043e19a4511764804a",
+          "sha256": "3ecdaaf400f198cc36e99d0086b34bb426a163c312182090b2b4e3b324a85033",
           "words": 1249,
           "headings": 12,
           "examples": 6,
@@ -15367,7 +15367,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Six options/nine CSS variables, native info/details defaults, conditional YAML toggle, child-dialog behavior, inDialog workaround and shadow padding/stack example purposes compared. Missing German child-view and first-match guidance restored. Frozen more-info implementation differs from tile placement: after chooses target while before controls insertion; explicit editorial warning added without modifying upstream code or canonical examples."
           }
         },
@@ -15422,7 +15422,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/overlay-icon.md",
           "status": "content-present",
-          "sha256": "c230b503ea21b035ce7b44ad234b836844513d45ec488cf1525a20d7c3c9f05e",
+          "sha256": "9fcaced4369e52b1ab584fb5d6c2f38e231f6f487649e38f138777567ca80ca2",
           "words": 1194,
           "headings": 12,
           "examples": 7,
@@ -15450,7 +15450,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Eleventopfields/twelveappearancevariables, entity>image>icon priority, native statecolor/none/defaults, top-left priority/calcpositions,3targetadapters and12supplemental configurations compared. DE missing inline-row/shadowRoot targeting and nonentity source priority guidance restored. Two uses of radius variable clarified from frozen overlay implementation: wrapper inherit versus icon none/tile50percent."
           }
         },
@@ -15505,7 +15505,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/search.md",
           "status": "content-present",
-          "sha256": "d01e824bf60a56d211db9de31d9c8270d21817db602f83d5d48f0cfc5b72c86f",
+          "sha256": "e5b672998acfcb82cf90fef7f65de6baad635a381714709a786e7ea9757689c4",
           "words": 703,
           "headings": 9,
           "examples": 5,
@@ -15533,7 +15533,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Five fields/seven mutation types, full descendant text regex, all-match processing and dynamic MutationObserver agree. German observer/helper explanation restored, French regex escaping/narrow-container performance advice restored alongside ten unchanged German supplemental configurations. Optional text filtering and regex-removal versus replacement semantics retained."
           }
         },
@@ -15588,7 +15588,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/state-badge.md",
           "status": "content-present",
-          "sha256": "b652ed840200ab8b7d81357641b0250e64133ceee7d2ac3f2cf893f70c17116b",
+          "sha256": "4a99d8c72f259e16b2e21f276c70b4d5d1f2b65d3398102da1162b28814b8a7e",
           "words": 959,
           "headings": 4,
           "examples": 6,
@@ -15616,7 +15616,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Seven fields/native state/icon/image/color modes, first-match sibling/exclusion and supplemental examples agree. Frozen implementation permits override-only badge without entity, unlike mandatory table in original; corrected in all locales. Empty-after Blank Card placement limitation also explicitly documented with immutable source link. No browser validation implied."
           }
         },
@@ -15671,7 +15671,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/theme.md",
           "status": "content-present",
-          "sha256": "8d705285b428901f5be415e2443f0ae208e3e46b19ef014b3d3c10712c1f5248",
+          "sha256": "55c01d93c108920eedc192e122f2eafd2bef75f21057df2f2ca7d053c1114f6c",
           "words": 342,
           "headings": 4,
           "examples": 4,
@@ -15699,7 +15699,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Element-local theme versus global styling, Blank Card selector default, optional templated theme and examples agree. Missing canonical reset-to-empty-string and nested inline-override subset cautions restored in German; French retains both canonical cautions and German DOM/variable troubleshooting."
           }
         },
@@ -15749,7 +15749,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/tile-icon.md",
           "status": "content-present",
-          "sha256": "adf2ed0ed7d0b994cbdc071387c4251cc4ed11a5470b0743a56acbf786d824f4",
+          "sha256": "2c055637ae938d88fb80d661708b540ed909461872d85126cccb13f6c38e17ca",
           "words": 1016,
           "headings": 5,
           "examples": 7,
@@ -15777,7 +15777,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Four icon modes/eleven fields/actions/five examples compared. Frozen source confirms entity+icon override despite original exactly-one-source prose and shows empty-after Blank Card fallback overriding before. All locales now explicitly correct/flag these source contradictions; first-match/sibling/exclusion guidance and native default tap/none opt-out documented. Checked src/forge/sparks/uix-spark-tile-icon.ts, base defaultTarget and shared helper at fb36536; no new browser test or upstream code fix claimed."
           }
         },
@@ -15831,7 +15831,7 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/tooltip.md",
           "status": "content-present",
-          "sha256": "1841560bb7df086c5115a5787b1c7cde2637b7c1f213b2c1f560f1fbd2c0ca38",
+          "sha256": "734838e8a79e404c1de3b2d28558a73de29c2cc4ac1b5c8ecb7cc111ca6a1544",
           "words": 1091,
           "headings": 8,
           "examples": 6,
@@ -15866,7 +15866,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Eleven options/twelve placements, first-match Shadow DOM/Blank Card targeting, default hover/focus/manual/open, sibling-parent CSS styling and23variables agree with canonical EN. French native-title removal advice restored; obsolete stable-reference label updated while retaining historical8.2/beta CSS defaults and scroll behavior."
           }
         },
@@ -15924,7 +15924,7 @@
         "en": {
           "path": "en/projects/uix/guides.md",
           "status": "content-present",
-          "sha256": "b71cf1759fb89fa9e9f4db59da93b672e7789342c57159ddc6175420f0453de6",
+          "sha256": "64f74df94dd87e66858f235d041013b8209ba06a6af156f8cb9d10bb0bc2950d",
           "words": 138,
           "headings": 1,
           "examples": 0,
@@ -15952,7 +15952,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Shared community-guide destination retained. EN/FR CC BY-SA4.0 attribution checked against frozen canonical guides.md; German local introduction intentionally adds only its own future-translation note."
           }
         },
@@ -16006,7 +16006,7 @@
         "en": {
           "path": "en/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "412c9d385a5fc326a7ff3f222913f8b41805a1b3930fc36293398d69fc901eba",
+          "sha256": "201114896836efaae958df1ff09b5ca27acd5f749357d63daef0843cd6bc92d4",
           "words": 355,
           "headings": 4,
           "examples": 0,
@@ -16034,7 +16034,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Styling/Forge/Broker purpose, independent translation/source authority, stable9.1/HA2026.11 and66-page canonical update scope agree. German contradictory old current-status footer now clearly historical; DE/FR9.x feature heading avoids assigning9.1 behavior to9.0. Canonical EN intentionally compact overview; local supplemental release features remain DE/FR editorial guidance. UIX 6597c4d update reviewed on 2026-11-23: retry/failed event semantics, payloads, threshold count and YAML preserved; dev availability distinguished from stable baseline. UIX 105c514 update reviewed on 2026-11-23: persistent-notification automation and Jinja preserved, event trigger setup, retry-before-failed order, duplicate-alert warning and optional browser_id documented. UIX 9528baa reviewed 2026-11-23: retry/failed actions replace events; recursive exact-token data substitutions preserve types; retry-before-failed ordering; canonical Notify YAML/Jinja preserved; dev 9.2.0-beta.1 distinguished from stable 9.1.0."
           }
         },
@@ -16088,7 +16088,7 @@
         "en": {
           "path": "en/projects/uix/license.md",
           "status": "content-present",
-          "sha256": "df7b842574bd651c2e6a4a1a4215c7969cfb4649d535d7d6c2c2dd5d208e5d1f",
+          "sha256": "10bcc1566c57e937ec8ebb5993823351b3d9d4757cb4f9b7da44ae1225f30b60",
           "words": 233,
           "headings": 1,
           "examples": 0,
@@ -16116,7 +16116,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "CC BY4 sharing/adaptation/commercial rights and attribution conditions, separate MIT code/examples/tools and third-party rights agree with canonical license.md. Historical MIT alternative added to German; proper German characters restored. This checks the documented licence meaning, not legal certification."
           }
         },
@@ -16169,7 +16169,7 @@
         "en": {
           "path": "en/projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "73cf63c51e3d6bd7ebb3081450725d87faf3ba23f82ee58f89ca4b02149c4f1b",
+          "sha256": "ed6737b3dab801440a64d0818e4816fb851ebed966f18eca52c890f2427a9674",
           "words": 512,
           "headings": 5,
           "examples": 2,
@@ -16195,7 +16195,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Marketplace versus manual copy/restart/add-service/refresh, red-card and brush behavior, conditional Tile Forge and templated config purpose agree. German missing full Forge templating explanation restored; stale DE/FR9.0 heading brought to declared9.1 reference; French integration badge caption translated."
           }
         },
@@ -16401,7 +16401,7 @@
         "en": {
           "path": "en/projects/uix/using/apps.md",
           "status": "content-present",
-          "sha256": "a48db96fc0dc7f2c24a541664aafa241fa68063740bdcad1425b5b3cc295517a",
+          "sha256": "ef53790fd05c9bbf564798b7f0bd7df238b56051c86032c50384b59e7416a41b",
           "words": 427,
           "headings": 4,
           "examples": 1,
@@ -16430,7 +16430,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "App host versus config-installed-list, noninteractive CRT versus frame content, experimental same-origin frame styling, full slug precedence over stripped hash/core/local slug, console discovery, internal runtime separation and optional Always-patch requirement agree with canonical EN."
           }
         },
@@ -16482,7 +16482,7 @@
         "en": {
           "path": "en/projects/uix/using/cards.md",
           "status": "content-present",
-          "sha256": "b18d67d2b7339f4ad4056beb9c88524b890256f5599a1f7a089a9cf31f9de794",
+          "sha256": "2509cb0f4969fc8590a7e3ecae5c97cb69ae9acc2757976751e342dd0b5722fc",
           "words": 419,
           "headings": 2,
           "examples": 5,
@@ -16510,7 +16510,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "hui-card versus ha-card injection roots, CSS variables, local theme precedence/child override and high-to-low custom CSS variable scope agree. Examples and canonical image retained; no runtime claim."
           }
         },
@@ -16559,7 +16559,7 @@
         "en": {
           "path": "en/projects/uix/using/custom-panels.md",
           "status": "content-present",
-          "sha256": "ad3a1b5ab4ec7cbfefbfe82b351249c389aeb0af7a3e255f01ae559ad2c079c8",
+          "sha256": "635d8af9f8996046bfdc67a5604a0d7e18d2c1cdbee78194912cbc4c6729cf98",
           "words": 453,
           "headings": 4,
           "examples": 2,
@@ -16587,7 +16587,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Direct versus experimental iframe styling, shared internal runtime, inherited/current theme, name-based frame variable, two BrowserMod examples, actual-DOM inspection and reload only on selected-theme change agree. French example title is cosmetic; no extra behavior promised."
           }
         },
@@ -16710,7 +16710,7 @@
         "en": {
           "path": "en/projects/uix/using/entities.md",
           "status": "content-present",
-          "sha256": "7de7f9c0773e3642cc950117bb057bc9b8b168a54c5faa78e6918730a63209f9",
+          "sha256": "b2a85a77352d9d4b9bd5d1c2b3850c22f1c7be08c65b57775ec2ddede3871d32",
           "words": 564,
           "headings": 5,
           "examples": 11,
@@ -16739,7 +16739,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Individual entity/badge/picture/map uix with :host, direct versus legacy conditional wrappers and style leakage, HA2026.10 CSS parts/ID hyphen normalization versus legacy marker theme methods agree with canonical EN. Both paired-example purposes retained."
           }
         },
@@ -16791,7 +16791,7 @@
         "en": {
           "path": "en/projects/uix/using/icons.md",
           "status": "content-present",
-          "sha256": "64078f377cf7d178b1b8a41f7deaf3e4edf4ad52395c4173b60188cc8d25a554",
+          "sha256": "90e902f108f740735fce07366cf574baacb1b048394f6bc36643e757ec67e675",
           "words": 605,
           "headings": 4,
           "examples": 3,
@@ -16819,7 +16819,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Three supported elements, entity-ID normalization, ancestor and theme-scope overrides, generic icon/color precedence, required rendered icon and multi-icon caution agree. Two macro theme example and yaml-root purpose retained."
           }
         },
@@ -16869,7 +16869,7 @@
         "en": {
           "path": "en/projects/uix/using/images.md",
           "status": "content-present",
-          "sha256": "165ad9396a7f6e1a4cfc1e7cc9bf77e6aab686dee69754d08a7b708f3726bcf0",
+          "sha256": "77fff0298d967144aefcc48d0bc931eefced1d0de6e461f133324a32d9b06d65",
           "words": 397,
           "headings": 3,
           "examples": 1,
@@ -16897,7 +16897,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Seven affected element types, entity-picture prerequisite, dots-to-underscores IDs, ancestor/theme scope, entity-specific-only map overview and generic override precedence agree with canonical EN. Template support and original image fallback retained."
           }
         },
@@ -16947,7 +16947,7 @@
         "en": {
           "path": "en/projects/uix/using/index.md",
           "status": "content-present",
-          "sha256": "11a3c3e64bbce623506f7e7acdc1c8163ba500c8f7b2ecc99d038e04bba71212",
+          "sha256": "9e9964ce8fffc03a795ef17dfb4bfc303895bab8d855008bf6a9e62dc288480a",
           "words": 159,
           "headings": 1,
           "examples": 0,
@@ -16975,7 +16975,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "All eleven styling topic links and basic uix/YAML example agree. French missing scope and DOM/shadow/template explanation restored; English canonical index deliberately uses topic navigation instead of the German editorial tutorial introduction."
           }
         },
@@ -17030,7 +17030,7 @@
         "en": {
           "path": "en/projects/uix/using/other.md",
           "status": "content-present",
-          "sha256": "c9e4e2b5cbd0025af18e89ea5bc0363bbddd152f73d510d67091023fd88d6de2",
+          "sha256": "6dcd13fbb18212062a744f7c9b468cb74ebec281652eb8b342f8e5359950280d",
           "words": 171,
           "headings": 1,
           "examples": 1,
@@ -17058,7 +17058,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Rare mod-card fallback, prefer inner-card styling and wrapper transparency/no-border behavior retained. French placeholder/not-directly-runnable caveat added from German guidance; English canonical example remains the authoritative original."
           }
         },
@@ -17108,7 +17108,7 @@
         "en": {
           "path": "en/projects/uix/using/section-backgrounds.md",
           "status": "content-present",
-          "sha256": "dd6ddd1fa1857be4ecad27a50ab2b31ab5c71ef29f2d57a7592a9a68e8890cda",
+          "sha256": "254d9198d1400cda8c1e19bd249095147d734a7663ae41960f68918967173150",
           "words": 339,
           "headings": 3,
           "examples": 2,
@@ -17136,7 +17136,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Sibling background DOM, two override methods, required background:true, direct per-update variable transfer, whole-section template context and !important caveat agree with canonical EN and both translations."
           }
         },
@@ -17188,7 +17188,7 @@
         "en": {
           "path": "en/projects/uix/using/templates.md",
           "status": "content-present",
-          "sha256": "62ecda324178690faf9a3c557e079485003058a4a852c919b94c2119301d1364",
+          "sha256": "a38e491b9e8f67faa90a68722f28f2ac9efd7daefb68daecb99206d4dfdace7d",
           "words": 1402,
           "headings": 11,
           "examples": 14,
@@ -17215,7 +17215,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "Sixvariables/512KiBlargest-first complete params omission, paneltheme distinction,20scooldown, macrostrings versus typedreturns/as_function, dependency closure/theme priority and file imports agree. Canonical original had singular custom_template typo: corrected EN via guarded adaptation and DE to plural verified against official HA custom-template docs; FR already correct. FR literal HTML wrappers around Jinja examples fixed, DE0-based billet index explicit. Merge localbillets/forge scope and cycle unchanged-values behavior retained."
           }
         },
@@ -17267,7 +17267,7 @@
         "en": {
           "path": "en/projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "65b5ffde4f4f035cb19cc8f2d1caec28499b03ab19cbc69850051a4f0f9ef335",
+          "sha256": "d7fcd16dfb42a983f69dcbc079fbe0beef561b34aabce6785e95b56945654bb4",
           "words": 1583,
           "headings": 12,
           "examples": 19,
@@ -17295,7 +17295,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "FullDEENFR theme tutorial, requireduix-theme/reference reuse, precedence-yaml, localoverridecontext and FontFace descriptors/globalmodes/stringmapping/nonblockingcleanup/macros-onlystyling agree. Missinguix-app target restoredDEFR, other26target identifiers preserved; FR extras code supplements reviewed separately by technicalgates."
           }
         },
@@ -17350,7 +17350,7 @@
         "en": {
           "path": "en/projects/uix/using/view-backgrounds.md",
           "status": "content-present",
-          "sha256": "e1cec39a4e677d54e4c439e7ee9c3a1643ee7d7f773fd6333d17e779f228667a",
+          "sha256": "43eafbf68ab0b84bc3de54f9be1a4f8cc3bf70cb57812d437ae5592c95d3cadb",
           "words": 1471,
           "headings": 16,
           "examples": 17,
@@ -17378,7 +17378,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-27",
+            "reviewed_at": "2026-11-29",
             "assessment": "TenCSSvariables/five simultaneous layers, authentication/source types, view/full coverage, ninepositions and drawer-over-background variable priority agree with frozenEN. Missing DE double-header compensation caveat, center/screen-spacepan and exact upper-leftquarter centering restored. FR camera reuse explicit; spinners/tab recovery/static images unaffected retained."
           }
         },

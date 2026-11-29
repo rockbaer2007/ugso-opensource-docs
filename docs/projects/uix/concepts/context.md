@@ -2,7 +2,7 @@
 description: Wie UIX-Kontexte das Verhalten in bestimmten Bereichen der Home-Assistant-Oberfläche festlegen.
 ---
 
-> Übersetzt aus der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/fb36536e5836d595637fbf3bc253d5fc0d3ed8d6/docs/source/concepts/context.md) von Lint-Free-Technology/uix unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Am 20.11.2026 mit der stabilen Version **9.1.0** abgeglichen. Home Assistant ab **2026.11.0**.
+> Übersetzt aus der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/70645b9d066635f3023f9535df62582e017707ea/docs/source/concepts/context.md) von Lint-Free-Technology/uix unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Am 29.11.2026 mit dem Entwicklungszweig `dev`, Revision `70645b9`, abgeglichen. Die stabil dokumentierte Basis dieser Website bleibt **9.1.0**; die erweiterte Kontext-Pfadauswahl stammt aus dem Entwicklungsstand. Home Assistant ab **2026.11.0**.
 
 # UIX-Kontexte
 
@@ -10,7 +10,7 @@ UIX-Kontexte legen ein strukturiertes Verhalten für einen UIX-Host und alle Ele
 
 ## Einen Kontext definieren
 
-Theme-Bindungen verwenden `uix-<thing>-context-yaml` für ein beliebiges UIX-Ziel. Der Wert ist eine YAML-Liste mit Bindungen. `anchor` legt den Geltungsbereich fest. Verwende dafür dieselbe [Host-/Element-Selektorsyntax](dom.md#host-element-pfad-auswahl) wie beim UIX-Styling. Die erste passende Bindung gilt.
+Theme-Bindungen verwenden `uix-<thing>-context-yaml` für ein beliebiges UIX-Ziel. Der Wert ist eine YAML-Liste mit Bindungen. `anchor` verwendet dieselbe [Host-/Element-Pfadauswahl](dom.md#host-element-pfad-auswahl) wie beim UIX-Styling. Ein Anker ohne nachfolgenden Elementpfad prüft den UIX-Host oder einen seiner Vorfahren und gilt für den UIX-Host selbst. Ein Pfad hinter dem Host-Filter wählt untergeordnete Hosts als Geltungsbereiche aus; ein abschließendes `$` wählt den Host des Shadow Roots. Für jeden ausgewählten Host gilt die erste passende Bindung. Der ausgewählte Host muss eine Eigenschaft `hass` annehmen können, damit UIX den Kontext übergeben kann.
 
 Ein Element, das bereits `uix:` unterstützt, kann seinen Kontext direkt über `uix.context` definieren. Die direkte Konfiguration hat auf demselben Host Vorrang vor einer passenden Theme-Bindung.
 
@@ -35,6 +35,26 @@ my-uix-theme:
 ```
 
 Das Beispiel ersetzt auf dem Energie-Dashboard die Bestandteile für übergeordnetes Gerät und Gerät durch den Entitätsnamen.
+
+### Gruppenbeispiel für den More-Info-Dialog
+
+Um Gerätenamen bei Gruppenmitgliedern im More-Info-Dialog auszublenden, filtere den Dialog anhand seines Registry-Eintrags und wähle seinen Info-Inhalt aus.
+
+```yaml
+my-uix-theme:
+  uix-theme: my-uix-theme
+  uix-more-info-context-yaml: |
+    - anchor: "&{.parentNode.host._entry.platform='group'} ha-more-info-info $"
+      entity_name:
+        rules:
+          - when:
+              - request: default
+              - request: [device, entity]
+              - request: [device]
+            use: [entity]
+```
+
+Der Anker beschränkt die Regel anhand des Registry-Eintrags des Dialogs auf Entitäten mit der Registry-Plattform `group`. Der Pfad wählt anschließend das Info-Element als Host des Geltungsbereichs aus. Haben Gruppenmitglieder denselben Entitätsnamen, kann Home Assistant ausschließlich den Gerätenamen anfordern. Deshalb ersetzt das Beispiel auch `[device]` durch `[entity]`. Das betrifft passende Namensanfragen im gesamten Info-Inhalt. Der Dialogtitel liegt außerhalb dieses Kontexts. Benutzerdefinierte Anzeigenamen bleiben erhalten.
 
 ### Beispiel für eine Ansicht
 
