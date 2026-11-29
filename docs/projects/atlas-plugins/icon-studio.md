@@ -85,3 +85,11 @@ Werkzeugauswahl, Suche und Rückgängig-/Wiederholen-Verlauf sind sitzungsbezoge
 Terminal 0.1.11, File Studio 0.1.53, Icon-Bibliothek 0.1.10 und Icon Studio 0.1.18 verwenden denselben kompakten Seitenrahmen: volle Arbeitsbreite, Designwahl Auto/Hell/Dunkel, Plugin Hub und DE/EN/FR rechts. Vorhandene Einstellungen bleiben erhalten. File Studio erlaubt das getrennte Ausblenden von Dateibaum und Dateiliste; eine ausdrücklich gespeicherte Breitenbegrenzung bleibt gültig.
 
 Die Icon-Bibliothek startet mit „Alle verfügbaren HA-Iconsets“ und sucht über MDI, gespeicherte Sammlungen, unterstützte statische Dateien im freigegebenen `/config/www/` sowie erreichbare HA-Adapter mit Namensliste. Iconset, Suche und Quelle stehen auf großen Bildschirmen nebeneinander. Nicht auflistbare oder aus diesem Fenster nicht erreichbare Sets können weiterhin nicht automatisch durchsucht werden. Ein Klick kopiert den vollständigen Icon-Code. Für lokale HTTP-Seiten gibt es einen Kopier-Fallback; blockiert der Browser auch diesen, erscheint der markierte Code zum manuellen Kopieren.
+
+## Punktraster und Einrasten ab 0.1.19
+
+Das Punktraster und „Am Raster einrasten“ sind getrennt schaltbar. Der Rasterabstand kann auf 4, 8, 16, 32 oder 64 SVG-Einheiten gesetzt werden. Zeichnen und Verschieben berücksichtigen die Snap-Einstellung; Rechtecke und Ellipsen besitzen vier Größenanfasser, Linien zwei Endpunktanfasser.
+
+Die Auswahl „Zeichenfläche“ bietet 1× und 2×. Bei 100 % Zoom entspricht das 512×512 beziehungsweise 1024×1024 Anzeigepixeln. Der zusätzliche Zoom bleibt verfügbar. Die SVG-Koordinaten und der Export bleiben bei 512×512; Raster und Anfasser werden nicht exportiert. Bei zu wenig Platz kann innerhalb der Zeichenfläche gescrollt werden.
+
+Rasteranzeige, Einrasten, Abstand, Anzeigegröße und Zoom werden separat von Zeichnung und Icon-Sammlung im Browser gespeichert. Vorhandene Daten bleiben erhalten. Auf `.193` wurden Zeichnen, Verschieben, Größenänderung, 2×-Anzeige und Wiederherstellung der Optionen nach Neuladen geprüft; die eigene Testzeichnung wurde rückgängig gemacht.

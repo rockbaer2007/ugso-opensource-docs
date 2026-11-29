@@ -615,40 +615,40 @@
       "locale": "en",
       "target": "en/projects/atlas-plugins/icon-library.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "fe12bcb1da2988b0b08aa1680e267ac677c8ef7f5b36c0d53ae94c54f565d15d",
-      "target_sha256": "6ff18cf06c4284592164ea7704d90aadd030dfa27ef11645a7ad9d79210d4eba"
+      "source_sha256": "681b2924824ee7c2c557ecbde0b9b6bec11afcf54b7c5f4348884e22518e2872",
+      "target_sha256": "818a5aed01ae3f6ffa9b052a98ff9dd6985a9b2a7ea47c3b97abee202c141a52"
     },
     {
       "source": "projects/atlas-plugins/icon-library.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/icon-library.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "fe12bcb1da2988b0b08aa1680e267ac677c8ef7f5b36c0d53ae94c54f565d15d",
-      "target_sha256": "6d96744d4f5e1e8151a01453b74343a9b57f3ad1656116fbd66c1d99f7c2dcf0"
+      "source_sha256": "681b2924824ee7c2c557ecbde0b9b6bec11afcf54b7c5f4348884e22518e2872",
+      "target_sha256": "950ccff3932e3237700e22b8d830ce43ce1ba300a3004bfd152ae88e74728dea"
     },
     {
       "source": "projects/atlas-plugins/icon-studio.md",
       "locale": "en",
       "target": "en/projects/atlas-plugins/icon-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "8e9f3b6911730e53d4fda3e1f304a2fc439869de57871429f88343cd6fde4951",
-      "target_sha256": "81c811bd64b0747872827f7a9ac05f566a83226ac1b2c814944de7e75f75e35f"
+      "source_sha256": "f1bbaaf20b25f9a69d13adb45732f53b2789eadedb97c2fcea594033c12adf97",
+      "target_sha256": "b32ee28ccce7f43b2dbe94cb4d8f6fed39b7b790e55caea9ba61f4107abf4331"
     },
     {
       "source": "projects/atlas-plugins/icon-studio.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/icon-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "8e9f3b6911730e53d4fda3e1f304a2fc439869de57871429f88343cd6fde4951",
-      "target_sha256": "306c5689dfcb6870be0c05309cbcfbf9e059e7f6f34ce291c84a59add845c7f5"
+      "source_sha256": "f1bbaaf20b25f9a69d13adb45732f53b2789eadedb97c2fcea594033c12adf97",
+      "target_sha256": "ee8fe72c4a6d016521dae4c86b9f3846ec1b683264aa66d244db3f2b7982776b"
     },
     {
       "source": "projects/atlas-plugins/index.md",
