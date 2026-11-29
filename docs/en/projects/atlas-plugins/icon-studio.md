@@ -8,9 +8,7 @@ ATLAS Icon Studio is a separately installed plugin for creating and managing Hom
 
 ## Managing icons
 
-Current plugin version: **0.1.17**. It fixes a missing validator import when
-creating drawing text. Version 0.1.16 previously fixed export-selector startup.
-Storage formats remain unchanged.
+Current plugin version: **0.1.20**.
 
 The collection is stored in browser-local IndexedDB. Older local data is
 adopted; export the collection as JSON before changing browser or address.
@@ -70,9 +68,9 @@ Larger collections and populated drawings were covered by the isolated test.
 
 Package recovery does not restore deleted browser data. IndexedDB and the local
 drawing draft belong to the browser profile and origin (scheme, host and port).
-HA/server backups do not contain those browser stores. Collection JSON and
-iconset JavaScript exclude colored drawings; an exported SVG is not a complete
-editable-draft/undo backup. Current draft shapes and filename persist locally;
+HA/server backups do not contain those browser stores. From 0.1.20, collection
+JSON includes graphics and drafts; iconset JavaScript includes monochrome path
+icons only. Undo history is not included. Current draft shapes and filename persist locally;
 tool selection, search and undo/redo history belong to the session.
 
 ## Shared plugin layout
@@ -88,3 +86,15 @@ The dot grid and “Snap to grid” can be enabled independently. Grid spacing i
 Canvas size offers 1× and 2×. At 100% zoom these display at 512×512 or 1024×1024 pixels; the additional zoom remains available. SVG coordinates and export stay at 512×512. Grid dots and handles are not exported. The canvas area scrolls when the screen is too small.
 
 Grid visibility, snapping, spacing, canvas size and zoom are saved in the browser separately from drawings and icon collections. Existing data is preserved. Drawing, moving, resizing, 2× display and preference restoration after reload were verified on `.193`; the temporary test drawing was undone.
+
+## Collection and drawing editor exchange from 0.1.20
+
+**Open in drawing editor** loads the selected collection entry below. An existing drawing is retained in **Saved drafts** first. **Add to collection** asks for a unique name; **Apply changes** updates the loaded entry. **New icon** in the drawing area starts a new draft and preserves the previous one. Selection, thumbnail and preview update immediately.
+
+The collection distinguishes monochrome `atlas:` path icons and colored **SVG graphics**. Graphics retain colors and strokes and are used as SVG files; the displayed `/local/atlas-icons/svg/NAME.svg` path requires placing the exported file there. Converting an existing path icon to a graphic requires explicit confirmation; the `home` reference remains protected. HA iconset export and JavaScript-file saving include monochrome icons only and ask before excluding graphics from a mixed collection.
+
+SVG import supports paths and curves, simple groups, rectangles, circles, ellipses, lines, polylines, polygons and numeric transforms. External primitives become movable paths; this is not a general node editor. Colors and strokes are retained. Complex CSS, gradients, filters, rounded rectangles and arbitrarily transformed external text are rejected with a reason; convert external text to paths first if needed. Imported SVG code is never executed.
+
+Own SVG exports include validated editable shape data. Re-import retains native rectangles, ellipses, lines, freehand paths and text with their properties. **Back up collection** creates schema-2 JSON containing icons, graphics, the current draft and saved drafts. Legacy schema-1 backups remain readable. Imported drafts are added to the list rather than replacing the canvas without asking. Undo/redo history remains session-local. Browser data still belongs to its profile, scheme, host and port; an HA backup alone does not include it.
+
+Selection/preview, opening, adding, color changes, applying edits, reload, real SVG file import and full JSON restore were verified on `.193`. The four original icons were unchanged and the original drawing was restored exactly. Examples `ugso-exchange-test` and `ugso-svg-import-test` remain available. A full backup and local source/collection backups were created first.

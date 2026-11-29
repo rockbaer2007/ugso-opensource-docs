@@ -8,9 +8,7 @@ ATLAS Icon Studio est un plugin installé séparément pour créer et gérer des
 
 ## Gestion des icônes
 
-Version actuelle du plugin : **0.1.17**. Elle corrige un import de validation
-manquant lors de la création de texte dans le dessin. La version 0.1.16 avait
-corrigé le démarrage du sélecteur d’export. Les formats de stockage restent inchangés.
+Version actuelle du plugin : **0.1.20**.
 
 La collection est dans IndexedDB local au navigateur. Les anciennes données
 sont reprises ; exporter en JSON avant de changer de navigateur ou d’adresse.
@@ -73,9 +71,9 @@ vérifiés dans l’essai isolé.
 
 Restaurer le paquet ne restaure pas les données supprimées du navigateur.
 IndexedDB et le brouillon local dépendent du profil et de l’origine (protocole,
-hôte et port). Une sauvegarde HA/serveur ne contient pas ces données. JSON de
-collection et JavaScript d’icônes excluent les dessins en couleur ; le SVG
-exporté n’est pas une sauvegarde complète du brouillon modifiable et des annulations.
+hôte et port). Une sauvegarde HA/serveur ne contient pas ces données. Depuis
+0.1.20, le JSON inclut graphiques et brouillons ; le JavaScript contient seulement
+les icônes monochromes à chemins. L’historique d’annulation n’est pas inclus.
 Formes et nom du fichier courant persistent localement ; outils, recherche et
 historique d’annulation/rétablissement appartiennent à la session.
 
@@ -92,3 +90,15 @@ La grille de points et l’alignement sur la grille peuvent être activés sépa
 La surface de dessin propose 1× et 2×, soit 512×512 ou 1024×1024 pixels à un zoom de 100 %. Le zoom supplémentaire reste disponible. Les coordonnées SVG et l’export restent à 512×512 ; la grille et les poignées ne sont pas exportées. La surface défile si l’écran est trop petit.
 
 L’affichage de la grille, l’alignement, l’espacement, la taille et le zoom sont enregistrés séparément des dessins et collections dans le navigateur. Les données existantes sont conservées. Dessin, déplacement, redimensionnement, affichage 2× et restauration des options après rechargement ont été vérifiés sur `.193` ; le dessin de test a été annulé.
+
+## Échanges entre collection et dessin à partir de 0.1.20
+
+**Ouvrir dans l’éditeur de dessin** charge l’entrée sélectionnée dans la zone inférieure. Le dessin ouvert est d’abord conservé dans **Brouillons enregistrés**. **Ajouter à la collection** demande un nom libre ; **Appliquer les modifications** met à jour l’entrée chargée. **Nouvelle icône** dans la zone de dessin démarre un brouillon et conserve le précédent. Sélection, miniature et aperçu sont immédiatement actualisés.
+
+La collection distingue les icônes monochromes à chemins `atlas:` et les **graphiques SVG** en couleur. Les graphiques conservent couleurs et contours et s’utilisent comme fichiers SVG ; le chemin `/local/atlas-icons/svg/NAME.svg` suppose d’y copier le fichier exporté. Transformer une icône existante en graphique demande une confirmation explicite ; la référence `home` reste protégée. L’export du jeu HA et l’enregistrement du fichier JavaScript incluent uniquement les icônes monochromes et demandent confirmation avant d’exclure les graphiques d’une collection mixte.
+
+L’import SVG accepte chemins et courbes, groupes simples, rectangles, cercles, ellipses, lignes, polylignes, polygones et transformations numériques. Les primitives externes deviennent des chemins déplaçables ; il ne s’agit pas d’un éditeur général de nœuds. Couleurs et contours sont conservés. CSS complexe, dégradés, filtres, rectangles arrondis et texte externe avec transformation arbitraire sont refusés avec une explication ; convertir ce texte en chemins si nécessaire. Aucun code SVG importé n’est exécuté.
+
+Les SVG exportés par l’éditeur incluent des données de formes validées et modifiables. Leur réimport conserve rectangles, ellipses, lignes, dessin libre et texte natifs avec leurs propriétés. **Sauvegarder la collection** crée un JSON de schéma 2 avec icônes, graphiques, brouillon courant et brouillons enregistrés. Le schéma 1 reste lisible. Les brouillons importés rejoignent la liste sans remplacer automatiquement le dessin courant. L’historique d’annulation reste propre à la session. Les données du navigateur dépendent du profil, protocole, hôte et port ; une sauvegarde HA seule ne les contient pas.
+
+Sélection/aperçu, ouverture, ajout, changement de couleur, application, rechargement, import réel de fichier SVG et restauration JSON complète ont été vérifiés sur `.193`. Les quatre icônes initiales sont inchangées et le dessin initial a été restauré exactement. Les exemples `ugso-exchange-test` et `ugso-svg-import-test` restent disponibles. Une sauvegarde complète et des sauvegardes locales du code et de la collection ont été réalisées avant l’essai.

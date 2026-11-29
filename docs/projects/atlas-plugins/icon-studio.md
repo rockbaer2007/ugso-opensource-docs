@@ -8,9 +8,7 @@ ATLAS Icon Studio ist ein separat installiertes Plugin zum Erstellen und Verwalt
 
 ## Icons verwalten
 
-Aktueller Plugin-Stand: **0.1.17**. Diese Version korrigiert den fehlenden
-Validator-Import beim Anlegen von Zeichnungstext. Version 0.1.16 behob zuvor
-einen Startfehler beim Exportformat-Selektor. Speicherformate bleiben unverändert.
+Aktueller Plugin-Stand: **0.1.20**.
 
 Die Sammlung liegt im browserlokalen IndexedDB-Speicher. Ältere lokale Daten
 werden übernommen; vor einem Browser-/Adresswechsel die Sammlung als JSON sichern.
@@ -75,8 +73,8 @@ Größere Sammlungen und gefüllte Zeichnungen wurden im isolierten Test geprüf
 Die Paket-Wiederherstellung stellt keine gelöschten Browserdaten wieder her.
 IndexedDB und lokaler Zeichnungsentwurf gehören zum Browserprofil und zum
 Ursprung aus Protokoll, Host und Port. Eine HA-/Serversicherung enthält diese
-Browserdaten nicht. Sammlungs-JSON und Iconset-JavaScript enthalten keine farbige
-Zeichnung; eine exportierte SVG ist kein vollständiges Entwurfs-/Undo-Backup.
+Browserdaten nicht. Ab 0.1.20 enthält Sammlungs-JSON auch Grafiken und Entwürfe;
+Iconset-JavaScript enthält nur monochrome Pfadicons. Undo-Verläufe sind nicht enthalten.
 Formen und Dateiname des aktuellen Entwurfs bleiben lokal erhalten;
 Werkzeugauswahl, Suche und Rückgängig-/Wiederholen-Verlauf sind sitzungsbezogen.
 
@@ -93,3 +91,15 @@ Das Punktraster und „Am Raster einrasten“ sind getrennt schaltbar. Der Raste
 Die Auswahl „Zeichenfläche“ bietet 1× und 2×. Bei 100 % Zoom entspricht das 512×512 beziehungsweise 1024×1024 Anzeigepixeln. Der zusätzliche Zoom bleibt verfügbar. Die SVG-Koordinaten und der Export bleiben bei 512×512; Raster und Anfasser werden nicht exportiert. Bei zu wenig Platz kann innerhalb der Zeichenfläche gescrollt werden.
 
 Rasteranzeige, Einrasten, Abstand, Anzeigegröße und Zoom werden separat von Zeichnung und Icon-Sammlung im Browser gespeichert. Vorhandene Daten bleiben erhalten. Auf `.193` wurden Zeichnen, Verschieben, Größenänderung, 2×-Anzeige und Wiederherstellung der Optionen nach Neuladen geprüft; die eigene Testzeichnung wurde rückgängig gemacht.
+
+## Austausch zwischen Sammlung und Zeicheneditor ab 0.1.20
+
+Mit **Im Zeicheneditor öffnen** wird der ausgewählte Sammlungseintrag unten geladen. Ein vorhandener Entwurf wird vorher in **Gesicherte Entwürfe** erhalten. **Zur Sammlung hinzufügen** fragt nach einem freien Namen; **Änderungen übernehmen** aktualisiert den geladenen Eintrag. **Neues Icon** im Zeichenbereich beginnt einen neuen Entwurf und sichert den vorherigen. Auswahlmarkierung, Miniatur und Vorschau werden sofort aktualisiert.
+
+Die Sammlung unterscheidet monochrome `atlas:`-Pfadicons und farbige **SVG-Grafiken**. Grafiken behalten Farben und Konturen und werden als SVG verwendet; der angezeigte `/local/atlas-icons/svg/NAME.svg`-Pfad setzt voraus, dass die exportierte Datei dort abgelegt wurde. Eine Änderung eines bisherigen Pfadicons zu einer Grafik benötigt eine ausdrückliche Bestätigung; das Referenzicon `home` bleibt geschützt. Der HA-Iconset-Export und das Speichern der JavaScript-Datei berücksichtigen nur monochrome Icons und fragen bei einer gemischten Sammlung vor dem Ausschließen der Grafiken nach.
+
+SVG-Import unterstützt Pfade und Kurven, einfache Gruppen, Rechtecke, Kreise, Ellipsen, Linien, Polylinien, Polygone und numerische Transformationen. Externe Formen werden als verschiebbare Pfade übernommen; keine allgemeine Knotenbearbeitung. Farben und Konturen bleiben erhalten. Komplexe CSS-Stile, Verläufe, Filter, gerundete Rechtecke und beliebig transformierter Fremdtext werden mit Fehlerursache abgewiesen; Fremdtext gegebenenfalls vorher in Pfade umwandeln. Es wird kein fremder SVG-Code ausgeführt.
+
+Eigene SVG-Exporte enthalten validierte bearbeitbare Formdaten. Beim Wiederimport bleiben eigene Rechtecke, Ellipsen, Linien, Freihand und Text mit ihren Eigenschaften erhalten. **Sammlung sichern** erzeugt JSON im Schema 2 mit Icons, Grafiken, aktuellem Entwurf und gesicherten Entwürfen. Alte Schema-1-Sicherungen bleiben lesbar. Beim Import werden Entwürfe zur Liste ergänzt, nicht ungefragt auf die Zeichenfläche geladen. Rückgängig-/Wiederholen-Verläufe bleiben sitzungsbezogen. Browserdaten gehören weiterhin zum jeweiligen Profil, Protokoll, Host und Port; eine HA-Sicherung allein sichert sie nicht.
+
+Auf `.193` wurden Auswahl/Vorschau, Laden, Hinzufügen, Farbänderung, Übernehmen, Neuladen, echter SVG-Dateiimport und der vollständige JSON-Rückimport geprüft. Die vier ursprünglichen Icons blieben unverändert; der ursprüngliche Zeichenentwurf wurde exakt wiederhergestellt. Die Beispiele `ugso-exchange-test` und `ugso-svg-import-test` bleiben zur Ansicht erhalten. Vorher wurden eine Vollsicherung und lokale Quell-/Sammlungssicherungen erstellt.

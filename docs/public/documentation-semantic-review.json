@@ -555,20 +555,20 @@
       "locale": "en",
       "target": "en/projects/atlas-plugins/file-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed collection/drawing exchange, schema-2 workspace backup, explicit monochrome/colored distinction and SVG import limits; File Studio contained footer.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "a96a438cdf1b0979a67011b3aa3cc637e15fc44ae65bb45fb5393d59073c2ddc",
-      "target_sha256": "ea5c53fc1ac78c20cad45b27d72462e82e3ad0bd92816b1a5c4fa47bde3d5f38"
+      "source_sha256": "9cdcbab960aa51154717d0cd1a2f5cfddccb0b416130dd4196ce47e240ab7f94",
+      "target_sha256": "9838b3a781d615af70ad82c7e17a33555c95d3848f0bdf736029acac5646f90b"
     },
     {
       "source": "projects/atlas-plugins/file-studio.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/file-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed collection/drawing exchange, schema-2 workspace backup, explicit monochrome/colored distinction and SVG import limits; File Studio contained footer.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "a96a438cdf1b0979a67011b3aa3cc637e15fc44ae65bb45fb5393d59073c2ddc",
-      "target_sha256": "76a5f2f0a4a24596ce3731e54999246263360ab5d9e8c4442aaabd2c74cb0481"
+      "source_sha256": "9cdcbab960aa51154717d0cd1a2f5cfddccb0b416130dd4196ce47e240ab7f94",
+      "target_sha256": "5496e74e87be4294ee31fedd54373e95fe884e5e86a6615c8817429324a03234"
     },
     {
       "source": "projects/atlas-plugins/gepruefte-plugins.md",
@@ -635,20 +635,20 @@
       "locale": "en",
       "target": "en/projects/atlas-plugins/icon-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports. Reviewed collection/drawing exchange, schema-2 workspace backup, explicit monochrome/colored distinction and SVG import limits; File Studio contained footer.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "f1bbaaf20b25f9a69d13adb45732f53b2789eadedb97c2fcea594033c12adf97",
-      "target_sha256": "b32ee28ccce7f43b2dbe94cb4d8f6fed39b7b790e55caea9ba61f4107abf4331"
+      "source_sha256": "3f66b8c2aa26d7e1009d5e10846523b09fcc30b59de6dd4ac653105223fe7465",
+      "target_sha256": "dd349e7c15817bff16a9fa2862ef94fe31d3507e1c07cdc7eb954430e1e913a6"
     },
     {
       "source": "projects/atlas-plugins/icon-studio.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/icon-studio.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports.",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Icon update reviewed in DE/EN/FR: gold/amber copied-code feedback, independent grid and snapping, SVG-unit spacing, resize handles, separate persisted view preferences and display-only 1x/2x with unchanged SVG exports. Reviewed collection/drawing exchange, schema-2 workspace backup, explicit monochrome/colored distinction and SVG import limits; File Studio contained footer.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "f1bbaaf20b25f9a69d13adb45732f53b2789eadedb97c2fcea594033c12adf97",
-      "target_sha256": "ee8fe72c4a6d016521dae4c86b9f3846ec1b683264aa66d244db3f2b7982776b"
+      "source_sha256": "3f66b8c2aa26d7e1009d5e10846523b09fcc30b59de6dd4ac653105223fe7465",
+      "target_sha256": "526bab7e9e83a30278c42503d97ae083f1d6ae5a26842920e35b022412ca7cae"
     },
     {
       "source": "projects/atlas-plugins/index.md",
