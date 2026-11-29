@@ -103,3 +103,7 @@ SVG-Import unterstützt Pfade und Kurven, einfache Gruppen, Rechtecke, Kreise, E
 Eigene SVG-Exporte enthalten validierte bearbeitbare Formdaten. Beim Wiederimport bleiben eigene Rechtecke, Ellipsen, Linien, Freihand und Text mit ihren Eigenschaften erhalten. **Sammlung sichern** erzeugt JSON im Schema 2 mit Icons, Grafiken, aktuellem Entwurf und gesicherten Entwürfen. Alte Schema-1-Sicherungen bleiben lesbar. Beim Import werden Entwürfe zur Liste ergänzt, nicht ungefragt auf die Zeichenfläche geladen. Rückgängig-/Wiederholen-Verläufe bleiben sitzungsbezogen. Browserdaten gehören weiterhin zum jeweiligen Profil, Protokoll, Host und Port; eine HA-Sicherung allein sichert sie nicht.
 
 Auf `.193` wurden Auswahl/Vorschau, Laden, Hinzufügen, Farbänderung, Übernehmen, Neuladen, echter SVG-Dateiimport und der vollständige JSON-Rückimport geprüft. Die vier ursprünglichen Icons blieben unverändert; der ursprüngliche Zeichenentwurf wurde exakt wiederhergestellt. Die Beispiele `ugso-exchange-test` und `ugso-svg-import-test` bleiben zur Ansicht erhalten. Vorher wurden eine Vollsicherung und lokale Quell-/Sammlungssicherungen erstellt.
+
+## Nutzerrückmeldung zum Produktivbetrieb vom 29.11.2026
+
+Der Nutzer meldet nach Installation des Updates einen bisher erfolgreichen Praxistest auf seinem Produktivsystem: Soweit erkennbar ist alles in Ordnung. Diese Rückmeldung ergänzt die dokumentierten Funktionsprüfungen auf `.193`.

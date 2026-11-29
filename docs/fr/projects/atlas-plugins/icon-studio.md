@@ -102,3 +102,7 @@ L’import SVG accepte chemins et courbes, groupes simples, rectangles, cercles,
 Les SVG exportés par l’éditeur incluent des données de formes validées et modifiables. Leur réimport conserve rectangles, ellipses, lignes, dessin libre et texte natifs avec leurs propriétés. **Sauvegarder la collection** crée un JSON de schéma 2 avec icônes, graphiques, brouillon courant et brouillons enregistrés. Le schéma 1 reste lisible. Les brouillons importés rejoignent la liste sans remplacer automatiquement le dessin courant. L’historique d’annulation reste propre à la session. Les données du navigateur dépendent du profil, protocole, hôte et port ; une sauvegarde HA seule ne les contient pas.
 
 Sélection/aperçu, ouverture, ajout, changement de couleur, application, rechargement, import réel de fichier SVG et restauration JSON complète ont été vérifiés sur `.193`. Les quatre icônes initiales sont inchangées et le dessin initial a été restauré exactement. Les exemples `ugso-exchange-test` et `ugso-svg-import-test` restent disponibles. Une sauvegarde complète et des sauvegardes locales du code et de la collection ont été réalisées avant l’essai.
+
+## Retour utilisateur en production du 29 novembre 2026
+
+Après installation de la mise à jour, l’utilisateur signale un essai pratique jusqu’ici réussi sur son système de production : tout semble fonctionner correctement. Ce retour complète les vérifications fonctionnelles documentées sur `.193`.

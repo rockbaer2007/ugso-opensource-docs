@@ -98,3 +98,7 @@ SVG import supports paths and curves, simple groups, rectangles, circles, ellips
 Own SVG exports include validated editable shape data. Re-import retains native rectangles, ellipses, lines, freehand paths and text with their properties. **Back up collection** creates schema-2 JSON containing icons, graphics, the current draft and saved drafts. Legacy schema-1 backups remain readable. Imported drafts are added to the list rather than replacing the canvas without asking. Undo/redo history remains session-local. Browser data still belongs to its profile, scheme, host and port; an HA backup alone does not include it.
 
 Selection/preview, opening, adding, color changes, applying edits, reload, real SVG file import and full JSON restore were verified on `.193`. The four original icons were unchanged and the original drawing was restored exactly. Examples `ugso-exchange-test` and `ugso-svg-import-test` remain available. A full backup and local source/collection backups were created first.
+
+## User report from production use, 29 November 2026
+
+After installing the update, the user reports a successful practical test on their production system so far: everything appears to be working correctly. This report supplements the documented functional checks on `.193`.
