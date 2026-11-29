@@ -10,7 +10,7 @@ Auf dem [Testsystem ARM (Pi 5)](/sammlung/testsysteme#testsystem-arm) lädt 0.1.
 
 [Prüfumfang, Ergebnisse und offene Punkte](/sammlung/ha-2026-11-kompatibilitaet).
 
-**Version 0.1.11 · DE / EN / FR · MIT · stabil**
+**Version 0.1.12 · DE / EN / FR · MIT · stabil**
 
 <img src="/images/dashboard-user-manager/icon.png" width="96" height="96" alt="App-Icon mit Dashboard-Matrix, Benutzern und Häkchen" />
 
@@ -185,3 +185,9 @@ Offen bleiben die vollständige App-/HA-Backup-Wiederherstellung und die reale K
 - [App-Quellcode und Paket auf GitHub](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/dashboard_user_manager)
 - [UGSo HA Apps](/projects-mqtt/)
 - [English](/en/projects/dashboard-user-manager/) · [Français](/fr/projects/dashboard-user-manager/)
+
+## Kopfbereich und Sprachbuttons ab 0.1.12
+
+Der Kopfbereich ist als eigene kompakte Fläche eingerahmt: App-Icon, Titel und Beschreibung links, Neu laden und Sprachbuttons rechts. Die bestehende helle/dunkle Farbpalette und die 90-vw-/90-vh-Arbeitsfläche bleiben erhalten. Auto/DE/EN/FR ersetzen die Sprachauswahl per Dropdown. Die bisher gespeicherte Sprache bleibt gültig; Auto folgt weiterhin Home Assistant mit Browser-Fallback.
+
+Lokal wurden 33 Python- und 20 Node-Prüfungen bestanden, einschließlich Sprachwechsel mit ungespeicherten Zuordnungen, Wiederherstellung der Sprachpräferenz und Rückkehr zu Auto. Die Prüfungen verwenden simulierte HA-Antworten; Sprachbuttons schreiben keine Dashboard-Daten.

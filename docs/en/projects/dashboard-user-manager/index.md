@@ -10,7 +10,7 @@ On the [ARM test system (Pi 5)](/en/collection/test-systems#testsystem-arm), ver
 
 [Scope, results and remaining findings](/en/collection/ha-2026-11-compatibility).
 
-**Version 0.1.11 · DE / EN / FR · MIT · stable**
+**Version 0.1.12 · DE / EN / FR · MIT · stable**
 
 <img src="/images/dashboard-user-manager/icon.png" width="96" height="96" alt="App icon with dashboard matrix, users and checkmarks" />
 
@@ -185,3 +185,9 @@ The user successfully tested bulk and individual assignments, saving and reloadi
 - [App source and package on GitHub](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/dashboard_user_manager)
 - [UGSo HA Apps](/en/projects-mqtt/)
 - [Deutsch](/projects/dashboard-user-manager/) · [Français](/fr/projects/dashboard-user-manager/)
+
+## Header and language buttons from 0.1.12
+
+The header is a separate compact framed area: app icon, title and description on the left, Reload and language buttons on the right. The existing light/dark palette and 90-vw/90-vh workspace remain unchanged. Auto/DE/EN/FR replace the language dropdown. The previous saved language remains valid; Auto still follows Home Assistant with browser fallback.
+
+33 Python and 20 Node checks passed locally, including language changes with unsaved assignments, restored language preferences and returning to Auto. Checks use simulated HA responses; language buttons do not write dashboard data.

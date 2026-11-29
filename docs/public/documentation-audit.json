@@ -5496,12 +5496,12 @@
         "de": {
           "path": "projects/callmebot-signal/index.md",
           "status": "content-present",
-          "sha256": "60bb47ac42494fa50bd9a035d365105b04ae215ba6f2c40b328100060f714621",
-          "words": 891,
-          "headings": 6,
+          "sha256": "da8e6ca7a031677b9b141bac3f0258bb9b6c178445e684d39af3da2874481c67",
+          "words": 985,
+          "headings": 7,
           "examples": 0,
           "versions": [
-            "0.1.2",
+            "0.1.3",
             "0.1.50"
           ],
           "unresolved_local_references": []
@@ -5509,12 +5509,12 @@
         "en": {
           "path": "en/projects/callmebot-signal/index.md",
           "status": "content-present",
-          "sha256": "a4056a1a338ae842634dca357670496bbdb89f5e33ff2007058030e66cb43ce6",
-          "words": 893,
-          "headings": 6,
+          "sha256": "7b1b2e125edb6d4771dafdd83f7f8da0a90f789e2f780c7930e41b409a949d3a",
+          "words": 993,
+          "headings": 7,
           "examples": 0,
           "versions": [
-            "0.1.2",
+            "0.1.3",
             "0.1.50"
           ],
           "unresolved_local_references": [],
@@ -5527,25 +5527,25 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Signal versus WhatsApp credentials, QoS0/no retain,16 profiles/4000chars/20requests/10s/dedup1h1000, no automatic retry, AES-GCM encrypted profile backup versus unencrypted backend, pending restore and explicit external broker bridge requirements agree. Contradictory earlier no-TLS claim now points to existing beta TLS section in all locales; no message sent."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Signal versus WhatsApp credentials, QoS0/no retain,16 profiles/4000chars/20requests/10s/dedup1h1000, no automatic retry, AES-GCM encrypted profile backup versus unencrypted backend, pending restore and explicit external broker bridge requirements agree. Contradictory earlier no-TLS claim now points to existing beta TLS section in all locales; no message sent. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         },
         "fr": {
           "path": "fr/projects/callmebot-signal/index.md",
           "status": "content-present",
-          "sha256": "794ccd8b5eedf420d4643d7c090af9b900635814041b84a0018996236854761d",
-          "words": 943,
-          "headings": 6,
+          "sha256": "dead8396c83b2d602403df5aa7d14fc8e1a35d63fa7a2c0d9df9277557e6c3ce",
+          "words": 1058,
+          "headings": 7,
           "examples": 0,
           "versions": [
-            "0.1.2",
+            "0.1.3",
             "0.1.50"
           ],
           "unresolved_local_references": [],
@@ -5558,14 +5558,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Signal versus WhatsApp credentials, QoS0/no retain,16 profiles/4000chars/20requests/10s/dedup1h1000, no automatic retry, AES-GCM encrypted profile backup versus unencrypted backend, pending restore and explicit external broker bridge requirements agree. Contradictory earlier no-TLS claim now points to existing beta TLS section in all locales; no message sent."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Signal versus WhatsApp credentials, QoS0/no retain,16 profiles/4000chars/20requests/10s/dedup1h1000, no automatic retry, AES-GCM encrypted profile backup versus unencrypted backend, pending restore and explicit external broker bridge requirements agree. Contradictory earlier no-TLS claim now points to existing beta TLS section in all locales; no message sent. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         }
       }
@@ -5576,34 +5576,34 @@
         "de": {
           "path": "projects/callmebot/index.md",
           "status": "content-present",
-          "sha256": "ca7782a8d7754b7e2be3607e1d3a7f150fa4b067976a29b8c07f3c6d6b22a44d",
-          "words": 1260,
-          "headings": 8,
+          "sha256": "8b34ed892445c1e940ffa36d49711a5276d7aae511d20df835501d4a68c58f2d",
+          "words": 1354,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.1",
             "0.1.2",
             "0.1.5",
-            "0.1.6",
             "0.1.68",
-            "0.1.69"
+            "0.1.69",
+            "0.1.7"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/callmebot/index.md",
           "status": "content-present",
-          "sha256": "8919d437596e3dd5026ba1a4116d88becfc3320d3c25a8275089f153af3c509e",
-          "words": 1217,
-          "headings": 8,
+          "sha256": "b30b98b0c544605e85dcdd1390b8d2b933a769f99a5537a84df4a7d79c806cdb",
+          "words": 1317,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.1",
             "0.1.2",
             "0.1.5",
-            "0.1.6",
             "0.1.68",
-            "0.1.69"
+            "0.1.69",
+            "0.1.7"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -5615,30 +5615,30 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "All16profiles/4000chars/20queue/10s/1h1000dedup, plus versus no-plus recipient distinctions, diagnostic catalog without secrets, nativeMQTT versus directWhatsApp action imports agree. EN/FR falsely said app discovers its sensor; corrected to publishes via MQTT Discovery.200entryhistory/AESGCMscrypt12chars/noautomaticretry/TLSbridge and no real message scope retained."
+            "reviewed_at": "2026-11-29",
+            "assessment": "All16profiles/4000chars/20queue/10s/1h1000dedup, plus versus no-plus recipient distinctions, diagnostic catalog without secrets, nativeMQTT versus directWhatsApp action imports agree. EN/FR falsely said app discovers its sensor; corrected to publishes via MQTT Discovery.200entryhistory/AESGCMscrypt12chars/noautomaticretry/TLSbridge and no real message scope retained. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         },
         "fr": {
           "path": "fr/projects/callmebot/index.md",
           "status": "content-present",
-          "sha256": "28e1fcdac6b74c0548a6f757929f8729650113efc104d1aea11fe178ebdbfff7",
-          "words": 1309,
-          "headings": 8,
+          "sha256": "234c128dea5b50f51f47e06a14149958e1c93a44d66f178385d65f0945ce3e48",
+          "words": 1424,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.1",
             "0.1.2",
             "0.1.5",
-            "0.1.6",
             "0.1.68",
-            "0.1.69"
+            "0.1.69",
+            "0.1.7"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -5650,14 +5650,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "All16profiles/4000chars/20queue/10s/1h1000dedup, plus versus no-plus recipient distinctions, diagnostic catalog without secrets, nativeMQTT versus directWhatsApp action imports agree. EN/FR falsely said app discovers its sensor; corrected to publishes via MQTT Discovery.200entryhistory/AESGCMscrypt12chars/noautomaticretry/TLSbridge and no real message scope retained."
+            "reviewed_at": "2026-11-29",
+            "assessment": "All16profiles/4000chars/20queue/10s/1h1000dedup, plus versus no-plus recipient distinctions, diagnostic catalog without secrets, nativeMQTT versus directWhatsApp action imports agree. EN/FR falsely said app discovers its sensor; corrected to publishes via MQTT Discovery.200entryhistory/AESGCMscrypt12chars/noautomaticretry/TLSbridge and no real message scope retained. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         }
       }
@@ -5668,13 +5668,14 @@
         "de": {
           "path": "projects/dashboard-user-manager/index.md",
           "status": "content-present",
-          "sha256": "b4f2632a94260f6dd82ee46c30b0df5aca5807be845a9c6170be1b3445e04480",
-          "words": 3697,
-          "headings": 11,
+          "sha256": "7626c1052ab84d9d553e8e373cfb45326dd21a48f8ae86e47cd6c9230e8207db",
+          "words": 3792,
+          "headings": 12,
           "examples": 2,
           "versions": [
             "0.1.10",
             "0.1.11",
+            "0.1.12",
             "0.1.3",
             "0.1.4",
             "0.1.5",
@@ -5689,13 +5690,14 @@
         "en": {
           "path": "en/projects/dashboard-user-manager/index.md",
           "status": "content-present",
-          "sha256": "bfe953278970db69e86fc7d2ed8889ca390a27a24d02e0ffcf6cb67ef15f7a5e",
-          "words": 3977,
-          "headings": 11,
+          "sha256": "b4a23f09567a978ad48cf0f7b5d68e67862ab8a75a5b696202b2a4c8ec5a8cda",
+          "words": 4076,
+          "headings": 12,
           "examples": 2,
           "versions": [
             "0.1.10",
             "0.1.11",
+            "0.1.12",
             "0.1.3",
             "0.1.4",
             "0.1.5",
@@ -5715,26 +5717,27 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full DE/EN/FR pages and historical test chronology read: admin-only Ingress, tab visibility is not access control, drafts/cancel do not undo received writes, three reconciliation outcomes, backup privacy and app-versusfullrestore scope agree. Historical pending tests remain under explicit earlier-status heading. Corrected EN empty-map mistranslation; localized screenshot captions intentionally differ by their actual language image."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full DE/EN/FR pages and historical test chronology read: admin-only Ingress, tab visibility is not access control, drafts/cancel do not undo received writes, three reconciliation outcomes, backup privacy and app-versusfullrestore scope agree. Historical pending tests remain under explicit earlier-status heading. Corrected EN empty-map mistranslation; localized screenshot captions intentionally differ by their actual language image. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         },
         "fr": {
           "path": "fr/projects/dashboard-user-manager/index.md",
           "status": "content-present",
-          "sha256": "6b1e62ccc6ce51eb35ae3d04e90f35038845ce0896f3e8858a7aefff2de57411",
-          "words": 4471,
-          "headings": 11,
+          "sha256": "589965f025787c3e5fc0de559c9dc8323a2140c6e799242dc7f1ccb30112d8aa",
+          "words": 4589,
+          "headings": 12,
           "examples": 2,
           "versions": [
             "0.1.10",
             "0.1.11",
+            "0.1.12",
             "0.1.3",
             "0.1.4",
             "0.1.5",
@@ -5754,14 +5757,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full DE/EN/FR pages and historical test chronology read: admin-only Ingress, tab visibility is not access control, drafts/cancel do not undo received writes, three reconciliation outcomes, backup privacy and app-versusfullrestore scope agree. Historical pending tests remain under explicit earlier-status heading. Corrected EN empty-map mistranslation; localized screenshot captions intentionally differ by their actual language image."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full DE/EN/FR pages and historical test chronology read: admin-only Ingress, tab visibility is not access control, drafts/cancel do not undo received writes, three reconciliation outcomes, backup privacy and app-versusfullrestore scope agree. Historical pending tests remain under explicit earlier-status heading. Corrected EN empty-map mistranslation; localized screenshot captions intentionally differ by their actual language image. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately."
           }
         }
       }

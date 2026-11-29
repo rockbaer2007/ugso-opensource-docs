@@ -10,7 +10,7 @@ Sur le [système de test ARM (Pi 5)](/fr/collection/test-systems#testsystem-arm)
 
 [Périmètre, résultats et problèmes ouverts](/fr/collection/ha-2026-11-compatibility).
 
-**Version 0.1.11 · DE / EN / FR · MIT · stable**
+**Version 0.1.12 · DE / EN / FR · MIT · stable**
 
 <img src="/images/dashboard-user-manager/icon.png" width="96" height="96" alt="Icône avec tableau, utilisateurs et coches" />
 
@@ -185,3 +185,9 @@ L’utilisateur a validé les affectations globales et individuelles, l’enregi
 - [Code et paquet de l’application sur GitHub](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/dashboard_user_manager)
 - [UGSo HA Apps](/fr/projects-mqtt/)
 - [Deutsch](/projects/dashboard-user-manager/) · [English](/en/projects/dashboard-user-manager/)
+
+## En-tête et boutons de langue à partir de 0.1.12
+
+L’en-tête forme une zone compacte encadrée : icône, titre et description à gauche, Recharger et boutons de langue à droite. La palette claire/sombre et la zone de travail 90-vw/90-vh sont conservées. Auto/DE/EN/FR remplacent la liste de langue. Le choix enregistré reste valable ; Auto suit toujours Home Assistant avec repli sur le navigateur.
+
+33 tests Python et 20 tests Node ont réussi localement, dont le changement de langue avec affectations non enregistrées, le choix de langue restauré et le retour à Auto. Les réponses HA sont simulées ; les boutons de langue n’écrivent aucune donnée de tableau de bord.
