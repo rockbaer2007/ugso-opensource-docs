@@ -3321,9 +3321,9 @@
         "de": {
           "path": "projects/atlas/frontend.md",
           "status": "content-present",
-          "sha256": "dc5a8c2dfb8f3b6da34795ee14b1042a4582493c890b1c1264230e32a210bb08",
-          "words": 2128,
-          "headings": 10,
+          "sha256": "b4ebaf5c32e85bd2f3d8a7faa6ee2fbf532bbdd5b34bff73eca45bf6668ac7d6",
+          "words": 2342,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.299",
@@ -3346,9 +3346,9 @@
         "en": {
           "path": "en/projects/atlas/frontend.md",
           "status": "content-present",
-          "sha256": "9bd67ebf28fc594e3020e7595cd1c34136e781054320bf50c7231e94ee1df223",
-          "words": 2109,
-          "headings": 10,
+          "sha256": "e0816193c083a686f61da53a4eaa1204e3ba49e6f1aca98676a21304aae21771",
+          "words": 2324,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.299",
@@ -3376,22 +3376,22 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed."
           }
         },
         "fr": {
           "path": "fr/projects/atlas/frontend.md",
           "status": "content-present",
-          "sha256": "7d419bf815a3bff793f05df7fa2e49c9bea327e7975afc93e6ec136ab7bb5174",
-          "words": 2434,
-          "headings": 10,
+          "sha256": "59315f997b3a87fcfbce4a62da747264db724360beaf9e81588979883de62a42",
+          "words": 2712,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.299",
@@ -3419,14 +3419,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed."
           }
         }
       }
@@ -3695,9 +3695,9 @@
         "de": {
           "path": "projects/atlas/plugins.md",
           "status": "content-present",
-          "sha256": "eac0c3454f328f4a506cdae9cfa99b5b9a50c1b134694547fad0e713a1066755",
-          "words": 436,
-          "headings": 2,
+          "sha256": "dc8fa4455bfbe84059843fa799fc11311ddb79eef1b3e33fefd504bf8cfc3213",
+          "words": 650,
+          "headings": 3,
           "examples": 1,
           "versions": [
             "0.1.307",
@@ -3710,9 +3710,9 @@
         "en": {
           "path": "en/projects/atlas/plugins.md",
           "status": "content-present",
-          "sha256": "d9a4afce24928d7da27ef4607838d7cf94b419afbaeb0e34d5cc1027e9744352",
-          "words": 403,
-          "headings": 2,
+          "sha256": "2d29220acc418af78b40e39b30444a14672f283a098628d2578016822cf687e4",
+          "words": 618,
+          "headings": 3,
           "examples": 1,
           "versions": [
             "0.1.307",
@@ -3730,22 +3730,22 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed."
           }
         },
         "fr": {
           "path": "fr/projects/atlas/plugins.md",
           "status": "content-present",
-          "sha256": "84f85eeed07b7ac48e18cd57cb42a907f9ac1d9254c5ab6028fa71ce66495064",
-          "words": 475,
-          "headings": 2,
+          "sha256": "46a176f1ba0d60c6463ce463fa689b3a5e429efc60b4da9bde378eb9ce9b8361",
+          "words": 753,
+          "headings": 3,
           "examples": 1,
           "versions": [
             "0.1.307",
@@ -3763,14 +3763,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-11-29",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation."
+            "reviewed_at": "2026-11-29",
+            "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed."
           }
         }
       }

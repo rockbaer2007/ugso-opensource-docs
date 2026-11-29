@@ -754,21 +754,21 @@
       "source": "projects/atlas/frontend.md",
       "locale": "en",
       "target": "en/projects/atlas/frontend.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "dc5a8c2dfb8f3b6da34795ee14b1042a4582493c890b1c1264230e32a210bb08",
-      "target_sha256": "9bd67ebf28fc594e3020e7595cd1c34136e781054320bf50c7231e94ee1df223"
+      "source_sha256": "b4ebaf5c32e85bd2f3d8a7faa6ee2fbf532bbdd5b34bff73eca45bf6668ac7d6",
+      "target_sha256": "e0816193c083a686f61da53a4eaa1204e3ba49e6f1aca98676a21304aae21771"
     },
     {
       "source": "projects/atlas/frontend.md",
       "locale": "fr",
       "target": "fr/projects/atlas/frontend.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Full DE/FR and EN body plus verified-scope tail reread. App312 versus integration306 distinct releases, host-bound project/config/metadata isolation, mounted paths and backups, 300/15s metadata limits and 100project/4MiB/64MiB constraints agree. Historical HA2026.9.4/10.1/10.2 matrix and x86-versusARM qualifications explicitly limited; no new HA operation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "dc5a8c2dfb8f3b6da34795ee14b1042a4582493c890b1c1264230e32a210bb08",
-      "target_sha256": "7d419bf815a3bff793f05df7fa2e49c9bea327e7975afc93e6ec136ab7bb5174"
+      "source_sha256": "b4ebaf5c32e85bd2f3d8a7faa6ee2fbf532bbdd5b34bff73eca45bf6668ac7d6",
+      "target_sha256": "59315f997b3a87fcfbce4a62da747264db724360beaf9e81588979883de62a42"
     },
     {
       "source": "projects/atlas/homeassistant.md",
@@ -834,21 +834,21 @@
       "source": "projects/atlas/plugins.md",
       "locale": "en",
       "target": "en/projects/atlas/plugins.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "eac0c3454f328f4a506cdae9cfa99b5b9a50c1b134694547fad0e713a1066755",
-      "target_sha256": "d9a4afce24928d7da27ef4607838d7cf94b419afbaeb0e34d5cc1027e9744352"
+      "source_sha256": "dc8fa4455bfbe84059843fa799fc11311ddb79eef1b3e33fefd504bf8cfc3213",
+      "target_sha256": "2d29220acc418af78b40e39b30444a14672f283a098628d2578016822cf687e4"
     },
     {
       "source": "projects/atlas/plugins.md",
       "locale": "fr",
       "target": "fr/projects/atlas/plugins.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Legacy bridge intentionally retained in all languages; destination is each locale's separate ATLAS plugin section, not a second plugin implementation. Reviewed the DE/EN/FR Ingress launch sections and the 2026-11-29 .197 report: App336/integration307, four existing dashboard names, HA restart, 7.46 GB backup, 7447 icons, settings restoration and explicitly approved Terminal-token transfer agree. No shell execution or forced live expiry claimed.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "eac0c3454f328f4a506cdae9cfa99b5b9a50c1b134694547fad0e713a1066755",
-      "target_sha256": "84f85eeed07b7ac48e18cd57cb42a907f9ac1d9254c5ab6028fa71ce66495064"
+      "source_sha256": "dc8fa4455bfbe84059843fa799fc11311ddb79eef1b3e33fefd504bf8cfc3213",
+      "target_sha256": "46a176f1ba0d60c6463ce463fa689b3a5e429efc60b4da9bde378eb9ce9b8361"
     },
     {
       "source": "projects/atlas/tablet-test.md",
