@@ -78,3 +78,9 @@ collection et JavaScript d’icônes excluent les dessins en couleur ; le SVG
 exporté n’est pas une sauvegarde complète du brouillon modifiable et des annulations.
 Formes et nom du fichier courant persistent localement ; outils, recherche et
 historique d’annulation/rétablissement appartiennent à la session.
+
+## Interface commune des plugins
+
+Terminal 0.1.11, File Studio 0.1.53, Bibliothèque d’icônes 0.1.10 et Icon Studio 0.1.18 partagent une interface compacte en pleine largeur : choix Auto/Clair/Sombre, Plugin Hub et DE/EN/FR à droite. Les réglages existants sont conservés. File Studio permet de masquer séparément l’arborescence et la liste des fichiers ; une limite de largeur explicitement enregistrée reste respectée.
+
+La bibliothèque recherche par défaut dans tous les jeux HA disponibles : MDI, collections enregistrées, fichiers statiques compatibles dans les chemins `/config/www/` autorisés et adaptateurs HA accessibles fournissant une liste de noms. Jeu, recherche et source sont côte à côte sur grand écran. Les jeux sans liste ou inaccessibles depuis cette fenêtre ne peuvent pas être découverts automatiquement. Un clic copie le code complet. Une méthode de secours est prévue en HTTP local ; si le navigateur bloque les deux méthodes, le code sélectionné peut être copié manuellement.

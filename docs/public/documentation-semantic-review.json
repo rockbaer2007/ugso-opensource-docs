@@ -554,21 +554,21 @@
       "source": "projects/atlas-plugins/file-studio.md",
       "locale": "en",
       "target": "en/projects/atlas-plugins/file-studio.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "f2c43c861d99b49bbd2490b09bd4ef708f588dd129cec207dfc909cdf113b082",
-      "target_sha256": "c72798305db2fe705b9ff7475774100f178f839ec1c71848fa1f95cde541892e"
+      "source_sha256": "a96a438cdf1b0979a67011b3aa3cc637e15fc44ae65bb45fb5393d59073c2ddc",
+      "target_sha256": "ea5c53fc1ac78c20cad45b27d72462e82e3ad0bd92816b1a5c4fa47bde3d5f38"
     },
     {
       "source": "projects/atlas-plugins/file-studio.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/file-studio.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Full DE/FR and reread omitted EN sections. Persistent trash/history migration before old-container replacement,154file/sixplugin full versus native restore boundaries,64MiBbinaryupload,CM6/YAML validation/deep links and no-root approvals agree. French64MiBentry/512MiBtotal TAR clarification confirmed in atlas-app-server.mjs constants; partial French application UI explicitly distinguished from translated documentation. No new HA test. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "f2c43c861d99b49bbd2490b09bd4ef708f588dd129cec207dfc909cdf113b082",
-      "target_sha256": "5771e74af6dd56771e230e4ed05b3157cc74d3ab9c9c184c6962b45ff10ae903"
+      "source_sha256": "a96a438cdf1b0979a67011b3aa3cc637e15fc44ae65bb45fb5393d59073c2ddc",
+      "target_sha256": "76a5f2f0a4a24596ce3731e54999246263360ab5d9e8c4442aaabd2c74cb0481"
     },
     {
       "source": "projects/atlas-plugins/gepruefte-plugins.md",
@@ -614,41 +614,41 @@
       "source": "projects/atlas-plugins/icon-library.md",
       "locale": "en",
       "target": "en/projects/atlas-plugins/icon-library.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "498bd09bac3549b0db7d6109a82a1ec3f22671e5a789049bc38721c9b11f3039",
-      "target_sha256": "652de90ca62130a15ea47a0b028315bd333ba8263560883f276c05da508aff29"
+      "source_sha256": "fe12bcb1da2988b0b08aa1680e267ac677c8ef7f5b36c0d53ae94c54f565d15d",
+      "target_sha256": "6ff18cf06c4284592164ea7704d90aadd030dfa27ef11645a7ad9d79210d4eba"
     },
     {
       "source": "projects/atlas-plugins/icon-library.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/icon-library.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Twenty-column visible-window rendering, copied full names, bundled MDI, accent/browser theme, coalesced resize with still-open Safari finding, static JS-as-data scanning, prefix grouping, local storage, legacy/new enumeration limits, File Studio grant/no token and minimum Atlas version agree. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "498bd09bac3549b0db7d6109a82a1ec3f22671e5a789049bc38721c9b11f3039",
-      "target_sha256": "6755ba4a9791a9ea886ec6f5ab15d18ad03166ff2ffe60d537af3113b1b1944a"
+      "source_sha256": "fe12bcb1da2988b0b08aa1680e267ac677c8ef7f5b36c0d53ae94c54f565d15d",
+      "target_sha256": "6d96744d4f5e1e8151a01453b74343a9b57f3ad1656116fbd66c1d99f7c2dcf0"
     },
     {
       "source": "projects/atlas-plugins/icon-studio.md",
       "locale": "en",
       "target": "en/projects/atlas-plugins/icon-studio.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "2091a015c31d4e4753f1320886e573f3078726acb051ec9e23bc1e1e0b929ecf",
-      "target_sha256": "3170bea0f8a58007d6e147653068c45da930823678b448e870adf5dcea390017"
+      "source_sha256": "8e9f3b6911730e53d4fda3e1f304a2fc439869de57871429f88343cd6fde4951",
+      "target_sha256": "81c811bd64b0747872827f7a9ac05f566a83226ac1b2c814944de7e75f75e35f"
     },
     {
       "source": "projects/atlas-plugins/icon-studio.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/icon-studio.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Read all DE/EN/FR prose including full French reread. Twenty-four previews versus full search, protected collections, typed SVG/raster limits, ten-step undo, IndexedDB origin versus exports, File Studio capabilities and dated recovery counts agree. No browser storage restore or latest-version claim added. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "2091a015c31d4e4753f1320886e573f3078726acb051ec9e23bc1e1e0b929ecf",
-      "target_sha256": "1d00139cd66130f5a1ce12a3fdcb9fc921d44378bd5020ec6819bc0cc2c05d9b"
+      "source_sha256": "8e9f3b6911730e53d4fda3e1f304a2fc439869de57871429f88343cd6fde4951",
+      "target_sha256": "306c5689dfcb6870be0c05309cbcfbf9e059e7f6f34ce291c84a59add845c7f5"
     },
     {
       "source": "projects/atlas-plugins/index.md",
@@ -714,21 +714,21 @@
       "source": "projects/atlas-plugins/terminal.md",
       "locale": "en",
       "target": "en/projects/atlas-plugins/terminal.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "66cabbca8ef835f0b5ece9c5910b60dd391b4f7069dd99b4facdd773225c0a3f",
-      "target_sha256": "ee9de8f2b766d7d5c0f9d0448ffffc9579cd00644752f7a18200d9c49a2349a5"
+      "source_sha256": "53206894686bb21f94f3cb5665f27a4d136ca7fd49c64a4fccf737e5bb3c0ced",
+      "target_sha256": "0babcfa7d79dc73a84a9b642b9dd213e146187d9bbbf3dd93952af18b6af9116"
     },
     {
       "source": "projects/atlas-plugins/terminal.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/terminal.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained.",
+      "reviewed_at": "2026-11-29",
+      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "66cabbca8ef835f0b5ece9c5910b60dd391b4f7069dd99b4facdd773225c0a3f",
-      "target_sha256": "71425b70022c0cd6e3f586f5ca1c5c2438f4cd939dc056f1984c0e14ef4512c0"
+      "source_sha256": "53206894686bb21f94f3cb5665f27a4d136ca7fd49c64a4fccf737e5bb3c0ced",
+      "target_sha256": "835ad6dd9b5e4ab737e549a9dfa659e89f092b1e13fa7de067f6a4dadb60f85f"
     },
     {
       "source": "projects/atlas/entwicklungsstand.md",

@@ -50,3 +50,9 @@ The access token stays in local browser storage and is sent during connection se
 ## Status and License
 
 The plugin is listed as **experimental** because it requires a compatible ATLAS backend. It is licensed under [MIT](https://github.com/rockbaer2007/atlas-terminal-plugin/blob/main/LICENSE).
+
+## Shared plugin layout
+
+Terminal 0.1.11, File Studio 0.1.53, Icon Library 0.1.10 and Icon Studio 0.1.18 share a compact full-width shell: Auto/Light/Dark theme controls, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved. File Studio can hide its tree and file list independently; an explicitly saved width limit remains respected.
+
+Icon Library defaults to “All available HA icon sets” and searches bundled MDI, saved collections, supported static files in approved `/config/www/` paths and reachable HA adapters offering an icon list. Icon set, search and source fields sit side by side on larger screens. Sets without a list or inaccessible from this window cannot be discovered automatically. Clicking copies the complete icon code. Local HTTP pages use a copy fallback; if the browser blocks both methods, the selected code is offered for manual copying.
