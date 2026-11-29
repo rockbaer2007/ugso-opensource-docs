@@ -51,6 +51,14 @@ Das Zugriffstoken bleibt im lokalen Browserspeicher und wird beim Verbindungsauf
 
 Das Plugin wird als **experimentell** geführt, da es ein passendes ATLAS-Backend voraussetzt. Die Lizenz ist [MIT](https://github.com/rockbaer2007/atlas-terminal-plugin/blob/main/LICENSE).
 
+## Standard-Linux-Prompt ab ATLAS App 0.1.337
+
+Ohne ausgewähltes Oh-My-Posh-Theme zeigt die lokale Sitzung den echten Benutzer, den kurzen Hostnamen des ATLAS-Containers und das aktuelle Verzeichnis, zum Beispiel `root@container:/opt#`. Root wird mit `#`, ein normaler Benutzer mit `$` gekennzeichnet; das Home-Verzeichnis erscheint wie üblich als `~`. Beim Verzeichniswechsel aktualisiert Bash den Pfad. Die bisherige feste Beschriftung „atlas“ entfällt.
+
+Die Änderung liegt im ATLAS-Host: Die App muss auf **0.1.337** aktualisiert werden; ein Update nur des Terminal-Plugins genügt nicht. Die Plugin-Version bleibt **0.1.11**, die Runtime-Integration **0.1.307**. Gespeicherte Tokens, Schriftgröße und andere Einstellungen bleiben erhalten. Ausgewählte Oh-My-Posh-Themes und SSH-Zielsysteme behalten ihren eigenen Prompt. Der angezeigte Hostname gehört zum Container; Dateisystem-Freigaben und Berechtigungen werden nicht erweitert.
+
+**Praxistest am 29.11.2026 auf .193, HA 2026.11.3 (Port 80):** Nach geprüfter Vollsicherung (314,63 MB) wurde das Paket regulär auf App **0.1.337** aktualisiert. Das Browserterminal zeigte `root@a5967f93-atlas:/#`; `id`, `hostname` und `pwd` bestätigten die Werte. Nach `cd /config` erschien `/config#`, danach wieder `/#`. Auch ein zusätzlicher App-Neustart und erneutes Verbinden bestanden. Bestehende App-Einstellungen, DE/Auto, lokales Ziel, Standard-Theme und 14-px-Schriftgröße blieben erhalten.
+
 ## Gemeinsamer Plugin-Aufbau
 
 Terminal 0.1.11, File Studio 0.1.53, Icon-Bibliothek 0.1.10 und Icon Studio 0.1.18 verwenden denselben kompakten Seitenrahmen: volle Arbeitsbreite, Designwahl Auto/Hell/Dunkel, Plugin Hub und DE/EN/FR rechts. Vorhandene Einstellungen bleiben erhalten. File Studio erlaubt das getrennte Ausblenden von Dateibaum und Dateiliste; eine ausdrücklich gespeicherte Breitenbegrenzung bleibt gültig.

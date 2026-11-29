@@ -2829,9 +2829,9 @@
         "de": {
           "path": "projects/atlas-plugins/terminal.md",
           "status": "content-present",
-          "sha256": "53206894686bb21f94f3cb5665f27a4d136ca7fd49c64a4fccf737e5bb3c0ced",
-          "words": 797,
-          "headings": 7,
+          "sha256": "583d26b5c72dcf632c51169edf498b2ff724fca9f8077b52079f2ecca162fa9d",
+          "words": 1003,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.10",
@@ -2839,18 +2839,21 @@
             "0.1.18",
             "0.1.214",
             "0.1.215",
+            "0.1.307",
+            "0.1.337",
             "0.1.53",
             "0.2.0",
-            "0.2.0-alpha.79"
+            "0.2.0-alpha.79",
+            "2026.11.3"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/atlas-plugins/terminal.md",
           "status": "content-present",
-          "sha256": "0babcfa7d79dc73a84a9b642b9dd213e146187d9bbbf3dd93952af18b6af9116",
-          "words": 833,
-          "headings": 7,
+          "sha256": "63718345e2974fd6429de5abd30ec1d3f125b041f4af5d9c3e412070cd5e948e",
+          "words": 1037,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.10",
@@ -2858,9 +2861,12 @@
             "0.1.18",
             "0.1.214",
             "0.1.215",
+            "0.1.307",
+            "0.1.337",
             "0.1.53",
             "0.2.0",
-            "0.2.0-alpha.79"
+            "0.2.0-alpha.79",
+            "2026.11.3"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -2873,21 +2879,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-11-29",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-11-29",
-            "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged."
+            "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree."
           }
         },
         "fr": {
           "path": "fr/projects/atlas-plugins/terminal.md",
           "status": "content-present",
-          "sha256": "835ad6dd9b5e4ab737e549a9dfa659e89f092b1e13fa7de067f6a4dadb60f85f",
-          "words": 937,
-          "headings": 7,
+          "sha256": "b6f2e40d30b820209226b644c806f4d46b34bd1397d284a3b61c46540828e5f4",
+          "words": 1186,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.10",
@@ -2895,9 +2901,12 @@
             "0.1.18",
             "0.1.214",
             "0.1.215",
+            "0.1.307",
+            "0.1.337",
             "0.1.53",
             "0.2.0",
-            "0.2.0-alpha.79"
+            "0.2.0-alpha.79",
+            "2026.11.3"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -2910,13 +2919,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-11-29",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-11-29",
-            "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged."
+            "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree."
           }
         }
       }

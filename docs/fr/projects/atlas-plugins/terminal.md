@@ -51,6 +51,14 @@ Le jeton reste dans le stockage local du navigateur et est transmis lors de la c
 
 Le plugin est indiqué comme **expérimental**, car il nécessite un backend ATLAS compatible. Il est distribué sous licence [MIT](https://github.com/rockbaer2007/atlas-terminal-plugin/blob/main/LICENSE).
 
+## Invite Linux standard à partir d’ATLAS App 0.1.337
+
+Sans thème Oh My Posh sélectionné, une session locale affiche l’utilisateur réel, le nom court du conteneur ATLAS et le répertoire courant, par exemple `root@container:/opt#`. Root utilise `#`, les autres utilisateurs `$` ; le répertoire personnel apparaît sous la forme `~`. Bash actualise le chemin après un changement de répertoire. Le libellé fixe « atlas » disparaît.
+
+Cette modification concerne l’hôte ATLAS : mettre l’App à jour vers **0.1.337** ; une mise à jour du seul plugin Terminal ne suffit pas. Le plugin reste en version **0.1.11**, l’intégration Runtime en **0.1.307**. Les jetons enregistrés, la taille de police et les autres réglages sont conservés. Les thèmes Oh My Posh sélectionnés et les systèmes SSH distants conservent leur propre invite. Le nom d’hôte désigne le conteneur ; les montages et permissions du système de fichiers ne sont pas étendus.
+
+**Test réel le 29/11/2026 sur .193, HA 2026.11.3 (port 80)** : après vérification d’une sauvegarde complète (314,63 Mo), la mise à jour normale du paquet a installé l’App **0.1.337**. Le terminal du navigateur a affiché `root@a5967f93-atlas:/#` ; `id`, `hostname` et `pwd` ont confirmé les valeurs. Après `cd /config`, l’invite indiquait `/config#`, puis de nouveau `/#`. Un redémarrage supplémentaire de l’App et une reconnexion ont également réussi. Les réglages existants, DE/Auto, la cible locale, le thème Standard et la police de 14 px ont été conservés.
+
 ## Interface commune des plugins
 
 Terminal 0.1.11, File Studio 0.1.53, Bibliothèque d’icônes 0.1.10 et Icon Studio 0.1.18 partagent une interface compacte en pleine largeur : choix Auto/Clair/Sombre, Plugin Hub et DE/EN/FR à droite. Les réglages existants sont conservés. File Studio permet de masquer séparément l’arborescence et la liste des fichiers ; une limite de largeur explicitement enregistrée reste respectée.

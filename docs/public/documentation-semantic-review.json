@@ -715,20 +715,20 @@
       "locale": "en",
       "target": "en/projects/atlas-plugins/terminal.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "53206894686bb21f94f3cb5665f27a4d136ca7fd49c64a4fccf737e5bb3c0ced",
-      "target_sha256": "0babcfa7d79dc73a84a9b642b9dd213e146187d9bbbf3dd93952af18b6af9116"
+      "source_sha256": "583d26b5c72dcf632c51169edf498b2ff724fca9f8077b52079f2ecca162fa9d",
+      "target_sha256": "63718345e2974fd6429de5abd30ec1d3f125b041f4af5d9c3e412070cd5e948e"
     },
     {
       "source": "projects/atlas-plugins/terminal.md",
       "locale": "fr",
       "target": "fr/projects/atlas-plugins/terminal.md",
       "reviewed_at": "2026-11-29",
-      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged.",
+      "assessment": "Historical surface/user qualification versus untested SSH targets/themes, nine features, font paths, exact host/app/framework distinctions and correction-without-bypass guidance agree. Default disabled,32-character token, administrative process/Supervisor rights, localStorage/same-origin script caveat, WebSocket subprotocol rather than URL and experimental MIT status retained. Shared plugin shell note reviewed in DE/EN/FR: full width, preserved preferences, collapsible File Studio panes, default all-set search and HTTP clipboard/manual fallback. Existing technical examples unchanged. Reviewed App0.1.337 standard Linux prompt in DE/EN/FR: actual user/short container hostname/directory, root # versus user $, ~ home, host-side update requirement, unchanged plugin11/integration307, themes/SSH/settings/tokens and mount/access limits agree.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "53206894686bb21f94f3cb5665f27a4d136ca7fd49c64a4fccf737e5bb3c0ced",
-      "target_sha256": "835ad6dd9b5e4ab737e549a9dfa659e89f092b1e13fa7de067f6a4dadb60f85f"
+      "source_sha256": "583d26b5c72dcf632c51169edf498b2ff724fca9f8077b52079f2ecca162fa9d",
+      "target_sha256": "b6f2e40d30b820209226b644c806f4d46b34bd1397d284a3b61c46540828e5f4"
     },
     {
       "source": "projects/atlas/entwicklungsstand.md",

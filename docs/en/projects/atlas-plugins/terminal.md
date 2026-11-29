@@ -51,6 +51,14 @@ The access token stays in local browser storage and is sent during connection se
 
 The plugin is listed as **experimental** because it requires a compatible ATLAS backend. It is licensed under [MIT](https://github.com/rockbaer2007/atlas-terminal-plugin/blob/main/LICENSE).
 
+## Standard Linux prompt from ATLAS App 0.1.337
+
+Without a selected Oh My Posh theme, a local session displays the actual user, the ATLAS container's short hostname and the current directory, for example `root@container:/opt#`. Root uses `#`, other users `$`; home appears as `~`. Bash updates the path after changing directories. The previous fixed “atlas” label is removed.
+
+This change is in the ATLAS host: update the App to **0.1.337**; updating only the Terminal plugin is insufficient. The plugin version remains **0.1.11**, the Runtime integration **0.1.307**. Saved tokens, font size and other settings are retained. Selected Oh My Posh themes and remote SSH systems keep their own prompt. The hostname identifies the container; filesystem mounts and permissions are not expanded.
+
+**Live test on 2026-11-29 on .193, HA 2026.11.3 (port 80):** Following a verified full backup (314.63 MB), the regular package update installed App **0.1.337**. The browser terminal displayed `root@a5967f93-atlas:/#`; `id`, `hostname` and `pwd` confirmed the values. After `cd /config` it showed `/config#`, then `/#` again. A further App restart and reconnect also passed. Existing App settings, DE/Auto, local target, Standard theme and 14 px font size were retained.
+
 ## Shared plugin layout
 
 Terminal 0.1.11, File Studio 0.1.53, Icon Library 0.1.10 and Icon Studio 0.1.18 share a compact full-width shell: Auto/Light/Dark theme controls, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved. File Studio can hide its tree and file list independently; an explicitly saved width limit remains respected.
