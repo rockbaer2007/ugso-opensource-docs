@@ -6,7 +6,7 @@ description: Messages texte WhatsApp depuis Home Assistant avec profils de desti
 
 Depuis 0.1.5, l’application s’appelle **CallMeBot Whatsapp**. Profils, sujets MQTT et IDs existants sont conservés. [CallMeBot Signal](../callmebot-signal/) utilise ses propres profils et clés.
 
-**Application HA bêta 0.1.7** dans le [même dépôt que Blocks for HA](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/callmebot). Interface et blocs complets en **DE/EN/FR**, langue système et apparence claire/sombre/système. Inspiré de [ioBroker.whatsapp-cmb](https://github.com/ioBroker/ioBroker.whatsapp-cmb) ; implémentation UGSo originale sans ioBroker.
+**Application HA bêta 0.1.8** dans le [même dépôt que Blocks for HA](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/callmebot). Interface et blocs complets en **DE/EN/FR**, langue système et apparence claire/sombre/système. Inspiré de [ioBroker.whatsapp-cmb](https://github.com/ioBroker/ioBroker.whatsapp-cmb) ; implémentation UGSo originale sans ioBroker.
 
 **Correction 0.1.1 :** L’envoi fonctionne sans `crypto.randomUUID`, notamment avec Ingress en HTTP. Redémarrer l’application et recharger la page après la mise à jour. Les identifiants utilisent des octets aléatoires disponibles ou un horodatage avec compteur ; ils détectent les doublons et ne servent pas à l’authentification.
 
@@ -84,7 +84,7 @@ Le broker HA automatique reste le réglage existant. Désactiver l’automatisme
 
 profiles.json, profils, clés, topics MQTT et ID d’entités conservés. Historique : /data/history.json ; réglages MQTT explicitement enregistrés : /data/mqtt.json. Aucune réécriture automatique lors de la mise à jour. Interface DE/EN/FR.
 
-L’interface et la description portent Bêta. HA n’accepte pas beta comme stage natif ; experimental reste donc la valeur technique valide. [Configuration HA](https://developers.home-assistant.io/docs/apps/configuration/).
+Le catalogue HA ne marque plus cette application comme expérimentale (stage: stable). La mention Bêta distincte dans l’interface et la description est conservée.
 
 ## En-tête compact à partir de 0.1.7
 

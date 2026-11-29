@@ -4,7 +4,7 @@ description: Messages texte Signal depuis Home Assistant avec profils et Blockly
 ---
 # CallMeBot Signal
 
-**Application HA 0.1.3 bêta** dans le [dépôt commun de Blocks for HA](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/callmebot_signal). Entièrement **DE/EN/FR**, langue système et apparence claire/sombre/système. Implémentation UGSo originale inspirée de [ioBroker.signal-cmb](https://github.com/derAlff/ioBroker.signal-cmb).
+**Application HA 0.1.4 bêta** dans le [dépôt commun de Blocks for HA](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/callmebot_signal). Entièrement **DE/EN/FR**, langue système et apparence claire/sombre/système. Implémentation UGSo originale inspirée de [ioBroker.signal-cmb](https://github.com/derAlff/ioBroker.signal-cmb).
 
 ![Interface Signal en français](/assets/callmebot-signal/fr.png)
 
@@ -60,7 +60,7 @@ Le broker HA automatique reste le réglage existant. Désactiver l’automatisme
 
 profiles.json, profils, clés, topics MQTT et ID d’entités conservés. Historique : /data/history.json ; réglages MQTT explicitement enregistrés : /data/mqtt.json. Aucune réécriture automatique lors de la mise à jour. Interface DE/EN/FR.
 
-L’interface et la description portent Bêta. HA n’accepte pas beta comme stage natif ; experimental reste donc la valeur technique valide. [Configuration HA](https://developers.home-assistant.io/docs/apps/configuration/).
+Le catalogue HA ne marque plus cette application comme expérimentale (stage: stable). La mention Bêta distincte dans l’interface et la description est conservée.
 
 ## En-tête compact à partir de 0.1.3
 

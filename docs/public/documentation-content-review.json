@@ -2168,8 +2168,8 @@
       "target": "en/projects/callmebot-signal/index.md",
       "locale": "en",
       "reviewed_at": "2026-11-29",
-      "source_sha256": "da8e6ca7a031677b9b141bac3f0258bb9b6c178445e684d39af3da2874481c67",
-      "target_sha256": "7b1b2e125edb6d4771dafdd83f7f8da0a90f789e2f780c7930e41b409a949d3a",
+      "source_sha256": "e123e0a72b849633553324a0a9270a0ad0bb7aa52688b046d6e7ec1e9d88aa51",
+      "target_sha256": "660d790594a0ead1f4178e78568a90e30c659421d726dbff3a39d50acacf6aea",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -2187,8 +2187,8 @@
       "target": "fr/projects/callmebot-signal/index.md",
       "locale": "fr",
       "reviewed_at": "2026-11-29",
-      "source_sha256": "da8e6ca7a031677b9b141bac3f0258bb9b6c178445e684d39af3da2874481c67",
-      "target_sha256": "dead8396c83b2d602403df5aa7d14fc8e1a35d63fa7a2c0d9df9277557e6c3ce",
+      "source_sha256": "e123e0a72b849633553324a0a9270a0ad0bb7aa52688b046d6e7ec1e9d88aa51",
+      "target_sha256": "1aedc02200b644cca0aacab9216f07cab960214bd44a1689d7a0cf0168c45042",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -2206,8 +2206,8 @@
       "target": "en/projects/callmebot/index.md",
       "locale": "en",
       "reviewed_at": "2026-11-29",
-      "source_sha256": "8b34ed892445c1e940ffa36d49711a5276d7aae511d20df835501d4a68c58f2d",
-      "target_sha256": "b30b98b0c544605e85dcdd1390b8d2b933a769f99a5537a84df4a7d79c806cdb",
+      "source_sha256": "ef396a4054f2a68fcdce193937e27323996bd69d3334354182a36777a1cbe7e3",
+      "target_sha256": "af4f039337675fe1620a630be7a0f55b1d3bf1540ac8bca72e8d655610966891",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -2225,8 +2225,8 @@
       "target": "fr/projects/callmebot/index.md",
       "locale": "fr",
       "reviewed_at": "2026-11-29",
-      "source_sha256": "8b34ed892445c1e940ffa36d49711a5276d7aae511d20df835501d4a68c58f2d",
-      "target_sha256": "234c128dea5b50f51f47e06a14149958e1c93a44d66f178385d65f0945ce3e48",
+      "source_sha256": "ef396a4054f2a68fcdce193937e27323996bd69d3334354182a36777a1cbe7e3",
+      "target_sha256": "a27445396340b6f4d61d23827b932f326a09390c59d3158d167816a50fb55c8e",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. Compact framed app header and persisted language/appearance buttons reviewed in DE/EN/FR; existing palettes and unsaved data retained; local mocked tests identified accurately.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
