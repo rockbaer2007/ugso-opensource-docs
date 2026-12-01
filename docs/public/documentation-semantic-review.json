@@ -1,9 +1,9 @@
 {
   "reviewed_at": "2026-11-20",
-  "scope_pages": 516,
+  "scope_pages": 518,
   "coverage": {
-    "en": 254,
-    "fr": 254
+    "en": 255,
+    "fr": 255
   },
   "scope": "Current inventory: 516 EN/FR entries, including three new UIX Spark pages per locale. Only listed pages are reviewed; prior pending items remain pending.",
   "limitations": "Reference-based editorial content review, not legal certification, a new upstream-release audit or an application runtime test.",
@@ -393,22 +393,22 @@
       "locale": "en",
       "target": "en/projects-mqtt/index.md",
       "reviewed_at": "2026-11-20",
-      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged.",
+      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-      "target_sha256": "f8516ebfc582bed8690cb9bb7acf537d174294c23573e3eeb92e554dd7f83fa6",
-      "revalidated_at": "2026-11-25"
+      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "target_sha256": "f1069462f0076bbdda1777412c0ecd49f0504333b1e6970c3d7daefdfbe8fdd8",
+      "revalidated_at": "2026-12-01"
     },
     {
       "source": "projects-mqtt/index.md",
       "locale": "fr",
       "target": "fr/projects-mqtt/index.md",
       "reviewed_at": "2026-11-20",
-      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged.",
+      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-      "target_sha256": "5d2ead962a849e5bb9bd0d7df549901710c846ad5dfa753957fb4cb7e44ecef9",
-      "revalidated_at": "2026-11-25"
+      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "target_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
+      "revalidated_at": "2026-12-01"
     },
     {
       "source": "projects/atlas-plugins/automation-extractor.md",
@@ -5779,6 +5779,26 @@
         "revision": "ea3370d69221e169281f4d6f314d298194862139",
         "source_sha256": "1d60cafe75a079595b5fc9c04a3fdcf0e33b96b977321cf41943988ca46e1909"
       }
+    },
+    {
+      "source": "projects/mariadb-hygiene-manager/index.md",
+      "target": "en/projects/mariadb-hygiene-manager/index.md",
+      "locale": "en",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
+      "target_sha256": "01ca1d30e97d8d8f38767d513076801f65363f77d2c1583f62b232a85dbfc39d",
+      "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
+      "method": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification."
+    },
+    {
+      "source": "projects/mariadb-hygiene-manager/index.md",
+      "target": "fr/projects/mariadb-hygiene-manager/index.md",
+      "locale": "fr",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
+      "target_sha256": "c763093dae4117c83d5e53e1aebc2e1cf9e726a58cf70da1f638cc30727ad4a9",
+      "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
+      "method": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification."
     }
   ]
 }

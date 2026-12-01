@@ -1,8 +1,8 @@
 {
   "reviewed_at": "2026-11-20",
   "coverage": {
-    "en": 188,
-    "fr": 222
+    "en": 189,
+    "fr": 223
   },
   "scope": "408 locale files previously displayed only as Content present. Full-file structural/technical comparison: versions, fenced examples, inline identifiers and Markdown external reference differences; manual triage of all reported differences; local page/image resolution and targeted prose language screening. Built HTML references, anchors, images and downloads are checked by check-content-review.py --built.",
   "limitations": [
@@ -677,8 +677,8 @@
       "target": "en/projects-mqtt/index.md",
       "locale": "en",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-      "target_sha256": "f8516ebfc582bed8690cb9bb7acf537d174294c23573e3eeb92e554dd7f83fa6",
+      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "target_sha256": "f1069462f0076bbdda1777412c0ecd49f0504333b1e6970c3d7daefdfbe8fdd8",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -688,16 +688,16 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidated_at": "2026-11-25",
-      "revalidation_note": "Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged."
+      "revalidated_at": "2026-12-01",
+      "revalidation_note": "Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged."
     },
     {
       "source": "projects-mqtt/index.md",
       "target": "fr/projects-mqtt/index.md",
       "locale": "fr",
       "reviewed_at": "2026-11-20",
-      "source_sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-      "target_sha256": "5d2ead962a849e5bb9bd0d7df549901710c846ad5dfa753957fb4cb7e44ecef9",
+      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "target_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -707,8 +707,8 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidated_at": "2026-11-25",
-      "revalidation_note": "Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged."
+      "revalidated_at": "2026-12-01",
+      "revalidation_note": "Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged."
     },
     {
       "source": "projects/atlas-plugins/automation-extractor.md",
@@ -7606,6 +7606,40 @@
       "difference_assessment": [
         "Only the example card title is localized; YAML type and structure are unchanged."
       ],
+      "corrections": null
+    },
+    {
+      "source": "projects/mariadb-hygiene-manager/index.md",
+      "target": "en/projects/mariadb-hygiene-manager/index.md",
+      "locale": "en",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
+      "target_sha256": "01ca1d30e97d8d8f38767d513076801f65363f77d2c1583f62b232a85dbfc39d",
+      "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
+      "language_scope": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "difference_assessment": [],
+      "corrections": null
+    },
+    {
+      "source": "projects/mariadb-hygiene-manager/index.md",
+      "target": "fr/projects/mariadb-hygiene-manager/index.md",
+      "locale": "fr",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
+      "target_sha256": "c763093dae4117c83d5e53e1aebc2e1cf9e726a58cf70da1f638cc30727ad4a9",
+      "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
+      "language_scope": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "difference_assessment": [],
       "corrections": null
     }
   ]
