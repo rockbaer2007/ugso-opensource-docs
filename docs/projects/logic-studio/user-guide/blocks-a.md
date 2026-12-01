@@ -1,5 +1,7 @@
 # Blocks A
 
+Seit **0.1.139** steht **Beim Projektstart** unter Auslöser bereit. In **Wenn** der nativen Automation einsetzen, Aktionen in **Dann**. Das YAML enthält `trigger: homeassistant` und `event: start`. Die Automation muss in HA gespeichert und aktiviert sein. Dieser Block reagiert auf den Start von Home Assistant, nicht auf App-Neustart, Editor-Öffnen oder Automations-Neuladen. Der Nutzer-Praxistest der Initialisierung mit Schalterwerten betrifft **Blocks JS**; der Blocks-A-Auslöser wurde auf .193 als YAML geprüft, ohne HA für diesen Test neu zu starten.
+
 **Arbeitsfläche ab 0.1.137:** Punkteraster ohne Einrasten. Mausrad verschiebt die Ansicht; Shift + Mausrad verschiebt horizontal. Strg + Mausrad zoomt. Zoomtasten und Pinch sind ebenfalls verfügbar. Gespeicherte Blockpositionen bleiben erhalten.
 
 **Hinweis zu 0.1.136:** Der neue Zustandstrigger und die automatische bestätigte Schreibreihenfolge betreffen **Blocks JS**. Blocks-A-YAML behält die native Ereignisbrücke. Beide Sensorvarianten bleiben verfügbar; Freigaben und gespeicherte Projekte bleiben erhalten. Die Feldübernahme ohne Enter sowie „Protokoll leeren“ gehören zur gemeinsamen Studio-Oberfläche. 99 lokale Tests erfolgreich, Zusätzlich am 28.11.2026 nach Vollsicherung auf HA 2026.11.3 (.193, Port 80) live geprüft: Blocks-JS-Zustands-/Attributzweige, Schreiben vor Debug, Dezimalfeld ohne Enter, Hinweis auf alten Runtime-Code und Protokoll-Leeren. Testwerte wiederhergestellt, Projekte und Freigaben erhalten; Beispiele gestoppt. [Live-Testnachweis](../#zustandstrigger-reihenfolge).

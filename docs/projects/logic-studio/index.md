@@ -27,6 +27,27 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 
 ### HA Logic Studio Pro 0.1.121–0.1.140
 
+#### 0.1.139 · Beim Projektstart {#beim-projektstart}
+
+**Praxistest und Entitätswerte · 1. Dezember 2026**
+
+Der Nutzer hat **Beim Projektstart** im Projekt „teich fake“ erfolgreich geprüft: Der aktuelle Schalterwert wird beim Start ausgewertet und die zugehörigen Sensoren erhalten die vorgesehenen Werte. Im gezeigten Aufbau setzt die Pumpenprüfung bei wahr `150`, bei falsch `0`; die Lampenprüfung setzt entsprechend `16` oder `0`. Der Nutzer bestätigte: „funktioniert sauber“. Dies ist ein Nutzer-Praxistest, kein zusätzlicher automatisierter Test.
+
+Home Assistant liefert für Schalter die Zustände `on` und `off`. Die Blocks-JS-Bausteine unterscheiden sich:
+
+| Baustein | Ergebnis bei eingeschaltetem Schalter | Ergebnis bei ausgeschaltetem Schalter | Passender Vergleich |
+| --- | --- | --- | --- |
+| **Wert von Entität** | `true` (wahr) | `false` (falsch) | wahr / falsch |
+| **Zustand von Entität** | `"on"` | `"off"` | Text on / off |
+
+Die Umwandlung erfolgt in Logic Studio, nicht in der Entität. „Nach Logikwert“ ist bei diesem Schalterwert nicht nötig, darf aber bleiben. Einen booleschen Wert nicht mit dem Text `on` oder `off` vergleichen. Diese Zuordnung gilt für die genannten Schalterzustände, nicht pauschal für alle Sensorwerte.
+
+Für die Initialisierung die Prüfungen und Aktionen in **Beim Projektstart** einhängen. Nach Änderungen **Speichern → Stoppen → Play**. Die Option **Beim Start der App ausführen** aktiviert den gespeicherten App-Autostart. Spätere Schalteränderungen benötigen einen separaten Änderungsauslöser. Debug im Zweig läuft nur, wenn dessen Bedingung erfüllt ist; Debug unter dem gesamten Falls-/Sonst-Block liest nach der bestätigten Sensor-Ausgabe.
+
+[GitHub · ZIP · Changelog 0.1.139](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.139)
+
+**Kontrollierter Test auf .193:** Am 1. Dezember 2026 nach Sicherung mit 0.1.139 geprüft: einmalige Initialisierung, Sensorwert `33.25` vor Debug, späterer Wertwechsel ohne erneute Initialisierung, Editor-Neuladen, Stop/Play und App-Neustart mit gespeichertem Autostart. Danach Testsensor samt Attributen wiederhergestellt, Beispiel gestoppt und dessen Autostart ausgeschaltet. Bestehende Projekte und App-Optionen erhalten. 94 Node- und 17 Server-Tests erfolgreich. Blocks A: YAML-Ausgabe geprüft; kein tatsächlicher HA-Start für diesen Test.
+
 #### 0.1.138 · Blocks JS nach App-Neustart starten {#blocks-js-autostart}
 
 **Blocks-JS-Autostart ab 0.1.138:** Im gewünschten Projekt **Beim Start der App ausführen** aktivieren und **Speichern**. Nach App-Neustart oder Update übersetzt die App den gespeicherten Blockly-Arbeitsbereich ohne offenen Browser neu und startet ihn mit den bisherigen Runtime-Freigaben. Play allein setzt die Option nicht. Bestehende Projekte ohne gespeicherte Option bleiben aus; Funktionsplan-, JS- und TS-Autostart bleiben erhalten. 105 lokale Tests erfolgreich, einschließlich gespeichertem Autostart und neuer Serverinstanz mit abgefangenem Runtime-Start. Kein HA-Livetest von 0.1.138.

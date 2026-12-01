@@ -1,5 +1,22 @@
 # Blocks JS
 
+## Au démarrage du projet {#beim-projektstart}
+
+### Test pratique et valeurs des entités · 1er décembre 2026
+
+L’utilisateur a testé avec succès **Au démarrage du projet** dans le projet « teich fake » : la valeur actuelle de l’interrupteur est évaluée au démarrage et les capteurs associés reçoivent les valeurs prévues. Dans la configuration montrée, la vérification de la pompe définit `150` pour vrai et `0` pour faux ; celle de la lampe définit respectivement `16` ou `0`. L’utilisateur a confirmé le bon fonctionnement. Il s’agit d’un test pratique rapporté par l’utilisateur, pas d’un test automatisé supplémentaire.
+
+Home Assistant fournit les états `on` et `off` des interrupteurs. Les blocs de Blocks JS les exposent différemment :
+
+| Bloc | Interrupteur allumé | Interrupteur éteint | Comparaison adaptée |
+| --- | --- | --- | --- |
+| **Valeur de l’entité** | `true` (vrai) | `false` (faux) | vrai / faux |
+| **État de l’entité** | `"on"` | `"off"` | texte on / off |
+
+La conversion est effectuée par Logic Studio ; l’entité reste inchangée. La conversion en booléen est inutile pour cette valeur d’interrupteur, mais peut rester. Ne pas comparer un booléen au texte `on` ou `off`. Cette correspondance concerne ces états d’interrupteur, pas toutes les valeurs des capteurs.
+
+Placer les vérifications et actions d’initialisation dans **Au démarrage du projet**. Après modification : **Enregistrer → Arrêter → Play**. **Exécuter au démarrage de l’application** active le démarrage automatique enregistré. Un déclencheur de changement séparé est nécessaire pour les changements ultérieurs. Le débogage dans une branche ne s’exécute que si sa condition est remplie ; après le bloc Si/Sinon complet, il lit la valeur après confirmation de l’écriture du capteur.
+
 **Démarrage automatique de Blocks JS depuis 0.1.138 :** Dans le projet souhaité, activer **Exécuter au démarrage de l’application** puis **Enregistrer**. Après redémarrage ou mise à jour, l’application traduit à nouveau l’espace Blockly enregistré sans navigateur ouvert et le démarre avec les autorisations existantes. Play seul n’active pas cette option. Les projets sans option enregistrée restent arrêtés ; le démarrage automatique des plans fonctionnels, JS et TS est conservé. 105 tests locaux réussis, dont la persistance de l’option et une nouvelle instance serveur avec interception du démarrage du runtime. Aucun test réel sur HA de 0.1.138.
 
 **Surface de travail depuis 0.1.137 :** Grille de points sans alignement imposé. La molette déplace la vue ; Maj + molette la déplace horizontalement. Ctrl + molette change le zoom. Boutons de zoom et pincement également disponibles. Positions enregistrées des blocs conservées.

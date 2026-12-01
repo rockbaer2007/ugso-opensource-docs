@@ -2134,41 +2134,45 @@
       "source": "projects/logic-studio/user-guide/blocks-a.md",
       "locale": "en",
       "target": "en/projects/logic-studio/user-guide/blocks-a.md",
-      "reviewed_at": "2026-11-28",
+      "reviewed_at": "2026-12-01",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "710cf89da177dd5094e1780b0d6df9101b7c9584b0b3999163406165727da602",
-      "target_sha256": "702f10fdd47f55d268d54a0b656bb7d74dc4f0a996e6b81d882c1da22b6562f8"
+      "source_sha256": "266d34991ab49469837169352bdab5f4cc1135f4a2beab615fa7eb96a7eba736",
+      "target_sha256": "5a6daee77f7a3d6a16a1aeb2e548adc5495d35792953a26aa89bb0c15b20969d",
+      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-a.md",
       "locale": "fr",
       "target": "fr/projects/logic-studio/user-guide/blocks-a.md",
-      "reviewed_at": "2026-11-28",
+      "reviewed_at": "2026-12-01",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "710cf89da177dd5094e1780b0d6df9101b7c9584b0b3999163406165727da602",
-      "target_sha256": "b01ff63fdd8dd950e8bcee2bc9a7ef919ae1776636b40f6dd61e457bb69c3448"
+      "source_sha256": "266d34991ab49469837169352bdab5f4cc1135f4a2beab615fa7eb96a7eba736",
+      "target_sha256": "dbe293f2abc71e1d0d01be9d4da6f12bc3d0d773f5903b3f399ad33288ad8c9e",
+      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "locale": "en",
       "target": "en/projects/logic-studio/user-guide/blocks-js.md",
-      "reviewed_at": "2026-11-28",
+      "reviewed_at": "2026-12-01",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "5e7f5061d266187c33a5a550cad805a923aa2b5335f47175b5548971e1708854",
-      "target_sha256": "758ab779dacedc428d9dd6b857da74ecde7737e96e140e56a19a0dafe908a315"
+      "source_sha256": "99573aec015fb22906886af8801a7aa1cf1a6ea6480cd00b6935243d361bd225",
+      "target_sha256": "dcccb3e38dc7f31567aa41d12910d9cbca8c4caf8b7a2f9176785ac95922cbb6",
+      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "locale": "fr",
       "target": "fr/projects/logic-studio/user-guide/blocks-js.md",
-      "reviewed_at": "2026-11-28",
+      "reviewed_at": "2026-12-01",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "5e7f5061d266187c33a5a550cad805a923aa2b5335f47175b5548971e1708854",
-      "target_sha256": "941d672937e43a1d3d00e162fb7a2bccc10fe488d4afc4e22e9b2ba7d95ac910"
+      "source_sha256": "99573aec015fb22906886af8801a7aa1cf1a6ea6480cd00b6935243d361bd225",
+      "target_sha256": "8a1ac7dd14184ad06276ad04661c89a37353486898db6fee06c64df0bb8597d6",
+      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",

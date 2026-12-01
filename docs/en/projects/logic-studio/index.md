@@ -27,6 +27,27 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 
 ### HA Logic Studio Pro 0.1.121–0.1.140
 
+#### 0.1.139 · When project starts {#beim-projektstart}
+
+**Practical test and entity values · 1 December 2026**
+
+The user successfully tested **When project starts** in the “teich fake” project: the current switch value is evaluated at startup and the associated sensors receive the intended values. In the shown setup, the pump check sets `150` for true and `0` for false; the lamp check sets `16` or `0`, respectively. The user confirmed that it works correctly. This is a user-reported practical test, not an additional automated test.
+
+Home Assistant reports switch states as `on` and `off`. The Blocks JS blocks expose them differently:
+
+| Block | Switch on | Switch off | Matching comparison |
+| --- | --- | --- | --- |
+| **Value of entity** | `true` | `false` | true / false |
+| **State of entity** | `"on"` | `"off"` | text on / off |
+
+Logic Studio performs the conversion; the entity itself is unchanged. “Convert to boolean” is unnecessary for this switch value but may remain. Do not compare a boolean value with the text `on` or `off`. This mapping applies to these switch states, not to all sensor values.
+
+Place initialization checks and actions inside **When project starts**. After editing, **Save → Stop → Play**. **Run when the app starts** enables saved app autostart. Use a separate change trigger for later switch changes. Debug inside a branch runs only when its condition matches; debug after the complete If/Else block reads after the confirmed sensor write.
+
+[GitHub · ZIP · Changelog 0.1.139](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.139)
+
+**Controlled test on .193:** On 1 December 2026, after backup, version 0.1.139 passed checks for initialization once, sensor value `33.25` before debug, later value changes without reinitialization, editor reload, Stop/Play and app restart with saved autostart. Afterwards the test sensor and its attributes were restored, the example stopped and its autostart disabled. Existing projects and app options were preserved. 94 Node tests and 17 server tests passed. Blocks A: YAML output checked; no actual HA startup for this test.
+
 #### 0.1.138 · Start Blocks JS after an app restart {#blocks-js-autostart}
 
 **Blocks JS autostart from 0.1.138:** In the desired project, enable **Run when the app starts** and **Save**. After an app restart or update, the app regenerates the saved Blockly workspace without an open browser and starts it with the existing runtime permissions. Play alone does not set this option. Existing projects without the saved option remain off; function-plan, JS and TS autostart is preserved. 105 local tests passed, including persisted autostart and a new server instance with an intercepted runtime start. No live HA test of 0.1.138.

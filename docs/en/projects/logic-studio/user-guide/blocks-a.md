@@ -1,5 +1,7 @@
 # Blocks A
 
+Since **0.1.139**, **When project starts** is available among the triggers. Insert it into the native automation's trigger input and put actions into its action input. YAML contains `trigger: homeassistant` and `event: start`. Save and enable the automation in HA. It responds to Home Assistant startup, not app restarts, opening the editor or reloading automations. The user-reported switch initialization test concerns **Blocks JS**; the Blocks A trigger was checked as YAML on .193 without restarting HA for this test.
+
 **Workspace from 0.1.137:** Dotted grid without snapping. The mouse wheel pans the view; Shift + wheel pans horizontally. Ctrl + wheel zooms. Zoom buttons and pinch are also available. Saved block positions are preserved.
 
 **0.1.136 scope:** The new state trigger and automatic confirmed write order apply to **Blocks JS**. Blocks A YAML retains its native event bridge. Both sensor variants remain available; permissions and saved projects are retained. Field commits without Enter and **Clear log** are shared Studio UI features. 99 local tests passed; Additionally live-tested on 28 November 2026 after a full backup on HA 2026.11.3 (.193, port 80): Blocks JS state/attribute branches, writing before debug, decimal input without Enter, the previous-code warning and log clearing. Test values restored, projects and permissions preserved; examples stopped. [Live test evidence](../#zustandstrigger-reihenfolge).
