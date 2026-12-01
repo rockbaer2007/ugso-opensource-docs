@@ -10778,15 +10778,17 @@
         "de": {
           "path": "projects/mariadb-hygiene-manager/index.md",
           "status": "content-present",
-          "sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
-          "words": 869,
-          "headings": 8,
+          "sha256": "7b3235c4d1fd0af142cf4907f5ada9779c3efda74059ae3ad9ca51ac8782a88b",
+          "words": 1278,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.11",
             "0.1.12",
             "0.1.13",
+            "0.1.15",
             "1.309.719",
+            "11.4.5",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10794,14 +10796,16 @@
         "en": {
           "path": "en/projects/mariadb-hygiene-manager/index.md",
           "status": "content-present",
-          "sha256": "01ca1d30e97d8d8f38767d513076801f65363f77d2c1583f62b232a85dbfc39d",
-          "words": 936,
-          "headings": 8,
+          "sha256": "07e1b97b466d156b4edb302e38f10ed423d50f5d43fd449ac83aff339de73383",
+          "words": 1369,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.11",
             "0.1.12",
             "0.1.13",
+            "0.1.15",
+            "11.4.5",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10829,14 +10833,16 @@
         "fr": {
           "path": "fr/projects/mariadb-hygiene-manager/index.md",
           "status": "content-present",
-          "sha256": "c763093dae4117c83d5e53e1aebc2e1cf9e726a58cf70da1f638cc30727ad4a9",
-          "words": 964,
-          "headings": 8,
+          "sha256": "1e11ec0fa3db8aa6643cc4427fb587e76940767b6fbfd877e9047ef69ea823e7",
+          "words": 1480,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.11",
             "0.1.12",
             "0.1.13",
+            "0.1.15",
+            "11.4.5",
             "2026.11.3"
           ],
           "unresolved_local_references": [],

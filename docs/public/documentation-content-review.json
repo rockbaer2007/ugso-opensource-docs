@@ -7619,8 +7619,8 @@
       "target": "en/projects/mariadb-hygiene-manager/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
-      "target_sha256": "01ca1d30e97d8d8f38767d513076801f65363f77d2c1583f62b232a85dbfc39d",
+      "source_sha256": "7b3235c4d1fd0af142cf4907f5ada9779c3efda74059ae3ad9ca51ac8782a88b",
+      "target_sha256": "07e1b97b466d156b4edb302e38f10ed423d50f5d43fd449ac83aff339de73383",
       "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
       "language_scope": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification.",
       "differences": {
@@ -7629,15 +7629,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.15 additions against source RELEASE_0.1.14.md and RELEASE_0.1.15.md: 5000-row batches, same-job automatic continuation after cancellable 30-second pauses per three-minute segment, no SQL retry or auto-resume after cancellation, separate manual attribute phase, unchanged SQLite flow. Verified 46:54 main-analysis completion on .197, rounded counts, restored options and retained cache after restart. Preserved original Raketenschnecke attribution and historical SQLite/deletion qualification limits. 124 Python/19 UI tests are prior release evidence, not new HA tests."
     },
     {
       "source": "projects/mariadb-hygiene-manager/index.md",
       "target": "fr/projects/mariadb-hygiene-manager/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
-      "target_sha256": "c763093dae4117c83d5e53e1aebc2e1cf9e726a58cf70da1f638cc30727ad4a9",
+      "source_sha256": "7b3235c4d1fd0af142cf4907f5ada9779c3efda74059ae3ad9ca51ac8782a88b",
+      "target_sha256": "1e11ec0fa3db8aa6643cc4427fb587e76940767b6fbfd877e9047ef69ea823e7",
       "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
       "language_scope": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification.",
       "differences": {
@@ -7646,7 +7647,8 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.15 additions against source RELEASE_0.1.14.md and RELEASE_0.1.15.md: 5000-row batches, same-job automatic continuation after cancellable 30-second pauses per three-minute segment, no SQL retry or auto-resume after cancellation, separate manual attribute phase, unchanged SQLite flow. Verified 46:54 main-analysis completion on .197, rounded counts, restored options and retained cache after restart. Preserved original Raketenschnecke attribution and historical SQLite/deletion qualification limits. 124 Python/19 UI tests are prior release evidence, not new HA tests."
     }
   ]
 }
