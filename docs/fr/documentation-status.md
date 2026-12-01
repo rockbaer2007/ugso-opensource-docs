@@ -17,8 +17,8 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 | Langue | Pages existantes | Pages absentes | Textes provisoires | Points restant à examiner |
 | --- | ---: | ---: | ---: | ---: |
 | DE | 259 | 0 | 0 | 0 |
-| EN | 259 | 0 | 0 | 4 |
-| FR | 259 | 0 | 0 | 2 |
+| EN | 259 | 0 | 0 | 3 |
+| FR | 259 | 0 | 0 | 1 |
 
 **Comparaison technique du 2026-12-01 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
@@ -31,7 +31,7 @@ Le rapport JSON complet contient, pour chaque page, les chemins, empreintes SHA-
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Comparaison étendue du 20 novembre 2026 : 187 pages EN et 221 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
+**Comparaison étendue du 20 novembre 2026 : 189 pages EN et 223 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
 
 Corrections : passages anglais dans les concepts, macros, thèmes et arrière-plans caméra UIX français, erreur de syntaxe JavaScript dans l’exemple développeur, sept liens d’ancrage et deux liens vidéo. La règle de repli active:false du spark Lock est précisée en DE/FR. Les exemples, médias et ancres existants sont conservés.
 
@@ -41,8 +41,8 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 
 | Langue | Vérifié | Restant |
 | --- | ---: | ---: |
-| EN | 253 | 6 |
-| FR | 253 | 6 |
+| EN | 255 | 4 |
+| FR | 255 | 4 |
 
 ## Inventaire complet des pages
 
@@ -66,7 +66,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [iobroker/publish-assistant/index.md](/iobroker/publish-assistant/) | [Contenu vérifié](/en/iobroker/publish-assistant/) | [Contenu vérifié](/fr/iobroker/publish-assistant/) |
 | [iobroker/widgets/ugso-spezial/index.md](/iobroker/widgets/ugso-spezial/) | [Contenu vérifié](/en/iobroker/widgets/ugso-spezial/) | [Contenu vérifié](/fr/iobroker/widgets/ugso-spezial/) |
 | [projects-diverse/index.md](/projects-diverse/) | [Contenu vérifié](/en/projects-diverse/) | [Contenu vérifié](/fr/projects-diverse/) |
-| [projects-mqtt/index.md](/projects-mqtt/) | [À revérifier](/en/projects-mqtt/) | [À revérifier](/fr/projects-mqtt/) |
+| [projects-mqtt/index.md](/projects-mqtt/) | [Contenu vérifié](/en/projects-mqtt/) | [Contenu vérifié](/fr/projects-mqtt/) |
 | [projects/3d-printer-card/index.md](/projects/3d-printer-card/) | [Contenu vérifié](/en/projects/3d-printer-card/) | [Contenu vérifié](/fr/projects/3d-printer-card/) |
 | [projects/atlas-plugins/automation-extractor.md](/projects/atlas-plugins/automation-extractor) | [Contenu vérifié](/en/projects/atlas-plugins/automation-extractor) | [Contenu vérifié](/fr/projects/atlas-plugins/automation-extractor) |
 | [projects/atlas-plugins/demo-repository.md](/projects/atlas-plugins/demo-repository) | [Contenu vérifié](/en/projects/atlas-plugins/demo-repository) | [Contenu vérifié](/fr/projects/atlas-plugins/demo-repository) |
@@ -166,7 +166,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/logic-studio/user-guide/javascript.md](/projects/logic-studio/user-guide/javascript) | [Contenu vérifié](/en/projects/logic-studio/user-guide/javascript) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/javascript) |
 | [projects/logic-studio/user-guide/rules.md](/projects/logic-studio/user-guide/rules) | [Contenu vérifié](/en/projects/logic-studio/user-guide/rules) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/rules) |
 | [projects/logic-studio/user-guide/typescript.md](/projects/logic-studio/user-guide/typescript) | [Contenu vérifié](/en/projects/logic-studio/user-guide/typescript) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/typescript) |
-| [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Contenu présent · Points à examiner](/en/projects/mariadb-hygiene-manager/) | [Contenu présent · Points à examiner](/fr/projects/mariadb-hygiene-manager/) |
+| [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Contenu vérifié · Points à examiner](/en/projects/mariadb-hygiene-manager/) | [Contenu vérifié · Points à examiner](/fr/projects/mariadb-hygiene-manager/) |
 | [projects/mqtt-client/index.md](/projects/mqtt-client/) | [Contenu vérifié](/en/projects/mqtt-client/) | [Contenu vérifié](/fr/projects/mqtt-client/) |
 | [projects/mqtt-client/iobroker-roles.md](/projects/mqtt-client/iobroker-roles) | [Contenu vérifié](/en/projects/mqtt-client/iobroker-roles) | [Contenu vérifié](/fr/projects/mqtt-client/iobroker-roles) |
 | [projects/parcel-to-mqtt/beispiele.md](/projects/parcel-to-mqtt/beispiele) | [Contenu vérifié](/en/projects/parcel-to-mqtt/examples) | [Contenu vérifié](/fr/projects/parcel-to-mqtt/examples) |
