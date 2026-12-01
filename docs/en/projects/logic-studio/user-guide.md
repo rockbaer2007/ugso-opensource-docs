@@ -4,6 +4,8 @@ This guide is for beginners. Open HA Logic Studio Pro in Home Assistant, select 
 
 ## Which editor should I use?
 
+**Block catalog since 0.1.142:** The dedicated entry beside projects lists all 215 Blocks JS and 179 Blocks A blocks by category, with enlargeable images, function descriptions and search. The open editor and unsaved drafts are preserved. [Usage DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).
+
 - **Function plan** for signals, timers and counters on a canvas.
 - **Rules** for IF → THEN or ELSE rules.
 - **Blocks A** to assemble Home Assistant automations from blocks.

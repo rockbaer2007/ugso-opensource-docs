@@ -27,7 +27,17 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.141
+### HA Logic Studio Pro 0.1.121–0.1.142
+
+#### 0.1.142 · Catalogue des blocs {#bausteinuebersicht}
+
+L’entrée dédiée **Catalogue des blocs**, à côté des projets, ouvre une référence pour **215 blocs Blocks JS et 179 blocs Blocks A**. Choisir une catégorie ou rechercher par nom, fonction et identifiant. Chaque entrée présente l’image Blockly actuelle et agrandissable, la fonction, le type valeur/instruction et, si nécessaire, l’explication de l’engrenage. Les blocs d’import/compatibilité sont regroupés séparément. DE/EN/FR sont directement sélectionnables.
+
+La référence utilise des exemples sans données privées, sans lire d’entités HA ni exécuter d’actions. L’éditeur reste ouvert, conservant les brouillons non enregistrés. Localement : **150 tests Node et 18 tests serveur**, toutes les **394 images** chargées dans le navigateur.
+
+[Utilisation du catalogue](./user-guide/blocks-js#bausteinuebersicht) · [ZIP / Changelog 0.1.142](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142)
+
+**Vérifié sur .193, le 1er décembre 2026 :** mise à jour depuis le ZIP publié après sauvegardes HA et séparées des fichiers/options. Toutes les 394 images chargées via ingress HA ; recherche, catégories, langues et agrandissement réussis. Brouillon non enregistré conservé, puis abandonné. Les 66 projets enregistrés et les options sont inchangés, app en cours d’exécution. Contrôles GitHub avec construction Docker réussis.
 
 #### 0.1.141 · Données de projet, réponses et calendriers {#projekt-daten-antworten-kalender}
 
@@ -37,7 +47,7 @@ Huit nouveaux blocs Blocks JS et les API JS/TS correspondantes : points virtuels
 
 **Vérification sur .193 :** Après sauvegarde, le 1er décembre 2026, version 0.1.141 : points 33.25, true et « halb », restauration de 33.25 après redémarrage de l’app au lieu de la valeur initiale 0.5, deux événements et un résultat filtré par titre. Erreur de notification interceptée, exécution poursuivie. Aucun service Companion configuré ; livraison et clics sur téléphone non testés en réel. Options et tous les projets enregistrés conservés. Nouvel exemple arrêté, démarrage automatique désactivé.
 
-Un catalogue dédié des blocs dans Logic Studio, avec images et descriptions des fonctions, est prévu comme étape distincte.
+Le catalogue dédié des blocs est disponible depuis 0.1.142.
 
 [Guide complet et limites](./user-guide/blocks-js#projekt-daten-antworten-kalender) · [ZIP / Changelog 0.1.141](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.141)
 

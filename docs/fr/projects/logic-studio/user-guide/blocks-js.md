@@ -1,5 +1,17 @@
 # Blocks JS
 
+## Catalogue des blocs · 0.1.142 {#bausteinuebersicht}
+
+Ouvrir **Catalogue des blocs** à côté des projets. **Blocks JS** contient 215 blocs, **Blocks A** 179. Catégorie et recherche filtrent noms, fonctions et identifiants techniques. Jusqu’à 24 résultats par page ; utiliser Précédent/Suivant. Réinitialiser efface catégorie et recherche.
+
+Chaque entrée contient l’image produite à partir des définitions Blockly actuelles, la fonction et le type valeur/instruction/déclencheur. L’explication de l’engrenage décrit les entrées ou branches configurables. Cliquer pour agrandir une image. Fermer ou Échap quitte l’agrandissement ; le bouton Fermer supérieur quitte la référence. DE/EN/FR ne change que la langue du catalogue.
+
+L’éditeur et les brouillons non enregistrés sont conservés. Aucune lecture HA, action exécutée ni modification de projet enregistrée. Les exemples utilisent des identifiants de démonstration. Les blocs d’import/compatibilité sont regroupés séparément et nécessitent des correspondances HA vérifiées ; CallMeBot nécessite sa configuration. **Valeur de l’entité** convertit on/off en vrai/faux ; **État de l’entité** renvoie le texte on/off inchangé.
+
+Localement : **150 tests Node et 18 tests serveur** réussis ; toutes les **394 images de blocs** chargées dans le navigateur. [Version avec ZIP et journal des modifications](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142).
+
+**Vérifié sur .193 le 1er décembre 2026 :** mise à jour depuis le ZIP publié après sauvegarde ; toutes les 394 images, recherche, catégories, DE/EN/FR et agrandissement réussis. Brouillon non enregistré conservé, puis abandonné. Les 66 projets enregistrés et les options restent inchangés. Aucun projet démarré ni action HA exécutée ; contrôles GitHub avec construction Docker réussis.
+
 ## Données de projet, réponses et calendriers · 0.1.141 {#projekt-daten-antworten-kalender}
 
 Les huit nouveaux blocs concernent **Blocks JS**, avec les mêmes API en **JS/TS**.

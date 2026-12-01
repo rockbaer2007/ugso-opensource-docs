@@ -4,6 +4,8 @@ Ce guide s’adresse aux débutants. Ouvre HA Logic Studio Pro dans Home Assista
 
 ## Quel éditeur choisir ?
 
+**Catalogue des blocs depuis 0.1.142 :** l’entrée dédiée à côté des projets présente les 215 blocs Blocks JS et 179 blocs Blocks A par catégorie, avec images agrandissables, fonctions et recherche. L’éditeur ouvert et les brouillons non enregistrés sont conservés. [Utilisation DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).
+
 - **Plan fonctionnel** pour les signaux, minuteries et compteurs sur un canevas.
 - **Rules** pour les règles SI → ALORS ou SINON.
 - **Blocks A** pour assembler des automatisations Home Assistant à partir de blocs.

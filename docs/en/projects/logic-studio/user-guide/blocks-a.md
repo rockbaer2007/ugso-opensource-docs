@@ -1,5 +1,7 @@
 # Blocks A
 
+**Block catalog since 0.1.142:** Dedicated entry beside projects, grouped by category with images and function descriptions. Select **Blocks A**: 179 blocks, name/function/ID search, up to 24 matches per page and image enlargement. DE/EN/FR; the editor and unsaved drafts are preserved. No HA reads or executed actions. [Usage and limitations](./blocks-js#bausteinuebersicht).
+
 Since **0.1.139**, **When project starts** is available among the triggers. Insert it into the native automation's trigger input and put actions into its action input. YAML contains `trigger: homeassistant` and `event: start`. Save and enable the automation in HA. It responds to Home Assistant startup, not app restarts, opening the editor or reloading automations. The user-reported switch initialization test concerns **Blocks JS**; the Blocks A trigger was checked as YAML on .193 without restarting HA for this test.
 
 **Workspace from 0.1.137:** Dotted grid without snapping. The mouse wheel pans the view; Shift + wheel pans horizontally. Ctrl + wheel zooms. Zoom buttons and pinch are also available. Saved block positions are preserved.

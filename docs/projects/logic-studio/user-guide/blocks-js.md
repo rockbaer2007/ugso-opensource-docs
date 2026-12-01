@@ -1,5 +1,17 @@
 # Blocks JS
 
+## Bausteinübersicht · 0.1.142 {#bausteinuebersicht}
+
+Neben der Projektliste **Bausteinübersicht** öffnen. **Blocks JS** zeigt 215 Bausteine, **Blocks A** 179. Kategorie und Suchfeld filtern nach Name, Funktion oder technischer ID. Bis zu 24 Treffer je Seite; mit Zurück/Weiter blättern. Zurücksetzen entfernt Kategorie und Suchtext.
+
+Jeder Eintrag enthält ein aus den aktuellen Blockly-Definitionen erzeugtes Bild, Funktionsbeschreibung und Wert-/Anweisungs-/Auslösertyp. Der Zahnrad-Hinweis erklärt anpassbare Eingänge oder Zweige. Das Bild lässt sich anklicken und vergrößern. Schließen oder Escape beendet die Vergrößerung; die Übersicht über ihr oberes Schließen verlassen. DE/EN/FR ändern nur die Sprache des Nachschlagewerks.
+
+Der Editor bleibt mitsamt ungespeicherten Entwürfen erhalten. Keine HA-Abfragen, ausgeführten Aktionen oder gespeicherten Projektänderungen. Die Beispiele enthalten sichere Demo-IDs. Import-/Kompatibilitätsblöcke sind gesondert gruppiert und benötigen geprüfte HA-Zuordnungen; CallMeBot benötigt die entsprechende Einrichtung. **Wert von Entität** wandelt on/off in wahr/falsch um; **Zustand von Entität** liefert den unveränderten Text on/off.
+
+Lokal: **150 Node- und 18 Server-Tests** erfolgreich; alle **394 Bausteinbilder** im Browser geladen. [Release mit ZIP und Changelog](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142).
+
+**Auf .193 am 1. Dezember 2026 geprüft:** Nach Sicherung aus dem veröffentlichten ZIP aktualisiert; alle 394 Bilder, Suche, Kategorien, DE/EN/FR und Vergrößerung erfolgreich. Ein ungespeicherter Testentwurf blieb erhalten und wurde danach verworfen. Alle 66 gespeicherten Projekte und App-Optionen unverändert. Kein Projekt gestartet oder HA-Aktion ausgeführt; GitHub-Prüfung inklusive Docker-Build erfolgreich.
+
 ## Projektdaten, Antworten und Kalender · 0.1.141 {#projekt-daten-antworten-kalender}
 
 Die acht neuen Bausteine gelten für **Blocks JS** und dieselben APIs für **JS/TS**.

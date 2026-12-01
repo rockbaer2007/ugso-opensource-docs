@@ -25,7 +25,17 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 - **Project management:** Store projects and folders on the server for each HA user.
 - **Language selection:** The editors are available in German, English, and French.
 
-### HA Logic Studio Pro 0.1.121–0.1.141
+### HA Logic Studio Pro 0.1.121–0.1.142
+
+#### 0.1.142 · Block catalog {#bausteinuebersicht}
+
+The dedicated **Block catalog** entry beside the project list opens a reference for **215 Blocks JS and 179 Blocks A blocks**. Choose a category or search by name, function and block ID. Each entry shows a current, enlargeable Blockly image, function description, value/statement type and gear hint where applicable. Import/compatibility blocks form a separate category. DE/EN/FR are directly selectable.
+
+The reference uses safe example data, without reading HA entities or executing actions. The editor stays mounted, preserving unsaved drafts. Locally: **150 Node and 18 server tests**, all **394 images** loaded successfully in the browser.
+
+[Using the catalog](./user-guide/blocks-js#bausteinuebersicht) · [ZIP / Changelog 0.1.142](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142)
+
+**Verified on .193, 1 December 2026:** Updated from the published ZIP after HA and separate app/options backups. All 394 images loaded through HA ingress; search, categories, language switching and enlargement passed. Unsaved test draft preserved, then discarded. All 66 saved projects and app options unchanged, app running. GitHub checks including Docker build passed.
 
 #### 0.1.141 · Project data, responses and calendars {#projekt-daten-antworten-kalender}
 
@@ -35,7 +45,7 @@ Eight new Blocks JS additions and matching JS/TS APIs: virtual data points with 
 
 **Verified on .193:** After backup on 1 December 2026, version 0.1.141 passed checks for data points 33.25, true and “halb”, restoring 33.25 after an app restart instead of initial 0.5, two calendar events and one title-filter match. Notification errors are handled and execution continues. No Companion service exists there; phone delivery/clicks were not live-tested. Options and all saved projects are preserved. New example stopped, autostart disabled.
 
-A dedicated Logic Studio block catalog with images and function descriptions is recorded for a separate follow-up.
+The dedicated block catalog is available since 0.1.142.
 
 [Complete guide and limitations](./user-guide/blocks-js#projekt-daten-antworten-kalender) · [ZIP / Changelog 0.1.141](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.141)
 

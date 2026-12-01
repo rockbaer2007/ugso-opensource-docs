@@ -4,6 +4,8 @@ Diese Anleitung richtet sich an Einsteiger. Öffne HA Logic Studio Pro in Home A
 
 ## Welchen Editor brauche ich?
 
+**Bausteinübersicht ab 0.1.142:** Der eigene Eintrag neben den Projekten zeigt alle 215 Blocks-JS- und 179 Blocks-A-Bausteine nach Kategorie, mit vergrößerbarem Bild, Funktionsbeschreibung und Suche. Der offene Editor und ungespeicherte Entwürfe bleiben erhalten. [Bedienung DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).
+
 - **Funktionsplan** für Signale, Timer und Zähler auf einer Zeichenfläche.
 - **Rules** für Regeln nach dem Muster FALLS → DANN oder SONST.
 - **Blocks A** für Home-Assistant-Automationen, die du aus Blöcken zusammensetzt.

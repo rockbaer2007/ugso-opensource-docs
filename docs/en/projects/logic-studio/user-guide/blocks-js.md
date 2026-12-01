@@ -1,5 +1,17 @@
 # Blocks JS
 
+## Block catalog · 0.1.142 {#bausteinuebersicht}
+
+Open **Block catalog** beside the project list. **Blocks JS** shows 215 blocks, **Blocks A** 179. Category and search filters match names, functions or technical IDs. Up to 24 matches per page; browse with Previous/Next. Reset clears category and query.
+
+Each entry includes an image generated from current Blockly definitions, a function description and value/statement/trigger type. Gear hints explain configurable inputs or branches. Click an image to enlarge it. Close or Escape exits enlargement; use the reference’s upper Close button to return. DE/EN/FR changes only the reference language.
+
+The editor and unsaved drafts are preserved. No HA reads, executed actions or saved project changes. Examples use safe demo IDs. Import/compatibility blocks are grouped separately and need reviewed HA mappings; CallMeBot needs its corresponding setup. **Value of entity** converts on/off to true/false; **State of entity** returns unchanged on/off text.
+
+Locally: **150 Node and 18 server tests** passed; all **394 block images** loaded in the browser. [Release with ZIP and changelog](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142).
+
+**Verified on .193 on 1 December 2026:** Updated from the published ZIP after backup; all 394 images, search, categories, DE/EN/FR and enlargement passed. An unsaved test draft was preserved, then discarded. All 66 saved projects and app options unchanged. No project started or HA action executed; GitHub checks including Docker build passed.
+
 ## Project data, responses and calendars · 0.1.141 {#projekt-daten-antworten-kalender}
 
 The eight new blocks apply to **Blocks JS** and the same APIs to **JS/TS**.

@@ -3894,8 +3894,8 @@
       "target": "en/projects/logic-studio/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "27d577003a8ef31ecc1f4da35e6f415db0d719d8c9c3e8d11e81c0dc3171c093",
-      "target_sha256": "274f20461edd9a210a754e93c2c919468b48466e0c188a1243f6ca1c10a26720",
+      "source_sha256": "89d24a0e48af8ff70e1f9eab04b7263e9864c093b28bf08ce1cace1f93e0197a",
+      "target_sha256": "562c53a042728677677530308cbe552d116b1db695e054c71f0b36ffd466944c",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3905,15 +3905,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.141 source and guide additions: eight Blocks JS blocks and JS/TS APIs, app-managed HA states rather than registered entities, typed project namespace and persistence on definition, app-data backups and export limits, Companion requirements/permissions and unique one-shot response branches, calendar READ/title/timezone/all-day semantics and bounded responses. Compared actual .193 evidence: 0.5 then 33.25 restored after app restart, boolean/text values, two local-calendar events and one filtered match, notification error recovery only because no Companion service exists. 141 Node and 18 server tests passed. Existing saved projects/options preserved; no phone delivery/click or physical device test claimed. Block catalog remains a separate roadmap item."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/index.md",
       "target": "fr/projects/logic-studio/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "27d577003a8ef31ecc1f4da35e6f415db0d719d8c9c3e8d11e81c0dc3171c093",
-      "target_sha256": "b10ff8063a16ce3b05f015a5416555a8971345ee3874c3a9c11b619448aae51e",
+      "source_sha256": "89d24a0e48af8ff70e1f9eab04b7263e9864c093b28bf08ce1cace1f93e0197a",
+      "target_sha256": "7c590b1e238c5e2f58d83c7c7d77128dc6bb77098d36ae8d05197164b6e0a509",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3923,15 +3923,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.141 source and guide additions: eight Blocks JS blocks and JS/TS APIs, app-managed HA states rather than registered entities, typed project namespace and persistence on definition, app-data backups and export limits, Companion requirements/permissions and unique one-shot response branches, calendar READ/title/timezone/all-day semantics and bounded responses. Compared actual .193 evidence: 0.5 then 33.25 restored after app restart, boolean/text values, two local-calendar events and one filtered match, notification error recovery only because no Companion service exists. 141 Node and 18 server tests passed. Existing saved projects/options preserved; no phone delivery/click or physical device test claimed. Block catalog remains a separate roadmap item."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide.md",
       "target": "en/projects/logic-studio/user-guide.md",
       "locale": "en",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "b45027bd979b466442059db1e058800da55328d1c40bee7720d3dd3d7b963053",
-      "target_sha256": "db9ef14aee5094fde4a5caf6c08b5094b8616ff3780f9b462396dca08118f628",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "770a6db7df3700c613f6c889e52997731237e5c15f66be32cdf4b9084b18b0e8",
+      "target_sha256": "6797feb01fc8bad266c4641e97adc032770add6b970ce68f5bbbdf14223ed755",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3940,15 +3940,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide.md",
       "target": "fr/projects/logic-studio/user-guide.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "b45027bd979b466442059db1e058800da55328d1c40bee7720d3dd3d7b963053",
-      "target_sha256": "0b6cf8ea1acced4f83b31563518d23051f8133062823bbaf0c8a0b7c73807409",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "770a6db7df3700c613f6c889e52997731237e5c15f66be32cdf4b9084b18b0e8",
+      "target_sha256": "5d45799a321f571cdd2af72547f55288e0e451f522792df5a101fa8e78f713fd",
       "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3957,15 +3958,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-a.md",
       "target": "en/projects/logic-studio/user-guide/blocks-a.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "266d34991ab49469837169352bdab5f4cc1135f4a2beab615fa7eb96a7eba736",
-      "target_sha256": "5a6daee77f7a3d6a16a1aeb2e548adc5495d35792953a26aa89bb0c15b20969d",
+      "source_sha256": "169b693f338ce13f1486eedc395f99fd24c8c19bd033eb6fdeb6d2c95b089e51",
+      "target_sha256": "323ed8350eb7571b07bd635fcc62f1096042c1cf665de6deae7b4f07d3283c8a",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3975,15 +3977,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-a.md",
       "target": "fr/projects/logic-studio/user-guide/blocks-a.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "266d34991ab49469837169352bdab5f4cc1135f4a2beab615fa7eb96a7eba736",
-      "target_sha256": "dbe293f2abc71e1d0d01be9d4da6f12bc3d0d773f5903b3f399ad33288ad8c9e",
+      "source_sha256": "169b693f338ce13f1486eedc395f99fd24c8c19bd033eb6fdeb6d2c95b089e51",
+      "target_sha256": "f2a643db20f92ac3d99ad24c882582e17a8c25ec93edad32654af84883f0b1bd",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3993,15 +3995,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "target": "en/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "fc4f2c6b36b6d5b284f167ccef83495c5bf34a117f83d14ca470ad83bffcf16a",
-      "target_sha256": "36ff7b71b275e5074961d2ca7702643b34ab10028ba8276aa6c4bdac0cc56ea4",
+      "source_sha256": "3b65ab34653ded088209c2e75e4a8177e6b3e3498b11c2154faef219af0670e2",
+      "target_sha256": "5702c03f3d724a6ff381531b3dd41bf00a00ab60b7aad710fe57c9dcb23bbe86",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4011,15 +4013,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.141 source and guide additions: eight Blocks JS blocks and JS/TS APIs, app-managed HA states rather than registered entities, typed project namespace and persistence on definition, app-data backups and export limits, Companion requirements/permissions and unique one-shot response branches, calendar READ/title/timezone/all-day semantics and bounded responses. Compared actual .193 evidence: 0.5 then 33.25 restored after app restart, boolean/text values, two local-calendar events and one filtered match, notification error recovery only because no Companion service exists. 141 Node and 18 server tests passed. Existing saved projects/options preserved; no phone delivery/click or physical device test claimed. Block catalog remains a separate roadmap item."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "target": "fr/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "fc4f2c6b36b6d5b284f167ccef83495c5bf34a117f83d14ca470ad83bffcf16a",
-      "target_sha256": "462edb6c5489f15fbccd95e903e93cef08318d5e5715caca63f6b8b2ad1b6545",
+      "source_sha256": "3b65ab34653ded088209c2e75e4a8177e6b3e3498b11c2154faef219af0670e2",
+      "target_sha256": "1790e70342ef11a7d55f1dfe72ddd1f49942efca4862065ed861a2511a4ab215",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4029,7 +4031,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.141 source and guide additions: eight Blocks JS blocks and JS/TS APIs, app-managed HA states rather than registered entities, typed project namespace and persistence on definition, app-data backups and export limits, Companion requirements/permissions and unique one-shot response branches, calendar READ/title/timezone/all-day semantics and bounded responses. Compared actual .193 evidence: 0.5 then 33.25 restored after app restart, boolean/text values, two local-calendar events and one filtered match, notification error recovery only because no Companion service exists. 141 Node and 18 server tests passed. Existing saved projects/options preserved; no phone delivery/click or physical device test claimed. Block catalog remains a separate roadmap item."
+      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",

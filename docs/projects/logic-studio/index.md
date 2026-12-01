@@ -25,7 +25,17 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 - **Projektverwaltung:** Projekte und Ordner pro HA-Benutzer auf dem Server speichern.
 - **Sprachwahl:** Die Editoren stehen auf Deutsch, Englisch und Französisch zur Verfügung.
 
-### HA Logic Studio Pro 0.1.121–0.1.141
+### HA Logic Studio Pro 0.1.121–0.1.142
+
+#### 0.1.142 · Bausteinübersicht {#bausteinuebersicht}
+
+Der eigene Eintrag **Bausteinübersicht** neben der Projektliste öffnet das Nachschlagewerk für **215 Blocks-JS- und 179 Blocks-A-Bausteine**. Kategorie wählen oder nach Name, Funktion und Baustein-ID suchen. Jeder Eintrag zeigt ein aktuelles, vergrößerbares Blockly-Bild, die Funktionsbeschreibung sowie Wert-/Anweisungstyp und gegebenenfalls den Zahnrad-Hinweis. Import-/Kompatibilitätsblöcke sind gesondert gruppiert. DE/EN/FR sind direkt wählbar.
+
+Die Übersicht arbeitet mit sicheren Beispieldaten, ohne HA-Entitäten zu lesen oder Aktionen auszuführen. Der Editor bleibt geöffnet; auch ungespeicherte Entwürfe bleiben erhalten. Lokal: **150 Node- und 18 Server-Tests**, alle **394 Bilder** im Browser erfolgreich geladen.
+
+[Bedienung der Übersicht](./user-guide/blocks-js#bausteinuebersicht) · [ZIP / Changelog 0.1.142](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.142)
+
+**Auf .193 geprüft, 1. Dezember 2026:** Nach HA- und separater App-/Optionssicherung aus dem veröffentlichten ZIP aktualisiert. Alle 394 Bilder im HA-Ingress geladen; Suche, Kategorien, Sprachwechsel und Vergrößerung erfolgreich. Ungespeicherter Testentwurf erhalten und anschließend verworfen. Alle 66 gespeicherten Projekte und App-Optionen unverändert, App läuft. GitHub-Prüfung einschließlich Docker-Build erfolgreich.
 
 #### 0.1.141 · Projektdaten, Antworten und Kalender {#projekt-daten-antworten-kalender}
 
@@ -35,7 +45,7 @@ Acht neue Bausteine für Blocks JS und passende JS-/TS-APIs: virtuelle Datenpunk
 
 **Auf .193 geprüft:** Am 1. Dezember 2026 nach Sicherung mit 0.1.141: Datenpunkte 33.25, true und „halb“, Wiederherstellung von 33.25 nach App-Neustart statt Startwert 0.5, zwei Kalendertermine und ein Titelfilter-Treffer. Benachrichtigungsfehler abgefangen, Ablauf läuft weiter. Kein Companion-Dienst vorhanden; Smartphone-Zustellung/Klicks nicht live geprüft. Optionen und alle gespeicherten Projekte erhalten. Eigenes Beispiel gestoppt, ohne Autostart.
 
-Eine eigene Bausteinübersicht mit Bildern und Funktionsbeschreibung ist als separater Eintrag in Logic Studio vorgemerkt.
+Die eigene Bausteinübersicht ist seit 0.1.142 verfügbar.
 
 [Vollständige Anleitung und Grenzen](./user-guide/blocks-js#projekt-daten-antworten-kalender) · [ZIP / Changelog 0.1.141](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.141)
 

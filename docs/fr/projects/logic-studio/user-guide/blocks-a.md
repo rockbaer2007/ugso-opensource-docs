@@ -1,5 +1,7 @@
 # Blocks A
 
+**Catalogue des blocs depuis 0.1.142 :** entrée dédiée à côté des projets, par catégorie avec image et fonction. Choisir **Blocks A** : 179 blocs, recherche par nom/fonction/identifiant, jusqu’à 24 résultats par page et agrandissement. DE/EN/FR ; éditeur et brouillons non enregistrés conservés. Aucune lecture HA ni action exécutée. [Utilisation et limites](./blocks-js#bausteinuebersicht).
+
 Depuis **0.1.139**, **Au démarrage du projet** est disponible parmi les déclencheurs. Le placer dans les déclencheurs de l’automatisation native, puis les actions dans la séquence normale. Le YAML contient `trigger: homeassistant` et `event: start`. Enregistrer et activer l’automatisation dans HA. Ce bloc réagit au démarrage de Home Assistant, pas au redémarrage de l’application, à l’ouverture de l’éditeur ou au rechargement des automatisations. Le test pratique d’initialisation avec interrupteurs concerne **Blocks JS** ; le déclencheur Blocks A a été vérifié en YAML sur .193 sans redémarrer HA pour ce test.
 
 **Surface de travail depuis 0.1.137 :** Grille de points sans alignement imposé. La molette déplace la vue ; Maj + molette la déplace horizontalement. Ctrl + molette change le zoom. Boutons de zoom et pincement également disponibles. Positions enregistrées des blocs conservées.

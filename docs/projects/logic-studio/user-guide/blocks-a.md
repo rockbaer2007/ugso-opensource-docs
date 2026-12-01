@@ -1,5 +1,7 @@
 # Blocks A
 
+**Bausteinübersicht ab 0.1.142:** Eigener Eintrag neben den Projekten, nach Kategorien mit Bild und Funktionsbeschreibung. **Blocks A** auswählen: 179 Bausteine, Suche nach Name/Funktion/ID, bis zu 24 Treffer pro Seite und Bildvergrößerung. DE/EN/FR; der Editor und ungespeicherte Entwürfe bleiben erhalten. Keine HA-Abfragen oder ausgeführten Aktionen. [Bedienung und Grenzen](./blocks-js#bausteinuebersicht).
+
 Seit **0.1.139** steht **Beim Projektstart** unter Auslöser bereit. In **Wenn** der nativen Automation einsetzen, Aktionen in **Dann**. Das YAML enthält `trigger: homeassistant` und `event: start`. Die Automation muss in HA gespeichert und aktiviert sein. Dieser Block reagiert auf den Start von Home Assistant, nicht auf App-Neustart, Editor-Öffnen oder Automations-Neuladen. Der Nutzer-Praxistest der Initialisierung mit Schalterwerten betrifft **Blocks JS**; der Blocks-A-Auslöser wurde auf .193 als YAML geprüft, ohne HA für diesen Test neu zu starten.
 
 **Arbeitsfläche ab 0.1.137:** Punkteraster ohne Einrasten. Mausrad verschiebt die Ansicht; Shift + Mausrad verschiebt horizontal. Strg + Mausrad zoomt. Zoomtasten und Pinch sind ebenfalls verfügbar. Gespeicherte Blockpositionen bleiben erhalten.
