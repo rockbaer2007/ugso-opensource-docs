@@ -1769,6 +1769,21 @@
     "EN": "/en/projects/logic-studio/user-guide/typescript",
     "FR": "/fr/projects/logic-studio/user-guide/typescript"
   },
+  "/projects/mariadb-hygiene-manager/": {
+    "DE": "/projects/mariadb-hygiene-manager/",
+    "EN": "/en/projects/mariadb-hygiene-manager/",
+    "FR": "/fr/projects/mariadb-hygiene-manager/"
+  },
+  "/en/projects/mariadb-hygiene-manager/": {
+    "DE": "/projects/mariadb-hygiene-manager/",
+    "EN": "/en/projects/mariadb-hygiene-manager/",
+    "FR": "/fr/projects/mariadb-hygiene-manager/"
+  },
+  "/fr/projects/mariadb-hygiene-manager/": {
+    "DE": "/projects/mariadb-hygiene-manager/",
+    "EN": "/en/projects/mariadb-hygiene-manager/",
+    "FR": "/fr/projects/mariadb-hygiene-manager/"
+  },
   "/projects/mqtt-client/": {
     "DE": "/projects/mqtt-client/",
     "EN": "/en/projects/mqtt-client/",

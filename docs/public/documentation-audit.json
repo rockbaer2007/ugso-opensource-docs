@@ -1,12 +1,12 @@
 {
-  "reviewed_at": "2026-11-27",
+  "reviewed_at": "2026-12-01",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
-  "source_pages": 258,
+  "source_pages": 259,
   "summary": {
     "de": {
-      "content-present": 258,
-      "existing_pages": 258,
+      "content-present": 259,
+      "existing_pages": 259,
       "unmatched_pages": 0,
       "review_signals": 0,
       "reviewed_findings": 0,
@@ -15,24 +15,24 @@
       "open_review_signals": 0
     },
     "en": {
-      "content-present": 258,
-      "existing_pages": 258,
+      "content-present": 259,
+      "existing_pages": 259,
       "unmatched_pages": 0,
-      "review_signals": 67,
+      "review_signals": 68,
       "reviewed_findings": 74,
-      "technically_compared": 188,
-      "content_reviewed": 254,
-      "open_review_signals": 2
+      "technically_compared": 187,
+      "content_reviewed": 253,
+      "open_review_signals": 4
     },
     "fr": {
-      "content-present": 258,
-      "existing_pages": 258,
+      "content-present": 259,
+      "existing_pages": 259,
       "unmatched_pages": 0,
-      "review_signals": 30,
+      "review_signals": 31,
       "reviewed_findings": 47,
-      "technically_compared": 222,
-      "content_reviewed": 254,
-      "open_review_signals": 0
+      "technically_compared": 221,
+      "content_reviewed": 253,
+      "open_review_signals": 2
     }
   },
   "unmatched_pages": {
@@ -1412,8 +1412,8 @@
         "de": {
           "path": "projects-mqtt/index.md",
           "status": "content-present",
-          "sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-          "words": 842,
+          "sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+          "words": 883,
           "headings": 8,
           "examples": 1,
           "versions": [
@@ -1421,6 +1421,7 @@
             "0.1.1",
             "0.1.10",
             "0.1.12",
+            "0.1.13",
             "0.1.16",
             "0.1.3",
             "0.1.4",
@@ -1431,8 +1432,8 @@
         "en": {
           "path": "en/projects-mqtt/index.md",
           "status": "content-present",
-          "sha256": "f8516ebfc582bed8690cb9bb7acf537d174294c23573e3eeb92e554dd7f83fa6",
-          "words": 899,
+          "sha256": "f1069462f0076bbdda1777412c0ecd49f0504333b1e6970c3d7daefdfbe8fdd8",
+          "words": 942,
           "headings": 8,
           "examples": 1,
           "versions": [
@@ -1440,6 +1441,7 @@
             "0.1.1",
             "0.1.10",
             "0.1.12",
+            "0.1.13",
             "0.1.16",
             "0.1.3",
             "0.1.4",
@@ -1454,13 +1456,13 @@
             "fewer_headings": false
           },
           "content_review": {
-            "status": "technically-compared",
+            "status": "needs-recheck",
             "reviewed_at": "2026-11-20",
             "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
-            "status": "content-reviewed",
+            "status": "needs-recheck",
             "reviewed_at": "2026-11-20",
             "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged."
           }
@@ -1468,8 +1470,8 @@
         "fr": {
           "path": "fr/projects-mqtt/index.md",
           "status": "content-present",
-          "sha256": "5d2ead962a849e5bb9bd0d7df549901710c846ad5dfa753957fb4cb7e44ecef9",
-          "words": 1094,
+          "sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
+          "words": 1139,
           "headings": 8,
           "examples": 1,
           "versions": [
@@ -1477,6 +1479,7 @@
             "0.1.1",
             "0.1.10",
             "0.1.12",
+            "0.1.13",
             "0.1.16",
             "0.1.3",
             "0.1.4",
@@ -1491,13 +1494,13 @@
             "fewer_headings": false
           },
           "content_review": {
-            "status": "technically-compared",
+            "status": "needs-recheck",
             "reviewed_at": "2026-11-20",
             "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
-            "status": "content-reviewed",
+            "status": "needs-recheck",
             "reviewed_at": "2026-11-20",
             "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged."
           }
@@ -10759,6 +10762,75 @@
             "status": "content-reviewed",
             "reviewed_at": "2026-11-28",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test."
+          }
+        }
+      }
+    },
+    {
+      "source": "projects/mariadb-hygiene-manager/index.md",
+      "locales": {
+        "de": {
+          "path": "projects/mariadb-hygiene-manager/index.md",
+          "status": "content-present",
+          "sha256": "d5f07170bd8961dedd6e29e81f4010db590ce097263124d392dd8c72c1a18138",
+          "words": 869,
+          "headings": 8,
+          "examples": 0,
+          "versions": [
+            "0.1.11",
+            "0.1.12",
+            "0.1.13",
+            "1.309.719",
+            "2026.11.3"
+          ],
+          "unresolved_local_references": []
+        },
+        "en": {
+          "path": "en/projects/mariadb-hygiene-manager/index.md",
+          "status": "content-present",
+          "sha256": "01ca1d30e97d8d8f38767d513076801f65363f77d2c1583f62b232a85dbfc39d",
+          "words": 936,
+          "headings": 8,
+          "examples": 0,
+          "versions": [
+            "0.1.11",
+            "0.1.12",
+            "0.1.13",
+            "2026.11.3"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [
+              "1.309.719"
+            ],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          }
+        },
+        "fr": {
+          "path": "fr/projects/mariadb-hygiene-manager/index.md",
+          "status": "content-present",
+          "sha256": "c763093dae4117c83d5e53e1aebc2e1cf9e726a58cf70da1f638cc30727ad4a9",
+          "words": 964,
+          "headings": 8,
+          "examples": 0,
+          "versions": [
+            "0.1.11",
+            "0.1.12",
+            "0.1.13",
+            "2026.11.3"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [
+              "1.309.719"
+            ],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
           }
         }
       }

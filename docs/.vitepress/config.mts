@@ -142,6 +142,7 @@ const sourceNavFr = [
 
 const sidebarDe = {
   '/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation und Profile',link:'/projects/3d-printer-card/'}]}],
+  '/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, Einrichtung und Prüfstand',link:'/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/projects-mqtt/'}]}],
   '/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Einrichtung und Chrome-Test',link:'/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/projects-mqtt/'}]}],
   '/projects/usb-extender/': [{ text: 'USB Extender', items: [
     { text: 'Überblick und Bilder', link: '/projects/usb-extender/' },
@@ -356,6 +357,7 @@ const sidebarDe = {
       items: [
         { text: 'Übersicht', link: '/projects-mqtt/' },
         { text: 'Festtags-Card-Editor', link: '/projects/festtags-card-editor/' },
+        { text: 'UGSo MariaDB Hygiene Manager', link: '/projects/mariadb-hygiene-manager/' },
         { text: 'Dashboard-Benutzerverwaltung', link: '/projects/dashboard-user-manager/' },
         { text: 'Seitenleistenfarben', link: '/projects/sidebar-colors/' },
         { text: 'Sidebar Manager', link: '/projects/sidebar-manager/' },
@@ -634,6 +636,7 @@ const sidebarDe = {
 
 const sidebarEn = {
   '/en/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation and profiles',link:'/en/projects/3d-printer-card/'}]}],
+  '/en/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, setup and verification',link:'/en/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/en/projects-mqtt/'}]}],
   '/en/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Setup and Chrome test',link:'/en/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/en/projects-mqtt/'}]}],
   '/en/projects/usb-extender/': [{ text: 'USB Extender', items: [
     { text: 'Overview and screenshots', link: '/en/projects/usb-extender/' },
@@ -805,6 +808,7 @@ const sidebarEn = {
       items: [
         { text: 'Overview', link: '/en/projects-mqtt/' },
         { text: 'Festtags-Card-Editor', link: '/en/projects/festtags-card-editor/' },
+        { text: 'UGSo MariaDB Hygiene Manager', link: '/en/projects/mariadb-hygiene-manager/' },
         { text: 'Dashboard User Manager', link: '/en/projects/dashboard-user-manager/' },
         { text: 'Sidebar Colors', link: '/en/projects/sidebar-colors/' },
         { text: 'Sidebar Manager', link: '/en/projects/sidebar-manager/' },
@@ -975,6 +979,7 @@ const sidebarEn = {
 
 const sidebarFr = {
   '/fr/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation et profils',link:'/fr/projects/3d-printer-card/'}]}],
+  '/fr/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, configuration et vérifications',link:'/fr/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/fr/projects-mqtt/'}]}],
   '/fr/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Installation et test Chrome',link:'/fr/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/fr/projects-mqtt/'}]}],
   '/fr/projects/usb-extender/': [{ text: 'USB Extender', items: [
     { text: 'Présentation et captures', link: '/fr/projects/usb-extender/' },
@@ -1014,6 +1019,7 @@ const sidebarFr = {
   '/fr/projects-mqtt/': [{ text: 'UGSo HA Apps', items: [
     { text: 'Vue d’ensemble', link: '/fr/projects-mqtt/' },
     { text: 'Festtags-Card-Editor', link: '/fr/projects/festtags-card-editor/' },
+    { text: 'UGSo MariaDB Hygiene Manager', link: '/fr/projects/mariadb-hygiene-manager/' },
     { text: 'Logic Studio', link: '/fr/projects/logic-studio/' },
     { text: 'Utilisateurs des tableaux de bord', link: '/fr/projects/dashboard-user-manager/' },
     { text: 'Couleurs du menu latéral', link: '/fr/projects/sidebar-colors/' },

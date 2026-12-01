@@ -134,12 +134,12 @@
       "source": "projects-mqtt/index.md",
       "target": "fr/projects-mqtt/index.md",
       "mode": "replace",
-      "source_sha256": "e8ee37ab3db0acfbc10a9869173cdcfb5fccb78a1d036e4dce26f63a9b9ea1f3",
-      "target_sha256": "5d2ead962a849e5bb9bd0d7df549901710c846ad5dfa753957fb4cb7e44ecef9",
+      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "target_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
       "source_code_blocks": 1,
       "target_code_blocks": 1,
-      "source_table_rows": 15,
-      "target_table_rows": 15
+      "source_table_rows": 16,
+      "target_table_rows": 16
     },
     {
       "source": "projects/fritzbox-to-mqtt/beispiele.md",
