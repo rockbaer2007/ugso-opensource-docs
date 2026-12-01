@@ -29,6 +29,16 @@ La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
 ### HA Logic Studio Pro 0.1.121–0.1.140
 
+#### 0.1.140 · Outils d’état {#zustandswerkzeuge}
+
+Blocks JS et JS/TS proposent **Exécuter une action et attendre l’état**, une vérification marche/arrêt avec branche inconnue distincte, des déclencheurs de maintien et de seuil avec hystérésis, ainsi que l’anti-rebond, la limitation de fréquence et leur annulation par nom. Cible et entité de retour sont sélectionnables séparément. Aucun nouvel essai automatique ni autorisation supplémentaire. Projets et démarrage automatique conservés ; Blocks A conserve les fonctions natives de HA.
+
+**Vérification locale :** 121 tests Node et 17 tests serveur réussis, dont exécution QuickJS réelle avec communication HA isolée, autorisations, délai, reconnexion, fonctions imbriquées et enregistrement DE/EN/FR.
+
+**Vérification sur .193 :** Après sauvegarde, la version 0.1.140 a passé les essais du 1er décembre 2026 : confirmation d’action, expiration du délai, erreur sans arrêt du projet, on/off/inconnu, maintien d’état, hystérésis et anti-rebond/limitation/annulation. Seules des entités virtuelles de test ont été utilisées ; leurs états et attributs ont ensuite été restaurés. Les options de l’app sont inchangées et les 64 projets existants préservés. Les nouveaux exemples restent arrêtés, sans démarrage automatique.
+
+[Guide des durées, limites et blocs](./user-guide/blocks-js#zustandswerkzeuge) · [ZIP / Changelog 0.1.140](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.140)
+
 #### 0.1.139 · Au démarrage du projet {#beim-projektstart}
 
 **Test pratique et valeurs des entités · 1er décembre 2026**

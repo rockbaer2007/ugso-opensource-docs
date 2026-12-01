@@ -27,6 +27,16 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 
 ### HA Logic Studio Pro 0.1.121–0.1.140
 
+#### 0.1.140 · Zustandswerkzeuge {#zustandswerkzeuge}
+
+Blocks JS und JS/TS bieten **Aktion ausführen und Zustand abwarten**, eine Ein/Aus-Prüfung mit eigenem Unbekannt-Zweig, Haltezeit-/Schwellwerttrigger mit Hysterese sowie benanntes Entprellen, Drosseln und Stoppen eines Zeitfilters. Aktionsziel und Rückmelde-Entität sind getrennt auswählbar. Keine automatische Wiederholung und keine neuen Freigaben. Bestehende Projekte und Autostart bleiben erhalten; Blocks A behält die nativen HA-Funktionen.
+
+**Lokal geprüft:** 121 Node- und 17 Server-Tests erfolgreich, einschließlich echter QuickJS-Ausführung mit isolierter HA-Kommunikation, Rechteprüfung, Timeout, Reconnect, verschachtelter Funktionen und DE/EN/FR-Speicherung.
+
+**Auf .193 geprüft:** Am 1. Dezember 2026 mit 0.1.140 nach Sicherung erfolgreich getestet: Aktionsbestätigung, Timeout, Fehler ohne Projektstopp, Ein/Aus/Unbekannt, Haltezeit, Hysterese und Entprellen/Drosseln/Stoppen. Nur virtuelle Testentitäten verwendet; anschließend Zustände und Attribute wiederhergestellt. App-Optionen unverändert, alle 64 bestehenden Projekte erhalten. Eigene Beispiele bleiben gestoppt, ohne Autostart.
+
+[Anleitung mit Zeitregeln, Grenzen und allen Bausteinen](./user-guide/blocks-js#zustandswerkzeuge) · [ZIP / Changelog 0.1.140](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.140)
+
 #### 0.1.139 · Beim Projektstart {#beim-projektstart}
 
 **Praxistest und Entitätswerte · 1. Dezember 2026**

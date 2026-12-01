@@ -1,5 +1,89 @@
 # Blocks JS
 
+## Zustandswerkzeuge · 0.1.140 {#zustandswerkzeuge}
+
+Die neuen Bausteine gelten für **Blocks JS** und die JS-/TS-Runtime. Blocks A
+behält seine nativen HA-Aktionen, Wartefunktionen sowie Zustands-/Zahlenauslöser.
+Bestehende Projekte werden nicht umgebaut. Vorhandene Lesefreigaben und
+WRITE-Freigaben gelten weiterhin; die Auswahl einer Entität erteilt keine Rechte.
+
+### Aktionen
+
+**Aktion ausführen und Zustand abwarten:** Aktionsziel und Aktion wählen,
+bei Bedarf einen Daten-/Objektbaustein anschließen. Unter **Beobachte** die
+Rückmelde-Entität wählen, Zielzustand als HA-Text (z. B. `on`) und Zeitlimit
+in Sekunden einstellen. Die Rückmeldung darf von einer anderen Entität stammen.
+**erreicht** läuft erst nach Annahme der Aktion und beobachtetem aktuellem
+Zielzustand. **Zeitlimit / Fehler** fängt Timeout, Ablehnung und Verbindungsabbruch
+ab. **Ergebnis der Zustandsaktion** liefert innerhalb dieser Zweige `success`,
+`timeout`, `action_error` oder `disconnected`. Danach geht der äußere Ablauf weiter.
+Es gibt keinen automatischen Wiederholungsversuch. Ein Timeout nimmt keine
+bereits gestartete Aktion zurück. Eine optimistische HA-Entität kann keine
+unabhängige Bestätigung der physischen Gerätebewegung liefern.
+
+### Konvertierung
+
+**Ein/Aus-Zustand prüfen** besitzt die Zweige **on**, **off** und
+**unbekannt / nicht verfügbar**. Er prüft beim Erreichen des Bausteins, ist kein
+Trigger. **Ein/Aus-Zustand von** liefert den Text `on`, `off` oder `unknown`.
+Alle anderen, fehlenden oder nicht verfügbaren Zustände ergeben `unknown`.
+Die vorhandenen Bausteine bleiben unverändert: **Wert von Entität** wandelt
+Schalterzustände in wahr/falsch um; **Zustand von Entität** liefert den Rohtext.
+
+### Trigger
+
+- **Wenn Zustand bestehen bleibt:** Entität, gewünschten Textzustand und
+  Haltezeit wählen. Erst ein nachfolgender Wechsel in diesen Zustand startet die
+  Zeit. Einmal nach ununterbrochener Haltezeit ausführen. Andere Zustände brechen
+  die Zeit ab; reine Attributänderungen setzen sie nicht zurück. `0` bedeutet
+  Ausführung direkt beim Wechsel. Kein impliziter Projektstart-Auslöser.
+- **Wenn Zahlenwert eine Schwelle kreuzt:** **über** oder **unter**, Schwelle
+  und nichtnegative Hysterese einstellen. Beispiel über `100`, Hysterese `5`:
+  auslösen bei `>100`, erst bei `<=95` wieder scharfschalten. Unter `100`:
+  auslösen bei `<100`, erst bei `>=105` wieder scharfschalten. Kein Startimpuls;
+  leere, unbekannte oder nicht numerische Werte lösen nicht aus. Nach ungültigen
+  Werten beginnt die Beobachtung mit einem gültigen Ausgangswert neu.
+
+### Timeouts
+
+- **Entprellen:** Letzten Aufruf nach einer Ruhezeit ausführen. Weitere Aufrufe
+  desselben Namens verschieben die Zeit und ersetzen den wartenden Inhalt.
+- **Drosseln:** Ersten Aufruf sofort ausführen, weitere im Zeitraum ignorieren.
+  Kein Nachlauf; ein noch laufender Callback desselben Namens wird nicht überlappt.
+- **Zeitfilter stoppen:** Wartendes Entprellen oder eine Drosselsperre aufheben.
+  Bereits laufende Aktionen können nicht zurückgenommen werden.
+
+Namen gelten pro Projekt; für unabhängige Abläufe unterschiedliche Namen wählen.
+Die äußeren Blöcke nach einem Zeitfilter warten nicht auf dessen Callback.
+Innerhalb des Callbacks bleiben Aktionen von oben nach unten geordnet.
+UI-Zeiten sind Sekunden, JS-/TS-Zeiten Millisekunden; höchstens 24 Stunden.
+Live-Timer werden ungefähr alle 50 ms geprüft, ohne Echtzeitgarantie. Projektstopp
+verwirft Timer. Verbindungsverlust verwirft wartende Filter und Haltezeiten und
+beendet Zustandsaktionen mit `disconnected`. Nach Wiederverbindung beginnt eine
+neue Beobachtung; keine nachgeholten Start-/Schwellwertimpulse. Keine persistente
+Zeitmessung über App-Neustarts.
+
+**Testlauf** verwendet virtuelle Zeit und ausdrücklich simulierte Zustandswechsel,
+keine echten Geräte. Der simulierte Erfolg ersetzt keinen Test der Rückmeldung
+eines realen Geräts. Neue API-Namen stehen auch unter **Skript-API anzeigen**.
+
+```js
+const result = await ha.actionAndWait('input_boolean.turn_on', 'input_boolean.example', {
+  entity: 'input_boolean.example', state: 'on', timeoutMs: 5000,
+});
+ha.log(result.reason);
+ha.log(ha.binaryStatus('input_boolean.example'));
+ha.onStateFor('binary_sensor.example', 'on', 3000, async () => {
+  ha.log('stable');
+});
+ha.onThreshold('sensor.example_power', 'above', 100, 5, async () => {
+  ha.log('threshold');
+});
+ha.debounce('example-debounce', 1000, async () => { ha.log('latest'); });
+ha.throttle('example-throttle', 1000, async () => { ha.log('first'); });
+ha.cancelGate('example-debounce', 'debounce');
+```
+
 ## Beim Projektstart {#beim-projektstart}
 
 ### Praxistest und Entitätswerte · 1. Dezember 2026

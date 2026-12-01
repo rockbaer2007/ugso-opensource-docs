@@ -1,5 +1,83 @@
 # Blocks JS
 
+## State tools · 0.1.140 {#zustandswerkzeuge}
+
+The new blocks apply to **Blocks JS** and the JS/TS runtime. Blocks A retains
+native HA actions, waits and state/numeric triggers. Existing projects are not
+converted. Existing read permissions and WRITE permissions still apply;
+selecting an entity grants no access.
+
+### Actions
+
+**Run action and await state:** select the action target and action, optionally
+connect an object/data block. Select the feedback entity under **Observe**, its
+raw HA target state (such as `on`) and a timeout in seconds. Feedback may come
+from another entity. **reached** runs after both action acceptance and observation
+of the current target state. **timeout / error** handles timeout, rejection and
+disconnection. **State action result**, inside these branches, returns `success`,
+`timeout`, `action_error` or `disconnected`. The outer sequence then continues.
+No automatic retry. A timeout does not undo an action already started. An
+optimistic HA entity cannot independently confirm a physical device movement.
+
+### Conversion
+
+**Check on/off status** has **on**, **off** and **unknown / unavailable** branches.
+It checks when reached; it is not a trigger. **On/off status of** returns the
+string `on`, `off` or `unknown`. Other, missing and unavailable states return
+`unknown`. Existing blocks are unchanged: **Value of entity** converts switch
+states to true/false; **State of entity** returns the raw text.
+
+### Triggers
+
+- **When state remains stable:** select an entity, target text state and hold
+  time. A subsequent transition into that state starts the timer. Runs once
+  after an uninterrupted hold time. Other states cancel it; attribute-only
+  changes do not reset it. `0` runs immediately on transition. No startup event.
+- **When a numeric value crosses a threshold:** choose **above** or **below**,
+  threshold and nonnegative hysteresis. Above `100`, hysteresis `5`: trigger at
+  `>100`, rearm only at `<=95`. Below `100`: trigger at `<100`, rearm at `>=105`.
+  No startup pulse. Empty, unknown and nonnumeric values never trigger. After
+  invalid values, observation restarts with a valid baseline.
+
+### Timeouts
+
+- **Debounce:** run the latest call after a quiet period. Further calls with
+  the same name postpone execution and replace its pending contents.
+- **Throttle:** run the first call immediately, ignore further calls during
+  the interval. No trailing call; no overlap with an active callback of that name.
+- **Cancel time filter:** cancel pending debounce or remove a throttle lock.
+  Already running actions cannot be undone.
+
+Names are project-local; use different names for independent sequences. Outer
+blocks following a time filter do not wait for its callback. Within callbacks,
+actions retain their top-to-bottom order. UI durations are seconds, JS/TS
+durations milliseconds; maximum 24 hours. Live timers are checked roughly every
+50 ms, without a real-time guarantee. Project stop discards timers. Disconnects
+discard pending filters and hold times and finish state actions with
+`disconnected`. Reconnection starts a new observation, with no catch-up startup
+or threshold pulses. Timers do not persist across app restarts.
+
+**Test run** uses virtual time and explicitly simulated state changes, not real
+devices. Simulated success does not replace checking a real device's feedback.
+New API names also appear under **Show script API**.
+
+```js
+const result = await ha.actionAndWait('input_boolean.turn_on', 'input_boolean.example', {
+  entity: 'input_boolean.example', state: 'on', timeoutMs: 5000,
+});
+ha.log(result.reason);
+ha.log(ha.binaryStatus('input_boolean.example'));
+ha.onStateFor('binary_sensor.example', 'on', 3000, async () => {
+  ha.log('stable');
+});
+ha.onThreshold('sensor.example_power', 'above', 100, 5, async () => {
+  ha.log('threshold');
+});
+ha.debounce('example-debounce', 1000, async () => { ha.log('latest'); });
+ha.throttle('example-throttle', 1000, async () => { ha.log('first'); });
+ha.cancelGate('example-debounce', 'debounce');
+```
+
 ## When project starts {#beim-projektstart}
 
 ### Practical test and entity values · 1 December 2026

@@ -3894,8 +3894,8 @@
       "target": "en/projects/logic-studio/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "6f4384d9c429b627e76dd7fc324ed728f5a0d6f3fb8803ff4a6c58ee03477fa4",
-      "target_sha256": "e2cef406d55e2b1c0c2b5d8e10e1cb988502ac3f710471b90aa4464bf02206ab",
+      "source_sha256": "1e27265572b58894a54b1b98688e30056093ede433219ca9a42cb730dfc659a9",
+      "target_sha256": "3fad7c23e0e29f2d71ff9ace99fd248a068dee8c0c5ce753a39f4fd4beb44f98",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3905,15 +3905,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/index.md",
       "target": "fr/projects/logic-studio/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "6f4384d9c429b627e76dd7fc324ed728f5a0d6f3fb8803ff4a6c58ee03477fa4",
-      "target_sha256": "686f8a661200eb6780ccbc09c5c51e9c28954f57a299b68c1acae41fbfa56ecb",
+      "source_sha256": "1e27265572b58894a54b1b98688e30056093ede433219ca9a42cb730dfc659a9",
+      "target_sha256": "75c6a0facaabc298e897a690dab875a387198e80e407a7b915f1c44ef841cc71",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3923,7 +3923,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide.md",
@@ -4000,8 +4000,8 @@
       "target": "en/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "en",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "99573aec015fb22906886af8801a7aa1cf1a6ea6480cd00b6935243d361bd225",
-      "target_sha256": "dcccb3e38dc7f31567aa41d12910d9cbca8c4caf8b7a2f9176785ac95922cbb6",
+      "source_sha256": "c8f04c8b2cb8457d7f8060cd7718fafe4e853ab8901c6d2378129cf075cbc68f",
+      "target_sha256": "48a73276f6205fcc0ea0f39d23b898011312b92185839ffa711f694ce94eef37",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4011,15 +4011,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "target": "fr/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "fr",
       "reviewed_at": "2026-12-01",
-      "source_sha256": "99573aec015fb22906886af8801a7aa1cf1a6ea6480cd00b6935243d361bd225",
-      "target_sha256": "8a1ac7dd14184ad06276ad04661c89a37353486898db6fee06c64df0bb8597d6",
+      "source_sha256": "c8f04c8b2cb8457d7f8060cd7718fafe4e853ab8901c6d2378129cf075cbc68f",
+      "target_sha256": "7b04ff9f387e6addc51050efe0cd682b3418a491c3c13c8f19bf1a97e47cf24c",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4029,7 +4029,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR additions: user-confirmed teich fake initialization (pump 150/0, lamp 16/0), boolean getState().val versus raw readState() on/off, save/stop/play and separate later change triggers. Checked against runtime/live-run.mjs and 0.1.139 test evidence. Blocks A native HA-start semantics and YAML-only live verification stated separately. Existing historical content unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",
@@ -4139,9 +4139,9 @@
       "source": "projects/logic-studio/user-guide/javascript.md",
       "target": "en/projects/logic-studio/user-guide/javascript.md",
       "locale": "en",
-      "reviewed_at": "2026-11-28",
-      "source_sha256": "23ecd0a767cea11f38b4312c3557a0f449991e74036ff9695c527caef91d49bd",
-      "target_sha256": "22ab945758c631d0b0b3df778649c000d196fdbd1d8dbb5fa4e35cccb505cfcf",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "0ca20ee2e506c9e071157907ffabbb9eb0bd893483bb43bab00afb4a9f79027a",
+      "target_sha256": "e9ec63e10a48221813b18b8ab0ac9999ada2e1be89683f8ae919cfdee94099fc",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4150,15 +4150,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide/javascript.md",
       "target": "fr/projects/logic-studio/user-guide/javascript.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-28",
-      "source_sha256": "23ecd0a767cea11f38b4312c3557a0f449991e74036ff9695c527caef91d49bd",
-      "target_sha256": "b05e501ad039bbd37f517216b307a5f76b8856c2f8e6356ee509a2dc956f7d14",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "0ca20ee2e506c9e071157907ffabbb9eb0bd893483bb43bab00afb4a9f79027a",
+      "target_sha256": "4ece2563f0088dbfb4852fc9dbda6d44d745796d9eb74f3b5a5e6d1bfcc0f871",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4169,7 +4170,7 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide/rules.md",
@@ -4213,9 +4214,9 @@
       "source": "projects/logic-studio/user-guide/typescript.md",
       "target": "en/projects/logic-studio/user-guide/typescript.md",
       "locale": "en",
-      "reviewed_at": "2026-11-28",
-      "source_sha256": "18d85a82420bf94f3f3e812b6a22356b37606f8b06ca7d6f5d24e7c2c5c3db52",
-      "target_sha256": "91bd7104ef6b5ce45215cd4705e5f725faf719b4f571be05a92cbad0fd3a2031",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "f5052274638786f8044977c2b5f465ad9bdd433673a8c55906a250d810528a50",
+      "target_sha256": "b8eb3300aac4ee5d027382aeba2d169eb60096e7bf4a79a35cfbc86d677865a3",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4224,15 +4225,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/logic-studio/user-guide/typescript.md",
       "target": "fr/projects/logic-studio/user-guide/typescript.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-28",
-      "source_sha256": "18d85a82420bf94f3f3e812b6a22356b37606f8b06ca7d6f5d24e7c2c5c3db52",
-      "target_sha256": "9ddd15c267cccbfbae4bd48336c3009146104f0452d3ddb778faaf52be61bd29",
+      "reviewed_at": "2026-12-01",
+      "source_sha256": "f5052274638786f8044977c2b5f465ad9bdd433673a8c55906a250d810528a50",
+      "target_sha256": "b9066b0386742fbbaa2eef634887cb949f877f04825fbf24f66a771b4c87f656",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4243,7 +4245,7 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.140 additions against released source e305f9fa: checked actions and feedback, on/off/unknown, stable state, strict thresholds and hysteresis, named debounce/throttle/cancel, timing units, permissions and restart/disconnect limits. Identical JS/TS example and API names checked. Local 121 Node plus 17 server tests and controlled .193 virtual-entity results documented separately; states/attributes restored, options and 64 pre-existing projects preserved. No new Blocks A or physical device test claimed."
     },
     {
       "source": "projects/mqtt-client/index.md",

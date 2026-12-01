@@ -1,5 +1,28 @@
 # JavaScript
 
+## Nouvelles fonctions d’état et de temporisation · 0.1.140
+
+Depuis **0.1.140**, JavaScript et TypeScript exposent aussi `ha.actionAndWait`, `ha.binaryStatus`, `ha.onStateFor`, `ha.onThreshold`, `ha.debounce`, `ha.throttle`, `ha.cancelGate`. Durées des API en millisecondes. Les actions d’état nécessitent les autorisations de lecture/écriture existantes. Le résultat contient ok et reason (success, timeout, action_error, disconnected).
+
+```js
+const result = await ha.actionAndWait('input_boolean.turn_on', 'input_boolean.example', {
+  entity: 'input_boolean.example', state: 'on', timeoutMs: 5000,
+});
+ha.log(result.reason);
+ha.log(ha.binaryStatus('input_boolean.example'));
+ha.onStateFor('binary_sensor.example', 'on', 3000, async () => {
+  ha.log('stable');
+});
+ha.onThreshold('sensor.example_power', 'above', 100, 5, async () => {
+  ha.log('threshold');
+});
+ha.debounce('example-debounce', 1000, async () => { ha.log('latest'); });
+ha.throttle('example-throttle', 1000, async () => { ha.log('first'); });
+ha.cancelGate('example-debounce', 'debounce');
+```
+
+[Guide des durées, limites et blocs](./blocks-js#zustandswerkzeuge)
+
 Depuis **0.1.136**, les API d’écriture HA renvoient des promesses. Pour garantir l’ordre, utiliser `await ha.setSensorState("sensor.example", 1.5);` puis lire avec `ha.readState("sensor.example")`. L’API du capteur attend la confirmation HA et fournit la valeur confirmée dans l’état lisible. `await ha.callAction(...)` attend l’acceptation de la demande, pas un mouvement physique de l’appareil. Temporisateurs et callbacks explicites restent des continuations indépendantes. 99 tests locaux réussis ; Test réel supplémentaire le 28 novembre 2026 après sauvegarde complète sur HA 2026.11.3 (.193, port 80) : branches d’état/d’attribut de Blocks JS, écriture avant débogage, saisie décimale sans Entrée, avertissement d’ancien code et effacement du journal. Valeurs de test restaurées, projets et autorisations conservés ; exemples arrêtés. [Résultats du test réel](../#zustandstrigger-reihenfolge).
 
 ## Premier exemple

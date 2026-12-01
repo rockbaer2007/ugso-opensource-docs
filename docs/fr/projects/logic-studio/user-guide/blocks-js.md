@@ -1,5 +1,87 @@
 # Blocks JS
 
+## Outils d’état · 0.1.140 {#zustandswerkzeuge}
+
+Les nouveaux blocs concernent **Blocks JS** et le runtime JS/TS. Blocks A conserve
+les actions, attentes et déclencheurs d’état/numériques natifs de HA. Les projets
+existants ne sont pas convertis. Les autorisations de lecture et WRITE restent
+nécessaires ; sélectionner une entité n’accorde aucun accès.
+
+### Actions
+
+**Exécuter une action et attendre l’état** : choisir la cible et l’action,
+connecter éventuellement un bloc de données/objet. Choisir l’entité de retour
+sous **Observer**, son état HA brut (par exemple `on`) et le délai maximal en
+secondes. Le retour peut provenir d’une autre entité. **atteint** s’exécute après
+l’acceptation et l’observation de l’état cible actuel. **délai / erreur** gère
+l’expiration, le refus et la déconnexion. **Résultat de l’action d’état**, dans
+ces branches, renvoie `success`, `timeout`, `action_error` ou `disconnected`.
+La séquence extérieure continue ensuite. Aucun nouvel essai automatique.
+Un délai expiré n’annule pas une action déjà lancée. Une entité HA optimiste ne
+confirme pas indépendamment un mouvement physique.
+
+### Conversion
+
+**Vérifier l’état marche/arrêt** contient **on**, **off** et
+**inconnu / indisponible**. Il vérifie quand il est atteint, sans déclencheur.
+**État marche/arrêt de** renvoie `on`, `off` ou `unknown`. Les états autres,
+absents ou indisponibles donnent `unknown`. Les blocs existants restent inchangés :
+**Valeur de l’entité** convertit les états d’interrupteur en vrai/faux ;
+**État de l’entité** fournit le texte brut.
+
+### Déclencheurs
+
+- **Si un état reste stable** : choisir l’entité, le texte cible et la durée.
+  Un changement ultérieur vers cet état démarre la durée. Une seule exécution
+  après maintien continu. Autres états : annulation ; changements d’attributs
+  seuls : aucun redémarrage de la durée. `0` exécute au changement. Aucun
+  déclenchement initial.
+- **Si une valeur numérique franchit un seuil** : choisir **au-dessus** ou
+  **en dessous**, seuil et hystérésis positive ou nulle. Au-dessus de `100`,
+  hystérésis `5` : déclencher à `>100`, réarmer à `<=95`. En dessous de `100` :
+  déclencher à `<100`, réarmer à `>=105`. Aucune impulsion initiale ; valeurs
+  vides, inconnues ou non numériques ignorées. Après une valeur invalide,
+  l’observation reprend avec une valeur initiale valide.
+
+### Minuteurs
+
+- **Anti-rebond** : dernier appel après une période calme. Un nouvel appel du
+  même nom repousse l’exécution et remplace le contenu en attente.
+- **Limiter la fréquence** : premier appel immédiat, suivants ignorés pendant
+  l’intervalle. Aucun appel final ni chevauchement avec un callback encore actif.
+- **Annuler le filtre temporel** : supprimer l’anti-rebond en attente ou le
+  verrou de limitation. Les actions déjà lancées ne peuvent pas être annulées.
+
+Noms propres au projet : choisir des noms distincts pour des séquences indépendantes.
+Les blocs extérieurs suivants n’attendent pas le callback ; à l’intérieur,
+l’ordre des actions reste de haut en bas. Durées UI en secondes, JS/TS en
+millisecondes ; maximum 24 heures. Vérification des minuteurs réels environ
+toutes les 50 ms, sans garantie temps réel. L’arrêt du projet supprime les minuteurs.
+Une déconnexion supprime filtres et durées en attente et termine les actions
+d’état avec `disconnected`. La reconnexion démarre une nouvelle observation,
+sans impulsion de rattrapage. Aucune persistance des durées après redémarrage.
+
+**Test** utilise du temps virtuel et des changements explicitement simulés,
+aucun appareil réel. Un succès simulé ne valide pas le retour d’un appareil réel.
+Les nouvelles API figurent aussi dans **Afficher l’API du script**.
+
+```js
+const result = await ha.actionAndWait('input_boolean.turn_on', 'input_boolean.example', {
+  entity: 'input_boolean.example', state: 'on', timeoutMs: 5000,
+});
+ha.log(result.reason);
+ha.log(ha.binaryStatus('input_boolean.example'));
+ha.onStateFor('binary_sensor.example', 'on', 3000, async () => {
+  ha.log('stable');
+});
+ha.onThreshold('sensor.example_power', 'above', 100, 5, async () => {
+  ha.log('threshold');
+});
+ha.debounce('example-debounce', 1000, async () => { ha.log('latest'); });
+ha.throttle('example-throttle', 1000, async () => { ha.log('first'); });
+ha.cancelGate('example-debounce', 'debounce');
+```
+
 ## Au démarrage du projet {#beim-projektstart}
 
 ### Test pratique et valeurs des entités · 1er décembre 2026
