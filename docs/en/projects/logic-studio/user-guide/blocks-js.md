@@ -1,5 +1,105 @@
 # Blocks JS
 
+## Project data, responses and calendars · 0.1.141 {#projekt-daten-antworten-kalender}
+
+The eight new blocks apply to **Blocks JS** and the same APIs to **JS/TS**.
+Blocks A retains native HA features. Existing projects, options and permissions
+are neither migrated nor automatically expanded.
+
+### System: virtual data points
+
+**Define virtual data point** accepts a technical key, display name, type
+**Number / Text / Boolean**, unit and initial value. Units are allowed only for
+numbers. Connect a value block of the matching type. **Persist value** defaults
+to enabled. Then use **Set data point**, **Data point value** and **Data point
+HA entity**. Definition and writing await confirmation; following blocks read
+the confirmed value. Decimal values are preserved.
+
+Each user and project has its own namespace:
+`sensor.logic_studio_<project-id>_<key>`. WRITE for that specific entity is
+required; a permission error includes its ID. Existing sensors belonging to
+others are not overwritten. At most 32 points per project, four concurrent
+requests; text values up to 255 characters. Keys use lowercase letters, digits
+and underscores, start with a letter and have at most 48 characters.
+
+Persistent values are stored atomically in **app data**, isolated by user and
+project. Defining again after a project/app restart restores the saved value,
+not the initial value. Define under **When project starts** and enable existing
+project autostart if needed. Nonpersistent points use the initial value in a
+fresh runtime. Changing an existing point’s type or persistence mode requires
+a new key; existing stored values are not deleted.
+
+This creates an app-managed **HA state**, not a registered integration sensor
+or a physical device command. After HA restarts, the next definition publishes
+it again. Manual changes in HA developer tools do not change the stored app
+value. Project JSON contains definitions, not private saved values. A copy as a
+new project receives a new namespace. Include app data in backups.
+
+### Sendto: notification with responses
+
+**Notification with responses** requires an existing `notify.mobile_app_…`
+Companion service, message and optional title. Use the **gear** to add, remove
+or reorder one to three buttons; labels and connected actions stay together
+when reordered. Every branch has a unique technical response key and visible
+button label.
+
+Requires WRITE for the notification service and EVENT for
+`mobile_app_notification_action`. Permissions are never enabled automatically.
+Event monitoring starts before sending. Each request gets unique response IDs:
+another request’s response or a later second click cannot rerun its branch.
+It awaits send acceptance and the matching response. The outer sequence continues
+after a response, timeout or error.
+
+**Notification result** is available only inside the branches: reason
+`response`, `timeout`, `error` or `disconnected`, response key and error text.
+Editor durations are seconds, JS/TS durations milliseconds. At most four pending
+requests; timeout from 50 ms to 24 hours. Project stop/restart discards pending
+responses; disconnection returns `disconnected`. This does not remove a
+notification already sent to a phone. Delivery and button display depend on
+the Companion app and device settings.
+
+### Date and time: calendar events
+
+**Query calendar events** uses HA entity selection for `calendar.…`, start, end
+and optional **Title contains**. Matching ignores case; an empty filter accepts
+all titles. Supply dates, epoch milliseconds or ISO strings with an explicit
+time zone. At most 366 days and 1000 events per query; oversized responses fail
+rather than being silently truncated. READ only; no event changes.
+
+Inside the success branch, **Calendar result → Events** provides a list of
+`summary`, `start`, `end`, `allDay`, `description` and `location`. An empty list
+is success. Use **Error text** in the error branch. All-day start/end dates are
+preserved; their end date is exclusive. HA resolves range boundaries and
+recurrences for the requested period. Process results using list/object blocks.
+Calendar integrations must already be configured.
+
+**Test run** explicitly simulates data points, one sample event and the first
+notification response. It saves no persistent values, reads no real calendar
+and sends nothing to a phone.
+
+### JS / TS
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+[HA REST API](https://developers.home-assistant.io/docs/api/rest/)
+· [HA Calendar](https://www.home-assistant.io/integrations/calendar/)
+· [Companion notifications](https://companion.home-assistant.io/docs/notifications/actionable-notifications/)
+
 ## State tools · 0.1.140 {#zustandswerkzeuge}
 
 The new blocks apply to **Blocks JS** and the JS/TS runtime. Blocks A retains

@@ -1,5 +1,108 @@
 # Blocks JS
 
+## Données de projet, réponses et calendriers · 0.1.141 {#projekt-daten-antworten-kalender}
+
+Les huit nouveaux blocs concernent **Blocks JS**, avec les mêmes API en **JS/TS**.
+Blocks A conserve ses fonctions HA natives. Projets, options et autorisations
+existants ne sont ni migrés ni élargis automatiquement.
+
+### Système : points de données virtuels
+
+**Définir un point virtuel** accepte une clé technique, un nom, un type
+**Nombre / Texte / Booléen**, une unité et une valeur initiale. Unité uniquement
+pour les nombres. Relier un bloc de valeur du type correspondant. **Conserver
+la valeur** est activé par défaut. Utiliser ensuite **Définir la valeur**,
+**Valeur du point** et **Entité HA du point**. Définition et écriture attendent
+la confirmation ; les blocs suivants lisent la valeur confirmée. Décimales conservées.
+
+Chaque utilisateur et projet dispose de son espace :
+`sensor.logic_studio_<identifiant-projet>_<clé>`. WRITE requis pour cette entité ;
+un refus indique son identifiant. Aucun capteur appartenant à un tiers n’est
+écrasé. Maximum 32 points par projet, quatre requêtes simultanées ; texte limité
+à 255 caractères. Clés : lettres minuscules, chiffres et soulignements, une
+lettre au début, 48 caractères maximum.
+
+Les valeurs persistantes sont enregistrées atomiquement dans les **données de
+l’app**, séparées par utilisateur et projet. Après redémarrage du projet/de
+l’app, une nouvelle définition restaure la valeur enregistrée, pas la valeur
+initiale. Définir sous **Au démarrage du projet** et activer le démarrage
+automatique existant si nécessaire. Sans persistance, une nouvelle exécution
+reprend la valeur initiale. Changer le type ou le mode de stockage d’un point
+existant nécessite une autre clé ; aucune ancienne valeur n’est supprimée.
+
+Il s’agit d’un **état HA** géré par l’app, pas d’un capteur enregistré par une
+intégration ni d’une commande physique. Après redémarrage de HA, la prochaine
+définition le publie à nouveau. Une modification manuelle dans les outils HA
+ne change pas la valeur stockée. Le JSON du projet contient les définitions,
+pas les valeurs privées. Copier en nouveau projet crée un nouvel espace.
+Inclure les données de l’app dans les sauvegardes.
+
+### Sendto : notification avec réponses
+
+**Notification avec réponses** nécessite un service Companion existant
+`notify.mobile_app_…`, un message et éventuellement un titre. L’**engrenage**
+permet d’ajouter, supprimer ou réordonner un à trois boutons ; leurs libellés
+et actions connectées restent associés. Chaque branche possède une clé de
+réponse technique unique et un libellé visible.
+
+WRITE requis pour le service et EVENT pour `mobile_app_notification_action`.
+Aucune autorisation activée automatiquement. La surveillance démarre avant
+l’envoi. Chaque demande possède ses identifiants : une réponse à une autre
+demande ou un deuxième clic tardif ne relance pas sa branche. Attente de
+l’acceptation d’envoi et de la réponse correspondante ; la séquence extérieure
+continue après réponse, expiration ou erreur.
+
+**Résultat de notification** est disponible uniquement dans les branches :
+motif `response`, `timeout`, `error` ou `disconnected`, clé de réponse et message
+d’erreur. Durées en secondes dans l’éditeur, millisecondes en JS/TS. Maximum
+quatre demandes en attente ; délai de 50 ms à 24 heures. Arrêt/redémarrage du
+projet : attente abandonnée ; déconnexion : `disconnected`. Cela n’efface pas
+une notification déjà envoyée. Livraison et affichage des boutons dépendent
+de l’app Companion et des réglages du téléphone.
+
+### Date et heure : événements de calendrier
+
+**Consulter le calendrier** utilise la sélection HA de `calendar.…`, début, fin
+et filtre facultatif **Titre contient**. Recherche sans distinction de casse ;
+filtre vide : tous les titres. Dates, millisecondes depuis l’époque ou texte ISO
+avec fuseau explicite. Maximum 366 jours et 1000 événements ; une réponse trop
+grande échoue sans être tronquée silencieusement. READ uniquement, aucune
+modification d’événement.
+
+Dans la branche de succès, **Résultat du calendrier → Événements** fournit une
+liste avec `summary`, `start`, `end`, `allDay`, `description` et `location`.
+Liste vide : succès. **Message d’erreur** dans l’autre branche. Dates entières
+conservées ; date de fin exclusive. HA résout les limites et récurrences pour
+la période demandée. Utiliser les blocs de listes/objets pour les résultats.
+Les intégrations de calendrier doivent déjà être configurées.
+
+**Test** simule explicitement les points, un événement d’exemple et la première
+réponse de notification. Aucun stockage persistant, aucune lecture de vrai
+calendrier, aucun envoi à un téléphone.
+
+### JS / TS
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+[HA REST API](https://developers.home-assistant.io/docs/api/rest/)
+· [HA Calendar](https://www.home-assistant.io/integrations/calendar/)
+· [Companion notifications](https://companion.home-assistant.io/docs/notifications/actionable-notifications/)
+
 ## Outils d’état · 0.1.140 {#zustandswerkzeuge}
 
 Les nouveaux blocs concernent **Blocks JS** et le runtime JS/TS. Blocks A conserve

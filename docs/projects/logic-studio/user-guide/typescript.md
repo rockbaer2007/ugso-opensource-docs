@@ -1,5 +1,33 @@
 # TypeScript
 
+## Projektdaten, Antworten und Kalender · 0.1.141
+
+Acht neue Bausteine für Blocks JS und passende JS-/TS-APIs: virtuelle Datenpunkte mit Name, Typ, Einheit, Startwert und dauerhafter Speicherung; Companion-Benachrichtigungen mit ein bis drei Antwortzweigen über Zahnrad; lesende Kalenderabfragen mit Zeitraum und Titelfilter. Bestehende Projekte und Freigaben bleiben erhalten. Blocks A nutzt seine nativen HA-Funktionen.
+
+Die Zeiten in JS/TS sind Millisekunden. Definitionen stellen gespeicherte Werte beim nächsten Projektstart wieder her; App-Daten mitsichern. Benachrichtigungen erfordern einen Companion-Dienst mit WRITE-/EVENT-Freigabe. Kalenderabfragen sind ausschließlich lesend mit READ.
+
+`ha.defineDataPoint`, `ha.setDataPoint`, `ha.getDataPoint`, `ha.dataPointEntity`, `ha.notifyWithActions`, `ha.calendarEvents`.
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+
+[Vollständige Anleitung und Grenzen](./blocks-js#projekt-daten-antworten-kalender)
+
 ## Neue Zustands- und Zeitfunktionen · 0.1.140
 
 Seit **0.1.140** stehen auch in JavaScript und TypeScript `ha.actionAndWait`, `ha.binaryStatus`, `ha.onStateFor`, `ha.onThreshold`, `ha.debounce`, `ha.throttle`, `ha.cancelGate` bereit. Zeiten in diesen APIs sind Millisekunden. Zustandsaktionen benötigen die vorhandenen Lese-/Schreibfreigaben. Das Ergebnis enthält ok sowie reason (success, timeout, action_error, disconnected).

@@ -1,5 +1,110 @@
 # Blocks JS
 
+## Projektdaten, Antworten und Kalender · 0.1.141 {#projekt-daten-antworten-kalender}
+
+Die acht neuen Bausteine gelten für **Blocks JS** und dieselben APIs für **JS/TS**.
+Blocks A behält seine nativen HA-Funktionen. Projekte, Optionen und Freigaben
+werden nicht migriert oder automatisch erweitert.
+
+### System: virtuelle Datenpunkte
+
+**Virtuellen Datenpunkt definieren** legt einen Datenpunkt mit technischem
+Schlüssel, Anzeigename, Typ **Zahl / Text / Logikwert**, Einheit und Startwert an.
+Die Einheit ist nur für Zahlen erlaubt. Den Startwert als passenden Wertbaustein
+anschließen. **Dauerhaft speichern** ist standardmäßig eingeschaltet.
+Danach **Datenpunkt setzen**, **Wert des Datenpunkts** und **HA-Entität des
+Datenpunkts** verwenden. Definieren und Setzen warten auf Bestätigung; nachfolgende
+Blöcke lesen den bestätigten Wert. Dezimalzahlen bleiben erhalten.
+
+Jeder Benutzer und jedes Projekt erhält einen eigenen Namensraum:
+`sensor.logic_studio_<Projektkennung>_<Schlüssel>`. WRITE für diese konkrete
+Entität ist erforderlich; bei fehlender Freigabe nennt die Fehlermeldung die ID.
+Bestehende fremde Sensoren werden nicht überschrieben. Maximal 32 Datenpunkte
+pro Projekt, vier gleichzeitige Aufträge; Textwerte höchstens 255 Zeichen.
+Technische Schlüssel: Kleinbuchstaben, Zahlen und Unterstriche, beginnend mit
+einem Buchstaben, maximal 48 Zeichen.
+
+Dauerhafte Werte liegen atomar in den **App-Daten**, getrennt nach Benutzer und
+Projekt. Beim nächsten Definieren nach Projekt-/App-Neustart wird der gespeicherte
+Wert wiederhergestellt, nicht erneut der Startwert. Dafür das Definieren unter
+**Beim Projektstart** verwenden und bei Bedarf den bestehenden Projekt-Autostart
+aktivieren. Ohne dauerhafte Speicherung gilt nach einem neuen Runtime-Start
+wieder der Startwert. Typ oder Speicherart eines bestehenden Punktes ändern
+erfordert einen neuen Schlüssel; vorhandene gespeicherte Werte werden nicht gelöscht.
+
+Dies erzeugt einen von der App verwalteten **HA-Zustand**, keinen registrierten
+Integrationssensor und keinen physischen Gerätebefehl. Nach HA-Neustart wird er
+beim nächsten Definieren wieder veröffentlicht. Manuelle Änderungen in den
+HA-Entwicklerwerkzeugen ändern den gespeicherten App-Wert nicht. Projekt-JSON
+enthält die Definition, nicht die privaten gespeicherten Werte. Eine Kopie als
+neues Projekt bekommt einen neuen Namensraum. App-Daten im Backup einschließen.
+
+### Sendto: Benachrichtigung mit Antworten
+
+**Benachrichtigung mit Antworten** benötigt einen vorhandenen Companion-Dienst
+`notify.mobile_app_…`, Nachricht und optionalen Titel. Über das **Zahnrad** eine
+bis drei Schaltflächen hinzufügen, entfernen oder umordnen; Texte und verbundene
+Aktionen bleiben beim Umordnen zusammen. Jeder Zweig hat einen eindeutigen
+technischen Antwortschlüssel und einen sichtbaren Schaltflächentext.
+
+Erforderlich sind WRITE für den Benachrichtigungsdienst und EVENT für
+`mobile_app_notification_action`. Es werden keine Freigaben automatisch gesetzt.
+Die Ereignisüberwachung beginnt vor dem Senden. Jede Anfrage bekommt eigene
+Antwort-IDs: Eine Antwort eines anderen Aufrufs oder ein späterer zweiter Klick
+führt den Zweig nicht erneut aus. Es wird auf Sendeannahme und passende Antwort
+gewartet. Der äußere Ablauf geht nach Antwort, Zeitlimit oder Fehler weiter.
+
+**Benachrichtigungsergebnis** ist nur innerhalb der Zweige verfügbar: Grund
+`response`, `timeout`, `error` oder `disconnected`, Antwortschlüssel und Fehlertext.
+Zeiten im Editor sind Sekunden, in JS/TS Millisekunden. Maximal vier wartende
+Anfragen, Zeitlimit 50 ms bis 24 Stunden. Projektstopp/Neustart verwirft wartende
+Antworten; Verbindungsabbruch liefert `disconnected`. Die bereits versendete
+Benachrichtigung wird dadurch nicht vom Telefon entfernt. Smartphone-Zustellung
+und Anzeige der Schaltflächen hängen von Companion-App und Geräteeinstellungen ab.
+
+### Datum und Zeit: Kalendertermine
+
+**Kalendertermine abfragen** verwendet die HA-Entitätenauswahl für `calendar.…`,
+Start, Ende und optional **Titel enthält**. Groß-/Kleinschreibung wird ignoriert,
+ein leerer Filter nimmt alle Titel. Zeitpunkte als Datum, Zeitstempel in
+Millisekunden oder ISO-Text mit ausdrücklicher Zeitzone angeben. Maximal 366 Tage
+und 1000 Termine je Abfrage; größere Antworten erzeugen einen Fehler statt einer
+unbemerkten Kürzung. Nur READ erforderlich, keinerlei Terminänderungen.
+
+Im Erfolgszweig liefert **Kalenderergebnis → Termine** eine Liste mit `summary`,
+`start`, `end`, `allDay`, `description` und `location`. Eine leere Liste ist Erfolg.
+Im Fehlerzweig **Fehlertext** verwenden. Ganztägige Anfangs-/Enddaten bleiben
+unverändert; ihr Enddatum ist exklusiv. Zeitgrenzen und Wiederholungen löst der
+HA-Kalender für den angefragten Zeitraum auf. Zur Verarbeitung Listen-/Objektblöcke
+verwenden. Vorhandene Kalender müssen eingerichtet sein.
+
+**Testlauf** verwendet ausdrücklich simulierte Datenpunkte, einen Beispieltermin
+und die erste Benachrichtigungsantwort. Er schreibt keine dauerhaften Werte,
+liest keinen echten Kalender und sendet nichts an ein Telefon.
+
+### JS / TS
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+[HA REST API](https://developers.home-assistant.io/docs/api/rest/)
+· [HA Calendar](https://www.home-assistant.io/integrations/calendar/)
+· [Companion notifications](https://companion.home-assistant.io/docs/notifications/actionable-notifications/)
+
 ## Zustandswerkzeuge · 0.1.140 {#zustandswerkzeuge}
 
 Die neuen Bausteine gelten für **Blocks JS** und die JS-/TS-Runtime. Blocks A

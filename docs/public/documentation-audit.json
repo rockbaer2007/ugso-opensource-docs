@@ -9709,9 +9709,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "1e27265572b58894a54b1b98688e30056093ede433219ca9a42cb730dfc659a9",
-          "words": 12282,
-          "headings": 24,
+          "sha256": "27d577003a8ef31ecc1f4da35e6f415db0d719d8c9c3e8d11e81c0dc3171c093",
+          "words": 12475,
+          "headings": 25,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9757,6 +9757,7 @@
             "0.1.138",
             "0.1.139",
             "0.1.140",
+            "0.1.141",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9818,9 +9819,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "3fad7c23e0e29f2d71ff9ace99fd248a068dee8c0c5ce753a39f4fd4beb44f98",
-          "words": 13001,
-          "headings": 24,
+          "sha256": "274f20461edd9a210a754e93c2c919468b48466e0c188a1243f6ca1c10a26720",
+          "words": 13217,
+          "headings": 25,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9866,6 +9867,7 @@
             "0.1.138",
             "0.1.139",
             "0.1.140",
+            "0.1.141",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9940,9 +9942,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "75c6a0facaabc298e897a690dab875a387198e80e407a7b915f1c44ef841cc71",
-          "words": 14789,
-          "headings": 24,
+          "sha256": "b10ff8063a16ce3b05f015a5416555a8971345ee3874c3a9c11b619448aae51e",
+          "words": 15015,
+          "headings": 25,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9988,6 +9990,7 @@
             "0.1.138",
             "0.1.139",
             "0.1.140",
+            "0.1.141",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10233,10 +10236,10 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "c8f04c8b2cb8457d7f8060cd7718fafe4e853ab8901c6d2378129cf075cbc68f",
-          "words": 2293,
-          "headings": 25,
-          "examples": 2,
+          "sha256": "fc4f2c6b36b6d5b284f167ccef83495c5bf34a117f83d14ca470ad83bffcf16a",
+          "words": 2946,
+          "headings": 30,
+          "examples": 3,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10245,6 +10248,7 @@
             "0.1.137",
             "0.1.138",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10252,10 +10256,10 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "48a73276f6205fcc0ea0f39d23b898011312b92185839ffa711f694ce94eef37",
-          "words": 2316,
-          "headings": 25,
-          "examples": 2,
+          "sha256": "36ff7b71b275e5074961d2ca7702643b34ab10028ba8276aa6c4bdac0cc56ea4",
+          "words": 2990,
+          "headings": 30,
+          "examples": 3,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10264,6 +10268,7 @@
             "0.1.137",
             "0.1.138",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10289,10 +10294,10 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "7b04ff9f387e6addc51050efe0cd682b3418a491c3c13c8f19bf1a97e47cf24c",
-          "words": 2574,
-          "headings": 25,
-          "examples": 2,
+          "sha256": "462edb6c5489f15fbccd95e903e93cef08318d5e5715caca63f6b8b2ad1b6545",
+          "words": 3281,
+          "headings": 30,
+          "examples": 3,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10301,6 +10306,7 @@
             "0.1.137",
             "0.1.138",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10550,13 +10556,14 @@
         "de": {
           "path": "projects/logic-studio/user-guide/javascript.md",
           "status": "content-present",
-          "sha256": "0ca20ee2e506c9e071157907ffabbb9eb0bd893483bb43bab00afb4a9f79027a",
-          "words": 405,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "9006b6f0fabf9c0e7c7dead4366ac26682aafb8da4eca7c8bae2dea74e3b7385",
+          "words": 517,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10564,13 +10571,14 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/javascript.md",
           "status": "content-present",
-          "sha256": "e9ec63e10a48221813b18b8ab0ac9999ada2e1be89683f8ae919cfdee94099fc",
-          "words": 390,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "b9976a64f4978166978c7b9f731fc9b71c816d64514ae152f7a5e26fe1f5e7c1",
+          "words": 508,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10596,13 +10604,14 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/javascript.md",
           "status": "content-present",
-          "sha256": "4ece2563f0088dbfb4852fc9dbda6d44d745796d9eb74f3b5a5e6d1bfcc0f871",
-          "words": 421,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "606bc97b3cd461ffd11f9e41fb304e52cae1fb96b8d5065be049f9c3e307fbe9",
+          "words": 541,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10704,13 +10713,14 @@
         "de": {
           "path": "projects/logic-studio/user-guide/typescript.md",
           "status": "content-present",
-          "sha256": "f5052274638786f8044977c2b5f465ad9bdd433673a8c55906a250d810528a50",
-          "words": 413,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "fa523ded5a69a80e3ec3ff27f87325e6773edf921dfca59e414e2f8860b3a85b",
+          "words": 525,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10718,13 +10728,14 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/typescript.md",
           "status": "content-present",
-          "sha256": "b8eb3300aac4ee5d027382aeba2d169eb60096e7bf4a79a35cfbc86d677865a3",
-          "words": 398,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "4a64ac14e9886b602879b146354591b22458c5a8bd806904aa569beb3823cc4c",
+          "words": 516,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10750,13 +10761,14 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/typescript.md",
           "status": "content-present",
-          "sha256": "b9066b0386742fbbaa2eef634887cb949f877f04825fbf24f66a771b4c87f656",
-          "words": 436,
-          "headings": 11,
-          "examples": 1,
+          "sha256": "601f33005c400e9b638ffd68f83b60c957ad1a9ea208e8129abc78f898dd3caf",
+          "words": 556,
+          "headings": 12,
+          "examples": 2,
           "versions": [
             "0.1.136",
             "0.1.140",
+            "0.1.141",
             "2026.11.3"
           ],
           "unresolved_local_references": [],

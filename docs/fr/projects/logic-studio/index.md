@@ -27,7 +27,19 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.140
+### HA Logic Studio Pro 0.1.121–0.1.141
+
+#### 0.1.141 · Données de projet, réponses et calendriers {#projekt-daten-antworten-kalender}
+
+Huit nouveaux blocs Blocks JS et les API JS/TS correspondantes : points virtuels avec nom, type, unité, valeur initiale et persistance ; notifications Companion avec un à trois boutons et branches via engrenage ; requêtes de calendrier en lecture seule avec période et filtre de titre. Projets et autorisations existants conservés. Blocks A garde ses fonctions HA natives.
+
+141 tests Node et 18 tests serveur réussis, dont exécution QuickJS réelle, restauration des décimales, attribution des réponses, réorganisation par engrenage avec actions connectées et filtrage du calendrier.
+
+**Vérification sur .193 :** Après sauvegarde, le 1er décembre 2026, version 0.1.141 : points 33.25, true et « halb », restauration de 33.25 après redémarrage de l’app au lieu de la valeur initiale 0.5, deux événements et un résultat filtré par titre. Erreur de notification interceptée, exécution poursuivie. Aucun service Companion configuré ; livraison et clics sur téléphone non testés en réel. Options et tous les projets enregistrés conservés. Nouvel exemple arrêté, démarrage automatique désactivé.
+
+Un catalogue dédié des blocs dans Logic Studio, avec images et descriptions des fonctions, est prévu comme étape distincte.
+
+[Guide complet et limites](./user-guide/blocks-js#projekt-daten-antworten-kalender) · [ZIP / Changelog 0.1.141](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.141)
 
 #### 0.1.140 · Outils d’état {#zustandswerkzeuge}
 

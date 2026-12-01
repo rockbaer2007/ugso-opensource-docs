@@ -1,5 +1,33 @@
 # TypeScript
 
+## Project data, responses and calendars · 0.1.141
+
+Eight new Blocks JS additions and matching JS/TS APIs: virtual data points with name, type, unit, initial value and persistence; Companion notifications with one to three response branches configured through a gear; read-only calendar queries with time/title filters. Existing projects and permissions are preserved. Blocks A retains native HA features.
+
+JS/TS durations are milliseconds. Definitions restore saved values on the next project start; back up app data. Notifications require a Companion service with WRITE/EVENT permissions. Calendar queries are read-only and require READ.
+
+`ha.defineDataPoint`, `ha.setDataPoint`, `ha.getDataPoint`, `ha.dataPointEntity`, `ha.notifyWithActions`, `ha.calendarEvents`.
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+
+[Complete guide and limitations](./blocks-js#projekt-daten-antworten-kalender)
+
 ## New state and timing functions · 0.1.140
 
 Since **0.1.140**, JavaScript and TypeScript also expose `ha.actionAndWait`, `ha.binaryStatus`, `ha.onStateFor`, `ha.onThreshold`, `ha.debounce`, `ha.throttle`, `ha.cancelGate`. API durations use milliseconds. State actions require existing read/write permissions. Results contain ok and reason (success, timeout, action_error, disconnected).

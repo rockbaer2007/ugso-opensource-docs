@@ -1,5 +1,33 @@
 # TypeScript
 
+## Données de projet, réponses et calendriers · 0.1.141
+
+Huit nouveaux blocs Blocks JS et les API JS/TS correspondantes : points virtuels avec nom, type, unité, valeur initiale et persistance ; notifications Companion avec un à trois boutons et branches via engrenage ; requêtes de calendrier en lecture seule avec période et filtre de titre. Projets et autorisations existants conservés. Blocks A garde ses fonctions HA natives.
+
+Durées JS/TS en millisecondes. Les définitions restaurent les valeurs au prochain démarrage du projet ; sauvegarder les données de l’app. Notifications : service Companion et autorisations WRITE/EVENT. Calendrier : lecture seule avec READ.
+
+`ha.defineDataPoint`, `ha.setDataPoint`, `ha.getDataPoint`, `ha.dataPointEntity`, `ha.notifyWithActions`, `ha.calendarEvents`.
+
+```js
+const entity = await ha.defineDataPoint('solar', {
+  name: 'Solar', type: 'number', unit: 'W', initial: 0.5, persist: true,
+});
+await ha.setDataPoint('solar', 33.25);
+ha.log(entity + ': ' + ha.getDataPoint('solar'));
+const events = await ha.calendarEvents('calendar.example',
+  '2026-12-01T00:00:00+01:00', '2026-12-08T00:00:00+01:00', 'holiday');
+ha.log(JSON.stringify(events));
+const result = await ha.notifyWithActions('notify.mobile_app_example', {
+  title: 'Studio', message: 'Continue?',
+  buttons: [{key: 'yes', title: 'Yes'}, {key: 'no', title: 'No'}],
+  timeoutMs: 60000,
+});
+ha.log(result.reason + ': ' + (result.action ?? ''));
+```
+
+
+[Guide complet et limites](./blocks-js#projekt-daten-antworten-kalender)
+
 ## Nouvelles fonctions d’état et de temporisation · 0.1.140
 
 Depuis **0.1.140**, JavaScript et TypeScript exposent aussi `ha.actionAndWait`, `ha.binaryStatus`, `ha.onStateFor`, `ha.onThreshold`, `ha.debounce`, `ha.throttle`, `ha.cancelGate`. Durées des API en millisecondes. Les actions d’état nécessitent les autorisations de lecture/écriture existantes. Le résultat contient ok et reason (success, timeout, action_error, disconnected).
