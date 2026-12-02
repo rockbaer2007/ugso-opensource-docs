@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.149 · Project variables and functions.
+description: HA Logic Studio Pro 0.1.150 · ioBroker import and data point tree.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### ioBroker import and data point tree · 0.1.150
+
+Since **0.1.150**, Blocks JS accepts workspace XML, individual exported blocks, JavaScript files containing embedded Blockly data and ioBroker script-object JSON, including arrays and maps keyed by `script.js.*`. Explicitly select one script when several Blockly scripts are present. Limit: 1 MB and 100 scripts per file. Plain JavaScript is never executed or converted to blocks; ZIP archives are not imported.
+
+**Successfully verified on .193 (2026-12-02):** helper created with 33.25, all references mapped together, HA selection and one-step undo verified. Actual runtime executes only the active debug block. Mappings and disabled blocks survive reload. All 80 existing projects, folders and options unchanged; own example stopped without autostart. 255 Node and 18 server tests passed.
+
+[Guide](./user-guide/blocks-js#import-datenpunktbaum) · [ZIP / Changelog 0.1.150](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.150).
 
 ### Project variables and functions · 0.1.149
 

@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.149 · Projektvariablen und Funktionen.
+description: HA Logic Studio Pro 0.1.150 · ioBroker-Import und Datenpunktbaum.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### ioBroker-Import und Datenpunktbaum · 0.1.150
+
+Seit **0.1.150** unterstützt Blocks JS Workspace-XML, einzelne exportierte Blöcke, JavaScript-Dateien mit eingebetteten Blockly-Daten und ioBroker-Skriptobjekte als JSON. Auch Listen und Objektabbildungen mit `script.js.*` sind möglich. Bei mehreren Blockly-Skripten eines ausdrücklich auswählen. Höchstens 1 MB und 100 Skripte pro Datei. Reiner JavaScript-Code wird nicht ausgeführt oder automatisch in Blöcke umgewandelt; ZIP-Archive werden nicht importiert.
+
+**Auf .193 erfolgreich geprüft (02.12.2026):** Helfer mit 33.25 angelegt, alle Referenzen gemeinsam zugeordnet, HA-Auswahl und einmaliges Rückgängig geprüft. Echte Runtime führt nur den aktiven Debug-Block aus. Nach Neuladen bleiben Zuordnung und deaktivierte Blöcke erhalten. Alle 80 bisherigen Projekte, Ordner und Optionen unverändert; eigenes Beispiel gestoppt, ohne Autostart. 255 Node- und 18 Server-Tests erfolgreich.
+
+[Anleitung](./user-guide/blocks-js#import-datenpunktbaum) · [ZIP / Changelog 0.1.150](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.150).
 
 ### Projektvariablen und Funktionen · 0.1.149
 

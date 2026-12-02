@@ -1,5 +1,22 @@
 # Blocks JS
 
+## ioBroker-Import und Datenpunktbaum · 0.1.150 {#import-datenpunktbaum}
+
+**Auf .193 erfolgreich geprüft (02.12.2026):** Helfer mit 33.25 angelegt, alle Referenzen gemeinsam zugeordnet, HA-Auswahl und einmaliges Rückgängig geprüft. Echte Runtime führt nur den aktiven Debug-Block aus. Nach Neuladen bleiben Zuordnung und deaktivierte Blöcke erhalten. Alle 80 bisherigen Projekte, Ordner und Optionen unverändert; eigenes Beispiel gestoppt, ohne Autostart. 255 Node- und 18 Server-Tests erfolgreich.
+
+Seit **0.1.150** unterstützt Blocks JS Workspace-XML, einzelne exportierte Blöcke, JavaScript-Dateien mit eingebetteten Blockly-Daten und ioBroker-Skriptobjekte als JSON. Auch Listen und Objektabbildungen mit `script.js.*` sind möglich. Bei mehreren Blockly-Skripten eines ausdrücklich auswählen. Höchstens 1 MB und 100 Skripte pro Datei. Reiner JavaScript-Code wird nicht ausgeführt oder automatisch in Blöcke umgewandelt; ZIP-Archive werden nicht importiert.
+
+Im Projektmenü **Expertenmodus** einschalten. **Expertenwerkzeuge → ioBroker-Export einfügen** oder **Blöcke importieren** öffnen, danach **Import prüfen**. Deaktivierte Blöcke aus alten und aktuellen Blockly-Versionen bleiben deaktiviert; eingeklappte Blöcke, Kommentare und Blockdaten bleiben erhalten. Nicht unterstützte Bausteine und fehlende Zuordnungen weiterhin prüfen. Ein Import öffnet einen neuen Entwurf und überschreibt kein vorhandenes Projekt.
+
+**Virtuelle Datenpunkte · Baumansicht** öffnet die Übersicht in der Importprüfung. Im gespeicherten Blocks-JS-Projekt steht **Virtuelle Datenpunkte** neben **Entitäts-ID**. Der Baum zeigt importierte IDs unter `0_userdata.0.*` und `javascript.<Instanz>.*`, mit Name, erkanntem Typ, aktuellem HA-Wert und zugeordneter HA-Entität. Der Startwert steht gesondert und wird nicht als aktueller Wert ausgegeben. Projektvariablen und neu definierte Studio-Datenpunkte sind nicht Teil dieses Importbaums.
+
+- Nach Name, Quell-ID oder HA-Entität suchen; Zweige einzeln oder alle auf-/zuklappen. **Nur offene Zuordnungen** zeigt auch widersprüchliche oder inkompatible Ziele.
+- **Zuordnen** öffnet die HA-Entitätenauswahl. Erlaubte Zieltypen richten sich nach allen verwendenden Blöcken. Alle Referenzen derselben Quell-ID werden gemeinsam angepasst; im Editor als ein Rückgängig-Schritt. Erst **Speichern** übernimmt die Projektänderung dauerhaft.
+- **Helfer anlegen** ist bei einer unterstützten `create`-Definition für HA-Administratoren verfügbar. Name prüfen und **Anlegen bestätigen** wählen. Boolean → `input_boolean`, Zahl → `input_number`, Text → `input_text`. Der feste Startwert wird einmal gesetzt. Berechnete/unklare Definitionen müssen manuell zugeordnet werden.
+- Angelegte HA-Helfer bleiben nach Schließen/Abbrechen des Importdialogs erhalten. Ohne HA-Verbindung sind aktuelle Werte und Helferanlage nicht verfügbar. **Aktualisieren** liest die Anzeige neu. Runtime-READ/WRITE-Freigaben werden nicht erweitert; vor dem Start wie gewohnt prüfen.
+
+[ZIP / Changelog 0.1.150](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.150).
+
 ## Projektvariablen und Funktionen · 0.1.149 {#projektvariablen-funktionen}
 
 Seit **0.1.149** sind die Vorschläge 15 und 16 abgeschlossen.

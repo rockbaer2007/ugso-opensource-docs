@@ -1,5 +1,22 @@
 # Blocks JS
 
+## ioBroker import and data point tree · 0.1.150 {#import-datenpunktbaum}
+
+**Successfully verified on .193 (2026-12-02):** helper created with 33.25, all references mapped together, HA selection and one-step undo verified. Actual runtime executes only the active debug block. Mappings and disabled blocks survive reload. All 80 existing projects, folders and options unchanged; own example stopped without autostart. 255 Node and 18 server tests passed.
+
+Since **0.1.150**, Blocks JS accepts workspace XML, individual exported blocks, JavaScript files containing embedded Blockly data and ioBroker script-object JSON, including arrays and maps keyed by `script.js.*`. Explicitly select one script when several Blockly scripts are present. Limit: 1 MB and 100 scripts per file. Plain JavaScript is never executed or converted to blocks; ZIP archives are not imported.
+
+Enable **Expert mode** in the project menu. Open **Expert tools → Paste ioBroker export** or **Import blocks**, then review the import. Disabled blocks from both old and current Blockly versions stay disabled; collapsed state, comments and block data are retained. Review unsupported blocks and missing mappings. Import opens a new draft and does not overwrite existing projects.
+
+Open **Virtual data points · Tree view** during import review or **Virtual data points** beside **Entity ID** in Blocks JS. The tree covers imported IDs under `0_userdata.0.*` and `javascript.<instance>.*`. It shows name, inferred type, current HA value and mapped entity. Initial value is separate, never presented as a current value. Project variables and newly defined Studio data points are outside this import tree.
+
+- Search by name, original ID or HA entity; expand/collapse individual branches or all. The unmapped filter also includes conflicting or incompatible targets.
+- **Map** opens HA entity selection with compatible target domains. All references to the same original ID change together, in one editor undo group. **Save** the project to retain the mapping.
+- **Create helper** requires HA administrator rights and a supported `create` definition. Review the name and confirm explicitly. Boolean → `input_boolean`, number → `input_number`, text → `input_text`; fixed initial value is applied once. Map computed/ambiguous definitions manually.
+- Created HA helpers remain after closing/cancelling the import dialog. Without HA, current values and helper creation are unavailable. Use **Refresh** to update the display. Runtime READ/WRITE permissions are unchanged; review them before starting.
+
+[ZIP / Changelog 0.1.150](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.150).
+
 ## Project variables and functions · 0.1.149 {#projektvariablen-funktionen}
 
 Since **0.1.149**, proposals 15 and 16 are complete.

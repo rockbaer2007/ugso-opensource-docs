@@ -1,5 +1,22 @@
 # Blocks JS
 
+## Import ioBroker et arborescence des points · 0.1.150 {#import-datenpunktbaum}
+
+**Vérifié avec succès sur .193 (02/12/2026) :** assistant créé avec 33.25, références associées ensemble, sélection HA et annulation unique vérifiées. L’exécution réelle ne lance que le bloc debug actif. Associations et blocs désactivés conservés après rechargement. Les 80 projets existants, dossiers et options restent identiques ; exemple arrêté sans démarrage automatique. 255 tests Node et 18 tests serveur réussis.
+
+Depuis **0.1.150**, Blocks JS accepte le XML d’un espace Blockly, un bloc exporté seul, les fichiers JavaScript contenant les données Blockly et les objets de scripts ioBroker JSON, y compris les listes et les objets indexés par `script.js.*`. Choisir explicitement un script si plusieurs scripts Blockly sont présents. Limites : 1 Mo et 100 scripts par fichier. Le JavaScript seul n’est jamais exécuté ni converti en blocs ; les archives ZIP ne sont pas importées.
+
+Activer le **mode expert** dans le menu du projet. Ouvrir les outils experts pour coller un export ioBroker ou importer des blocs, puis vérifier l’import. Les blocs désactivés des anciennes et nouvelles versions Blockly restent désactivés ; repliage, commentaires et données des blocs sont conservés. Vérifier les blocs non pris en charge et les associations manquantes. L’import crée un nouveau brouillon sans écraser les projets existants.
+
+Ouvrir **Points de données virtuels · Arborescence** dans la vérification d’import ou **Points de données virtuels** près de **ID d’entité** dans Blocks JS. L’arbre couvre les ID importés `0_userdata.0.*` et `javascript.<instance>.*` : nom, type reconnu, valeur HA actuelle et entité associée. La valeur initiale est distincte de la valeur actuelle. Les variables de projet et les nouveaux points définis dans Studio ne font pas partie de cet arbre d’import.
+
+- Rechercher par nom, ID d’origine ou entité HA ; développer/replier les branches individuellement ou toutes ensemble. Le filtre des associations manquantes inclut les cibles contradictoires ou incompatibles.
+- **Associer** ouvre la sélection d’entités HA avec les types compatibles. Toutes les références au même ID sont modifiées ensemble, en une étape d’annulation. **Enregistrer** le projet pour conserver l’association.
+- **Créer un assistant** nécessite un administrateur HA et une définition `create` prise en charge. Vérifier le nom et confirmer explicitement. Booléen → `input_boolean`, nombre → `input_number`, texte → `input_text` ; valeur initiale fixe appliquée une fois. Associer manuellement les définitions calculées/ambiguës.
+- Les assistants HA créés restent après fermeture/annulation du dialogue. Sans connexion HA, valeurs actuelles et création sont indisponibles. **Actualiser** recharge l’affichage. Les autorisations READ/WRITE restent inchangées ; les vérifier avant le démarrage.
+
+[ZIP / Changelog 0.1.150](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.150).
+
 ## Variables du projet et fonctions · 0.1.149 {#projektvariablen-funktionen}
 
 Depuis **0.1.149**, les propositions 15 et 16 sont terminées.
