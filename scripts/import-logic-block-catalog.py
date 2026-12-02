@@ -13,12 +13,12 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_COMMIT = 'e64ee66723bfeccc6c9a0559f718d7c472b449ae'
-ASSETS = 'images/logic-studio/block-catalog/0.1.143'
+SOURCE_COMMIT = '0c1ce77e1ba776e654dc45a24edaebc0118a087a'
+ASSETS = 'images/logic-studio/block-catalog/0.1.144'
 MESSAGES = {
  'de': {
   'title': 'Bausteinübersicht',
-  'intro': 'Alle **216 Blocks-JS- und 179 Blocks-A-Bausteine** aus Logic Studio Pro **0.1.143**, nach Kategorie als Tabelle mit Bild und Funktionsbeschreibung. Auf das Bild klicken, um es in Originalgröße zu öffnen.',
+  'intro': 'Alle **217 Blocks-JS- und 179 Blocks-A-Bausteine** aus Logic Studio Pro **0.1.144**, nach Kategorie als Tabelle mit Bild und Funktionsbeschreibung. Auf das Bild klicken, um es in Originalgröße zu öffnen.',
   'note': 'Die Bilder zeigen sichere Beispieldaten aus den tatsächlichen App-Definitionen. Es werden hier keine HA-Entitäten gelesen oder Aktionen ausgeführt. Namen, Eingänge und Zweige sind im Bild beschriftet. Das Zahnrad am Baustein dient zur Anpassung. Import-/Kompatibilitätsblöcke sind gesondert gruppiert; ihre HA-Zuordnungen vorher prüfen. CallMeBot benötigt die entsprechende Einrichtung.',
   'difference': '**Wert von Entität** wandelt on/off in wahr/falsch um. **Zustand von Entität** liefert den unveränderten Text on/off. Die Übersicht erweitert keine Runtime-Freigaben.',
   'columns': ['Baustein / ID', 'Bild', 'Funktion'],
@@ -29,7 +29,7 @@ MESSAGES = {
  },
  'en': {
   'title': 'Block catalog',
-  'intro': 'All **216 Blocks JS and 179 Blocks A blocks** from Logic Studio Pro **0.1.143**, grouped by category in tables with images and function descriptions. Click an image to open its original size.',
+  'intro': 'All **217 Blocks JS and 179 Blocks A blocks** from Logic Studio Pro **0.1.144**, grouped by category in tables with images and function descriptions. Click an image to open its original size.',
   'note': 'Images show safe example data from the actual app definitions. No HA entities are read or actions executed here. Names, inputs and branches are labelled in the image. Use the block’s gear to configure it. Import/compatibility blocks are grouped separately; review their HA mappings before use. CallMeBot requires its corresponding setup.',
   'difference': '**Value of entity** converts on/off to true/false. **State of entity** returns unchanged on/off text. The reference grants no runtime permissions.',
   'columns': ['Block / ID', 'Image', 'Function'],
@@ -40,7 +40,7 @@ MESSAGES = {
  },
  'fr': {
   'title': 'Catalogue des blocs',
-  'intro': 'Tous les **216 blocs Blocks JS et 179 blocs Blocks A** de Logic Studio Pro **0.1.143**, regroupés par catégorie dans des tableaux avec image et fonction. Cliquer sur une image pour l’ouvrir à sa taille originale.',
+  'intro': 'Tous les **217 blocs Blocks JS et 179 blocs Blocks A** de Logic Studio Pro **0.1.144**, regroupés par catégorie dans des tableaux avec image et fonction. Cliquer sur une image pour l’ouvrir à sa taille originale.',
   'note': 'Les images montrent des exemples sans données privées issus des définitions réelles de l’app. Aucune entité HA lue ni action exécutée ici. Noms, entrées et branches sont indiqués dans l’image. L’engrenage permet de configurer le bloc. Les blocs d’import/compatibilité sont regroupés séparément ; vérifier leurs correspondances HA avant utilisation. CallMeBot nécessite sa configuration.',
   'difference': '**Valeur de l’entité** convertit on/off en vrai/faux. **État de l’entité** renvoie le texte on/off inchangé. Le catalogue n’accorde aucune autorisation au moteur.',
   'columns': ['Bloc / identifiant', 'Image', 'Fonction'],
@@ -82,11 +82,13 @@ def main():
     args = parser.parse_args()
     data = json.loads(args.export.read_text(encoding='utf-8'))
     rows = data['entries']
-    assert data['version'] == '0.1.143'
+    assert data['version'] == '0.1.144'
     assert Counter((r['locale'], r['mode']) for r in rows) == {
-        (locale, mode): count for locale in MESSAGES for mode, count in [('js', 216), ('yaml', 179)]}
-    assert len({(r['locale'], r['mode'], r['type']) for r in rows}) == 1185
+        (locale, mode): count for locale in MESSAGES for mode, count in [('js', 217), ('yaml', 179)]}
+    assert len({(r['locale'], r['mode'], r['type']) for r in rows}) == 1188
     manifest = {'version': data['version'], 'source_commit': SOURCE_COMMIT, 'entries': []}
+    prior = ROOT / 'docs/public/images/logic-studio/block-catalog/0.1.143/manifest.json'
+    previous = {(e['locale'], e['mode'], e['type']): e for e in json.loads(prior.read_text(encoding='utf-8'))['entries']} if prior.exists() else {}
     for locale, messages in MESSAGES.items():
         page = ['---', 'title: ' + messages['title'], 'aside: false', 'pageClass: logic-block-catalog', '---',
                 '# ' + messages['title'], '', messages['intro'], '', messages['note'], '', messages['difference'], '',
@@ -103,8 +105,14 @@ def main():
                 image = ROOT / 'docs/public' / relative
                 image.parent.mkdir(parents=True, exist_ok=True)
                 svg = safe_svg(row['image']['svg'])
-                image.write_bytes(svg.encode('utf-8'))
                 path = '/' + relative
+                digest = hashlib.sha256(svg.encode()).hexdigest()
+                old = previous.get((locale, mode, row['type']))
+                if old and old['sha256'] == digest:
+                    path = old['image']
+                    assert hashlib.sha256((ROOT / 'docs/public' / path.lstrip('/')).read_bytes()).hexdigest() == digest
+                else:
+                    image.write_bytes(svg.encode('utf-8'))
                 picture = f'<a href="{path}" target="_blank" rel="noopener"><img src="{path}" alt="{cell(row["label"])}" loading="lazy" width="{row["image"]["width"]}" height="{row["image"]["height"]}"></a>'
                 hint = messages['shapes'][row['shape']] + (' ' + messages['gear'] if row['hasMutator'] else '')
                 page += ['| **' + cell(row['label']) + '**<br><code>' + row['type'] + '</code> | ' + picture + ' | ' + cell(row['description']) + '<br><small>' + cell(hint) + '</small> |']
@@ -115,7 +123,7 @@ def main():
         destination.write_text('\n'.join(page) + '\n', encoding='utf-8')
     target = ROOT / 'docs/public' / ASSETS / 'manifest.json'
     target.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('Imported 1185 images and descriptions into three categorized catalog pages.')
+    print('Imported 1188 images and descriptions into three categorized catalog pages.')
 
 
 if __name__ == '__main__':

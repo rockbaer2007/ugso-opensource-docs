@@ -25,7 +25,17 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 - **Projektverwaltung:** Projekte und Ordner pro HA-Benutzer auf dem Server speichern.
 - **Sprachwahl:** Die Editoren stehen auf Deutsch, Englisch und Französisch zur Verfügung.
 
-### HA Logic Studio Pro 0.1.121–0.1.143
+### HA Logic Studio Pro 0.1.121–0.1.144
+
+#### Mehrere Entitäten prüfen · 0.1.144 {#entitaetengruppe}
+
+**Blocks JS → Logik → Entitäten prüfen**: In der HA-Suche mehrere Entitäten markieren und übernehmen. **alle**, **mindestens eine** oder **keine** wählen und den exakten Zustandstext eintragen, etwa `on`, `off` oder `halb`. Das Ergebnis ist wahr/falsch und passt in einen Falls-Baustein. Für zwei Ziele: beide `on` → alle ist wahr; nur eines `on` → mindestens eine ist wahr; beide `off` → keine ist wahr.
+
+1–100 Entitäten, doppelte IDs werden zusammengefasst. Leere/ungültige Auswahl wird abgewiesen. Fehlt eine gewählte Entität oder ist sie `unknown`/`unavailable`, liefern **alle drei Modi falsch**, auch „keine“. READ für alle Ziele nötig. Nur lesend, keine Geräteaktion oder neue Freigabe. Prüft beim Erreichen im Ablauf; für spätere Änderungen einen Trigger verwenden. Zustandstext `on`/`off` wird hier nicht in wahr/falsch umgewandelt; Groß-/Kleinschreibung beachten.
+
+JS/TS: `ha.entitiesMatch(['switch.a', 'switch.b'], 'on', 'all')`. Modi: `all` (Standard), `any`, `none`. Blocks A behält seine nativen Zustandsbedingungen mit UND/ODER/NICHT; der neue Baustein gehört zu Blocks JS. **166 Node- und 18 Server-Tests** erfolgreich, einschließlich tatsächlichem Generator, QuickJS JS/TS, READ-Prüfung aller Ziele und Speichern/Laden DE/EN/FR. [Bausteinübersicht](./block-catalog) mit 217 Blocks JS und 179 Blocks A · [ZIP / Changelog 0.1.144](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.144).
+
+**Auf .193 geprüft, 2. Dezember 2026:** Nach Vollsicherung und separater App-/Optionssicherung aktualisiert. Tatsächlicher Blocks-JS-Lauf mit zwei eigenen virtuellen Sensoren: all/any/none für on/off ergibt `false / true / false`. JavaScript bestätigt beide on, beide halb und unknown. HA-Mehrfachauswahl sowie Modus nach Speichern/Neuladen erhalten. Alle 67 vorherigen Projekte und Optionen unverändert; zwei neue Beispiele gestoppt, ohne Autostart. Keine Geräteaktionen.
 
 #### 0.1.143 · JSON-Pfad lesen und bebilderte Bausteinübersicht {#json-pfad}
 

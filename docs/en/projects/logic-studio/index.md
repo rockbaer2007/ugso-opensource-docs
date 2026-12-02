@@ -25,7 +25,17 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 - **Project management:** Store projects and folders on the server for each HA user.
 - **Language selection:** The editors are available in German, English, and French.
 
-### HA Logic Studio Pro 0.1.121–0.1.143
+### HA Logic Studio Pro 0.1.121–0.1.144
+
+#### Check multiple entities · 0.1.144 {#entitaetengruppe}
+
+**Blocks JS → Logic → Check entities**: select multiple entities using HA search and apply the selection. Choose **all**, **at least one** or **none**, then enter exact state text such as `on`, `off` or `halb`. The result is true/false and fits an if block. For two targets: both `on` → all is true; only one `on` → at least one is true; both `off` → none is true.
+
+1–100 entities; duplicate IDs are merged. Empty/invalid selections are rejected. If any selected entity is missing or `unknown`/`unavailable`, **all three modes return false**, including none. READ required for every target. Read-only, no device action or new permission. Checks when reached; use a trigger for subsequent changes. State text `on`/`off` is not converted into true/false here; comparisons are case-sensitive.
+
+JS/TS: `ha.entitiesMatch(['switch.a', 'switch.b'], 'on', 'all')`. Modes: `all` (default), `any`, `none`. Blocks A retains native state conditions with AND/OR/NOT; the new block belongs to Blocks JS. **166 Node and 18 server tests** passed, including actual generator, QuickJS JS/TS, READ checks for every target and DE/EN/FR save/load. [Block catalog](./block-catalog) with 217 Blocks JS and 179 Blocks A · [ZIP / changelog 0.1.144](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.144).
+
+**Verified on .193, 2 December 2026:** Updated after full HA and separate app/options backups. Actual Blocks JS runtime with two own virtual sensors: all/any/none for on/off returns `false / true / false`. JavaScript verifies both on, both halb and unknown. HA multiselection and mode retained after save/reload. All 67 previous projects and options unchanged; two new examples stopped, without autostart. No device actions.
 
 #### 0.1.143 · JSON paths and illustrated block catalog {#json-pfad}
 

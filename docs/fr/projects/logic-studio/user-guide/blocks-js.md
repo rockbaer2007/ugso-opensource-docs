@@ -1,5 +1,15 @@
 # Blocks JS
 
+## Vérifier plusieurs entités · 0.1.144 {#entitaetengruppe}
+
+**Blocks JS → Logique → Vérifier des entités** : sélectionner plusieurs entités avec la recherche HA puis appliquer la sélection. Choisir **toutes**, **au moins une** ou **aucune**, puis saisir le texte d’état exact, par exemple `on`, `off` ou `halb`. Le résultat est vrai/faux et se connecte à un bloc si. Pour deux cibles : toutes deux `on` → toutes est vrai ; une seule `on` → au moins une est vrai ; toutes deux `off` → aucune est vrai.
+
+1 à 100 entités ; les identifiants en double sont regroupés. Les sélections vides/invalides sont refusées. Si une entité sélectionnée est absente ou `unknown`/`unavailable`, **les trois modes renvoient faux**, y compris aucune. READ requis pour chaque cible. Lecture seule, aucune commande d’appareil ni nouvelle autorisation. Vérifie à cet instant ; utiliser un déclencheur pour les changements suivants. Le texte d’état `on`/`off` n’est pas converti en vrai/faux ici ; la comparaison respecte la casse.
+
+JS/TS : `ha.entitiesMatch(['switch.a', 'switch.b'], 'on', 'all')`. Modes : `all` (par défaut), `any`, `none`. Blocks A conserve ses conditions natives avec ET/OU/NON ; le nouveau bloc appartient à Blocks JS. **166 tests Node et 18 tests serveur** réussis, avec le générateur réel, QuickJS JS/TS, les contrôles READ de chaque cible et la sauvegarde/relecture DE/EN/FR. [Catalogue des blocs](../block-catalog) avec 217 Blocks JS et 179 Blocks A · [ZIP / historique 0.1.144](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.144).
+
+**Vérifié sur .193, le 2 décembre 2026 :** Mise à jour après sauvegarde HA complète et sauvegarde séparée de l’app et des options. Moteur Blocks JS réel avec deux capteurs virtuels propres : all/any/none pour on/off donne `false / true / false`. JavaScript vérifie les deux on, les deux halb et unknown. Sélection multiple HA et mode conservés après sauvegarde/rechargement. Les 67 projets précédents et les options sont inchangés ; deux nouveaux exemples arrêtés, sans démarrage automatique. Aucune commande d’appareil.
+
 ## Lire un chemin JSON · 0.1.143 {#json-pfad}
 
 Dans **Objet → Lire un chemin JSON**, connecter l’objet, saisir le chemin et connecter le remplacement. `daten.solar.leistung` lit une clé imbriquée, `appareils[0].valeur` une valeur du premier élément. Les indices commencent à 0. Un chemin ou objet intermédiaire absent renvoie le remplacement, ou `null` si omis. Les valeurs existantes `null`, `false`, `0` et texte vide restent inchangées. Convertir d’abord le texte JSON en objet.
