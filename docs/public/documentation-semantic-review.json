@@ -1,9 +1,9 @@
 {
   "reviewed_at": "2026-11-20",
-  "scope_pages": 518,
+  "scope_pages": 520,
   "coverage": {
-    "en": 255,
-    "fr": 255
+    "en": 256,
+    "fr": 256
   },
   "scope": "Current inventory: 516 EN/FR entries, including three new UIX Spark pages per locale. Only listed pages are reviewed; prior pending items remain pending.",
   "limitations": "Reference-based editorial content review, not legal certification, a new upstream-release audit or an application runtime test.",
@@ -2158,23 +2158,23 @@
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "locale": "en",
       "target": "en/projects/logic-studio/user-guide/blocks-js.md",
-      "reviewed_at": "2026-12-01",
+      "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "3b65ab34653ded088209c2e75e4a8177e6b3e3498b11c2154faef219af0670e2",
-      "target_sha256": "5702c03f3d724a6ff381531b3dd41bf00a00ab60b7aad710fe57c9dcb23bbe86",
-      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
+      "source_sha256": "41d232f865b872f9f403965334b9a4f51a9e3e57213faebd3b98da03e3073ba3",
+      "target_sha256": "b8e9385cefd3fa647f8bd8a66b8a7dfe6de15ab4beaf9dd3c7f373802c94ae42",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.143 additions: JSON path own-key/index grammar, missing fallback versus preserved null/false/zero/empty text, limits and no evaluation; JS/TS and Blocks A scope. 158 Node + 18 server tests, actual .193 JS simulation/runtime output, 66 existing projects/options preserved and stopped example. Dedicated categorized catalog with 216 JS + 179 A entries and current localized SVGs; no new HA action claims."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "locale": "fr",
       "target": "fr/projects/logic-studio/user-guide/blocks-js.md",
-      "reviewed_at": "2026-12-01",
+      "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "3b65ab34653ded088209c2e75e4a8177e6b3e3498b11c2154faef219af0670e2",
-      "target_sha256": "1790e70342ef11a7d55f1dfe72ddd1f49942efca4862065ed861a2511a4ab215",
-      "revalidation_note": "Reviewed matching DE/EN/FR catalog instructions, counts 215/179, search/enlargement, preservation of drafts and 66 saved projects, 150 Node + 18 server tests and actual .193 ingress verification for 0.1.142. Existing historical claims and runtime limitations retained."
+      "source_sha256": "41d232f865b872f9f403965334b9a4f51a9e3e57213faebd3b98da03e3073ba3",
+      "target_sha256": "495c4f1fbdfedff40ffff9e07ddcf2502c451bc066172a254d82fa37be7383ef",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.143 additions: JSON path own-key/index grammar, missing fallback versus preserved null/false/zero/empty text, limits and no evaluation; JS/TS and Blocks A scope. 158 Node + 18 server tests, actual .193 JS simulation/runtime output, 66 existing projects/options preserved and stopped example. Dedicated categorized catalog with 216 JS + 179 A entries and current localized SVGs; no new HA action claims."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",
@@ -5811,6 +5811,28 @@
       "assessment": "Compared all DE/EN/FR project sections: original RS ownership and retained MIT attribution; UGSo extension scope; MariaDB/SQLite configuration; no automatic local-to-repository transfer; identical test versions, measurements and unqualified deletion/attribute limits. No operational claims beyond the recorded evidence.",
       "method": "Authored and compared DE/EN/FR prose, identifiers, links, test figures and limits; automated technical checks accompany this review. Not a complete human linguistic certification.",
       "revalidation_note": "Reviewed matching DE/EN/FR 0.1.15 additions against source RELEASE_0.1.14.md and RELEASE_0.1.15.md: 5000-row batches, same-job automatic continuation after cancellable 30-second pauses per three-minute segment, no SQL retry or auto-resume after cancellation, separate manual attribute phase, unchanged SQLite flow. Verified 46:54 main-analysis completion on .197, rounded counts, restored options and retained cache after restart. Preserved original Raketenschnecke attribution and historical SQLite/deletion qualification limits. 124 Python/19 UI tests are prior release evidence, not new HA tests."
+    },
+    {
+      "source": "projects/logic-studio/block-catalog.md",
+      "target": "en/projects/logic-studio/block-catalog.md",
+      "locale": "en",
+      "reviewed_at": "2026-12-02",
+      "source_sha256": "aef9899a50b8fde5618fe54df1ac71cb4bb68d330bac2c8fe873dc40e86dec57",
+      "target_sha256": "f1fb235b00777938029ff03b4219d57894c518a00681cb10fc368458967ccb30",
+      "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses.",
+      "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.143 additions: JSON path own-key/index grammar, missing fallback versus preserved null/false/zero/empty text, limits and no evaluation; JS/TS and Blocks A scope. 158 Node + 18 server tests, actual .193 JS simulation/runtime output, 66 existing projects/options preserved and stopped example. Dedicated categorized catalog with 216 JS + 179 A entries and current localized SVGs; no new HA action claims."
+    },
+    {
+      "source": "projects/logic-studio/block-catalog.md",
+      "target": "fr/projects/logic-studio/block-catalog.md",
+      "locale": "fr",
+      "reviewed_at": "2026-12-02",
+      "source_sha256": "aef9899a50b8fde5618fe54df1ac71cb4bb68d330bac2c8fe873dc40e86dec57",
+      "target_sha256": "86bd38388d74dedd2f72deb55d6555ce509ae04e39914ac44fa1b6d06758d284",
+      "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses.",
+      "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.143 additions: JSON path own-key/index grammar, missing fallback versus preserved null/false/zero/empty text, limits and no evaluation; JS/TS and Blocks A scope. 158 Node + 18 server tests, actual .193 JS simulation/runtime output, 66 existing projects/options preserved and stopped example. Dedicated categorized catalog with 216 JS + 179 A entries and current localized SVGs; no new HA action claims."
     }
   ]
 }

@@ -25,7 +25,17 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 - **Project management:** Store projects and folders on the server for each HA user.
 - **Language selection:** The editors are available in German, English, and French.
 
-### HA Logic Studio Pro 0.1.121–0.1.142
+### HA Logic Studio Pro 0.1.121–0.1.143
+
+#### 0.1.143 · JSON paths and illustrated block catalog {#json-pfad}
+
+**Blocks JS → Object → Read JSON path** reads nested keys and list indices, such as `daten.solar.leistung` or `devices[0].value`. Missing paths return the connected fallback. Existing `0`, `false`, empty text and `null` are preserved. JS/TS: `ha.jsonPath(data, 'devices[0].value', 0)`. No code evaluation; Blocks A retains native object/Jinja blocks.
+
+The dedicated **[Block catalog](./block-catalog)** documentation menu entry now contains **216 Blocks JS and 179 Blocks A entries**, in categorized image/function tables in DE/EN/FR. Images open at original size. Descriptions for action data, time boundaries, Jinja and native HA actions were refined. **158 Node and 18 server tests** passed. Projects and permissions are preserved; proposals 9–16 remain open separately.
+
+[Using JSON paths](./user-guide/blocks-js#json-pfad) · [ZIP / Changelog 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143)
+
+**Verified on .193, 2 December 2026:** Updated after HA and separate app/options backups. Simulation and actual JavaScript runtime return `[33.25,0.5,99,0,false,"",null]`. New block image and description present in the HA catalog. All 66 previous projects and options unchanged; own example saved, stopped and without autostart. No HA entities read or changed. Blockly generator and JS/TS tested locally; GitHub Docker build passed.
 
 #### 0.1.142 · Block catalog {#bausteinuebersicht}
 

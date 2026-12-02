@@ -16,9 +16,9 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 
 | Langue | Pages existantes | Pages absentes | Textes provisoires | Points restant à examiner |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 259 | 0 | 0 | 0 |
-| EN | 259 | 0 | 0 | 3 |
-| FR | 259 | 0 | 0 | 1 |
+| DE | 260 | 0 | 0 | 0 |
+| EN | 260 | 0 | 0 | 3 |
+| FR | 260 | 0 | 0 | 1 |
 
 **Comparaison technique du 2026-12-01 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
@@ -31,7 +31,7 @@ Le rapport JSON complet contient, pour chaque page, les chemins, empreintes SHA-
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Comparaison étendue du 20 novembre 2026 : 189 pages EN et 223 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
+**Comparaison étendue du 20 novembre 2026 : 190 pages EN et 224 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
 
 Corrections : passages anglais dans les concepts, macros, thèmes et arrière-plans caméra UIX français, erreur de syntaxe JavaScript dans l’exemple développeur, sept liens d’ancrage et deux liens vidéo. La règle de repli active:false du spark Lock est précisée en DE/FR. Les exemples, médias et ancres existants sont conservés.
 
@@ -41,8 +41,8 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 
 | Langue | Vérifié | Restant |
 | --- | ---: | ---: |
-| EN | 255 | 4 |
-| FR | 255 | 4 |
+| EN | 256 | 4 |
+| FR | 256 | 4 |
 
 ## Inventaire complet des pages
 
@@ -156,6 +156,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/heizoel-to-mqtt/installation.md](/projects/heizoel-to-mqtt/installation) | [Contenu vérifié](/en/projects/heizoel-to-mqtt/installation) | [Contenu vérifié](/fr/projects/heizoel-to-mqtt/installation) |
 | [projects/heizoel-to-mqtt/konfiguration.md](/projects/heizoel-to-mqtt/konfiguration) | [Contenu vérifié](/en/projects/heizoel-to-mqtt/configuration) | [Contenu vérifié](/fr/projects/heizoel-to-mqtt/configuration) |
 | [projects/index.md](/projects/) | [Contenu vérifié](/en/projects/) | [Contenu vérifié](/fr/projects/) |
+| [projects/logic-studio/block-catalog.md](/projects/logic-studio/block-catalog) | [Contenu vérifié](/en/projects/logic-studio/block-catalog) | [Contenu vérifié](/fr/projects/logic-studio/block-catalog) |
 | [projects/logic-studio/index.md](/projects/logic-studio/) | [Comparaison technique effectuée](/en/projects/logic-studio/) | [Comparaison technique effectuée](/fr/projects/logic-studio/) |
 | [projects/logic-studio/user-guide.md](/projects/logic-studio/user-guide) | [Contenu vérifié](/en/projects/logic-studio/user-guide) | [Contenu vérifié](/fr/projects/logic-studio/user-guide) |
 | [projects/logic-studio/user-guide/blocks-a.md](/projects/logic-studio/user-guide/blocks-a) | [Contenu vérifié](/en/projects/logic-studio/user-guide/blocks-a) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/blocks-a) |

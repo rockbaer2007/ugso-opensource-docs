@@ -158,6 +158,7 @@ const sidebarDe = {
   ] }],
   '/projects/logic-studio/': [{ text: 'Logic Studio', items: [
     { text: 'Installation und Testbericht', link: '/projects/logic-studio/' },
+    { text: 'Bausteinübersicht', link: '/projects/logic-studio/block-catalog' },
     { text: 'Bedienungsanleitung', link: '/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Funktionsplan', link: '/projects/logic-studio/user-guide/function-plan' },
       { text: 'Rules', link: '/projects/logic-studio/user-guide/rules' },
@@ -652,6 +653,7 @@ const sidebarEn = {
   ] }],
   '/en/projects/logic-studio/': [{ text: 'Logic Studio', items: [
     { text: 'Installation and test report', link: '/en/projects/logic-studio/' },
+    { text: 'Block catalog', link: '/en/projects/logic-studio/block-catalog' },
     { text: 'User guide', link: '/en/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Function plan', link: '/en/projects/logic-studio/user-guide/function-plan' },
       { text: 'Rules', link: '/en/projects/logic-studio/user-guide/rules' },
@@ -995,6 +997,7 @@ const sidebarFr = {
   ] }],
   '/fr/projects/logic-studio/': [{ text: 'Logic Studio', items: [
     { text: 'Installation et rapport de test', link: '/fr/projects/logic-studio/' },
+    { text: 'Catalogue des blocs', link: '/fr/projects/logic-studio/block-catalog' },
     { text: 'Guide d’utilisation', link: '/fr/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Plan fonctionnel', link: '/fr/projects/logic-studio/user-guide/function-plan' },
       { text: 'Rules', link: '/fr/projects/logic-studio/user-guide/rules' },

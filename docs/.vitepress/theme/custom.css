@@ -672,6 +672,19 @@ body.uix-doc-route .vp-doc :not(pre) > code {
     padding-bottom: 6px;
   }
 }
+
+/* The illustrated Logic Studio reference stays readable without page overflow. */
+.logic-block-catalog .vp-doc table { display: table; table-layout: fixed; width: 100%; }
+.logic-block-catalog .vp-doc th:nth-child(1) { width: 23%; }
+.logic-block-catalog .vp-doc th:nth-child(2) { width: 37%; }
+.logic-block-catalog .vp-doc th:nth-child(3) { width: 40%; }
+.logic-block-catalog .vp-doc td { vertical-align: top; overflow-wrap: anywhere; }
+.logic-block-catalog .vp-doc td code { white-space: normal; font-size: .75rem; }
+.logic-block-catalog .vp-doc td img { width: 100%; height: auto; max-height: 240px; object-fit: contain; background: #202020; border-radius: 4px; padding: 6px; }
+.logic-block-catalog .vp-doc td small { display: block; margin-top: .5rem; color: var(--vp-c-text-2); }
+@media (max-width: 640px) {
+  .logic-block-catalog .vp-doc td, .logic-block-catalog .vp-doc th { padding: 6px; font-size: .75rem; }
+}
 @media (min-width: 768px) and (max-width: 1100px) {
   .VPNavBarMenu > :nth-child(3 of :is(a, .VPNavBarMenuGroup, .VPNavScreenMenuGroup)) > .menu { left: -200px; }
   .VPNavBarMenu > :nth-child(3 of :is(a, .VPNavBarMenuGroup, .VPNavScreenMenuGroup)) .VPMenu {

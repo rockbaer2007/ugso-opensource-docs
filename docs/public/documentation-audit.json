@@ -2,11 +2,11 @@
   "reviewed_at": "2026-12-01",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
-  "source_pages": 259,
+  "source_pages": 260,
   "summary": {
     "de": {
-      "content-present": 259,
-      "existing_pages": 259,
+      "content-present": 260,
+      "existing_pages": 260,
       "unmatched_pages": 0,
       "review_signals": 0,
       "reviewed_findings": 0,
@@ -15,23 +15,23 @@
       "open_review_signals": 0
     },
     "en": {
-      "content-present": 259,
-      "existing_pages": 259,
+      "content-present": 260,
+      "existing_pages": 260,
       "unmatched_pages": 0,
       "review_signals": 68,
       "reviewed_findings": 74,
-      "technically_compared": 189,
-      "content_reviewed": 255,
+      "technically_compared": 190,
+      "content_reviewed": 256,
       "open_review_signals": 3
     },
     "fr": {
-      "content-present": 259,
-      "existing_pages": 259,
+      "content-present": 260,
+      "existing_pages": 260,
       "unmatched_pages": 0,
       "review_signals": 31,
       "reviewed_findings": 47,
-      "technically_compared": 223,
-      "content_reviewed": 255,
+      "technically_compared": 224,
+      "content_reviewed": 256,
       "open_review_signals": 1
     }
   },
@@ -9704,14 +9704,91 @@
       }
     },
     {
+      "source": "projects/logic-studio/block-catalog.md",
+      "locales": {
+        "de": {
+          "path": "projects/logic-studio/block-catalog.md",
+          "status": "content-present",
+          "sha256": "aef9899a50b8fde5618fe54df1ac71cb4bb68d330bac2c8fe873dc40e86dec57",
+          "words": 11086,
+          "headings": 40,
+          "examples": 0,
+          "versions": [
+            "0.1.143"
+          ],
+          "unresolved_local_references": []
+        },
+        "en": {
+          "path": "en/projects/logic-studio/block-catalog.md",
+          "status": "content-present",
+          "sha256": "f1fb235b00777938029ff03b4219d57894c518a00681cb10fc368458967ccb30",
+          "words": 11471,
+          "headings": 40,
+          "examples": 0,
+          "versions": [
+            "0.1.143"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "content_review": {
+            "status": "technically-compared",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses.",
+            "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses."
+          }
+        },
+        "fr": {
+          "path": "fr/projects/logic-studio/block-catalog.md",
+          "status": "content-present",
+          "sha256": "86bd38388d74dedd2f72deb55d6555ce509ae04e39914ac44fa1b6d06758d284",
+          "words": 12249,
+          "headings": 40,
+          "examples": 0,
+          "versions": [
+            "0.1.143"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "content_review": {
+            "status": "technically-compared",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses.",
+            "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared all 395 table entries by stable block ID against browser-rendered app definitions 0.1.143. Reviewed all localized functional descriptions including corrected action data, time boundaries, Jinja and native HA behavior; category and shape/gear hints retained. Matching localized images, intro, on/off versus boolean distinction, safe example and import/CallMeBot limits, source commit and licenses."
+          }
+        }
+      }
+    },
+    {
       "source": "projects/logic-studio/index.md",
       "locales": {
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "89d24a0e48af8ff70e1f9eab04b7263e9864c093b28bf08ce1cace1f93e0197a",
-          "words": 12651,
-          "headings": 26,
+          "sha256": "e21321cf90b929e5987fe9df3039a45098785961e329eb07f21f001e8171980f",
+          "words": 12879,
+          "headings": 27,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9759,6 +9836,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9820,9 +9898,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "562c53a042728677677530308cbe552d116b1db695e054c71f0b36ffd466944c",
-          "words": 13397,
-          "headings": 26,
+          "sha256": "e2627695aebffb0ca4d5f341c2f0f3b1636763c7b6cfafea021c22ba24f19506",
+          "words": 13627,
+          "headings": 27,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9870,6 +9948,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9936,7 +10015,7 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
@@ -9944,9 +10023,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "7c590b1e238c5e2f58d83c7c7d77128dc6bb77098d36ae8d05197164b6e0a509",
-          "words": 15218,
-          "headings": 26,
+          "sha256": "6c67f7e5a6d7617303b88b4bae8c383ca5a84a0c6fe4bf04bf97c850360e508d",
+          "words": 15468,
+          "headings": 27,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9994,6 +10073,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10060,7 +10140,7 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
@@ -10248,9 +10328,9 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "3b65ab34653ded088209c2e75e4a8177e6b3e3498b11c2154faef219af0670e2",
-          "words": 3188,
-          "headings": 31,
+          "sha256": "41d232f865b872f9f403965334b9a4f51a9e3e57213faebd3b98da03e3073ba3",
+          "words": 3449,
+          "headings": 32,
           "examples": 3,
           "versions": [
             "0.1.122",
@@ -10262,6 +10342,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10269,9 +10350,9 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "5702c03f3d724a6ff381531b3dd41bf00a00ab60b7aad710fe57c9dcb23bbe86",
-          "words": 3235,
-          "headings": 31,
+          "sha256": "b8e9385cefd3fa647f8bd8a66b8a7dfe6de15ab4beaf9dd3c7f373802c94ae42",
+          "words": 3503,
+          "headings": 32,
           "examples": 3,
           "versions": [
             "0.1.122",
@@ -10283,6 +10364,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10295,22 +10377,22 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "1790e70342ef11a7d55f1dfe72ddd1f49942efca4862065ed861a2511a4ab215",
-          "words": 3549,
-          "headings": 31,
+          "sha256": "495c4f1fbdfedff40ffff9e07ddcf2502c451bc066172a254d82fa37be7383ef",
+          "words": 3829,
+          "headings": 32,
           "examples": 3,
           "versions": [
             "0.1.122",
@@ -10322,6 +10404,7 @@
             "0.1.140",
             "0.1.141",
             "0.1.142",
+            "0.1.143",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10334,13 +10417,13 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
+            "reviewed_at": "2026-12-02",
             "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim."
           }
         }

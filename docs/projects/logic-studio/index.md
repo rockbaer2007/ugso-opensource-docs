@@ -25,7 +25,17 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 - **Projektverwaltung:** Projekte und Ordner pro HA-Benutzer auf dem Server speichern.
 - **Sprachwahl:** Die Editoren stehen auf Deutsch, Englisch und Französisch zur Verfügung.
 
-### HA Logic Studio Pro 0.1.121–0.1.142
+### HA Logic Studio Pro 0.1.121–0.1.143
+
+#### 0.1.143 · JSON-Pfad lesen und bebilderte Bausteinübersicht {#json-pfad}
+
+**Blocks JS → Objekt → JSON-Pfad lesen** liest verschachtelte Schlüssel und Listenindizes, etwa `daten.solar.leistung` oder `geraete[0].wert`. Fehlende Pfade liefern den angeschlossenen Ersatzwert. Vorhandene `0`, `false`, leerer Text und `null` bleiben erhalten. In JS/TS: `ha.jsonPath(daten, 'geraete[0].wert', 0)`. Keine Codeauswertung; Blocks A behält seine nativen Objekt-/Jinja-Bausteine.
+
+Der eigene Doku-Menüpunkt **[Bausteinübersicht](./block-catalog)** enthält jetzt **216 Blocks-JS- und 179 Blocks-A-Einträge**, nach Kategorie als Tabelle mit Bild und Funktionsbeschreibung in DE/EN/FR. Bilder lassen sich in Originalgröße öffnen. Erklärungen zu Aktionsdaten, Zeitgrenzen, Jinja und nativen HA-Aktionen wurden präzisiert. **158 Node- und 18 Server-Tests** erfolgreich. Projekte und Freigaben bleiben erhalten; Vorschläge 9–16 bleiben separat offen.
+
+[JSON-Pfad verwenden](./user-guide/blocks-js#json-pfad) · [ZIP / Changelog 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143)
+
+**Auf .193 geprüft, 2. Dezember 2026:** Nach HA- und separater App-/Optionssicherung aktualisiert. Simulation und tatsächliche JavaScript-Runtime liefern `[33.25,0.5,99,0,false,"",null]`. Neuer Baustein mit Bild und Erklärung im HA-Katalog vorhanden. Alle 66 bisherigen Projekte und Optionen unverändert; eigenes Beispiel gespeichert, gestoppt und ohne Autostart. Keine HA-Entitäten gelesen oder geändert. Blockly-Generator und JS/TS lokal geprüft; GitHub-Docker-Build erfolgreich.
 
 #### 0.1.142 · Bausteinübersicht {#bausteinuebersicht}
 

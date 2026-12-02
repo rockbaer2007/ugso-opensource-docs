@@ -1,5 +1,15 @@
 # Blocks JS
 
+## Read JSON path · 0.1.143 {#json-pfad}
+
+Under **Object → Read JSON path**, connect the object, enter the path and connect a fallback. `daten.solar.leistung` reads a nested key, `devices[0].value` a value from the first list item. Indices start at 0. Missing paths or intermediate objects return the fallback, or `null` if omitted. Existing `null`, `false`, `0` and empty text remain unchanged. Parse JSON text into an object first.
+
+JS/TS: `ha.jsonPath({devices:[{value:33.25}]}, 'devices[0].value', 0)` returns `33.25`. Own keys and nonnegative indices only; no wildcards, function calls, inherited keys or getter calls. Keys `__proto__`, `prototype`, `constructor` are excluded. At most 512 characters and 64 segments. The access does not mutate data and needs no HA connection or extra permissions. Blocks A retains native object/Jinja blocks.
+
+All **216 Blocks JS and 179 Blocks A** also appear in categorized image/function tables under the dedicated **[Block catalog](../block-catalog)** documentation menu entry. Descriptions were refined; 158 Node and 18 server tests passed, including the actual generator, QuickJS JS/TS and DE/EN/FR round trips. [Release 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143).
+
+**Live test .193, 2 December 2026:** Updated from the published ZIP after backup. Simulation and actual JavaScript runtime return `[33.25,0.5,99,0,false,"",null]`. Block image and description checked in HA catalog. All 66 previous projects and options preserved; own example stopped, without autostart. No HA entities read or changed. Blockly generator/JS/TS tested locally; GitHub Docker build passed.
+
 ## Block catalog · 0.1.142 {#bausteinuebersicht}
 
 Open **Block catalog** beside the project list. **Blocks JS** shows 215 blocks, **Blocks A** 179. Category and search filters match names, functions or technical IDs. Up to 24 matches per page; browse with Previous/Next. Reset clears category and query.

@@ -1,5 +1,15 @@
 # Blocks JS
 
+## Lire un chemin JSON · 0.1.143 {#json-pfad}
+
+Dans **Objet → Lire un chemin JSON**, connecter l’objet, saisir le chemin et connecter le remplacement. `daten.solar.leistung` lit une clé imbriquée, `appareils[0].valeur` une valeur du premier élément. Les indices commencent à 0. Un chemin ou objet intermédiaire absent renvoie le remplacement, ou `null` si omis. Les valeurs existantes `null`, `false`, `0` et texte vide restent inchangées. Convertir d’abord le texte JSON en objet.
+
+JS/TS : `ha.jsonPath({appareils:[{valeur:33.25}]}, 'appareils[0].valeur', 0)` renvoie `33.25`. Clés propres et indices non négatifs uniquement ; aucun joker, appel de fonction, clé héritée ni appel d’accesseur. Clés `__proto__`, `prototype`, `constructor` exclues. Maximum 512 caractères et 64 segments. L’accès ne modifie pas les données et ne nécessite aucune connexion HA ni autorisation supplémentaire. Blocks A conserve ses blocs natifs objet/Jinja.
+
+Les **216 blocs Blocks JS et 179 blocs Blocks A** figurent aussi dans les tableaux image/fonction de l’entrée dédiée **[Catalogue des blocs](../block-catalog)**. Descriptions précisées ; 158 tests Node et 18 tests serveur réussis, avec générateur réel, QuickJS JS/TS et conservation DE/EN/FR. [Version 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143).
+
+**Test réel .193, 2 décembre 2026 :** mise à jour depuis le ZIP publié après sauvegarde. Simulation et moteur JavaScript réel renvoient `[33.25,0.5,99,0,false,"",null]`. Image et fonction du bloc vérifiées dans le catalogue HA. Les 66 projets antérieurs et options conservés ; exemple arrêté, sans démarrage automatique. Aucune entité HA lue ou modifiée. Générateur Blockly/JS/TS testés localement ; construction Docker GitHub réussie.
+
 ## Catalogue des blocs · 0.1.142 {#bausteinuebersicht}
 
 Ouvrir **Catalogue des blocs** à côté des projets. **Blocks JS** contient 215 blocs, **Blocks A** 179. Catégorie et recherche filtrent noms, fonctions et identifiants techniques. Jusqu’à 24 résultats par page ; utiliser Précédent/Suivant. Réinitialiser efface catégorie et recherche.

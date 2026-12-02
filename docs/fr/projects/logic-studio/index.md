@@ -27,7 +27,17 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.142
+### HA Logic Studio Pro 0.1.121–0.1.143
+
+#### 0.1.143 · Chemins JSON et catalogue illustré {#json-pfad}
+
+**Blocks JS → Objet → Lire un chemin JSON** lit les clés imbriquées et indices de liste, par exemple `daten.solar.leistung` ou `appareils[0].valeur`. Si le chemin manque, renvoie le remplacement connecté. Les valeurs existantes `0`, `false`, texte vide et `null` sont conservées. JS/TS : `ha.jsonPath(data, 'appareils[0].valeur', 0)`. Sans évaluation de code ; Blocks A conserve ses blocs natifs objet/Jinja.
+
+L’entrée dédiée **[Catalogue des blocs](./block-catalog)** présente **216 blocs Blocks JS et 179 blocs Blocks A** dans des tableaux par catégorie avec image et fonction en DE/EN/FR. Les images s’ouvrent à leur taille originale. Descriptions précisées pour données d’action, limites temporelles, Jinja et actions HA natives. **158 tests Node et 18 tests serveur** réussis. Projets et autorisations conservés ; propositions 9–16 toujours ouvertes séparément.
+
+[Utiliser les chemins JSON](./user-guide/blocks-js#json-pfad) · [ZIP / Changelog 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143)
+
+**Vérifié sur .193, le 2 décembre 2026 :** mise à jour après sauvegardes HA et séparées des fichiers/options. Simulation et moteur JavaScript réel renvoient `[33.25,0.5,99,0,false,"",null]`. Nouveau bloc avec image et fonction dans le catalogue HA. Les 66 projets antérieurs et les options sont inchangés ; exemple enregistré, arrêté, sans démarrage automatique. Aucune entité HA lue ou modifiée. Générateur Blockly et JS/TS testés localement ; construction Docker GitHub réussie.
 
 #### 0.1.142 · Catalogue des blocs {#bausteinuebersicht}
 

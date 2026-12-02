@@ -1,5 +1,15 @@
 # Blocks JS
 
+## JSON-Pfad lesen · 0.1.143 {#json-pfad}
+
+Unter **Objekt → JSON-Pfad lesen** das Objekt verbinden, Pfad eintragen und Ersatzwert anschließen. `daten.solar.leistung` liest einen verschachtelten Schlüssel, `geraete[0].wert` einen Wert aus dem ersten Listeneintrag. Listenindizes beginnen bei 0. Ein fehlender Pfad oder ein fehlendes Zwischenobjekt liefert den Ersatzwert; ohne Ersatzwert `null`. Vorhandene Werte `null`, `false`, `0` und leerer Text bleiben unverändert. JSON-Text zuerst in ein Objekt umwandeln.
+
+In JS/TS: `ha.jsonPath({geraete:[{wert:33.25}]}, 'geraete[0].wert', 0)` ergibt `33.25`. Nur eigene Schlüssel und nichtnegative Indizes; keine Wildcards, Funktionsaufrufe, vererbten Schlüssel oder Getter-Aufrufe. Schlüssel `__proto__`, `prototype`, `constructor` sind ausgeschlossen. Höchstens 512 Zeichen und 64 Pfadsegmente. Der Zugriff verändert das Objekt nicht und benötigt keine HA-Verbindung oder zusätzlichen Freigaben. Blocks A nutzt seine nativen Objekt-/Jinja-Bausteine.
+
+Alle **216 Blocks JS und 179 Blocks A** stehen zusätzlich unter dem eigenen Doku-Menüpunkt **[Bausteinübersicht](../block-catalog)** als kategorisierte Bild-/Funktionstabelle. Beschreibungen wurden präzisiert; 158 Node- und 18 Server-Tests erfolgreich, einschließlich tatsächlichem Generator, QuickJS JS/TS und DE/EN/FR-Speichern/Laden. [Release 0.1.143](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.143).
+
+**Live-Test .193, 2. Dezember 2026:** Nach Sicherung aus veröffentlichtem ZIP aktualisiert. Simulation und echte JavaScript-Runtime liefern `[33.25,0.5,99,0,false,"",null]`. Bausteinbild und Erklärung im HA-Katalog geprüft. Alle 66 vorherigen Projekte und Optionen erhalten; eigenes Beispiel gestoppt, ohne Autostart. Keine HA-Entitäten gelesen oder verändert. Blockly-Generator/JS/TS lokal getestet; GitHub-Docker-Build erfolgreich.
+
 ## Bausteinübersicht · 0.1.142 {#bausteinuebersicht}
 
 Neben der Projektliste **Bausteinübersicht** öffnen. **Blocks JS** zeigt 215 Bausteine, **Blocks A** 179. Kategorie und Suchfeld filtern nach Name, Funktion oder technischer ID. Bis zu 24 Treffer je Seite; mit Zurück/Weiter blättern. Zurücksetzen entfernt Kategorie und Suchtext.

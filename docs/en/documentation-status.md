@@ -16,9 +16,9 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 259 | 0 | 0 | 0 |
-| EN | 259 | 0 | 0 | 3 |
-| FR | 259 | 0 | 0 | 1 |
+| DE | 260 | 0 | 0 | 0 |
+| EN | 260 | 0 | 0 | 3 |
+| FR | 260 | 0 | 0 | 1 |
 
 **Technical comparison of 2026-12-01:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
@@ -31,7 +31,7 @@ The complete JSON report records paths, SHA-256 hashes, version differences, str
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Extended comparison of 2026-11-20: 189 EN and 223 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
+**Extended comparison of 2026-11-20: 190 EN and 224 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
 
 Corrections include English prose left in French UIX concepts, macros, themes and camera backgrounds, a JavaScript syntax error in the developer example, seven anchor links and two video links. The Lock Spark active:false fallback is clarified in DE/FR. Examples, media and existing anchors are preserved.
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 255 | 4 |
-| FR | 255 | 4 |
+| EN | 256 | 4 |
+| FR | 256 | 4 |
 
 ## Complete page inventory
 
@@ -156,6 +156,7 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/heizoel-to-mqtt/installation.md](/projects/heizoel-to-mqtt/installation) | [Content reviewed](/en/projects/heizoel-to-mqtt/installation) | [Content reviewed](/fr/projects/heizoel-to-mqtt/installation) |
 | [projects/heizoel-to-mqtt/konfiguration.md](/projects/heizoel-to-mqtt/konfiguration) | [Content reviewed](/en/projects/heizoel-to-mqtt/configuration) | [Content reviewed](/fr/projects/heizoel-to-mqtt/configuration) |
 | [projects/index.md](/projects/) | [Content reviewed](/en/projects/) | [Content reviewed](/fr/projects/) |
+| [projects/logic-studio/block-catalog.md](/projects/logic-studio/block-catalog) | [Content reviewed](/en/projects/logic-studio/block-catalog) | [Content reviewed](/fr/projects/logic-studio/block-catalog) |
 | [projects/logic-studio/index.md](/projects/logic-studio/) | [Technically compared](/en/projects/logic-studio/) | [Technically compared](/fr/projects/logic-studio/) |
 | [projects/logic-studio/user-guide.md](/projects/logic-studio/user-guide) | [Content reviewed](/en/projects/logic-studio/user-guide) | [Content reviewed](/fr/projects/logic-studio/user-guide) |
 | [projects/logic-studio/user-guide/blocks-a.md](/projects/logic-studio/user-guide/blocks-a) | [Content reviewed](/en/projects/logic-studio/user-guide/blocks-a) | [Content reviewed](/fr/projects/logic-studio/user-guide/blocks-a) |

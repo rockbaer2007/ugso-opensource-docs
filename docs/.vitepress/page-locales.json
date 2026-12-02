@@ -1619,6 +1619,21 @@
     "EN": "/en/projects/",
     "FR": "/fr/projects/"
   },
+  "/projects/logic-studio/block-catalog": {
+    "DE": "/projects/logic-studio/block-catalog",
+    "EN": "/en/projects/logic-studio/block-catalog",
+    "FR": "/fr/projects/logic-studio/block-catalog"
+  },
+  "/en/projects/logic-studio/block-catalog": {
+    "DE": "/projects/logic-studio/block-catalog",
+    "EN": "/en/projects/logic-studio/block-catalog",
+    "FR": "/fr/projects/logic-studio/block-catalog"
+  },
+  "/fr/projects/logic-studio/block-catalog": {
+    "DE": "/projects/logic-studio/block-catalog",
+    "EN": "/en/projects/logic-studio/block-catalog",
+    "FR": "/fr/projects/logic-studio/block-catalog"
+  },
   "/projects/logic-studio/": {
     "DE": "/projects/logic-studio/",
     "EN": "/en/projects/logic-studio/",
