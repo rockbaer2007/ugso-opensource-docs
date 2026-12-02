@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.148 · Entity lists from areas, devices and labels, plus Kelvin and Mired colour temperature.
+description: HA Logic Studio Pro 0.1.149 · Project variables and functions.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Project variables and functions · 0.1.149
+
+**Successfully verified on .193 (2026-12-02):** 33.25 restored after an actual app restart, volatile variable reset to 0. Correct named function call and native HA/Jinja expressions. All 79 existing projects, folders and options unchanged; own example stopped without autostart. 239 Node and 18 server tests passed. No device actions or HA state writes.
+
+**Variables → Load / define project variable, save, read.** Names such as `counter`: at most 48 ASCII characters, starting with a lowercase letter. Ordinary Blockly variables are not persisted automatically.
+
+[DE/EN/FR](./user-guide/blocks-js#projektvariablen-funktionen) · [234 Blocks JS / 193 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.149](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.149).
 
 ### Entity lists and colour temperature · 0.1.148
 

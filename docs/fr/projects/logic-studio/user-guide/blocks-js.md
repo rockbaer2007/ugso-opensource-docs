@@ -1,5 +1,27 @@
 # Blocks JS
 
+## Variables du projet et fonctions · 0.1.149 {#projektvariablen-funktionen}
+
+Depuis **0.1.149**, les propositions 15 et 16 sont terminées.
+
+**Vérifié avec succès sur .193 (02.12.2026) :** 33.25 restauré après un véritable redémarrage de l’app, variable volatile remise à 0. Appel de fonction nommé et expressions natives HA/Jinja corrects. Les 79 projets existants, dossiers et options sont inchangés ; exemple arrêté sans démarrage automatique. 239 tests Node et 18 tests serveur réussis. Aucune commande physique ni écriture d’état HA.
+
+**Variables → Charger / définir une variable du projet, enregistrer, lire.** Nom tel que `compteur` : 48 caractères ASCII maximum, première lettre minuscule. Les variables Blockly ordinaires ne sont pas sauvegardées automatiquement.
+
+**Blocks JS :** charger/définir avant lecture ou écriture. Nombres finis, décimales incluses, textes, booléens et null. Option persistante : conservation après redémarrage du projet/de l’app ; valeur initiale seulement pour un nouveau nom. Sans cette option : nouveau départ à chaque exécution. Sans assistant HA, entité ou autorisation supplémentaire. 64 noms par projet, textes de 4096 caractères et document de 64 KiB maximum. Écritures confirmées dans l’ordre ; la lecture suivante voit la valeur confirmée. Nouveau nom de clé ou copie du projet : stockage indépendant ; renommer le projet conserve le stockage si son identifiant reste identique. Export/import : blocs et valeurs initiales uniquement, sans valeurs d’exécution enregistrées. Ne pas enregistrer de secrets. Exemple JS/TS ci-dessus.
+
+**Blocks A :** choisir un assistant `input_text` existant via le sélecteur HA. Un assistant par valeur/projet indépendant, longueur maximale 255, sans YAML `initial` pour restauration HA. Charger lit le JSON et définit la variable locale ; assistant vide/invalide : valeur initiale fournie. Enregistrer écrit le JSON ; recharger ensuite pour actualiser la variable locale. Les guillemets JSON comptent dans la limite. Aucun assistant créé automatiquement ; accès requis pour l’automatisation HA exportée.
+
+**Fonctions :** blocs Blockly natifs de définition/appel : modifier le nom, ajouter les entrées nommées via engrenage, lire les paramètres avec les blocs de variable et connecter le retour. Appels proposés dans la même catégorie avec arguments nommés. Blocks JS : actions et appels asynchrones attendus, y compris sauvegarde de variables dans les fonctions. Blocks A : développement en Jinja natif, sans actions ni récursion pour les fonctions de valeur, huit paramètres ASCII distincts maximum. Fonctions d’action sans retour conservées. Définitions propres au projet ; bibliothèques de scripts partagées également disponibles en JS/TS.
+
+```javascript
+await ha.defineVariable('counter', 0, true);
+await ha.setVariable('counter', Number(ha.getVariable('counter')) + 0.5);
+log(ha.getVariable('counter'));
+```
+
+[234 Blocks JS / 193 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.149](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.149).
+
 ## Listes d’entités et température de couleur · 0.1.148 {#listen-farbtemperatur}
 
 **Vérifié avec succès sur .193 (02.12.2026) :** 222 tests Node et 18 tests serveur, exécutions JS/Blocks JS réelles, sélecteurs HA de zones/appareils/étiquettes et sorties natives Blocks A/Jinja. Sauvegarde complète préalable ; options inchangées et projets existants conservés. Exemples arrêtés, démarrage automatique désactivé. Aucune commande physique ni écriture de capteur.

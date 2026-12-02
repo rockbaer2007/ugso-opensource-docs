@@ -1,5 +1,27 @@
 # Blocks JS
 
+## Project variables and functions · 0.1.149 {#projektvariablen-funktionen}
+
+Since **0.1.149**, proposals 15 and 16 are complete.
+
+**Successfully verified on .193 (2026-12-02):** 33.25 restored after an actual app restart, volatile variable reset to 0. Correct named function call and native HA/Jinja expressions. All 79 existing projects, folders and options unchanged; own example stopped without autostart. 239 Node and 18 server tests passed. No device actions or HA state writes.
+
+**Variables → Load / define project variable, save, read.** Names such as `counter`: at most 48 ASCII characters, starting with a lowercase letter. Ordinary Blockly variables are not persisted automatically.
+
+**Blocks JS:** Define/load before reading or saving. Supports finite numbers including decimals, text, booleans and null. With “persistent” checked, values survive project/app restarts; initial value only applies to a new name. Unchecked variables start fresh each run. No HA helper, entity or added permission. At most 64 names per project, text 4096 characters and storage 64 KiB. Writes are acknowledged in sequence, so subsequent reads see confirmed values. Renaming a key or copying a project starts separate storage; renaming a project retains storage when its ID stays unchanged. Export/import transfers blocks and initial values, not stored runtime values. Do not store secrets. JS/TS example above.
+
+**Blocks A:** Select an existing `input_text` helper through the HA picker. Use a separate helper per independent value/project; maximum length 255, without YAML `initial` for HA restoration. Load reads JSON and sets the local HA variable; empty/invalid helper uses the supplied initial value. Save writes JSON; load again afterwards to refresh the local variable. JSON quotes count towards the helper limit. Helpers are not created automatically; the exported HA automation must have access.
+
+**Functions:** Existing native Blockly definition/call blocks: edit name, add named inputs with the gear, read parameters using variable blocks and connect a return value. Calls appear in the same category with named arguments. Blocks JS supports actions and awaited asynchronous calls, including variable storage inside functions. Blocks A expands value functions into native Jinja, without actions or recursion, up to eight unique ASCII parameters. Action functions without a return remain available. Definitions belong to the project; JS/TS can additionally use existing shared script libraries.
+
+```javascript
+await ha.defineVariable('counter', 0, true);
+await ha.setVariable('counter', Number(ha.getVariable('counter')) + 0.5);
+log(ha.getVariable('counter'));
+```
+
+[234 Blocks JS / 193 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.149](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.149).
+
 ## Entity lists and colour temperature · 0.1.148 {#listen-farbtemperatur}
 
 **Successfully verified on .193 (2026-12-02):** 222 Node and 18 server tests, actual JS/Blocks JS runs, HA area/device/label selection dialogs and native Blocks A/Jinja results. Full backup beforehand; unchanged options and existing projects preserved. Own examples stopped with autostart disabled. No device actions or sensor writes.

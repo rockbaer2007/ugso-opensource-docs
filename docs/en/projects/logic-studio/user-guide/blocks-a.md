@@ -1,14 +1,26 @@
 # Blocks A
 
-**Block catalog since 0.1.142:** Dedicated entry beside projects, grouped by category with images and function descriptions. Select **Blocks A**: 179 blocks, name/function/ID search, up to 24 matches per page and image enlargement. DE/EN/FR; the editor and unsaved drafts are preserved. No HA reads or executed actions. [Usage and limitations](./blocks-js#bausteinuebersicht).
+## Project variables and functions · 0.1.149 {#projektvariablen-funktionen}
 
-Since **0.1.139**, **When project starts** is available among the triggers. Insert it into the native automation's trigger input and put actions into its action input. YAML contains `trigger: homeassistant` and `event: start`. Save and enable the automation in HA. It responds to Home Assistant startup, not app restarts, opening the editor or reloading automations. The user-reported switch initialization test concerns **Blocks JS**; the Blocks A trigger was checked as YAML on .193 without restarting HA for this test.
+Since **0.1.149**, proposals 15 and 16 are complete.
 
-**Workspace from 0.1.137:** Dotted grid without snapping. The mouse wheel pans the view; Shift + wheel pans horizontally. Ctrl + wheel zooms. Zoom buttons and pinch are also available. Saved block positions are preserved.
+**Successfully verified on .193 (2026-12-02):** 33.25 restored after an actual app restart, volatile variable reset to 0. Correct named function call and native HA/Jinja expressions. All 79 existing projects, folders and options unchanged; own example stopped without autostart. 239 Node and 18 server tests passed. No device actions or HA state writes.
 
-**0.1.136 scope:** The new state trigger and automatic confirmed write order apply to **Blocks JS**. Blocks A YAML retains its native event bridge. Both sensor variants remain available; permissions and saved projects are retained. Field commits without Enter and **Clear log** are shared Studio UI features. 99 local tests passed; Additionally live-tested on 28 November 2026 after a full backup on HA 2026.11.3 (.193, port 80): Blocks JS state/attribute branches, writing before debug, decimal input without Enter, the previous-code warning and log clearing. Test values restored, projects and permissions preserved; examples stopped. [Live test evidence](../#zustandstrigger-reihenfolge).
+**Variables → Load / define project variable, save, read.** Names such as `counter`: at most 48 ASCII characters, starting with a lowercase letter. Ordinary Blockly variables are not persisted automatically.
 
-**0.1.135:** All 51 direct entity fields in 285 registered Blocks A/JS blocks were checked for HA selection. The new multi-selector and compact change triggers affect Blocks JS. Existing structured HA target fields, lists and saved mappings in Blocks A are retained. 68 Node tests and 12 server tests passed; no HA live test for this version.
+**Blocks JS:** Define/load before reading or saving. Supports finite numbers including decimals, text, booleans and null. With “persistent” checked, values survive project/app restarts; initial value only applies to a new name. Unchecked variables start fresh each run. No HA helper, entity or added permission. At most 64 names per project, text 4096 characters and storage 64 KiB. Writes are acknowledged in sequence, so subsequent reads see confirmed values. Renaming a key or copying a project starts separate storage; renaming a project retains storage when its ID stays unchanged. Export/import transfers blocks and initial values, not stored runtime values. Do not store secrets. JS/TS example above.
+
+**Blocks A:** Select an existing `input_text` helper through the HA picker. Use a separate helper per independent value/project; maximum length 255, without YAML `initial` for HA restoration. Load reads JSON and sets the local HA variable; empty/invalid helper uses the supplied initial value. Save writes JSON; load again afterwards to refresh the local variable. JSON quotes count towards the helper limit. Helpers are not created automatically; the exported HA automation must have access.
+
+**Functions:** Existing native Blockly definition/call blocks: edit name, add named inputs with the gear, read parameters using variable blocks and connect a return value. Calls appear in the same category with named arguments. Blocks JS supports actions and awaited asynchronous calls, including variable storage inside functions. Blocks A expands value functions into native Jinja, without actions or recursion, up to eight unique ASCII parameters. Action functions without a return remain available. Definitions belong to the project; JS/TS can additionally use existing shared script libraries.
+
+```javascript
+await ha.defineVariable('counter', 0, true);
+await ha.setVariable('counter', Number(ha.getVariable('counter')) + 0.5);
+log(ha.getVariable('counter'));
+```
+
+[234 Blocks JS / 193 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.149](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.149).
 
 ## Set sensor state {#sensorzustand-setzen}
 

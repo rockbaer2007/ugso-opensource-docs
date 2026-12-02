@@ -1,14 +1,26 @@
 # Blocks A
 
-**Catalogue des blocs depuis 0.1.142 :** entrée dédiée à côté des projets, par catégorie avec image et fonction. Choisir **Blocks A** : 179 blocs, recherche par nom/fonction/identifiant, jusqu’à 24 résultats par page et agrandissement. DE/EN/FR ; éditeur et brouillons non enregistrés conservés. Aucune lecture HA ni action exécutée. [Utilisation et limites](./blocks-js#bausteinuebersicht).
+## Variables du projet et fonctions · 0.1.149 {#projektvariablen-funktionen}
 
-Depuis **0.1.139**, **Au démarrage du projet** est disponible parmi les déclencheurs. Le placer dans les déclencheurs de l’automatisation native, puis les actions dans la séquence normale. Le YAML contient `trigger: homeassistant` et `event: start`. Enregistrer et activer l’automatisation dans HA. Ce bloc réagit au démarrage de Home Assistant, pas au redémarrage de l’application, à l’ouverture de l’éditeur ou au rechargement des automatisations. Le test pratique d’initialisation avec interrupteurs concerne **Blocks JS** ; le déclencheur Blocks A a été vérifié en YAML sur .193 sans redémarrer HA pour ce test.
+Depuis **0.1.149**, les propositions 15 et 16 sont terminées.
 
-**Surface de travail depuis 0.1.137 :** Grille de points sans alignement imposé. La molette déplace la vue ; Maj + molette la déplace horizontalement. Ctrl + molette change le zoom. Boutons de zoom et pincement également disponibles. Positions enregistrées des blocs conservées.
+**Vérifié avec succès sur .193 (02.12.2026) :** 33.25 restauré après un véritable redémarrage de l’app, variable volatile remise à 0. Appel de fonction nommé et expressions natives HA/Jinja corrects. Les 79 projets existants, dossiers et options sont inchangés ; exemple arrêté sans démarrage automatique. 239 tests Node et 18 tests serveur réussis. Aucune commande physique ni écriture d’état HA.
 
-**Portée de 0.1.136 :** le nouveau déclencheur d’état et l’ordre automatique avec confirmation concernent **Blocks JS**. Le YAML de Blocks A conserve son pont d’événements natif. Les deux variantes de capteur restent disponibles ; autorisations et projets enregistrés conservés. La validation sans Entrée et **Vider le journal** appartiennent à l’interface commune du Studio. 99 tests locaux réussis ; Test réel supplémentaire le 28 novembre 2026 après sauvegarde complète sur HA 2026.11.3 (.193, port 80) : branches d’état/d’attribut de Blocks JS, écriture avant débogage, saisie décimale sans Entrée, avertissement d’ancien code et effacement du journal. Valeurs de test restaurées, projets et autorisations conservés ; exemples arrêtés. [Résultats du test réel](../#zustandstrigger-reihenfolge).
+**Variables → Charger / définir une variable du projet, enregistrer, lire.** Nom tel que `compteur` : 48 caractères ASCII maximum, première lettre minuscule. Les variables Blockly ordinaires ne sont pas sauvegardées automatiquement.
 
-**0.1.135 :** Les 51 champs d’entités directs des 285 blocs enregistrés dans Blocks A/JS ont été vérifiés pour la sélection HA. Le nouveau sélecteur multiple et les déclencheurs compacts concernent Blocks JS. Les champs de cibles HA structurés, les listes et les associations enregistrées dans Blocks A sont conservés. 68 tests Node et 12 tests serveur réussis ; aucun test réel sur HA pour cette version.
+**Blocks JS :** charger/définir avant lecture ou écriture. Nombres finis, décimales incluses, textes, booléens et null. Option persistante : conservation après redémarrage du projet/de l’app ; valeur initiale seulement pour un nouveau nom. Sans cette option : nouveau départ à chaque exécution. Sans assistant HA, entité ou autorisation supplémentaire. 64 noms par projet, textes de 4096 caractères et document de 64 KiB maximum. Écritures confirmées dans l’ordre ; la lecture suivante voit la valeur confirmée. Nouveau nom de clé ou copie du projet : stockage indépendant ; renommer le projet conserve le stockage si son identifiant reste identique. Export/import : blocs et valeurs initiales uniquement, sans valeurs d’exécution enregistrées. Ne pas enregistrer de secrets. Exemple JS/TS ci-dessus.
+
+**Blocks A :** choisir un assistant `input_text` existant via le sélecteur HA. Un assistant par valeur/projet indépendant, longueur maximale 255, sans YAML `initial` pour restauration HA. Charger lit le JSON et définit la variable locale ; assistant vide/invalide : valeur initiale fournie. Enregistrer écrit le JSON ; recharger ensuite pour actualiser la variable locale. Les guillemets JSON comptent dans la limite. Aucun assistant créé automatiquement ; accès requis pour l’automatisation HA exportée.
+
+**Fonctions :** blocs Blockly natifs de définition/appel : modifier le nom, ajouter les entrées nommées via engrenage, lire les paramètres avec les blocs de variable et connecter le retour. Appels proposés dans la même catégorie avec arguments nommés. Blocks JS : actions et appels asynchrones attendus, y compris sauvegarde de variables dans les fonctions. Blocks A : développement en Jinja natif, sans actions ni récursion pour les fonctions de valeur, huit paramètres ASCII distincts maximum. Fonctions d’action sans retour conservées. Définitions propres au projet ; bibliothèques de scripts partagées également disponibles en JS/TS.
+
+```javascript
+await ha.defineVariable('counter', 0, true);
+await ha.setVariable('counter', Number(ha.getVariable('counter')) + 0.5);
+log(ha.getVariable('counter'));
+```
+
+[234 Blocks JS / 193 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.149](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.149).
 
 ## Définir l’état du capteur {#sensorzustand-setzen}
 

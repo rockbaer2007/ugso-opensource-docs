@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-01",
+  "reviewed_at": "2026-12-02",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 260,
@@ -9709,24 +9709,24 @@
         "de": {
           "path": "projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "c49a2d3628e50463a360b23a6d55b098252e737eb0b1e0728aa48ac8b6611ac4",
-          "words": 11631,
-          "headings": 40,
+          "sha256": "d797d2b0592eeb0e61508ad4885c93ae086b6291511a34f054aa2675c3d52be9",
+          "words": 12064,
+          "headings": 42,
           "examples": 0,
           "versions": [
-            "0.1.148"
+            "0.1.149"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "d33ac07275bf8f333572fb8f1374d4b381952ebb70c47a443efbb11444a459de",
-          "words": 12150,
-          "headings": 40,
+          "sha256": "8b2b1786d6322f808ef1050220cf60c5c76de22081f0eadf8be04f2502426d6f",
+          "words": 12600,
+          "headings": 42,
           "examples": 0,
           "versions": [
-            "0.1.148"
+            "0.1.149"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -9739,24 +9739,24 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses."
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "c922a7ba69ed92c6e2eb89befb494867084d6da4de77877907305c18091c37e7",
-          "words": 12848,
-          "headings": 40,
+          "sha256": "77439477d174bc536ff952c2f73cc23f610d25e58b95443b4c0aca7bf55251d7",
+          "words": 13303,
+          "headings": 42,
           "examples": 0,
           "versions": [
-            "0.1.148"
+            "0.1.149"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -9769,13 +9769,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses."
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         }
       }
@@ -9786,9 +9786,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "739668e3f8f39ba9495bda4a32c832ef17384e2598368101342f7253a931e7da",
-          "words": 14214,
-          "headings": 32,
+          "sha256": "adf7c926176e15b943674507917b6c9092a619664aa8662a6f391d652cf93a52",
+          "words": 14336,
+          "headings": 33,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9842,6 +9842,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9903,9 +9904,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "b9f35e64dc5993deb050f8147e881122aa71c88cdf25de5b8c73854b64f95550",
-          "words": 14988,
-          "headings": 32,
+          "sha256": "392fc0ee665a65d6b903fee19ba407dda464d0f9176452f1dd89bb123f2b0c5c",
+          "words": 15118,
+          "headings": 33,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9959,6 +9960,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10026,16 +10028,16 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "8f13f16cc8b0190af63e666ae42fae86590af1f6dfc48f963957c1477f9487f3",
-          "words": 17003,
-          "headings": 32,
+          "sha256": "a91a60a62268d0f70ca39355b14c95608cd288cf3ec274123414e12392c2ab0e",
+          "words": 17142,
+          "headings": 33,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10089,6 +10091,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10156,7 +10159,7 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
         }
@@ -10245,18 +10248,14 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-a.md",
           "status": "content-present",
-          "sha256": "169b693f338ce13f1486eedc395f99fd24c8c19bd033eb6fdeb6d2c95b089e51",
-          "words": 882,
-          "headings": 12,
-          "examples": 1,
+          "sha256": "4c6e8e8bb610e6ebb3420dc6a41e269c4954b4993c32d9ca079abd6417d96d1f",
+          "words": 975,
+          "headings": 13,
+          "examples": 2,
           "versions": [
             "0.1.133",
             "0.1.134",
-            "0.1.135",
-            "0.1.136",
-            "0.1.137",
-            "0.1.139",
-            "0.1.142",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10264,18 +10263,14 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-a.md",
           "status": "content-present",
-          "sha256": "323ed8350eb7571b07bd635fcc62f1096042c1cf665de6deae7b4f07d3283c8a",
-          "words": 879,
-          "headings": 12,
-          "examples": 1,
+          "sha256": "dc9c4c68aac9f9b16f2a824d9db8a8bcf8d03e0df343d6874561cad2c13bfc00",
+          "words": 944,
+          "headings": 13,
+          "examples": 2,
           "versions": [
             "0.1.133",
             "0.1.134",
-            "0.1.135",
-            "0.1.136",
-            "0.1.137",
-            "0.1.139",
-            "0.1.142",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10288,31 +10283,27 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test."
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-a.md",
           "status": "content-present",
-          "sha256": "f2a643db20f92ac3d99ad24c882582e17a8c25ec93edad32654af84883f0b1bd",
-          "words": 978,
-          "headings": 12,
-          "examples": 1,
+          "sha256": "ecc32454287e024fc63d856d8f3fa6c5749a327a4597f53210bc476021cf3fce",
+          "words": 1019,
+          "headings": 13,
+          "examples": 2,
           "versions": [
             "0.1.133",
             "0.1.134",
-            "0.1.135",
-            "0.1.136",
-            "0.1.137",
-            "0.1.139",
-            "0.1.142",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10325,14 +10316,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test.",
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test."
+            "reviewed_at": "2026-12-02",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         }
       }
@@ -10343,10 +10334,10 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "fbe60a16ae6304a6ded097f627fc36bf515775b542af222c057f31f1a3e831a1",
-          "words": 5446,
-          "headings": 38,
-          "examples": 5,
+          "sha256": "242e374f11cfeb56389cff98bc49080b8d86371c2663462afe30f9a204ecb762",
+          "words": 5858,
+          "headings": 39,
+          "examples": 6,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10363,6 +10354,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10370,10 +10362,10 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "e90d36775d10494f1d8812279f8d9b2ee35173ff97263d91855a948d2da80f1d",
-          "words": 5514,
-          "headings": 38,
-          "examples": 5,
+          "sha256": "fbb443a0b3cfd157b85363c0c1c79de6bb6cd4f32b9d5ce4bd32410cc4691aed",
+          "words": 5917,
+          "headings": 39,
+          "examples": 6,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10390,6 +10382,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10403,22 +10396,22 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim."
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "aaf99e9b9da8de7c2b2f042cd171ef79afd12f6d0345038c3636f59841171318",
-          "words": 6115,
-          "headings": 38,
-          "examples": 5,
+          "sha256": "7d1f06579f8e1f3be224da4e374270e6a31014c78be5886e6244497fd15dc9fd",
+          "words": 6536,
+          "headings": 39,
+          "examples": 6,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10435,6 +10428,7 @@
             "0.1.146",
             "0.1.147",
             "0.1.148",
+            "0.1.149",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10448,13 +10442,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim."
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained."
           }
         }
       }
