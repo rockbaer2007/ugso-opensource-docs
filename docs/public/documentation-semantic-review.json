@@ -2161,9 +2161,9 @@
       "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "bb0bf4095032bf3055c93664be5f44e12ebd23d328ac7b916a20539f80054cb4",
-      "target_sha256": "6e210e1c5a901740f00b8bb68c266f0038d6d27c277a36e1e2b7b119f668df8f",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.147 text templates: named gear inputs, reorder/name-value retention, duplicate-name validation, repeated and missing placeholders, 0/false/null, escaped braces, no recursive expansion/evaluation, JS/TS primitive and resource limits, native HA/Jinja conversion and runtime-independent Blocks A. Compared 406 corresponding catalog IDs and 1218 SVG assets with actual localized definitions. 209 Node + 18 server tests and actual .193 JS/Blocks JS runs, native HA template render, reload retention and unchanged options/73 prior projects. No device actions or state writes. Localized prose examples intentionally use translated placeholder names; API signatures and limits unchanged."
+      "source_sha256": "fbe60a16ae6304a6ded097f627fc36bf515775b542af222c057f31f1a3e831a1",
+      "target_sha256": "e90d36775d10494f1d8812279f8d9b2ee35173ff97263d91855a948d2da80f1d",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
@@ -2172,9 +2172,9 @@
       "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "bb0bf4095032bf3055c93664be5f44e12ebd23d328ac7b916a20539f80054cb4",
-      "target_sha256": "14df419a74b3f7ee62c2616dec67620552ae97911263c871bfe016c32d5e7cd1",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.147 text templates: named gear inputs, reorder/name-value retention, duplicate-name validation, repeated and missing placeholders, 0/false/null, escaped braces, no recursive expansion/evaluation, JS/TS primitive and resource limits, native HA/Jinja conversion and runtime-independent Blocks A. Compared 406 corresponding catalog IDs and 1218 SVG assets with actual localized definitions. 209 Node + 18 server tests and actual .193 JS/Blocks JS runs, native HA template render, reload retention and unchanged options/73 prior projects. No device actions or state writes. Localized prose examples intentionally use translated placeholder names; API signatures and limits unchanged."
+      "source_sha256": "fbe60a16ae6304a6ded097f627fc36bf515775b542af222c057f31f1a3e831a1",
+      "target_sha256": "aaf99e9b9da8de7c2b2f042cd171ef79afd12f6d0345038c3636f59841171318",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",
@@ -5817,22 +5817,22 @@
       "target": "en/projects/logic-studio/block-catalog.md",
       "locale": "en",
       "reviewed_at": "2026-12-02",
-      "source_sha256": "8b3e66ad1ebc1476b601568e5bba1fd0e33cf2e705fa4fc1b7d1b22aee471758",
-      "target_sha256": "412fb51947c95ebf76eb5c427b84f4540f5c57b56ceb717422cbb290081b9366",
-      "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses.",
+      "source_sha256": "c49a2d3628e50463a360b23a6d55b098252e737eb0b1e0728aa48ac8b6611ac4",
+      "target_sha256": "d33ac07275bf8f333572fb8f1374d4b381952ebb70c47a443efbb11444a459de",
+      "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
       "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.147 text templates: named gear inputs, reorder/name-value retention, duplicate-name validation, repeated and missing placeholders, 0/false/null, escaped braces, no recursive expansion/evaluation, JS/TS primitive and resource limits, native HA/Jinja conversion and runtime-independent Blocks A. Compared 406 corresponding catalog IDs and 1218 SVG assets with actual localized definitions. 209 Node + 18 server tests and actual .193 JS/Blocks JS runs, native HA template render, reload retention and unchanged options/73 prior projects. No device actions or state writes. Localized prose examples intentionally use translated placeholder names; API signatures and limits unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
     },
     {
       "source": "projects/logic-studio/block-catalog.md",
       "target": "fr/projects/logic-studio/block-catalog.md",
       "locale": "fr",
       "reviewed_at": "2026-12-02",
-      "source_sha256": "8b3e66ad1ebc1476b601568e5bba1fd0e33cf2e705fa4fc1b7d1b22aee471758",
-      "target_sha256": "8ef356e0f998cc7a7ac48095c64f5f78d2546b9c35469e335759f63628a7e366",
-      "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses.",
+      "source_sha256": "c49a2d3628e50463a360b23a6d55b098252e737eb0b1e0728aa48ac8b6611ac4",
+      "target_sha256": "c922a7ba69ed92c6e2eb89befb494867084d6da4de77877907305c18091c37e7",
+      "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
       "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.147 text templates: named gear inputs, reorder/name-value retention, duplicate-name validation, repeated and missing placeholders, 0/false/null, escaped braces, no recursive expansion/evaluation, JS/TS primitive and resource limits, native HA/Jinja conversion and runtime-independent Blocks A. Compared 406 corresponding catalog IDs and 1218 SVG assets with actual localized definitions. 209 Node + 18 server tests and actual .193 JS/Blocks JS runs, native HA template render, reload retention and unchanged options/73 prior projects. No device actions or state writes. Localized prose examples intentionally use translated placeholder names; API signatures and limits unchanged."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
     }
   ]
 }

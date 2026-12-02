@@ -1,5 +1,26 @@
 # Blocks JS
 
+## Entitätenlisten und Farbtemperatur · 0.1.148 {#listen-farbtemperatur}
+
+**Auf .193 erfolgreich geprüft (02.12.2026):** 222 Node- und 18 Server-Tests, echte JS-/Blocks-JS-Läufe, HA-Auswahldialoge für Bereiche/Geräte/Labels und native Blocks-A-/Jinja-Ausgaben. Vollsicherung vorher; Optionen unverändert und vorhandene Projekte erhalten. Eigene Beispiele gestoppt, Autostart aus. Keine Geräteaktionen oder Sensor-Schreibaufträge.
+
+Seit **0.1.148**: **Listen → Entitätenliste aus Bereich / Gerät / Label**. Ziel im HA-Dialog auswählen. Domäne leer lassen für alle oder etwa `light`, `sensor`, `switch` eintragen. Das Ergebnis ist sortiert und ohne Duplikate; keine Treffer ergeben `[]`. Die Zuordnung wird beim Erreichen des Bausteins neu abgefragt. Für spätere Änderungen bleibt ein Trigger erforderlich. Labels gelten nur direkt an Entitäten (`label_entities`), nicht von Geräten/Bereichen geerbt.
+
+Blocks JS liefert nur READ-freigegebene Ziele, einschließlich vorhandener WRITE-Ziele. Mehr als 100 zulässige Ergebnisse: Fehler, Domäne oder Freigaben eingrenzen. Keine zusätzlichen Schreibrechte. Abfragen sind asynchron; nachfolgende Schritte warten. Blocks A erzeugt natives Jinja mit den Rechten der ausführenden HA-Automation, ohne Studio-Freigaben. Ergebnisse an Listen-/Schleifenbausteine anschließen. Der vorhandene Baustein „Entitäten nacheinander“ behält seine eigene feste Auswahl.
+
+**Farbe → Farbtemperatur:** Kelvin ↔ Mired = `1000000 / Wert`, ohne Rundung. Der Begrenzungsbaustein liefert ganze Kelvin innerhalb Min/Max, .5 wird aufgerundet. Zahlen 1–1000000; Min/Max ganzzahlig und aufsteigend. Texte, Boolean, 0 und nicht endliche Zahlen sind ungültig. Keine RGB-Ausgabe oder Geräteansteuerung. HA-Lichtaktionen verwenden `color_temp_kelvin`; Lampengrenzen können mit den vorhandenen Attributbausteinen `min_color_temp_kelvin` und `max_color_temp_kelvin` gelesen werden.
+
+```javascript
+const lamps = await ha.entitiesBy('area', 'wohnzimmer', 'light');
+log(lamps.join(', '));
+log(ha.temperatureConvert(4000)); // 250 Mired
+log(ha.temperatureClamp(7000, 2000, 6500)); // 6500 Kelvin
+```
+
+Lokale Simulation: ID `demo`, Bereich = `light.flur`, `binary_sensor.bewegung`; Gerät = `sensor.demo_temperature`; Label = `light.flur`. Andere IDs ergeben dort leere Listen. Echte Zuordnungen nur im HA-Lauf. Bestehende Projekte, Optionen und Autostart-Einstellungen bleiben erhalten.
+
+[231 Blocks JS / 185 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
+
 ## Textvorlagen mit benannten Werten · 0.1.147 {#textvorlagen}
 
 Ab **0.1.147**: **Text → Textvorlage** in Blocks A und Blocks JS. Beispiel: `Die Leistung beträgt {leistung} W` mit dem Eingang `leistung = 33.25` ergibt `Die Leistung beträgt 33.25 W`.

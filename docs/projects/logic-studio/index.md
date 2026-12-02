@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.136 · Zustandstrigger mit Zweigen, bestätigte Schreibreihenfolge und korrekte Debug-Werte.
+description: HA Logic Studio Pro 0.1.148 · Entitätenlisten aus Bereichen, Geräten und Labels sowie Farbtemperatur in Kelvin und Mired.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Entitätenlisten und Farbtemperatur · 0.1.148
+
+**Auf .193 erfolgreich geprüft (02.12.2026):** 222 Node- und 18 Server-Tests, echte JS-/Blocks-JS-Läufe, HA-Auswahldialoge für Bereiche/Geräte/Labels und native Blocks-A-/Jinja-Ausgaben. Vollsicherung vorher; Optionen unverändert und vorhandene Projekte erhalten. Eigene Beispiele gestoppt, Autostart aus. Keine Geräteaktionen oder Sensor-Schreibaufträge.
+
+Seit **0.1.148**: **Listen → Entitätenliste aus Bereich / Gerät / Label**. Ziel im HA-Dialog auswählen. Domäne leer lassen für alle oder etwa `light`, `sensor`, `switch` eintragen. Das Ergebnis ist sortiert und ohne Duplikate; keine Treffer ergeben `[]`. Die Zuordnung wird beim Erreichen des Bausteins neu abgefragt. Für spätere Änderungen bleibt ein Trigger erforderlich. Labels gelten nur direkt an Entitäten (`label_entities`), nicht von Geräten/Bereichen geerbt.
+
+[DE/EN/FR](./user-guide/blocks-js#listen-farbtemperatur) · [231 Blocks JS / 185 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
 
 HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrepository. Sie baut auf Logic Studio auf und greift Erfahrungen aus der Arbeit mit ioBroker auf.
 

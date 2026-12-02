@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.136 · Branches d’état, écritures confirmées et valeurs de débogage correctes.
+description: HA Logic Studio Pro 0.1.148 · Listes d’entités par zone, appareil ou étiquette et température de couleur en Kelvin/Mired.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 [Version de test GitHub et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Sources dans le dépôt commun](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Listes d’entités et température de couleur · 0.1.148
+
+**Vérifié avec succès sur .193 (02.12.2026) :** 222 tests Node et 18 tests serveur, exécutions JS/Blocks JS réelles, sélecteurs HA de zones/appareils/étiquettes et sorties natives Blocks A/Jinja. Sauvegarde complète préalable ; options inchangées et projets existants conservés. Exemples arrêtés, démarrage automatique désactivé. Aucune commande physique ni écriture de capteur.
+
+Depuis **0.1.148** : **Listes → Liste d’entités de zone / appareil / étiquette**. Choisir l’ID dans le sélecteur HA. Domaine vide = tous ; exemples : `light`, `sensor`, `switch`. Résultat trié sans doublons ; aucun résultat = `[]`. L’affectation est interrogée à l’exécution ; utiliser un déclencheur pour les changements suivants. Étiquettes directement sur les entités uniquement (`label_entities`), sans héritage depuis les appareils/zones.
+
+[DE/EN/FR](./user-guide/blocks-js#listen-farbtemperatur) · [231 Blocks JS / 185 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
 
 HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt commun UGSo. Elle s’appuie sur Logic Studio et sur l’expérience acquise avec ioBroker.
 

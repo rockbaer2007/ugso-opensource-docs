@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.136 · State branches, confirmed write order and correct debug values.
+description: HA Logic Studio Pro 0.1.148 · Entity lists from areas, devices and labels, plus Kelvin and Mired colour temperature.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Entity lists and colour temperature · 0.1.148
+
+**Successfully verified on .193 (2026-12-02):** 222 Node and 18 server tests, actual JS/Blocks JS runs, HA area/device/label selection dialogs and native Blocks A/Jinja results. Full backup beforehand; unchanged options and existing projects preserved. Own examples stopped with autostart disabled. No device actions or sensor writes.
+
+Since **0.1.148**: **Lists → Entity list from area / device / label**. Choose an ID through the HA picker. Domain empty = all; examples: `light`, `sensor`, `switch`. Sorted unique IDs; no matches = `[]`. Membership is queried when reached; use a trigger for subsequent changes. Labels mean directly labelled entities only (`label_entities`), without inherited device/area labels.
+
+[DE/EN/FR](./user-guide/blocks-js#listen-farbtemperatur) · [231 Blocks JS / 185 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
 
 HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo repository. It builds on Logic Studio and draws on experience with ioBroker.
 

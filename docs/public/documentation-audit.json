@@ -9709,24 +9709,24 @@
         "de": {
           "path": "projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "8b3e66ad1ebc1476b601568e5bba1fd0e33cf2e705fa4fc1b7d1b22aee471758",
-          "words": 11255,
+          "sha256": "c49a2d3628e50463a360b23a6d55b098252e737eb0b1e0728aa48ac8b6611ac4",
+          "words": 11631,
           "headings": 40,
           "examples": 0,
           "versions": [
-            "0.1.147"
+            "0.1.148"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "412fb51947c95ebf76eb5c427b84f4540f5c57b56ceb717422cbb290081b9366",
-          "words": 11744,
+          "sha256": "d33ac07275bf8f333572fb8f1374d4b381952ebb70c47a443efbb11444a459de",
+          "words": 12150,
           "headings": 40,
           "examples": 0,
           "versions": [
-            "0.1.147"
+            "0.1.148"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -9739,24 +9739,24 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses.",
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
             "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses."
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/block-catalog.md",
           "status": "content-present",
-          "sha256": "8ef356e0f998cc7a7ac48095c64f5f78d2546b9c35469e335759f63628a7e366",
-          "words": 12404,
+          "sha256": "c922a7ba69ed92c6e2eb89befb494867084d6da4de77877907305c18091c37e7",
+          "words": 12848,
           "headings": 40,
           "examples": 0,
           "versions": [
-            "0.1.147"
+            "0.1.148"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -9769,13 +9769,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses.",
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses.",
             "language_scope": "DE/EN/FR introduction authored and reviewed; block text uses the actual localized app definitions. No claim of independent complete linguistic certification."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-02",
-            "assessment": "Compared 406 categorized block IDs against browser-rendered 0.1.147 definitions; reviewed both new localized text-template blocks, gear, primitive values, missing names, escape semantics, provenance and licenses."
+            "assessment": "Compared 416 categorized block IDs and corresponding localized 0.1.148 definitions, including all ten new list/colour block variants; reviewed tooltips, no-action semantics, provenance and licenses."
           }
         }
       }
@@ -9786,9 +9786,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "5f2961434be93ec5d2b2bf360858208a3e12969b6f192e73d211a59b6348ecb9",
-          "words": 14057,
-          "headings": 31,
+          "sha256": "739668e3f8f39ba9495bda4a32c832ef17384e2598368101342f7253a931e7da",
+          "words": 14214,
+          "headings": 32,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9841,6 +9841,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9902,9 +9903,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "86c30d5c110b2f3eedd028fd0be0502c84511102572ee91830665fcd45f9230c",
-          "words": 14837,
-          "headings": 31,
+          "sha256": "b9f35e64dc5993deb050f8147e881122aa71c88cdf25de5b8c73854b64f95550",
+          "words": 14988,
+          "headings": 32,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9957,6 +9958,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10031,9 +10033,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "707ff10b3c220a54b02d2fc4ed062698bfcf1b73c3e5d0226d34cd9fe10e77ec",
-          "words": 16842,
-          "headings": 31,
+          "sha256": "8f13f16cc8b0190af63e666ae42fae86590af1f6dfc48f963957c1477f9487f3",
+          "words": 17003,
+          "headings": 32,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10086,6 +10088,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10340,10 +10343,10 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "bb0bf4095032bf3055c93664be5f44e12ebd23d328ac7b916a20539f80054cb4",
-          "words": 5145,
-          "headings": 37,
-          "examples": 4,
+          "sha256": "fbe60a16ae6304a6ded097f627fc36bf515775b542af222c057f31f1a3e831a1",
+          "words": 5446,
+          "headings": 38,
+          "examples": 5,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10359,6 +10362,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "2026.11.3"
           ],
           "unresolved_local_references": []
@@ -10366,10 +10370,10 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "6e210e1c5a901740f00b8bb68c266f0038d6d27c277a36e1e2b7b119f668df8f",
-          "words": 5210,
-          "headings": 37,
-          "examples": 4,
+          "sha256": "e90d36775d10494f1d8812279f8d9b2ee35173ff97263d91855a948d2da80f1d",
+          "words": 5514,
+          "headings": 38,
+          "examples": 5,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10385,6 +10389,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "2026.11.3"
           ],
           "unresolved_local_references": [],
@@ -10410,10 +10415,10 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "14df419a74b3f7ee62c2616dec67620552ae97911263c871bfe016c32d5e7cd1",
-          "words": 5766,
-          "headings": 37,
-          "examples": 4,
+          "sha256": "aaf99e9b9da8de7c2b2f042cd171ef79afd12f6d0345038c3636f59841171318",
+          "words": 6115,
+          "headings": 38,
+          "examples": 5,
           "versions": [
             "0.1.122",
             "0.1.133",
@@ -10429,6 +10434,7 @@
             "0.1.145",
             "0.1.146",
             "0.1.147",
+            "0.1.148",
             "2026.11.3"
           ],
           "unresolved_local_references": [],

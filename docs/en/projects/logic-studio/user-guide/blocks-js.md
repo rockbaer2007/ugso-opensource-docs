@@ -1,5 +1,26 @@
 # Blocks JS
 
+## Entity lists and colour temperature · 0.1.148 {#listen-farbtemperatur}
+
+**Successfully verified on .193 (2026-12-02):** 222 Node and 18 server tests, actual JS/Blocks JS runs, HA area/device/label selection dialogs and native Blocks A/Jinja results. Full backup beforehand; unchanged options and existing projects preserved. Own examples stopped with autostart disabled. No device actions or sensor writes.
+
+```javascript
+const lamps = await ha.entitiesBy('area', 'wohnzimmer', 'light');
+log(lamps.join(', '));
+log(ha.temperatureConvert(4000)); // 250 Mired
+log(ha.temperatureClamp(7000, 2000, 6500)); // 6500 Kelvin
+```
+
+Since **0.1.148**: **Lists → Entity list from area / device / label**. Choose an ID through the HA picker. Domain empty = all; examples: `light`, `sensor`, `switch`. Sorted unique IDs; no matches = `[]`. Membership is queried when reached; use a trigger for subsequent changes. Labels mean directly labelled entities only (`label_entities`), without inherited device/area labels.
+
+Blocks JS filters to READ-permitted entities, including existing WRITE targets. More than 100 permitted results is an error; narrow the domain or permissions. No write permission is granted. Asynchronous queries are awaited by following steps. Blocks A emits native Jinja under the HA automation's permissions, without Studio allowlists. Feed results to ordinary list/loop blocks. The existing sequential-entity block retains its own fixed selection.
+
+**Colour → Colour temperature:** Kelvin ↔ Mired = `1000000 / value`, without rounding. Clamp returns rounded integer Kelvin between inclusive integer min/max bounds; .5 rounds up. Values 1–1000000; reject strings, booleans, zero and nonfinite numbers. No RGB output or light control. HA light actions use `color_temp_kelvin`; read limits through existing attribute blocks using `min_color_temp_kelvin` and `max_color_temp_kelvin`. JS/TS examples above.
+
+Simulation fixtures use ID `demo`: area = `light.flur`, `binary_sensor.bewegung`; device = `sensor.demo_temperature`; label = `light.flur`. Other IDs produce empty simulated lists. Real membership requires HA runtime. Existing projects, options and autostart settings are preserved.
+
+[231 Blocks JS / 185 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
+
 ## Text templates with named values · 0.1.147 {#textvorlagen}
 
 Since **0.1.147**: **Text → Text template** in Blocks A and Blocks JS. Example: `Power is {power} W` with `power = 33.25` produces `Power is 33.25 W`.

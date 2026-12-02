@@ -1,5 +1,28 @@
 # Blocks JS
 
+## Listes d’entités et température de couleur · 0.1.148 {#listen-farbtemperatur}
+
+**Vérifié avec succès sur .193 (02.12.2026) :** 222 tests Node et 18 tests serveur, exécutions JS/Blocks JS réelles, sélecteurs HA de zones/appareils/étiquettes et sorties natives Blocks A/Jinja. Sauvegarde complète préalable ; options inchangées et projets existants conservés. Exemples arrêtés, démarrage automatique désactivé. Aucune commande physique ni écriture de capteur.
+
+```javascript
+const lamps = await ha.entitiesBy('area', 'wohnzimmer', 'light');
+log(lamps.join(', '));
+log(ha.temperatureConvert(4000)); // 250 Mired
+log(ha.temperatureClamp(7000, 2000, 6500)); // 6500 Kelvin
+```
+
+Depuis **0.1.148** : **Listes → Liste d’entités de zone / appareil / étiquette**. Choisir l’ID dans le sélecteur HA. Domaine vide = tous ; exemples : `light`, `sensor`, `switch`. Résultat trié sans doublons ; aucun résultat = `[]`. L’affectation est interrogée à l’exécution ; utiliser un déclencheur pour les changements suivants. Étiquettes directement sur les entités uniquement (`label_entities`), sans héritage depuis les appareils/zones.
+
+Blocks JS filtre selon READ, y compris les cibles WRITE existantes. Plus de 100 résultats autorisés : erreur ; restreindre le domaine ou les autorisations. Aucun droit d’écriture ajouté. Requête asynchrone ; les étapes suivantes attendent. Blocks A génère du Jinja selon les droits de l’automatisation HA, sans les listes d’autorisation Studio. Résultat compatible avec les blocs de liste/boucle. Le bloc séquentiel existant conserve sa sélection fixe.
+
+**Couleur → Température de couleur :** Kelvin ↔ Mired = `1000000 / valeur`, sans arrondi. Limiter renvoie des Kelvin entiers arrondis entre min/max entiers inclusifs ; .5 arrondi vers le haut. Valeurs 1–1000000 ; rejet des textes, booléens, zéro et nombres non finis. Sans couleur RGB ni commande physique. HA utilise `color_temp_kelvin` ; lire les limites par les attributs `min_color_temp_kelvin` et `max_color_temp_kelvin`. Exemples JS/TS ci-dessus.
+
+Simulation avec ID `demo` : zone = `light.flur`, `binary_sensor.bewegung` ; appareil = `sensor.demo_temperature` ; étiquette = `light.flur`. Autres ID : listes simulées vides. Les affectations réelles nécessitent l’exécution HA. Projets, options et démarrage automatique existants conservés.
+
+Sources: [HA area_entities](https://www.home-assistant.io/template-functions/area_entities/) · [HA label_entities](https://www.home-assistant.io/template-functions/label_entities/) · [HA light action](https://www.home-assistant.io/actions/light.turn_on/).
+
+[231 Blocks JS / 185 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.148](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.148).
+
 ## Modèles de texte avec valeurs nommées · 0.1.147 {#textvorlagen}
 
 Depuis **0.1.147** : **Texte → Modèle de texte** dans Blocks A et Blocks JS. Exemple : `Puissance {puissance} W` avec `puissance = 33.25` donne `Puissance 33.25 W`.
