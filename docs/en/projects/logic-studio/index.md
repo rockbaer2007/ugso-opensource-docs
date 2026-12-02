@@ -25,7 +25,17 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 - **Project management:** Store projects and folders on the server for each HA user.
 - **Language selection:** The editors are available in German, English, and French.
 
-### HA Logic Studio Pro 0.1.121–0.1.145
+### HA Logic Studio Pro 0.1.121–0.1.146
+
+#### Calculate measurements · 0.1.146 {#messwerte}
+
+**Math** offers **Moving average**, **Counter difference**, **Energy from power · kWh** and **Reset calculation series**. Named series remain independent. Average uses the last 1–1000 valid samples; a falling counter returns 0, the new reading or a negative difference, depending on mode. Energy integrates W over actual elapsed time with the left or trapezoidal method and an adjustable maximum gap.
+
+For Blocks JS and JS/TS: `ha.movingAverage`, `ha.counterDelta`, `ha.energyFromPower`, `ha.resetCalculation`. Invalid samples return `null`; energy never bridges invalid measurements, long gaps or HA disconnects. Invoke through a trigger or timer; no persistence, automatic sensor creation or HA statistics. At most 32 series per project run; reset before changing options. Blocks A remains native.
+
+**Verified:** 198 Node and 18 server tests, actual generator, QuickJS JS/TS, valid/invalid samples, time gaps, decrease modes, configuration limits and energy baseline after HA reconnect passed. GitHub checks including Docker build passed. **On .193, 2 December 2026:** After full HA and app/options backups, averages 10/15/20/30, counter decreases 0/2/−103, left 1 kWh and trapezoidal 1.5 kWh, invalid sample, reset and the actual runtime clock confirmed. Existing HA test readings 1.25/2.25 yield 1.75 without writes. Actual Blocks JS runtime confirms all four blocks and energy over one second. Names, methods, sign mode and 12.125 s gap retained after reload. All 71 previous projects and options unchanged; two new examples stopped, without autostart. No device action executed.
+
+[DE/EN/FR](./user-guide/blocks-js#messwerte) · [225 Blocks JS / 179 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
 
 #### Sequential entity lists · 0.1.145 {#entitaetenliste}
 

@@ -25,7 +25,17 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 - **Projektverwaltung:** Projekte und Ordner pro HA-Benutzer auf dem Server speichern.
 - **Sprachwahl:** Die Editoren stehen auf Deutsch, Englisch und Französisch zur Verfügung.
 
-### HA Logic Studio Pro 0.1.121–0.1.145
+### HA Logic Studio Pro 0.1.121–0.1.146
+
+#### Messwerte berechnen · 0.1.146 {#messwerte}
+
+**Mathematik** bietet **Gleitender Mittelwert**, **Zählerstandsdifferenz**, **Energie aus Leistung · kWh** und **Berechnungsreihe zurücksetzen**. Benannte Reihen bleiben unabhängig. Der Mittelwert nutzt die letzten 1–1000 gültigen Messungen; ein Zählerrückgang liefert je Modus 0, den neuen Stand oder eine negative Differenz. Energie integriert W über die tatsächliche Zeit mit linker Methode oder Trapezregel und einstellbarer maximaler Lücke.
+
+Für Blocks JS und JS/TS: `ha.movingAverage`, `ha.counterDelta`, `ha.energyFromPower`, `ha.resetCalculation`. Ungültige Messungen ergeben `null`; Energie überbrückt weder ungültige Messungen noch große Lücken oder HA-Verbindungsabbrüche. Aufruf über Trigger oder Timer; keine Persistenz, automatische Sensoranlage oder HA-Statistiken. Maximal 32 Reihen pro Projektlauf, Optionen erst nach Zurücksetzen ändern. Blocks A bleibt nativ.
+
+**Geprüft:** 198 Node- und 18 Server-Tests, tatsächlicher Generator, QuickJS JS/TS, gültige/ungültige Messwerte, Zeitlücken, Rückgangsmodi, Konfigurationsgrenzen und Energie-Zeitbasis nach HA-Wiederverbindung erfolgreich. GitHub-Prüfung inklusive Docker-Build erfolgreich. **Auf .193, 2. Dezember 2026:** Nach Voll- und App-/Optionssicherung Mittelwerte 10/15/20/30, Zählerrückgänge 0/2/−103, links 1 kWh und Trapez 1.5 kWh, ungültige Messung, Reset und reale Runtime-Uhr bestätigt. Vorhandene HA-Testwerte 1.25/2.25 ergeben 1.75, ohne Schreibzugriff. Echter Blocks-JS-Lauf bestätigt alle vier Bausteine und Energie über eine Sekunde. Namen, Methoden, Vorzeichen und Lücke 12.125 s nach Neuladen erhalten. Alle 71 bisherigen Projekte und Optionen unverändert; zwei neue Beispiele gestoppt, ohne Autostart. Keine Geräteaktion ausgeführt.
+
+[DE/EN/FR](./user-guide/blocks-js#messwerte) · [225 Blocks JS / 179 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
 
 #### Entitätenlisten nacheinander · 0.1.145 {#entitaetenliste}
 

@@ -2161,9 +2161,9 @@
       "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "892a54405ca65b4f0ca946e6f991033df8ca5a9338cd641a6b50a45f5e87b74f",
-      "target_sha256": "aa358e26643e7ea338092695eaba612ee4c63bf51198ede7776d5e0279164c1e",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.145 additions: sequential list snapshot, 1..100 IDs, deduplication, 0..3600 seconds between entries, awaited action/error branches, default stop versus continue, nearest entity/error context, four active sequences, disconnect without retry, validated recoverable HA action and unchanged permissions/native Blocks A. 180 Node + 18 server tests and actual .193 JS/Blocks JS tests; 69 prior projects/options unchanged, two stopped examples, HA multiselection and reload persistence. Catalog 221 JS + 179 A with localized images."
+      "source_sha256": "409d01fe2c89a00067b1a397396e005a3eea35604103bffe6f91544e077fd7fb",
+      "target_sha256": "a5663ccb496a7ff61d153069ec897cb767686d9d426d8b8e1f8b189c38ee3bab",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.146 math additions: named sample-window averages, counter baseline/reset modes, W times elapsed milliseconds to kWh, left/trapezoidal sampling, positive/signed samples, invalid measurement null handling, gap and reconnect baselines, project-local memory/reset and 32-series limits. No persistence or sensor/statistics creation; existing permissions and native Blocks A unchanged. 198 Node + 18 server tests and actual .193 JS/Blocks JS runs, real HA samples read only; 71 prior projects/options unchanged, two stopped examples, decimal gap/method/sign reload persistence. Catalog 225 JS + 179 A with localized images."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
@@ -2172,9 +2172,9 @@
       "reviewed_at": "2026-12-02",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "892a54405ca65b4f0ca946e6f991033df8ca5a9338cd641a6b50a45f5e87b74f",
-      "target_sha256": "7efa695b4ef0cf8d184338c30bb92557d189433f90369bcfde5bf14d30883a40",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.145 additions: sequential list snapshot, 1..100 IDs, deduplication, 0..3600 seconds between entries, awaited action/error branches, default stop versus continue, nearest entity/error context, four active sequences, disconnect without retry, validated recoverable HA action and unchanged permissions/native Blocks A. 180 Node + 18 server tests and actual .193 JS/Blocks JS tests; 69 prior projects/options unchanged, two stopped examples, HA multiselection and reload persistence. Catalog 221 JS + 179 A with localized images."
+      "source_sha256": "409d01fe2c89a00067b1a397396e005a3eea35604103bffe6f91544e077fd7fb",
+      "target_sha256": "67aaabf9f0ea62be4648eea13209e205417f954b215d2c0f9db2c468ce138a6f",
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.146 math additions: named sample-window averages, counter baseline/reset modes, W times elapsed milliseconds to kWh, left/trapezoidal sampling, positive/signed samples, invalid measurement null handling, gap and reconnect baselines, project-local memory/reset and 32-series limits. No persistence or sensor/statistics creation; existing permissions and native Blocks A unchanged. 198 Node + 18 server tests and actual .193 JS/Blocks JS runs, real HA samples read only; 71 prior projects/options unchanged, two stopped examples, decimal gap/method/sign reload persistence. Catalog 225 JS + 179 A with localized images."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",
@@ -5817,22 +5817,22 @@
       "target": "en/projects/logic-studio/block-catalog.md",
       "locale": "en",
       "reviewed_at": "2026-12-02",
-      "source_sha256": "0d6ecbac605777255988b8ec16d55290e7a0a356a8ec2bc63ac7bfd5044a7b9a",
-      "target_sha256": "6de900d34919a5c9924e4182c596f3c79cb7841447ad7685befa229820189dd0",
-      "assessment": "Compared 400 categorized block IDs against browser-rendered 0.1.145 definitions. Reviewed four new sequence/action blocks, localized captions/descriptions, context/error scope, pause units, permission limits, source commit and licenses.",
+      "source_sha256": "7a7b2cf5c1e498b6931c19b1d7de847c8921dbd94fecc186b0214bede5cf4d29",
+      "target_sha256": "83df93733e6d013cd68065d3bdb3549f85fff625b1522c73eb4bf350eccd61e9",
+      "assessment": "Compared 404 categorized block IDs against browser-rendered 0.1.146 definitions. Reviewed four new localized math blocks, sample windows, counter decrease handling, integration time units, gap limits, invalid samples, reset, persistence limits, source commit and licenses.",
       "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.145 additions: sequential list snapshot, 1..100 IDs, deduplication, 0..3600 seconds between entries, awaited action/error branches, default stop versus continue, nearest entity/error context, four active sequences, disconnect without retry, validated recoverable HA action and unchanged permissions/native Blocks A. 180 Node + 18 server tests and actual .193 JS/Blocks JS tests; 69 prior projects/options unchanged, two stopped examples, HA multiselection and reload persistence. Catalog 221 JS + 179 A with localized images. Default dynamic action light.turn_on matches the safe light.flur example; regenerated images from final functional commit."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.146 math additions: named sample-window averages, counter baseline/reset modes, W times elapsed milliseconds to kWh, left/trapezoidal sampling, positive/signed samples, invalid measurement null handling, gap and reconnect baselines, project-local memory/reset and 32-series limits. No persistence or sensor/statistics creation; existing permissions and native Blocks A unchanged. 198 Node + 18 server tests and actual .193 JS/Blocks JS runs, real HA samples read only; 71 prior projects/options unchanged, two stopped examples, decimal gap/method/sign reload persistence. Catalog 225 JS + 179 A with localized images."
     },
     {
       "source": "projects/logic-studio/block-catalog.md",
       "target": "fr/projects/logic-studio/block-catalog.md",
       "locale": "fr",
       "reviewed_at": "2026-12-02",
-      "source_sha256": "0d6ecbac605777255988b8ec16d55290e7a0a356a8ec2bc63ac7bfd5044a7b9a",
-      "target_sha256": "7435113e2254636c3598d43181b71602ef3e3f0d6aace2ed40e07979805f715f",
-      "assessment": "Compared 400 categorized block IDs against browser-rendered 0.1.145 definitions. Reviewed four new sequence/action blocks, localized captions/descriptions, context/error scope, pause units, permission limits, source commit and licenses.",
+      "source_sha256": "7a7b2cf5c1e498b6931c19b1d7de847c8921dbd94fecc186b0214bede5cf4d29",
+      "target_sha256": "23c8d29889ad4547b350d0f21d743e6762832ddd696ff19489ab78be61a06925",
+      "assessment": "Compared 404 categorized block IDs against browser-rendered 0.1.146 definitions. Reviewed four new localized math blocks, sample windows, counter decrease handling, integration time units, gap limits, invalid samples, reset, persistence limits, source commit and licenses.",
       "method": "Checked corresponding IDs, counts, categories, localized captions/descriptions, image manifests, source provenance and matching navigation. Documentation-only addition.",
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.145 additions: sequential list snapshot, 1..100 IDs, deduplication, 0..3600 seconds between entries, awaited action/error branches, default stop versus continue, nearest entity/error context, four active sequences, disconnect without retry, validated recoverable HA action and unchanged permissions/native Blocks A. 180 Node + 18 server tests and actual .193 JS/Blocks JS tests; 69 prior projects/options unchanged, two stopped examples, HA multiselection and reload persistence. Catalog 221 JS + 179 A with localized images. Default dynamic action light.turn_on matches the safe light.flur example; regenerated images from final functional commit."
+      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.146 math additions: named sample-window averages, counter baseline/reset modes, W times elapsed milliseconds to kWh, left/trapezoidal sampling, positive/signed samples, invalid measurement null handling, gap and reconnect baselines, project-local memory/reset and 32-series limits. No persistence or sensor/statistics creation; existing permissions and native Blocks A unchanged. 198 Node + 18 server tests and actual .193 JS/Blocks JS runs, real HA samples read only; 71 prior projects/options unchanged, two stopped examples, decimal gap/method/sign reload persistence. Catalog 225 JS + 179 A with localized images."
     }
   ]
 }

@@ -27,7 +27,17 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.145
+### HA Logic Studio Pro 0.1.121–0.1.146
+
+#### Calculer les mesures · 0.1.146 {#messwerte}
+
+**Mathématiques** propose **Moyenne glissante**, **Différence de compteur**, **Énergie depuis la puissance · kWh** et **Réinitialiser la série de calcul**. Les séries nommées restent indépendantes. La moyenne utilise les 1 à 1000 dernières mesures valides ; une baisse de compteur donne 0, le nouveau relevé ou une différence négative selon le mode. L’énergie intègre les W sur le temps réel avec la méthode gauche ou des trapèzes et un intervalle maximal réglable.
+
+Pour Blocks JS et JS/TS : `ha.movingAverage`, `ha.counterDelta`, `ha.energyFromPower`, `ha.resetCalculation`. Les mesures invalides donnent `null` ; l’énergie ne couvre pas les mesures invalides, grands intervalles ni déconnexions HA. Appeler avec un déclencheur ou une minuterie ; sans persistance, création automatique de capteur ni statistiques HA. Au plus 32 séries par exécution du projet ; réinitialiser avant de changer les options. Blocks A reste natif.
+
+**Vérifié :** 198 tests Node et 18 tests serveur, générateur réel, QuickJS JS/TS, mesures valides/invalides, intervalles, modes de baisse, limites des options et référence énergétique après reconnexion HA réussis. Contrôles GitHub avec construction Docker réussis. **Sur .193, le 2 décembre 2026 :** Après sauvegarde HA complète et sauvegarde des sources/options, moyennes 10/15/20/30, baisses de compteur 0/2/−103, gauche 1 kWh et trapèzes 1.5 kWh, mesure invalide, réinitialisation et horloge réelle confirmées. Les mesures HA de test existantes 1.25/2.25 donnent 1.75, sans écriture. L’exécution Blocks JS réelle confirme les quatre blocs et l’énergie sur une seconde. Noms, méthodes, signe et intervalle de 12.125 s conservés après rechargement. Les 71 projets précédents et les options sont inchangés ; deux nouveaux exemples arrêtés, sans démarrage automatique. Aucune action sur un appareil exécutée.
+
+[DE/EN/FR](./user-guide/blocks-js#messwerte) · [225 Blocks JS / 179 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
 
 #### Listes d’entités séquentielles · 0.1.145 {#entitaetenliste}
 

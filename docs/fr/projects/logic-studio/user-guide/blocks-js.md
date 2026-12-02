@@ -1,5 +1,38 @@
 # Blocks JS
 
+## Calculer les mesures · 0.1.146 {#messwerte}
+
+**Blocks JS → Mathématiques** propose trois blocs de valeur et **Réinitialiser la série de calcul**. Chaque série possède un nom ; noms et types de calcul restent indépendants. Au plus 32 séries par projet, noms de 1 à 128 caractères. Réinitialiser avant de modifier les options d’une série existante. Tout recommence au redémarrage du projet ou de l’app. Sans création automatique de capteur, persistance ni statistiques HA ; projets et autorisations existants conservés. Blocks A garde ses fonctions HA natives.
+
+- **Moyenne glissante :** 1 à 1000 dernières valeurs numériques valides ; au début, toutes les mesures disponibles. Chaque appel ajoute une mesure ; les appels répétés avec la même valeur comptent plusieurs fois. Non pondérée dans le temps. Fenêtre de 3 : 10, 20, 30, 40 donne 10, 15, 20, 30.
+- **Différence de compteur :** relevé actuel moins précédent relevé valide non négatif, dans la même unité. Première mesure 0. En cas de baisse, choisir **renvoyer 0**, **compter le nouveau relevé** ou **différence négative**. Le nouveau relevé devient ensuite la référence. Exemple 100 → 105 → 2 : 0, 5 puis, selon le mode, 0 / 2 / −103. Les mesures invalides conservent la référence ; la différence suivante peut inclure la période intermédiaire. Aucune détection automatique du débordement d’un compteur.
+- **Énergie depuis la puissance · kWh :** intègre les W sur le temps écoulé entre appels. `kWh = W × millisecondes / 3 600 000 000`. **Gauche** utilise la puissance précédente ; **trapèzes** fait la moyenne des deux mesures. Première mesure 0 ; le total représente l’énergie depuis le début de la série. Par défaut : intervalle maximal de 300 secondes, puissance positive uniquement. Intervalle réglable de 0,001 à 86 400 secondes. Le mode positif limite les mesures négatives à 0 ; le mode signé permet une énergie nette négative. La méthode est une approximation à partir des mesures.
+- **Réinitialiser :** efface uniquement les séries internes de moyenne, compteur et énergie de ce nom. Aucune entité HA ni historique supprimé.
+
+Nombres et états numériques avec point décimal acceptés ; `unknown`, `unavailable`, texte vide, booléens et nombres invalides donnent `null`. Moyenne/compteur conservent leurs mesures précédentes. L’énergie conserve le total mais abandonne la référence temporelle ; la prochaine mesure valide commence un nouvel intervalle. Un grand intervalle ou une horloge reculant n’ajoute aucune énergie et établit une nouvelle référence. Un horodatage identique est ignoré. Une déconnexion HA abandonne aussi la référence énergétique ; aucune énergie n’est ajoutée pour la durée de l’interruption.
+
+Les blocs calculent lorsqu’ils sont atteints. Utiliser un déclencheur de changement ou une minuterie régulière, avec un intervalle inférieur à la limite. Connecter directement **État de l’entité** pour reconnaître les états HA invalides ; une conversion préalable en 0 peut perdre cette information. Les calculs purs n’exigent aucune nouvelle autorisation ; lecture et sortie nécessitent toujours READ/WRITE. Les blocs de capteur/point de données existants peuvent publier les résultats. Un compteur persistant et le tableau de bord énergétique HA demandent aussi des métadonnées et une restauration adaptées ; ce calcul ne les fournit pas automatiquement.
+
+### JS / TS
+
+```js
+log(ha.movingAverage('temperature', 20, 3)); // 20
+log(ha.movingAverage('temperature', 22, 3)); // 21
+log(ha.counterDelta('meter', 100));         // 0
+log(ha.counterDelta('meter', 101.5));       // 1.5
+
+// Deterministic time example: 1000 W for one hour = 1 kWh.
+// Without explicit timestamps, the current runtime clock is used.
+const options = {method: 'left', maxGapMs: 3600000, positiveOnly: true};
+log(ha.energyFromPower('energy', 1000, options, 0));       // 0
+log(ha.energyFromPower('energy', 1000, options, 3600000)); // 1
+ha.resetCalculation('energy');
+```
+
+**Vérifié :** 198 tests Node et 18 tests serveur, générateur réel, QuickJS JS/TS, mesures valides/invalides, intervalles, modes de baisse, limites des options et référence énergétique après reconnexion HA réussis. Contrôles GitHub avec construction Docker réussis. **Sur .193, le 2 décembre 2026 :** Après sauvegarde HA complète et sauvegarde des sources/options, moyennes 10/15/20/30, baisses de compteur 0/2/−103, gauche 1 kWh et trapèzes 1.5 kWh, mesure invalide, réinitialisation et horloge réelle confirmées. Les mesures HA de test existantes 1.25/2.25 donnent 1.75, sans écriture. L’exécution Blocks JS réelle confirme les quatre blocs et l’énergie sur une seconde. Noms, méthodes, signe et intervalle de 12.125 s conservés après rechargement. Les 71 projets précédents et les options sont inchangés ; deux nouveaux exemples arrêtés, sans démarrage automatique. Aucune action sur un appareil exécutée.
+
+[225 Blocks JS / 179 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
+
 ## Listes d’entités séquentielles · 0.1.145 {#entitaetenliste}
 
 Blocks JS : **Boucles → Traiter les entités une par une**. Sélectionner 1 à 100 cibles avec la recherche HA. Les doublons sont traités une seule fois dans l’ordre choisi. La liste est un instantané ; les ajouts ultérieurs sont exclus.

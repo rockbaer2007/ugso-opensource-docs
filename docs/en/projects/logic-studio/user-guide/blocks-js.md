@@ -1,5 +1,38 @@
 # Blocks JS
 
+## Calculate measurements · 0.1.146 {#messwerte}
+
+**Blocks JS → Math** offers three value blocks and **Reset calculation series**. Each series has a name; different names and calculation kinds remain independent. At most 32 series per project, names of 1–128 characters. Reset before changing an existing series configuration. Project/app restarts start fresh. No automatic sensor creation, persistence or HA statistics; existing projects and permissions are preserved. Blocks A retains native HA features.
+
+- **Moving average:** last 1–1000 valid numbers, initially all available samples. Each call adds a measurement; repeated calls with the same reading count repeatedly. Not time-weighted. Window 3 example: 10, 20, 30, 40 returns 10, 15, 20, 30.
+- **Counter difference:** current minus previous valid nonnegative reading in the same unit. First sample 0. On decrease choose **return 0**, **count new reading** or **negative difference**. The new reading then becomes the baseline. Example 100 → 105 → 2: 0, 5 and, by mode, 0 / 2 / −103. Invalid readings retain the baseline; the next valid difference may include the intervening period. No automatic counter rollover detection.
+- **Energy from power · kWh:** integrates W over elapsed time between calls. `kWh = W × milliseconds / 3 600 000 000`. **Left** uses previous power; **trapezoidal** averages both samples. First sample 0; the displayed total is energy since this series started. Defaults: maximum 300-second gap, positive power only. Gap range: 0.001–86,400 seconds. Positive mode clips negative samples to 0; signed mode permits negative net energy. The method is an approximation based on samples.
+- **Reset:** clears only the internal average, counter and energy series of that name. No HA entity or history is deleted.
+
+Numbers and numeric state text with a decimal point are accepted; `unknown`, `unavailable`, empty text, booleans and invalid numbers return `null`. Average/counter retain previous samples. Energy retains its total but discards the time baseline; the next valid sample starts a new interval. Long gaps and a backwards clock add no energy and establish a new baseline. A duplicate timestamp is ignored. HA disconnection also discards the energy baseline; downtime is never backfilled.
+
+Blocks calculate when reached. Use a change trigger or regular timer for ongoing measurements, with an interval shorter than the gap limit. Connect **State of entity** directly to detect invalid HA readings; converting to 0 first may lose that information. Pure calculations require no new permissions; reading and output still require READ/WRITE. Existing sensor/data-point blocks can publish the results. Persistent counters and the HA energy dashboard additionally require appropriate sensor metadata and restoration; this calculation does not provide those automatically.
+
+### JS / TS
+
+```js
+log(ha.movingAverage('temperature', 20, 3)); // 20
+log(ha.movingAverage('temperature', 22, 3)); // 21
+log(ha.counterDelta('meter', 100));         // 0
+log(ha.counterDelta('meter', 101.5));       // 1.5
+
+// Deterministic time example: 1000 W for one hour = 1 kWh.
+// Without explicit timestamps, the current runtime clock is used.
+const options = {method: 'left', maxGapMs: 3600000, positiveOnly: true};
+log(ha.energyFromPower('energy', 1000, options, 0));       // 0
+log(ha.energyFromPower('energy', 1000, options, 3600000)); // 1
+ha.resetCalculation('energy');
+```
+
+**Verified:** 198 Node and 18 server tests, actual generator, QuickJS JS/TS, valid/invalid samples, time gaps, decrease modes, configuration limits and energy baseline after HA reconnect passed. GitHub checks including Docker build passed. **On .193, 2 December 2026:** After full HA and app/options backups, averages 10/15/20/30, counter decreases 0/2/−103, left 1 kWh and trapezoidal 1.5 kWh, invalid sample, reset and the actual runtime clock confirmed. Existing HA test readings 1.25/2.25 yield 1.75 without writes. Actual Blocks JS runtime confirms all four blocks and energy over one second. Names, methods, sign mode and 12.125 s gap retained after reload. All 71 previous projects and options unchanged; two new examples stopped, without autostart. No device action executed.
+
+[225 Blocks JS / 179 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
+
 ## Sequential entity lists · 0.1.145 {#entitaetenliste}
 
 Blocks JS: **Loops → Process entities sequentially**. Select 1–100 targets through HA search. Duplicate IDs run once in selected order. The list is a snapshot; later additions are excluded.

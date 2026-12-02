@@ -1,5 +1,38 @@
 # Blocks JS
 
+## Messwerte berechnen · 0.1.146 {#messwerte}
+
+**Blocks JS → Mathematik** bietet drei Wertebausteine und **Berechnungsreihe zurücksetzen**. Jede Reihe hat einen Namen; verschiedene Namen und Berechnungsarten bleiben getrennt. Maximal 32 Reihen pro Projekt, Namen mit 1–128 Zeichen. Einstellungen einer bestehenden Reihe erst nach Zurücksetzen ändern. Bei Projekt-/App-Neustart beginnt alles neu. Keine automatische Sensoranlage, dauerhafte Speicherung oder HA-Statistiken; vorhandene Projekte und Freigaben bleiben erhalten. Blocks A behält seine nativen HA-Funktionen.
+
+- **Gleitender Mittelwert:** letzte 1–1000 gültige Zahlen, zu Beginn alle vorhandenen Werte. Jeder Aufruf fügt eine Messung hinzu; mehrfaches Aufrufen mit demselben Messwert zählt mehrfach. Nicht zeitgewichtet. Beispiel mit Fenster 3: 10, 20, 30, 40 ergibt 10, 15, 20, 30.
+- **Zählerstandsdifferenz:** aktueller minus letzter gültiger, nichtnegativer Stand in derselben Einheit. Erster Wert 0. Bei Rückgang **0 ausgeben**, **neuen Stand zählen** oder **negative Differenz** wählen. Danach gilt der neue Stand als Referenz. Beispiel 100 → 105 → 2: 0, 5 und je Modus 0 / 2 / −103. Ungültige Messungen ändern die Referenz nicht; die nächste gültige Differenz kann den Zeitraum dazwischen mit enthalten. Keine automatische Erkennung eines Zählerüberlaufs.
+- **Energie aus Leistung · kWh:** integriert W mit dem Zeitabstand zwischen Aufrufen. `kWh = W × Millisekunden / 3 600 000 000`. **Links** verwendet die vorherige Leistung; **Trapezregel** den Mittelwert beider Messpunkte. Erster Messpunkt 0; die angezeigte Summe ist die Energie seit Beginn dieser Reihe. Standard: maximal 300 Sekunden Lücke, nur positive Leistung. Die Lücke ist auf 0,001–86 400 Sekunden einstellbar. Positive Leistung begrenzt negative Messpunkte auf 0; mit Vorzeichen ist auch negative Nettoenergie möglich. Das Verfahren ist eine Näherung anhand der Messpunkte.
+- **Zurücksetzen:** löscht nur die internen Mittelwert-, Zähler- und Energiereihen dieses Namens. Keine HA-Entität oder Historie wird gelöscht.
+
+Zahlen und numerische Zustandstexte mit Dezimalpunkt werden akzeptiert; `unknown`, `unavailable`, leere Texte, boolesche Werte und ungültige Zahlen ergeben `null`. Mittelwert/Zähler behalten ihre bisherigen Werte. Energie behält die Summe, verwirft aber die Zeitbasis; der nächste gültige Messpunkt beginnt ein neues Intervall. Große Zeitlücken und rückläufige Uhr integrieren nichts und setzen eine neue Basis. Ein gleicher Zeitstempel wird ignoriert. HA-Verbindungsabbruch verwirft ebenfalls die Energie-Zeitbasis; keine nachträgliche Berechnung der Ausfallzeit.
+
+Die Bausteine rechnen beim Erreichen im Ablauf. Für laufende Messungen einen Änderungsauslöser oder regelmäßigen Timer verwenden, mit Abstand kleiner als der maximalen Lücke. Zum Erkennen ungültiger HA-Zustände **Zustand von Entität** direkt anschließen; eine vorgeschaltete Umwandlung zu 0 kann diese Information verlieren. Reine Berechnungen benötigen keine neuen Freigaben; Lesen und Ausgeben benötigen weiterhin READ/WRITE. Ergebnisse können über die vorhandenen Sensor-/Datenpunktbausteine ausgegeben werden. Für dauerhafte Energiezähler und das HA-Energiedashboard zusätzlich passende Sensor-Metadaten und Wiederherstellung vorsehen; diese Berechnung erledigt das nicht automatisch.
+
+### JS / TS
+
+```js
+log(ha.movingAverage('temperature', 20, 3)); // 20
+log(ha.movingAverage('temperature', 22, 3)); // 21
+log(ha.counterDelta('meter', 100));         // 0
+log(ha.counterDelta('meter', 101.5));       // 1.5
+
+// Deterministic time example: 1000 W for one hour = 1 kWh.
+// Without explicit timestamps, the current runtime clock is used.
+const options = {method: 'left', maxGapMs: 3600000, positiveOnly: true};
+log(ha.energyFromPower('energy', 1000, options, 0));       // 0
+log(ha.energyFromPower('energy', 1000, options, 3600000)); // 1
+ha.resetCalculation('energy');
+```
+
+**Geprüft:** 198 Node- und 18 Server-Tests, tatsächlicher Generator, QuickJS JS/TS, gültige/ungültige Messwerte, Zeitlücken, Rückgangsmodi, Konfigurationsgrenzen und Energie-Zeitbasis nach HA-Wiederverbindung erfolgreich. GitHub-Prüfung inklusive Docker-Build erfolgreich. **Auf .193, 2. Dezember 2026:** Nach Voll- und App-/Optionssicherung Mittelwerte 10/15/20/30, Zählerrückgänge 0/2/−103, links 1 kWh und Trapez 1.5 kWh, ungültige Messung, Reset und reale Runtime-Uhr bestätigt. Vorhandene HA-Testwerte 1.25/2.25 ergeben 1.75, ohne Schreibzugriff. Echter Blocks-JS-Lauf bestätigt alle vier Bausteine und Energie über eine Sekunde. Namen, Methoden, Vorzeichen und Lücke 12.125 s nach Neuladen erhalten. Alle 71 bisherigen Projekte und Optionen unverändert; zwei neue Beispiele gestoppt, ohne Autostart. Keine Geräteaktion ausgeführt.
+
+[225 Blocks JS / 179 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.146](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.146).
+
 ## Entitätenlisten nacheinander · 0.1.145 {#entitaetenliste}
 
 Blocks JS: **Schleifen → Entitäten nacheinander bearbeiten**. Über die HA-Suche 1–100 Ziele auswählen. Doppelte IDs werden einmal verarbeitet, in der ausgewählten Reihenfolge. Die Liste ist eine Momentaufnahme; während des Laufs hinzugefügte Ziele gehören nicht dazu.
