@@ -1,5 +1,23 @@
 # Blocks JS
 
+## Modèles de texte avec valeurs nommées · 0.1.147 {#textvorlagen}
+
+Depuis **0.1.147** : **Texte → Modèle de texte** dans Blocks A et Blocks JS. Exemple : `Puissance {puissance} W` avec `puissance = 33.25` donne `Puissance 33.25 W`.
+
+1. Saisir le modèle et donner à chaque entrée un nom unique sans accolades.
+2. Connecter un nombre, un texte ou une valeur d’entité. **État de l’entité** conserve `on`/`off` ; **Valeur de l’entité** les convertit en vrai/faux.
+3. Ajouter, supprimer ou réordonner les valeurs via l’**engrenage**. Le nom reste associé à sa valeur connectée. Noms sensibles à la casse : A–Z/a–z, chiffres et souligné, sans chiffre initial ; au plus 64 caractères. Doublons refusés lors de la génération.
+4. Les noms absents restent visibles sous la forme `{name}`. `null`/`undefined` donnent du texte vide ; zéro reste `0`, les booléens deviennent `false`/`true`. Un paramètre peut se répéter. Le texte inséré n’est jamais réinterprété comme modèle.
+5. <code v-pre>{{</code> et <code v-pre>}}</code> donnent des accolades littérales : <code v-pre>{{puissance}}</code> donne `{puissance}`. Aucune exécution Jinja/JavaScript depuis le texte. Formater ou arrondir les valeurs avec les blocs existants au préalable.
+
+**Blocks JS et JS/TS :** `ha.templateText('Puissance {w} W, état {s}', {w: 33.25, s: 'on'})`. Au plus 32 valeurs, 8192 caractères de modèle et 32768 caractères de résultat. Texte, nombres finis, booléens et null/undefined acceptés ; objets/listes, accesseurs et noms d’objet réservés refusés. Seules les propriétés propres nommées sont lues. Cette opération textuelle ne nécessite ni connexion HA ni autorisation ; les lecteurs d’entités connectés conservent leurs contrôles READ.
+
+**Blocks A :** exporte des expressions HA/Jinja natives pour texte, nombres, booléens et null. Sans intégration supplémentaire ni moteur Studio actif. Conversion selon les règles HA/Jinja ; les limites de résultat ci-dessus concernent JS/TS. Évaluation lorsque le bloc est atteint ; utiliser un déclencheur pour les changements ultérieurs. Projets et options existants conservés.
+
+[DE/EN/FR](../#textvorlagen) · [226 Blocks JS / 180 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.147](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.147).
+
+**Vérifié sur .193, 2 décembre 2026 :** Mise à jour après sauvegardes complètes HA et app/options. Exécutions JS et Blocks JS réelles : 33.25, on, false, null, paramètres répétés/absents et accolades littérales confirmés. Engrenage natif ouvert avec trois entrées ; noms et valeurs conservés après sauvegarde/rechargement. Sortie native Blocks A rendue avec succès via HA/Jinja. Les 73 projets précédents et les options sont conservés ; exemples arrêtés, sans démarrage automatique. Aucune commande d’appareil ni écriture d’état HA. 209 tests Node et 18 tests serveur, contrôles GitHub avec image Docker réussis.
+
 ## Calculer les mesures · 0.1.146 {#messwerte}
 
 **Blocks JS → Mathématiques** propose trois blocs de valeur et **Réinitialiser la série de calcul**. Chaque série possède un nom ; noms et types de calcul restent indépendants. Au plus 32 séries par projet, noms de 1 à 128 caractères. Réinitialiser avant de modifier les options d’une série existante. Tout recommence au redémarrage du projet ou de l’app. Sans création automatique de capteur, persistance ni statistiques HA ; projets et autorisations existants conservés. Blocks A garde ses fonctions HA natives.

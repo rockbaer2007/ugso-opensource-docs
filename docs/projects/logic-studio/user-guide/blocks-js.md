@@ -1,5 +1,23 @@
 # Blocks JS
 
+## Textvorlagen mit benannten Werten · 0.1.147 {#textvorlagen}
+
+Ab **0.1.147**: **Text → Textvorlage** in Blocks A und Blocks JS. Beispiel: `Die Leistung beträgt {leistung} W` mit dem Eingang `leistung = 33.25` ergibt `Die Leistung beträgt 33.25 W`.
+
+1. Vorlage eintragen und am Eingang einen eindeutigen Namen vergeben, ohne Klammern.
+2. Zahlen-, Text- oder Entitätswert anschließen. Für unverändertes `on`/`off` **Zustand von Entität** verwenden; **Wert von Entität** liefert bei diesen Zuständen wahr/falsch.
+3. Über das **Zahnrad** weitere benannte Werte hinzufügen, entfernen oder umsortieren. Name und angeschlossener Wert bleiben beim Umsortieren zusammen. Namen sind groß-/kleinschreibungsabhängig: Buchstaben A–Z/a–z, Ziffern und Unterstrich, keine Ziffer am Anfang; maximal 64 Zeichen. Doppelte Namen werden beim Erzeugen abgewiesen.
+4. Fehlende Namen bleiben als `{name}` sichtbar. `null`/`undefined` ergeben leeren Text, 0 bleibt `0`, falsch wird `false`, wahr wird `true`. Ein Platzhalter darf mehrfach vorkommen. Eingesetzte Texte werden nicht erneut als Vorlage ausgewertet.
+5. <code v-pre>{{</code> und <code v-pre>}}</code> stehen für einzelne literale Klammern: <code v-pre>{{leistung}}</code> ergibt `{leistung}`. Keine Jinja-/JavaScript-Codeausführung aus der Vorlage. Formatierung/Rundung vorher mit den vorhandenen Text-/Zahlenbausteinen erledigen.
+
+**Blocks JS und JS/TS:** `ha.templateText('Leistung {w} W, Zustand {s}', {w: 33.25, s: 'on'})`. Bis zu 32 Werte, 8192 Vorlagenzeichen und 32768 Ergebniszeichen. Unterstützt Text, endliche Zahlen, Boolean und null/undefined; Objekte/Listen, Getter und reservierte Objektnamen werden abgewiesen. Nur eigene benannte Eigenschaften werden gelesen. Keine HA-Verbindung oder Freigabe für diese reine Textoperation erforderlich; angeschlossene Entitätsleser behalten ihre READ-Prüfung.
+
+**Blocks A:** exportiert native HA/Jinja-Ausdrücke für Text, Zahlen, Boolean und null. Keine zusätzliche Integration oder laufende Studio-Runtime für die Textvorlage erforderlich. Die Werte werden nach HA/Jinja-Regeln in Text umgewandelt; die oben genannten Ergebnisgrenzen gelten für JS/TS. Die Vorlage einmal beim Erreichen auswerten; für spätere Änderungen einen Trigger verwenden. Bestehende Projekte und Optionen werden nicht verändert.
+
+[DE/EN/FR](../#textvorlagen) · [226 Blocks JS / 180 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.147](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.147).
+
+**Auf .193 geprüft, 2. Dezember 2026:** Nach Voll- und App-/Optionssicherung aktualisiert. Tatsächliche JS- und Blocks-JS-Läufe bestätigen 33.25, on, false, null, wiederholte/fehlende Platzhalter und literale Klammern. Natives Zahnrad mit drei Eingängen geöffnet; Namen und Werte nach Speichern/Neuladen erhalten. Native Blocks-A-Ausgabe über HA/Jinja erfolgreich gerendert. Alle 73 bisherigen Projekte und Optionen erhalten; eigene Beispiele gestoppt, ohne Autostart. Keine Geräte geschaltet oder HA-Zustände geschrieben. 209 Node- und 18 Server-Tests sowie GitHub-Prüfung inklusive Docker-Build erfolgreich.
+
 ## Messwerte berechnen · 0.1.146 {#messwerte}
 
 **Blocks JS → Mathematik** bietet drei Wertebausteine und **Berechnungsreihe zurücksetzen**. Jede Reihe hat einen Namen; verschiedene Namen und Berechnungsarten bleiben getrennt. Maximal 32 Reihen pro Projekt, Namen mit 1–128 Zeichen. Einstellungen einer bestehenden Reihe erst nach Zurücksetzen ändern. Bei Projekt-/App-Neustart beginnt alles neu. Keine automatische Sensoranlage, dauerhafte Speicherung oder HA-Statistiken; vorhandene Projekte und Freigaben bleiben erhalten. Blocks A behält seine nativen HA-Funktionen.

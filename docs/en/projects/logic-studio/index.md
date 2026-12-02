@@ -25,7 +25,17 @@ HA Logic Studio Pro is a standalone Home Assistant app in the shared UGSo reposi
 - **Project management:** Store projects and folders on the server for each HA user.
 - **Language selection:** The editors are available in German, English, and French.
 
-### HA Logic Studio Pro 0.1.121–0.1.146
+### HA Logic Studio Pro 0.1.121–0.1.147
+
+#### Text templates with named values · 0.1.147 {#textvorlagen}
+
+**Text → Text template** adds named placeholders to **Blocks A and Blocks JS**. Example: `Power is {power} W` with 33.25. Add and reorder inputs through the gear; each name stays with its value. Repeated placeholders, zero, false, empty values and literal braces are supported. Missing names stay visible; template text never executes as code. JS/TS: `ha.templateText(text, values)`. Blocks A exports native HA/Jinja expressions without an extra integration. Existing projects and permissions are preserved.
+
+**209 Node / 18 Server: OK.**
+
+[DE/EN/FR](./user-guide/blocks-js#textvorlagen) · [226 Blocks JS / 180 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.147](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.147).
+
+**Verified on .193, 2 December 2026:** Updated after full HA and app/options backups. Actual JS and Blocks JS runs confirm 33.25, on, false, null, repeated/missing placeholders and literal braces. Native gear opened with three inputs; names and values retained after save/reload. Native Blocks A output rendered successfully through HA/Jinja. All 73 previous projects and options preserved; own examples stopped, without autostart. No device actions or HA state writes. 209 Node and 18 server tests and GitHub checks including Docker build passed.
 
 #### Calculate measurements · 0.1.146 {#messwerte}
 

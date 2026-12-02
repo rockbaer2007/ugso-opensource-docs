@@ -25,7 +25,17 @@ HA Logic Studio Pro ist eine eigenständige Home-Assistant-App im UGSo-Sammelrep
 - **Projektverwaltung:** Projekte und Ordner pro HA-Benutzer auf dem Server speichern.
 - **Sprachwahl:** Die Editoren stehen auf Deutsch, Englisch und Französisch zur Verfügung.
 
-### HA Logic Studio Pro 0.1.121–0.1.146
+### HA Logic Studio Pro 0.1.121–0.1.147
+
+#### Textvorlagen mit benannten Werten · 0.1.147 {#textvorlagen}
+
+**Text → Textvorlage** ergänzt benannte Platzhalter in **Blocks A und Blocks JS**. Beispiel: `Die Leistung beträgt {leistung} W` mit dem Wert 33.25. Eingänge im Zahnrad hinzufügen und umsortieren; Name und Wert bleiben verbunden. Wiederholte Platzhalter, 0, false, leere Werte und literale Klammern werden unterstützt. Fehlende Namen bleiben sichtbar; kein Ausführen von Vorlagentext als Code. JS/TS: `ha.templateText(text, values)`. Blocks A exportiert native HA/Jinja-Ausdrücke ohne zusätzliche Integration. Bestehende Projekte und Freigaben bleiben erhalten.
+
+**209 Node / 18 Server: OK.**
+
+[DE/EN/FR](./user-guide/blocks-js#textvorlagen) · [226 Blocks JS / 180 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.147](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.147).
+
+**Auf .193 geprüft, 2. Dezember 2026:** Nach Voll- und App-/Optionssicherung aktualisiert. Tatsächliche JS- und Blocks-JS-Läufe bestätigen 33.25, on, false, null, wiederholte/fehlende Platzhalter und literale Klammern. Natives Zahnrad mit drei Eingängen geöffnet; Namen und Werte nach Speichern/Neuladen erhalten. Native Blocks-A-Ausgabe über HA/Jinja erfolgreich gerendert. Alle 73 bisherigen Projekte und Optionen erhalten; eigene Beispiele gestoppt, ohne Autostart. Keine Geräte geschaltet oder HA-Zustände geschrieben. 209 Node- und 18 Server-Tests sowie GitHub-Prüfung inklusive Docker-Build erfolgreich.
 
 #### Messwerte berechnen · 0.1.146 {#messwerte}
 

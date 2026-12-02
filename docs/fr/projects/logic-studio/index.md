@@ -27,7 +27,17 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.146
+### HA Logic Studio Pro 0.1.121–0.1.147
+
+#### Modèles de texte avec valeurs nommées · 0.1.147 {#textvorlagen}
+
+**Texte → Modèle de texte** ajoute des paramètres nommés dans **Blocks A et Blocks JS**. Exemple : `Puissance {puissance} W` avec 33.25. Ajouter et réordonner les entrées via l’engrenage ; chaque nom reste associé à sa valeur. Paramètres répétés, zéro, false, valeurs vides et accolades littérales pris en charge. Noms absents conservés ; aucune exécution du texte comme code. JS/TS : `ha.templateText(text, values)`. Blocks A exporte des expressions HA/Jinja natives sans intégration supplémentaire. Projets et autorisations existants conservés.
+
+**209 Node / 18 Server: OK.**
+
+[DE/EN/FR](./user-guide/blocks-js#textvorlagen) · [226 Blocks JS / 180 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.147](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.147).
+
+**Vérifié sur .193, 2 décembre 2026 :** Mise à jour après sauvegardes complètes HA et app/options. Exécutions JS et Blocks JS réelles : 33.25, on, false, null, paramètres répétés/absents et accolades littérales confirmés. Engrenage natif ouvert avec trois entrées ; noms et valeurs conservés après sauvegarde/rechargement. Sortie native Blocks A rendue avec succès via HA/Jinja. Les 73 projets précédents et les options sont conservés ; exemples arrêtés, sans démarrage automatique. Aucune commande d’appareil ni écriture d’état HA. 209 tests Node et 18 tests serveur, contrôles GitHub avec image Docker réussis.
 
 #### Calculer les mesures · 0.1.146 {#messwerte}
 
