@@ -1,5 +1,23 @@
 # Blocks JS
 
+## Sequential entity lists · 0.1.145 {#entitaetenliste}
+
+Blocks JS: **Loops → Process entities sequentially**. Select 1–100 targets through HA search. Duplicate IDs run once in selected order. The list is a snapshot; later additions are excluded.
+
+Connect actions inside **for each entity**. **Current list entity** provides the ID, for example as the target of **Actions → HA action with entity value**. Optional data is an object, e.g. `{brightness: 80}` for `light.turn_on`. The domain and service must match the target. WRITE remains required; actual read blocks require READ. The loop itself reads no states.
+
+**Pause between entries**: 0–3600 seconds, including decimals. Only between entries, never before the first or after the last. Each action and error branch is awaited; blocks after the loop run when it finishes. **On error** runs first and **List error · text** supplies the message there. **stop** is the default; **continue** proceeds after the error branch and pause. An error in the error branch always aborts. No retry or automatic restart after reconnect. Aborting cannot undo an action already submitted to HA.
+
+The new **HA action with entity value** returns rejections to the error branch. Existing blocks retain their error policies; fatal runtime errors may stop the entire project. Context values belong to the nearest enclosing sequence; error text is restricted to its error branch. At most four active, including nested, sequences. No persistence across project/app restarts. Blocks A keeps native HA repeats.
+
+JS/TS: `await ha.forEachEntity(ids, async (id, index) => { await ha.callEntityAction('light.turn_on', id); }, {pauseMs: 250, errorMode: 'continue', onError: async (error, id, index) => log(id + ': ' + error)})`.
+
+Index starts at 1; result `{processed, failed}` counts successful and failed entries.
+
+**Verified:** 180 Node and 18 server tests, actual generator, QuickJS JS/TS, ordering, pause, error branches, permissions, disconnect and DE/EN/FR save/load passed. GitHub checks including Docker build passed. **On .193, 2 December 2026:** After full HA and separate app/options backups, own sensors set to 1.25/2.25; pause at least 250 ms, duplicate once, continuation and default stop confirmed. Actual Blocks JS runtime with HA multiselection confirms both error branches and completion; stop mode never reaches the second target. Selection, pause and mode retained after reload. All 69 previous projects and options unchanged; two new examples stopped, without autostart. No device action executed.
+
+[221 Blocks JS / 179 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.145](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.145).
+
 ## Check multiple entities · 0.1.144 {#entitaetengruppe}
 
 **Blocks JS → Logic → Check entities**: select multiple entities using HA search and apply the selection. Choose **all**, **at least one** or **none**, then enter exact state text such as `on`, `off` or `halb`. The result is true/false and fits an if block. For two targets: both `on` → all is true; only one `on` → at least one is true; both `off` → none is true.

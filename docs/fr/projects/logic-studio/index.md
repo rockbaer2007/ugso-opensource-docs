@@ -27,7 +27,25 @@ HA Logic Studio Pro est une application Home Assistant autonome dans le dépôt 
 
 La version **0.1.62** a ajouté les fonctions de règles décrites ci-dessous.
 
-### HA Logic Studio Pro 0.1.121–0.1.144
+### HA Logic Studio Pro 0.1.121–0.1.145
+
+#### Listes d’entités séquentielles · 0.1.145 {#entitaetenliste}
+
+Blocks JS : **Boucles → Traiter les entités une par une**. Sélectionner 1 à 100 cibles avec la recherche HA. Les doublons sont traités une seule fois dans l’ordre choisi. La liste est un instantané ; les ajouts ultérieurs sont exclus.
+
+Connecter les actions dans **pour chaque entité**. **Entité actuelle de la liste** fournit l’ID, par exemple comme cible de **Actions → Action HA avec une valeur d’entité**. Les données facultatives sont un objet, par exemple `{brightness: 80}` pour `light.turn_on`. Domaine et service doivent correspondre à la cible. WRITE reste requis ; les blocs de lecture nécessitent READ. La boucle elle-même ne lit aucun état.
+
+**Pause entre les entrées** : 0 à 3600 secondes, décimales comprises. Uniquement entre entrées, jamais avant la première ni après la dernière. Chaque action et branche d’erreur est attendue ; les blocs suivants attendent la fin de la boucle. **En cas d’erreur** s’exécute d’abord ; **Erreur de liste · texte** y fournit le message. **arrêter** est le mode par défaut ; **continuer** passe à l’entrée suivante après la branche d’erreur et la pause. Une erreur dans cette branche arrête toujours la boucle. Aucune nouvelle tentative ni reprise automatique après reconnexion. L’arrêt ne peut pas annuler une action déjà transmise à HA.
+
+Le nouveau bloc **Action HA avec une valeur d’entité** transmet les refus à la branche d’erreur. Les blocs existants conservent leur politique d’erreur ; une erreur fatale peut arrêter tout le projet. Les valeurs de contexte appartiennent à la boucle englobante la plus proche ; le texte d’erreur est limité à sa branche d’erreur. Au plus quatre boucles actives, imbriquées comprises. Aucune persistance après redémarrage du projet ou de l’app. Blocks A conserve ses répétitions HA natives.
+
+JS/TS: `await ha.forEachEntity(ids, async (id, index) => { await ha.callEntityAction('light.turn_on', id); }, {pauseMs: 250, errorMode: 'continue', onError: async (error, id, index) => log(id + ': ' + error)})`.
+
+L’index commence à 1 ; le résultat `{processed, failed}` compte les entrées réussies et échouées.
+
+**Vérifié :** 180 tests Node et 18 tests serveur, générateur réel, QuickJS JS/TS, ordre, pause, branches d’erreur, autorisations, déconnexion et sauvegarde/rechargement DE/EN/FR réussis. Contrôles GitHub avec construction Docker réussis. **Sur .193, le 2 décembre 2026 :** Après sauvegarde HA complète et sauvegarde séparée des sources/options, capteurs propres réglés sur 1.25/2.25 ; pause d’au moins 250 ms, doublon traité une fois, poursuite et arrêt par défaut confirmés. Exécution Blocks JS réelle avec sélection multiple HA : deux branches d’erreur puis fin ; le mode arrêt n’atteint pas la deuxième cible. Sélection, pause et mode conservés après rechargement. Les 69 projets existants et les options sont inchangés ; deux nouveaux exemples arrêtés, sans démarrage automatique. Aucune action sur un appareil exécutée.
+
+[221 Blocks JS / 179 Blocks A](./block-catalog) · [ZIP / Changelog 0.1.145](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.145).
 
 #### Vérifier plusieurs entités · 0.1.144 {#entitaetengruppe}
 

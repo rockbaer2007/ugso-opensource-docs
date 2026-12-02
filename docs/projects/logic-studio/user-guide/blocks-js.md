@@ -1,5 +1,23 @@
 # Blocks JS
 
+## Entitätenlisten nacheinander · 0.1.145 {#entitaetenliste}
+
+Blocks JS: **Schleifen → Entitäten nacheinander bearbeiten**. Über die HA-Suche 1–100 Ziele auswählen. Doppelte IDs werden einmal verarbeitet, in der ausgewählten Reihenfolge. Die Liste ist eine Momentaufnahme; während des Laufs hinzugefügte Ziele gehören nicht dazu.
+
+In **je Entität** die Aktionen anschließen. **Aktuelle Listenentität** liefert die aktuelle ID, beispielsweise als Ziel für **Aktionen → HA-Aktion mit Entitätswert**. Dessen optionale Daten sind ein Objekt, z. B. `{brightness: 80}` für `light.turn_on`. Domäne und Dienst müssen zum Ziel passen. WRITE bleibt erforderlich; READ benötigen die tatsächlich verwendeten Lesebausteine. Die Schleife selbst liest keine Zustände.
+
+**Pause dazwischen**: 0–3600 Sekunden, auch Dezimalzahlen. Nur zwischen Einträgen, nie vor dem ersten oder nach dem letzten. Jeder Aktions- und Fehlerzweig wird vollständig abgewartet; Folgebausteine nach der Schleife laufen erst anschließend. **Bei Fehler** wird zuerst ausgeführt; dort liefert **Listenfehler · Text** die Fehlermeldung. **abbrechen** ist Standard; **fortsetzen** arbeitet nach Fehlerzweig und Pause den nächsten Eintrag ab. Ein Fehler im Fehlerzweig beendet immer den Ablauf. Kein Retry und kein automatisches Wiederholen nach Wiederverbindung. Ein bereits an HA übergebener Auftrag lässt sich durch den Abbruch nicht zurücknehmen.
+
+Die neue **HA-Aktion mit Entitätswert** meldet Ablehnungen an den Fehlerzweig zurück. Bestehende Bausteine behalten ihre bisherige Fehlerpolitik; schwerwiegende Runtime-Fehler können das gesamte Projekt stoppen. Die Kontextwerte gelten nur innerhalb der nächsten umgebenden Listenschleife, der Fehlertext nur in deren Fehlerzweig. Maximal vier aktive, auch verschachtelte Abläufe. Keine Persistenz über Projekt-/App-Neustarts. Blocks A verwendet weiterhin die nativen HA-Wiederholungen.
+
+JS/TS: `await ha.forEachEntity(ids, async (id, index) => { await ha.callEntityAction('light.turn_on', id); }, {pauseMs: 250, errorMode: 'continue', onError: async (error, id, index) => log(id + ': ' + error)})`.
+
+Index ab 1; Ergebnis `{processed, failed}` zählt erfolgreiche und fehlgeschlagene Einträge.
+
+**Geprüft:** 180 Node- und 18 Server-Tests, tatsächlicher Generator, QuickJS JS/TS, Reihenfolge, Pause, Fehlerzweige, Freigaben, Verbindungsabbruch und Speichern/Laden DE/EN/FR erfolgreich. GitHub-Prüfung inklusive Docker-Build erfolgreich. **Auf .193, 2. Dezember 2026:** Nach Vollsicherung sowie separater App-/Optionssicherung eigene Sensoren auf 1.25/2.25 gesetzt, Pause mindestens 250 ms, Duplikat nur einmal, Fortsetzung und Standardabbruch bestätigt. Echter Blocks-JS-Lauf mit HA-Mehrfachauswahl bestätigt beide Fehlerzweige und Abschluss; Abbruchmodus erreicht das zweite Ziel nicht. Auswahl, Pause und Modus nach Neuladen erhalten. Alle 69 bisherigen Projekte und Optionen unverändert; zwei neue Beispiele gestoppt, ohne Autostart. Keine Geräteaktion ausgeführt.
+
+[221 Blocks JS / 179 Blocks A](../block-catalog) · [ZIP / Changelog 0.1.145](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.145).
+
 ## Mehrere Entitäten prüfen · 0.1.144 {#entitaetengruppe}
 
 **Blocks JS → Logik → Entitäten prüfen**: In der HA-Suche mehrere Entitäten markieren und übernehmen. **alle**, **mindestens eine** oder **keine** wählen und den exakten Zustandstext eintragen, etwa `on`, `off` oder `halb`. Das Ergebnis ist wahr/falsch und passt in einen Falls-Baustein. Für zwei Ziele: beide `on` → alle ist wahr; nur eines `on` → mindestens eine ist wahr; beide `off` → keine ist wahr.
