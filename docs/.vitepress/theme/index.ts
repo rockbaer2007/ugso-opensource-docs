@@ -278,10 +278,10 @@ const UgsoLayout = defineComponent({
                   h(
                     'span',
                     isEnglish
-                      ? 'Stable baseline: UIX 9.1.0, Home Assistant 2026.11.0 minimum, release ca36726. All 69 canonical pages compared on 2026-11-29 through dev ea3370d: beta.4 availability notices added to context anchor paths; the other 68 page bodies are unchanged from the previous review. Full context host/element paths and the group example require 9.2.0-beta.4 or later. Strategies and the three new Sparks describe the development version, not stable availability. The English original remains authoritative.'
+                      ? 'Stable baseline: UIX 9.2.0, Home Assistant 2026.12.0 minimum, release 2f85e9c. All 69 canonical pages compared on 2026-12-03; source bodies, navigation and media unchanged from ea3370d. Strategies, new Sparks and full context paths are included in this stable release. The English original remains authoritative.'
                       : isFrench
-                      ? 'Base stable : UIX 9.1.0, HA 2026.11.0 minimum, révision ca36726. Comparaison des 69 pages au 2026-11-29 avec dev ea3370d : disponibilité à partir de beta.4 précisée pour les chemins de contexte ; les 68 autres contenus restent inchangés depuis la dernière vérification. Les chemins de contexte complets et l’exemple de groupe nécessitent 9.2.0-beta.4 ou une version ultérieure. Stratégies et nouveaux Sparks décrivent la version de développement, pas une disponibilité stable. L’original anglais fait autorité.'
-                      : 'Stabile Basis: UIX 9.1.0, HA ab 2026.11.0, Release ca36726. Alle 69 Quellseiten am 2026-11-29 bis dev ea3370d verglichen: Beta.4-Versionshinweise für Kontext-Ankerpfade ergänzt, die übrigen 68 Seiteninhalte gegenüber dem letzten Abgleich unverändert. Vollständige Kontext-Pfade und das Gruppenbeispiel benötigen mindestens 9.2.0-beta.4. Strategien und die drei neuen Sparks beschreiben den Entwicklungsstand, keine stabile Freigabe. Maßgeblich bleibt das englische Original.'
+                      ? 'Base stable : UIX 9.2.0, HA 2026.12.0 minimum, révision 2f85e9c. Les 69 pages ont été comparées le 2026-12-03 ; contenus, navigation et médias inchangés depuis ea3370d. Stratégies, nouveaux sparks et chemins de contexte complets sont inclus dans la version stable. L’original anglais fait autorité.'
+                      : 'Stabile Basis: UIX 9.2.0, HA ab 2026.12.0, Release 2f85e9c. Alle 69 Quellseiten am 2026-12-03 verglichen; Inhalte, Navigation und Medien unverändert gegenüber ea3370d. Strategien, neue Sparks und vollständige Kontext-Pfade sind in diesem stabilen Release enthalten. Maßgeblich bleibt das englische Original.'
                   ),
                   h('span', [
                     h('a', { href: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical English documentation' : isFrench ? 'Documentation originale en anglais' : 'Englische Originaldoku'),
@@ -289,16 +289,16 @@ const UgsoLayout = defineComponent({
                     h(
                       'a',
                       {
-                        href: 'https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0',
+                        href: 'https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0',
                         target: '_blank',
                         rel: 'noopener'
                       },
-                      isEnglish ? 'Stable release 9.1.0' : isFrench ? 'Version stable 9.1.0' : 'Stabile Version 9.1.0'
+                      isEnglish ? 'Stable release 9.2.0' : isFrench ? 'Version stable 9.2.0' : 'Stabile Version 9.2.0'
                     ),
                     ' · ',
-                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/ca3672619a11858bbc7f9165db999c0aaa7cef00', target: '_blank', rel: 'noopener' }, isEnglish ? 'Release revision ca36726' : isFrench ? 'Révision publiée ca36726' : 'Release-Revision ca36726'),
+                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c', target: '_blank', rel: 'noopener' }, isEnglish ? 'Release revision 2f85e9c' : isFrench ? 'Révision publiée 2f85e9c' : 'Release-Revision 2f85e9c'),
                     ' · ',
-                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/ea3370d69221e169281f4d6f314d298194862139', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs ea3370d' : isFrench ? 'Sources documentaires ea3370d' : 'Quellabgleich ea3370d'),
+                    h('a', { href: 'https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs 2f85e9c' : isFrench ? 'Sources documentaires 2f85e9c' : 'Quellabgleich 2f85e9c'),
                     ' · ',
                     h('a', { href: isEnglish ? '/en/projects/uix/translation-status' : isFrench ? '/fr/projects/uix/translation-status' : '/projects/uix/translation-status' }, isEnglish ? 'Translation status' : isFrench ? 'État de la traduction' : 'Übersetzungsstatus')
                   ]),

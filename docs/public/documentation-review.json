@@ -283,12 +283,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "a928d007f1f96fd3866ffa5fc356f960822561f137e3cf3e16ddd849e0db3051",
-      "target_sha256": "f2b8a60af16003c7d3e1626b9e946e3057b77c41ac649cbdda850cd76b78bd8b",
+      "target_sha256": "540eca85b548f1fb312166c9e84a56e91ce538dcd07076d12d33906da39b4cb5",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/broker.md",
@@ -328,13 +328,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "d9aeac33a271cbcaac58ff090a6a9299c8e56be5aa52636ebc688cddf3359012",
-      "target_sha256": "9df2361e01ef2611195834bcbf377e11e8a14c6db522a6b24c2f734fa049370a",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "268eb48ae898bda55f6e82014a49d5d4a13f291a95660ef4144f533ee2312c6f",
+      "target_sha256": "6924cfc4f4ed9a319fd8dfd303a560d439efdd659cdb73be9b048a4dc050eabc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/directives.md",
@@ -350,12 +350,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared French technical reference with German and canonical English: configuration tables retain canonical identifiers. Remaining signals concern historical version annotations, equivalent localized example values or merged editorial sections; stable 8.4.0 and preview 9.0.0-beta.2 are distinguished. No functional omission identified for these remaining signals.",
-      "source_sha256": "d9aeac33a271cbcaac58ff090a6a9299c8e56be5aa52636ebc688cddf3359012",
-      "target_sha256": "29b531ff33abbeec519b55a58d938f94a9f34d80f1875d1a0c6aee2412191266",
+      "reason": "Compared French technical reference with German and canonical English: configuration tables retain canonical identifiers. Remaining signals concern historical version annotations, equivalent localized example values or merged editorial sections; stable 8.4.0 and preview 9.0.0-beta.2 are distinguished. No functional omission identified for these remaining signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "268eb48ae898bda55f6e82014a49d5d4a13f291a95660ef4144f533ee2312c6f",
+      "target_sha256": "119a92f2e6fda668e7f3a160f3f7265e1d7f1e0e4f8f070622a2908975654d38",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-23"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/examples.md",
@@ -371,13 +371,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "1cf39de073216fdcf220715f40233fafaea30b242f50ad03dbae26d425485ce7",
-      "target_sha256": "16b6f980dda6e6e0e3e6584698412da7a22002b82fd7217e31faab4294ed5ab9",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "097e9c74325cfac4a023fb7bc3556227762a2c62cd8e3dbaf2d67956d8478755",
+      "target_sha256": "16e54fcf36e6f6bdf6d5cd656307e6b581cfa8231561b1f8cd27d4a2b1839a7c",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/examples.md",
@@ -393,11 +393,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "1cf39de073216fdcf220715f40233fafaea30b242f50ad03dbae26d425485ce7",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "097e9c74325cfac4a023fb7bc3556227762a2c62cd8e3dbaf2d67956d8478755",
       "target_sha256": "1fd0920efea4236bd18ccc3bc0f7f662d2b33a2b444ed605011d0fab460b0ed0",
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/index.md",
@@ -413,12 +414,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "229f9b710004cdba79778873c3965daf255d42b21090ddc8955836d72d233f75",
-      "target_sha256": "6b2747d5e4de74b3bd4e8810f0462413bbaf07063fad3bdd6f430bbc4e944b84",
+      "target_sha256": "404f82594c846e8ab49838349ae40e8f6059e3c5d3b8f6b8ae1b1adeb4159745",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/index.md",
@@ -452,12 +453,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "ac81410047813f76e35af9d014b962c80eaaafaadba38604b5b08ef7deb12c01",
-      "target_sha256": "e90a283b1b70fe77a2ac865e57396c17f29d338859dd73b2954df86da3ba025d",
+      "target_sha256": "cb5380f50a798913474c26c1915e9ac8ad4ea26061939e5a37dfd586490ad5ca",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/interaction-anchors.md",
@@ -493,13 +494,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "bb540671907b202280d2deb2d13e4db09f6d9375975ee854932f5976b8949268",
-      "target_sha256": "60f5bc77172c4e50bf007a406d0ca465f57ae50ad49d95681241245ccbcb4816",
+      "target_sha256": "7dbfddca4732c09dc08a54a30de8a241e401cea9c74b9490a12c468d2d618557",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/realms.md",
@@ -538,13 +539,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "25c6b48eff8acee52e149676162e6de16d2f8ad95f105063fcfcf75a27154c6d",
-      "target_sha256": "5db8b80f45baaca31adb92792ed9cc35d6cb4320120ca56520cedb299721ccd5",
+      "target_sha256": "a83d6647d843dfcb63dba2b4c539885106b3bdf01ab6550a6868d00a1472f4df",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/broker/rules.md",
@@ -581,13 +582,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "4b1ab46d5c13ea92d41a7b247267c00a98942d9f7c0cb618671194da307135e5",
-      "target_sha256": "d904f0ce2e8bcd789835eadf6f9dd7bf8f834431071683e17aa14feb0bffbb10",
+      "target_sha256": "d710fdf290dbf627a7be20785c8a31351ba19802507d29dda7fecff2cf9eb342",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/concepts/application.md",
@@ -622,13 +623,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "cd9ab5cd7918868a13116fe04fadb7d90350cd1280e9a00dd85f3964c36e98fc",
-      "target_sha256": "99fb8b76a11ae7e74625e8bc358a0c2f181592d3aeb2e15899d2c01a2a92f1ed",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
+      "target_sha256": "1a0eac720119e40b1d75efe0885c68bca98878b9113375327ea46aae503ac529",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/concepts/dom.md",
@@ -642,12 +643,12 @@
         "fewer_headings": true
       },
       "disposition": "supplemented",
-      "reason": "Added 15 exact German-reference configurations with French headings, retaining the existing French guide; relevant context/defaults and the untranslated theme paragraph were reviewed.",
-      "source_sha256": "cd9ab5cd7918868a13116fe04fadb7d90350cd1280e9a00dd85f3964c36e98fc",
-      "target_sha256": "e60ccf3028c48d7dcb409e6dc765e81c039003107181739f0fe0371a1e00cb25",
+      "reason": "Added 15 exact German-reference configurations with French headings, retaining the existing French guide; relevant context/defaults and the untranslated theme paragraph were reviewed. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
+      "target_sha256": "565ddf605d4cbf7cd55d93529bad2c2075ff811e6b948872bda3f3fd5c0bc12e",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/concepts/index.md",
@@ -664,12 +665,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
-      "target_sha256": "a2f147c95261791d4d3704935676334e2194ca117f173a4b3be8d8e2a7a434a4",
+      "target_sha256": "a8340fc0d802d9c7c8e1a583b0ec0d244bdb8d9d45e1d56e6d449347b4993ad5",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/contributing.md",
@@ -689,13 +690,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "863123c45a9e1ae5562993ccdffa6d97ac8742e50dc9d01b2f066ca232772d92",
-      "target_sha256": "a3d0592f6782da050c1df1223e675334184ffb48eabb7412d848f19e75eca5fa",
+      "target_sha256": "83a0fa613c5f9b62a43f43746b525016c2b4ed369c77a5a5694b6e13e0a44215",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/contributing.md",
@@ -734,12 +735,12 @@
         "fewer_headings": true
       },
       "disposition": "corrected",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "d1d50ace07e6941040ca56b1e550e56f350dc6674ca3a460be72f819b0686bf5",
-      "target_sha256": "2abd8b1c9ee12dcd2208741d4961cfbbe4cc8093f81153c2a5668fe4ff85d9fe",
+      "target_sha256": "6cb98a021b8eadebf7239b2ba35f1ee2b1f8275fb76ac81ab6bd7ec6cd9408ff",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/debugging/cache.md",
@@ -774,12 +775,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
-      "target_sha256": "c4465778ce2301b08771d136dae8ad140c6914861fe945be627ebb5979fd34fc",
+      "target_sha256": "5c6b9d9ad9a4531a6ce2700114a06d8f38b02bb0494c23c8ccff10575571f4eb",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/debugging/index.md",
@@ -796,12 +797,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "a75fd03b502b74a24bd524269f36cff4b61ff538d276a2e91f040e61d0267529",
-      "target_sha256": "6aa4e2f60095b21f9d7e88799ec47bd3ad3eb906d0975ab2bba08803b9fdc3f8",
+      "target_sha256": "7c5fcdc9e62f9016ec081ac3b7af1a7ed091e9e7a62cb42e5dc20525cadd5a04",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/debugging/templates.md",
@@ -818,12 +819,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "88f722aa0105346ef57bcc980f443295536770d4e7f1eb0082423bb43207ed95",
-      "target_sha256": "109b00199f6bce4d50c725f684e67a03869a4179885344afdec7cb3b0bb71158",
+      "target_sha256": "77eb2742279cc7c75244e3c118acb18a961fe7d232f8a1113b062a42017e07e5",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/debugging/templates.md",
@@ -858,13 +859,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
-      "target_sha256": "3abfdbcf87d2282558fdced2543b663743da2692629accf299d738ac65149aba",
+      "target_sha256": "00f97b6c2b3394cc18ccaf2d9a1cd8ec0cab0460b088812e18f3fd96cfb1c585",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/developers/index.md",
@@ -881,12 +882,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
-      "target_sha256": "622442a7773d368b3bfaae19fae6014664cf007165ad3a120ad191870e8c8be0",
+      "target_sha256": "58b3b578aea7e78790bdcece75add944d9c199499e120bc6cad7db9f1b6ca07c",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/developers/themes.md",
@@ -903,12 +904,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
-      "target_sha256": "7a2291c735b6239bd93c239152bcb5dbf76fc1f88cb9575ad25115d4aa818c9f",
+      "target_sha256": "6229747e465a044f8f371f1068ca801ba86d5b499d19f9068d2d2bf0c1118fa7",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/developers/themes.md",
@@ -943,12 +944,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "2511ebb270f1d7a88a0674c9de258ae43f8f155e9abd9191efddf074d2dd7be4",
-      "target_sha256": "9d1fbe20d52fb2dfa63b50a738f3504fc009e888575e3d1f1752faf1ea040264",
+      "target_sha256": "cea865606ae40acceb8654dc21d212a0f09f655de603cf66ee39ba9903b68a12",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/always-patch-ha-card.md",
@@ -983,13 +984,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
-      "target_sha256": "83d9f7d5f626056af6f1283a07ffdc804d8e17e52a9529c03542d074783f08d0",
+      "target_sha256": "7343e3ccca72a32bd029fb729edf706268bda4c0d9f28744d28f310d93c3794f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/dialog-styling-delay.md",
@@ -1024,13 +1025,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "c3c38f972956669cd6ea8b07ae8b611af87bfecd3bd8f467fd7b173fd41709be",
-      "target_sha256": "09c56269fd141877152164bb6d55f56ac7023220dcd68390fe7912924ca26faf",
+      "target_sha256": "832a9214dce67afcbcc7545b5c7f11186b93694ec54daae67ed1d7ba568bd1bc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/disable-entity-picture-image-override.md",
@@ -1065,12 +1066,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "cde67ad767edbaea46806437a283121eab6cd690a8bc8e98d046fe60dff793df",
-      "target_sha256": "8b39fbc616a7d519ea9bbcb68d5c6281d62d074b224588d4f7c10f341677f2a2",
+      "target_sha256": "49770cfcfd9b8c33541a51029509186b483bf6f970d9a22513038cdd9a70a9c9",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/disable-icon-styling.md",
@@ -1103,13 +1104,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "b764548bb404ede6defd8ad00af703665bcecaff52a0e0e40d0a075fe2395d83",
-      "target_sha256": "2f3924bc9977f2a10d13b0c564b65289f2f78484e43af4043247d438389122b1",
+      "target_sha256": "28c3eda4bf5d0d62b122ca62893d333ea5eca9be76bc239a9b4ce626f1872128",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/frontend-states-throttling.md",
@@ -1144,12 +1145,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
-      "target_sha256": "8d4fb7a27042d061fe5523407361de5b0e1b2508a85f5519b5235b9516ca2d4f",
+      "target_sha256": "8f5ab66a80c9b513e2b15c42b47bc1960772619d4c13982a9defa138fbd93e79",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/index.md",
@@ -1166,12 +1167,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "7f3146dc75724966fbc62bf433f629c915c09fcc95aefbaa42a1f767234d41d3",
-      "target_sha256": "d3be37cee02509d8861d43ef222dad6638e2c77438277149497c740573c0e386",
+      "target_sha256": "03a581c581ba290b4cdb8556c29452884832e2473c04213f3fc7c7952a573fb1",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/index.md",
@@ -1203,12 +1204,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
-      "target_sha256": "7aa4c35208a2cdaace27eda55bc9022a4d456ba8e0119baab9279c53daf43a4d",
+      "target_sha256": "9fb9989b6446241e38a20a0bf879d3cede3c9966dbd071854bb9ecce9dbf5db0",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/uix-actions.md",
@@ -1226,13 +1227,13 @@
         "fewer_headings": false
       },
       "disposition": "corrected",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "5048919dd31543b2ba68e6a4229bb3bdf1aeb9bf2839a5bac64ef848cb0d90a0",
-      "target_sha256": "925219069d722fec18055604d668f4cdd5a5d9a6001629749e30cd0f05d7f2b0",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "6daaf13454c9e98d933358ecf4a06119e948263c4e88e97a9ec53c4ed362f456",
+      "target_sha256": "e641aac5d6aeaf6e2d13f5f4efe80c60fb3b38e22bcc3613c90665f57c0d663f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/extras/uix-actions.md",
@@ -1248,12 +1249,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "5048919dd31543b2ba68e6a4229bb3bdf1aeb9bf2839a5bac64ef848cb0d90a0",
-      "target_sha256": "fe8571a9f34031aad6fdd85b8a2f877fe59dbdb7223e1b1661a25d2e703262ea",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "6daaf13454c9e98d933358ecf4a06119e948263c4e88e97a9ec53c4ed362f456",
+      "target_sha256": "7503fda7521bb897148332cbdcd36187b77da5772fef58f8ac5e80ec05a4eb58",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/faq.md",
@@ -1273,13 +1274,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "24c6030afdb3e436c9fe2d31afdf2ca72ebdae82bad78ee24f17fd15c7efe293",
-      "target_sha256": "9a1f51cfe8d15317e714dcd5d39b04d4d3935c73520d58969dbfd622e65928e1",
+      "target_sha256": "060c97588a39f1bd1a0783e25f82f0d3d6ce68075d39e05cadf3965481c853e4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/faq.md",
@@ -1316,13 +1317,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "d7870ddd832273f0eccb5e9791781b28594a0f31b85f6d3bd5a967b9bf2cdffe",
-      "target_sha256": "4b57a8d3c8c429648ee330e2d54668b375d55972671ed8b3ed88d35fb3b8c200",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "a39eb337017d131575030ff13252e72ae065fa110afe3ad6c4c2404e4137e36e",
+      "target_sha256": "964ace49a2ad624f81aee8cbf054a8c92f63f6cd50bb6bfe52291d46cbc2a2ad",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/forge.md",
@@ -1336,13 +1337,13 @@
         "fewer_headings": true
       },
       "disposition": "supplemented",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "d7870ddd832273f0eccb5e9791781b28594a0f31b85f6d3bd5a967b9bf2cdffe",
-      "target_sha256": "31c8611f23eff549e37756e5e14ea409a9b0dfc8516b1a9edb7abc710ac844f7",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "a39eb337017d131575030ff13252e72ae065fa110afe3ad6c4c2404e4137e36e",
+      "target_sha256": "2d8871ab720bc0e469f29d1462ad494c4da515d46d4439c00314ba88d5e9349d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/foundries.md",
@@ -1356,13 +1357,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "637fe713de895d1ae73956cc01cc080f2e0dea5ff86259c7f8fe8c728b66d139",
-      "target_sha256": "56f06ebe843ead44bb70994b92f08c39b26bfabd4776254375b689982cf808cd",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "f5889238ff5d79310ec27cd8971fe618fa773e6f9de6a1806263193987b247d1",
+      "target_sha256": "ea42d2e22d3132e98000cd1777c4b2f2f8d309304579abea47a721a972954b32",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/foundries.md",
@@ -1378,12 +1379,12 @@
         "fewer_headings": true
       },
       "disposition": "supplemented",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "637fe713de895d1ae73956cc01cc080f2e0dea5ff86259c7f8fe8c728b66d139",
-      "target_sha256": "61a5922d55dd8bc0999a499bf48ccf69382e62283e6af98f47ed6ba9042885b9",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "f5889238ff5d79310ec27cd8971fe618fa773e6f9de6a1806263193987b247d1",
+      "target_sha256": "7eaa5859583f74480487edf09ad33c58bfbf991818c5f1e3aeeb2d30dec4ede1",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/index.md",
@@ -1401,13 +1402,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "92d7fabb2f86e2ab19e2b1e5e2ae0e6f65c94c0224679fb6e918f6d6275cd1f3",
-      "target_sha256": "aaf533f1bd857b10e63132bca3099a3a178c6b7c3976f81bf90046801d36f6e3",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "b8405d898f1f9706cde09282441e11a36a2a8684ac07e9c381d7788bcb86ed04",
+      "target_sha256": "aa892fb89c276986051c73da5146929addd272f93729dc6cbcd2bed7ff0153dc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/index.md",
@@ -1421,12 +1422,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "92d7fabb2f86e2ab19e2b1e5e2ae0e6f65c94c0224679fb6e918f6d6275cd1f3",
-      "target_sha256": "2beb606892ff406cd782459063223fc5e842e5450ac9961223a61504809d01b6",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "b8405d898f1f9706cde09282441e11a36a2a8684ac07e9c381d7788bcb86ed04",
+      "target_sha256": "b2bec87fb44ed947ac782cf660f20b1a5d418a717be087d683ac7a36dd0cb441",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/attribute.md",
@@ -1443,12 +1444,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "108c2c0c9ac1520b19e893f5125dbc485575616aeb2de6e85025cc4533113f94",
-      "target_sha256": "2410018e203d5cec977cb3c2aa5c2f150190abedbb550e62d9ac596e4dcbbd3c",
+      "target_sha256": "97d8af9cf37d87d8bcdbe42be8f35ef6b84cbb979209c4c9ea79459682997ff4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/attribute.md",
@@ -1481,13 +1482,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
-      "target_sha256": "2b63c34bab72ae07f628562947ee867d5b182d2a4d77b8f5b9372152c717e181",
+      "target_sha256": "c8ad0e7722dd658065c4d0ed1b7906b29230210f86deb5f23b6f1300edcb9adb",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/background.md",
@@ -1521,13 +1522,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "5c9e0ea589c64129e15c42aa92824b6158473f48c727ab1d6ca04baaee8539c2",
-      "target_sha256": "93b42df67848b097de398f40d75374608c03db2d082da66df15b7fd51faff2ad",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "d4d488746f16bea0afd6c688cb0f9972a7577898c40da0ab2c1d931c8428b772",
+      "target_sha256": "570ac3c3a67db083b1598f762708de1bfbeeadff2b6cf9aff221ee4107d90385",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/button.md",
@@ -1546,13 +1547,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "e7b3c7b00c9951351861676ef6fde3d658b257c768e83a4fa7523b90312fed4f",
-      "target_sha256": "cfa20c448e4b76ef50ea39837210fb276357c7bc5b14600eb6378c8edb9a6cbc",
+      "target_sha256": "d3425089b2912a45d8bdc8f426147a48fe289ee7d0752f831efe3ebcce7dd664",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/button.md",
@@ -1589,12 +1590,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
-      "target_sha256": "8bef5ecf68626752b317c777a3e92df2706815874d24ecd2cbeafa8fac87f584",
+      "target_sha256": "05d005f93de4dbd4b53e0992bf9ea50c5acdee149d0e08e36c0b02da214cfc8a",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/event.md",
@@ -1629,13 +1630,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "2806e78a57920b97ac0903126c659ca1c9cd97e5e5924f8dfb9f2f9220bb8561",
-      "target_sha256": "e0735d7dc8fc4c5c56ceea0ff028cac237d3b81864a3b67db5a6aa222f4c0a16",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "2c4ba363fe1d3f26bacb3cd5c93eb51cf260446eadec77f5c2c7e91462bb73d0",
+      "target_sha256": "61fcb52ee7f984799b32be2e9a3b8e00ec292ddcc70444120a33bfa7ef39b3b4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/grid.md",
@@ -1652,13 +1653,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
-      "target_sha256": "b69e573701666c8a188e588fdcd8f6f5d69b76f81ac3d15bdf522fccc3a861c3",
+      "target_sha256": "a0fcbb77e19c7c6a45c0e137594939031580382757cbf1eafcda82035f34427f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/grid.md",
@@ -1693,13 +1694,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "b5aa225532519528066a01bd6140a20d9bdb79f8fd8c8e5eef8f5f9b5f62e1f2",
-      "target_sha256": "c6228044a9916a99a75bcdeea2dbe99d80c21e970b41fbd8f4f0fd4c1312e6b1",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "0153eb8c015e861d5dd5057d22d788c915e8b67fd6ac93686ea192fe577550bc",
+      "target_sha256": "dbaa63769228bc51775429ad899930667a4af328d8b552933a791082681ef02d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/index.md",
@@ -1713,10 +1714,10 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared French technical reference with German and canonical English: configuration tables retain canonical identifiers. Remaining signals concern historical version annotations, equivalent localized example values or merged editorial sections; stable 8.4.0 and preview 9.0.0-beta.2 are distinguished. No functional omission identified for these remaining signals.",
-      "source_sha256": "b5aa225532519528066a01bd6140a20d9bdb79f8fd8c8e5eef8f5f9b5f62e1f2",
-      "target_sha256": "545dffd138544d8cff2eb6e805a1fb895862adc8cef8a513ee9dc8a6db263c49",
-      "reviewed_at": "2026-11-27"
+      "reason": "Compared French technical reference with German and canonical English: configuration tables retain canonical identifiers. Remaining signals concern historical version annotations, equivalent localized example values or merged editorial sections; stable 8.4.0 and preview 9.0.0-beta.2 are distinguished. No functional omission identified for these remaining signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "0153eb8c015e861d5dd5057d22d788c915e8b67fd6ac93686ea192fe577550bc",
+      "target_sha256": "3860b70f83c55df16a758378d89cc2f0db9007206726a58977f6a9a6e5547468",
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/lock.md",
@@ -1733,13 +1734,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "c14db7e713725375f615e5942d3c7007b609d0dd0ea39a7329588a43f97137a2",
-      "target_sha256": "02b4cd7b742cfc3c34f156260a19fa02bdf9a7c56d127a2661ff45dd4167880d",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "1c89615af63af20a7515c1e8efb141024070d06076c5e7ed6268ac65dd4ce6bd",
+      "target_sha256": "7f377644139b460f25dcb1d9953bc4f3cd30b5d3673a8a760f0b24c83929a0d3",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
@@ -1759,13 +1760,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
-      "target_sha256": "e4e46741eb76648e2d47fc159ccd6dd7a811380ffa3a7cf62173de366e6f82f1",
+      "target_sha256": "64573737179a938d788daaf9c5307f5369fed97aa5ff5d884e44afa0054504f2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
@@ -1800,13 +1801,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
-      "target_sha256": "f4a4bac1337d9cd187545ecec3a07bbc70e19366faced9dcd278d622f840fdb7",
+      "target_sha256": "14f75eaf1eb3ba2c7c2b87f68447288824c7a3b17b6c3cec725c333d09801730",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/more-info.md",
@@ -1841,13 +1842,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
-      "target_sha256": "4789fa597a9392652631e3cfa79a715dbd347290e4cf18a2edc3ab45bfe7e118",
+      "target_sha256": "131ceae51441b7b9f205e38306706a4988fb14df99b12009b61001b6953afbbd",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/overlay-icon.md",
@@ -1882,13 +1883,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
-      "target_sha256": "f6e40b4e039c9569df9691129d07774995a236d14eec21abb93a1de81cb935b7",
+      "target_sha256": "8650ccdac2884e8e297830dba1bf2115e993c26cdcb818b7b4ca04613958688e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/search.md",
@@ -1923,13 +1924,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
-      "target_sha256": "d9beeb5e7f20fe46c41dacef42f47b0b9496fe4d08e0058f66f4a9becb11f4fa",
+      "target_sha256": "038ec9d166b256d0ed3ab5be9b70314c4b687de977617d4dfc4b2a528c9434d6",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/state-badge.md",
@@ -1964,13 +1965,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
-      "target_sha256": "755b8be6746f95609620512df4efae5a97242e781588064eaa81a9bab0a3f284",
+      "target_sha256": "249ba7867dee83a67680157c962f622657b1bb9316b07ce80a4f9c5ed3d3790b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/tile-icon.md",
@@ -1987,13 +1988,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "b2adcabe38edca24f93a860c3511adc087f3f24b2e36babd0ce2ba88698a074c",
-      "target_sha256": "8d8e07034360e8288ba2eabf22e7d46c710616388a40593bc0ca40fee11ead5b",
+      "target_sha256": "f355df673b4c478a7d9cfe9105434262e53bd78d3fdd3d65116dd4b1b6259e5a",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/tile-icon.md",
@@ -2032,12 +2033,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
-      "target_sha256": "97797e6e6fb837fea7a4baf94437f0ba13b1122be844223d1234e5fc909f23c9",
+      "target_sha256": "38ee5e6a26e45bcb35f8f9a08a852bf5332c65e3567a485f03f5e66a8df47b78",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/forge/sparks/tooltip.md",
@@ -2056,11 +2057,12 @@
         "fewer_headings": false
       },
       "disposition": "supplemented",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
-      "target_sha256": "3bfe48e0c8309f926c8b371ad6d157c9bdd050d009d911dd395b9cf566b218a5",
+      "target_sha256": "c1dfdd4d975be0d45a483b07169df102f37e9b41d5c06f8b38e2adf45d03db4d",
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/guides.md",
@@ -2077,12 +2079,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
-      "target_sha256": "b539609ae8f0f4117c5b36273ef8fe88554efb0c4abc9211b0659bd9ba2192b9",
+      "target_sha256": "5c181f437c3ebb35c71672f5d2f4a3e609e284dd865421a5481684d2552f31ca",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/index.md",
@@ -2099,13 +2101,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
-      "source_sha256": "398241ed37abd352aa914a600844cc76778c83c7c179d5abe62998c28de52e5a",
-      "target_sha256": "4c916950b47b5477ce73fd945f28120d89361068cb37857167f0b39068f35606",
+      "reason": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "49473814a7d886aef9da9a64f4aee97b56abbd1be2a2d904208a3bb5cb2b914a",
+      "target_sha256": "110d4ac74b5d5dcd43aeffa3786ef59bde4771705bd76ee0f47c9d3464693035",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/license.md",
@@ -2122,13 +2124,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
-      "target_sha256": "dcd7afd2f85658b70dd90927baa60ed239f2a803ec478506533b892d5e3a46f5",
+      "target_sha256": "572995c079915fe4cfedba6d026436ae6a37f026987653b5557774cd7a956d4d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/quick-start.md",
@@ -2146,13 +2148,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "1b69b0bc217bccdc14d806ee19f7c9923a79588b0e79d516e813ad991a9eb81a",
-      "target_sha256": "a34ab875ed6cf8bfa7e2d03bab3d11084b5bb6fe0c70ac33c44bee46b20a4078",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "6e88734c4d5ea3e885f81502bcb0e6876e02c4907e25b67318d3fbd3f858f277",
+      "target_sha256": "671eb08f34c55a810ec4778f8ce17d74b2b4414d525851a459fdeb40af50474e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/quick-start.md",
@@ -2166,11 +2168,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "1b69b0bc217bccdc14d806ee19f7c9923a79588b0e79d516e813ad991a9eb81a",
-      "target_sha256": "e67cbe39a300d723e9b16bde25b4c06901e8c5b0c3524357de733bda1e8db91d",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "6e88734c4d5ea3e885f81502bcb0e6876e02c4907e25b67318d3fbd3f858f277",
+      "target_sha256": "ae95ade73b0a765241a13c3988c549d73bc5d8b2277109ddcf676de608539dcf",
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/translation-status.md",
@@ -2195,13 +2198,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
-      "source_sha256": "66313dc8ac04d99b5c7de7d8947b8c872d3a38e0aa0c547f8490f08e9a24a626",
-      "target_sha256": "9e8127f40f3a75b3969af959b2564ca40cf5109c15d5c497dafb3c1bfb5160a2",
+      "reason": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "7ad9fd9ace77d2433d0f6d31d18a258ab8ac32bd4e584b016851ab56b44b2e78",
+      "target_sha256": "37723680f13347ca98ceac385d61ff179e639c27eea8ec766b89ad15f7ad79b6",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/translation-status.md",
@@ -2219,14 +2222,14 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Revalidated 2026-11-20 against stable UIX 9.1.0 and canonical dev fb36536. The latest DE/EN/FR review sections cover all four changed source pages, stable-release provenance and the two corrected English findings. Differences in the older dated review sections (including extra German historical version mentions and headings) remain intentional historical summaries, not claims about the current stable version.",
-      "source_sha256": "66313dc8ac04d99b5c7de7d8947b8c872d3a38e0aa0c547f8490f08e9a24a626",
-      "target_sha256": "a382f46728c0b91594c8e7eac23e8c96819dbdc786cdc22a5ad244a3a042c9cf",
+      "reason": "Revalidated 2026-11-20 against stable UIX 9.1.0 and canonical dev fb36536. The latest DE/EN/FR review sections cover all four changed source pages, stable-release provenance and the two corrected English findings. Differences in the older dated review sections (including extra German historical version mentions and headings) remain intentional historical summaries, not claims about the current stable version. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "7ad9fd9ace77d2433d0f6d31d18a258ab8ac32bd4e584b016851ab56b44b2e78",
+      "target_sha256": "47f7e8b52501f98efa58bdfb68ca5cea61963c3a52a95d4cbb1860953a73f0b8",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "earlier_assessment": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-27"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/apps.md",
@@ -2242,12 +2245,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
-      "target_sha256": "96c3a433845e7b2c1531a9179792a53152c881bba0f5554013b9decce6574dea",
+      "target_sha256": "f3928f48f5d68b2f24604a6c2be2460f1b48098d1a1ce592610c7c884bd035c3",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/cards.md",
@@ -2264,12 +2267,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "06986eb53e48ffc51cfc3538d1a8d76169a0c3955fcfd0f2e3597c7893004c72",
-      "target_sha256": "6e4c07b0dd4c3ef6e5fc449a498daee369a551a72d2ab2d2102a0d27afe74d79",
+      "target_sha256": "fc8480f0c87f1192546202327733488d2a14f4c0ad7af4697e5edcd60edc7931",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/cards.md",
@@ -2302,12 +2305,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
-      "target_sha256": "5337f8184aba7a1de042666b7f018fbe85fcf85417e5b24e2584eee53c2af5b5",
+      "target_sha256": "ad9fe14f6c57135091489bdbf7f06e07c9c0b98449a2ebc386c1cacde6452977",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/entities.md",
@@ -2324,12 +2327,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
-      "target_sha256": "7056c4b7074bbb09af3fe51da4a8bb17e889379af4e1589897df1c432af8fa28",
+      "target_sha256": "da14e3da93b52839edf6da7f7d376525b39a40854b765395748465c336aff436",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/icons.md",
@@ -2346,12 +2349,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
-      "target_sha256": "8c4031aeb50035010024fab2d487b7a7dc560baa7d6cad336c48b6d7414e12e6",
+      "target_sha256": "3a6b4cd329cb969258c6988f0553278ebe5d320d7a05bbb1fc95a4a970ca666e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/images.md",
@@ -2368,12 +2371,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "4e52f829877d9d4de105d4ddae4b1251a784c85468c92cb04a1b39931f21e187",
-      "target_sha256": "136b2ac9948214db85ba2d76353e8cc32d67cd885f8dd957ae8dc468d913dc13",
+      "target_sha256": "6a23dff4e4b479f44a93dff7ec8273170902e37b192afe86acbc2c76edd5d048",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/index.md",
@@ -2390,12 +2393,12 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
-      "target_sha256": "8ab6ac30d1f69653dd8e366856ab6462e5a89a2ccbf93b03840c5bf8752616b3",
+      "target_sha256": "5b91d6a9945024280a436218dc23ab517b7529b2362421259f3b122e5559c0f2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/index.md",
@@ -2430,12 +2433,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
-      "target_sha256": "01620352c73aee49328a0a1d87b86c16eb3da2e8d3dbca8d83297ba640db0d09",
+      "target_sha256": "6de3f38ce4d87037a931281456f8283306fb60b0837b1316de0de5f84945944d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/section-backgrounds.md",
@@ -2452,12 +2455,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
-      "target_sha256": "74329d120ba4f017d14ec618072f977019c7533311423d6de9b28f6c0085272d",
+      "target_sha256": "107f5f8e8e5f070111be73e359dc0221e464d36f1ca313948b8761c5172a8188",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/templates.md",
@@ -2474,13 +2477,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
-      "source_sha256": "e1514716f9a006dd2a3ae765cfc26e2680aac2c3289c8dee7dc900dc6ac45799",
-      "target_sha256": "14099c8e4049e5db78efec026383a2eaaa591deec5027f8a33ee57f0fb7f000a",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
+      "source_sha256": "0a9e2f22c783fb0417da764c947ff1429e948066b2f9ed0082a6b36153586502",
+      "target_sha256": "a116a24df89f1bd70e5ca7fe8825b5423b48dc05b7fc5b621446294408a42239",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/themes.md",
@@ -2497,13 +2500,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "191301115565f03130b64578036d6ca5e614ba21afafa0269dfeb1e9ecced9f1",
-      "target_sha256": "5f7a24d0f0fea120ef46eca559b4e2fda3c258a7c26db9798abca96f618ed231",
+      "target_sha256": "c02fe57423bc75a4aa731b713e23aab8738721db49ad3dc9a7b97b7704ff156e",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "projects/uix/using/themes.md",
@@ -2538,13 +2541,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals.",
+      "reason": "Reviewed against canonical master f63ebbd / stable UIX 9.0.0 on 2026-11-05. English retains canonical source content with VitePress markup. DE/FR provide editorial translations with current Marketplace, service, frame-panel and version guidance. Historical version annotations and compact translated sections explain structural signals. Stable UIX 9.2.0 release review: HA 2026.12 minimum, release provenance and availability aligned in DE/EN/FR. Canonical source bodies unchanged from ea3370d; code examples and existing editorial corrections retained. Toast availability corrected against stable release notes; historical review sections retained.",
       "source_sha256": "79c0a141c7fc02129268350755121db2ae6e5a4bbd3bccc9df6c190271f89015",
-      "target_sha256": "7d5c09847850def3d98ec62984f16f71565904a47e4a70c2ed5bfe90174891ee",
+      "target_sha256": "0cf07b05794c469e6cc0b7beef7b63de42c0b8099fbc099d3dd3351ab6db6544",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "fb36536e5836d595637fbf3bc253d5fc0d3ed8d6",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-11-29"
+      "reviewed_at": "2026-12-03"
     },
     {
       "source": "sammlung/ha-apps.md",

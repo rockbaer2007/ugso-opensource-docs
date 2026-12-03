@@ -141,8 +141,8 @@ element:
 
 ### Aktionen bei Fehlversuchen
 
-::: info Entwicklungsstand ab 9.2.0-beta.1
-Die früheren `retry_event` / `failed_event` werden durch `retry_action` / `failed_action` ersetzt. Dies beschreibt den Entwicklungszweig, keine Funktion der stabilen Basis 9.1.0.
+::: info Verfügbar ab UIX 9.2.0
+Die früheren `retry_event` / `failed_event` werden durch `retry_action` / `failed_action` ersetzt. Diese Aktionen sind Bestandteil der stabilen Version 9.2.0.
 :::
 
 Mit `retry_action` führst du nach jedem falschen Code eine normale Home-Assistant-Action aus. `failed_action` läuft zusätzlich beim Grenzwert `max_retries`. Die Aktionen können auch von Nicht-Administratoren verwendet werden; die Berechtigungen des aufgerufenen HA-Dienstes gelten weiterhin. Beim letzten Fehlversuch führt UIX zuerst `retry_action`, dann `failed_action` aus. Konfiguriere beide bewusst, wenn dadurch zwei Meldungen entstehen können.

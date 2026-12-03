@@ -5,8 +5,8 @@ description: Festlegen, welche Entitäten in einer nativen Home-Zusammenfassung 
 
 # Home Summary Spark
 
-::: info Verfügbar ab UIX 9.2.0-beta.3
-Entwicklungsfunktion; stabile Basis dieser Dokumentation bleibt 9.1.0.
+::: info Verfügbar ab UIX 9.2.0
+Bestandteil von UIX 9.2.0; Home Assistant ab 2026.12.0 erforderlich.
 :::
 
 Wähle, welche Entitäten für eine native Home-Zusammenfassung wie Wartung, Licht oder Sicherheit zählen. So lässt sich beispielsweise der Batteriesensor eines alten Tablets von der Wartungszählung ausschließen.
@@ -81,4 +81,4 @@ Die Karte erhält weiterhin Live-Aktualisierungen für die gezählten Entitäten
 
 
 
-> Deutsche Bearbeitung der [kanonischen UIX-Dokumentation von Lint-Free-Technology](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quelle: `dev` / **9.2.0-beta.3**, Revision [6a2bad2](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8), geprüft am 2026-11-27. Stabile Basis **9.1.0**, HA ab **2026.11.0**. Maßgeblich bleibt das [englische Original](https://uix.lf.technology/).
+> Deutsche Bearbeitung der [kanonischen UIX-Dokumentation von Lint-Free-Technology](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Quelle: `master` / **9.2.0**, Revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), geprüft am 2026-12-03. Stabile Basis **9.2.0**, HA ab **2026.12.0**. Maßgeblich bleibt das [englische Original](https://uix.lf.technology/).

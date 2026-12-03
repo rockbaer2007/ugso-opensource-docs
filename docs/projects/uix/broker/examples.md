@@ -5,7 +5,7 @@ description: UIX-Broker-Beispiele.
 # Beispiele
 
 ::: info Versionsstand
-Inhaltlich mit dem festgehaltenen UIX-9.1.0-Quellstand abgeglichen. Frühere Beta-Versionshinweise kennzeichnen die Einführung einzelner Funktionen; diese sind in der stabilen Version enthalten.
+Inhaltlich mit dem UIX-9.2.0-Quellstand `2f85e9c` abgeglichen. Frühere Beta-Versionshinweise kennzeichnen die Einführung einzelner Funktionen; diese sind in der stabilen Version enthalten.
 :::
 
 ## Card-Tab im Add-Card-Dialog als Standard setzen

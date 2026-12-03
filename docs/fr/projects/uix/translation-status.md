@@ -4,6 +4,12 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## Version stable UIX 9.2.0 · 3 décembre 2026
+
+Base : [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), publiée le 02/12/2026, révision `2f85e9c`. **Home Assistant 2026.12.0 minimum.** Les 69 pages canoniques, la navigation, les images et les exemples sont identiques à `ea3370d` ; le merge `8fe0b43` est également couvert.
+
+Accueil, démarrage rapide, pied de page, provenance et métadonnées indiquent la version stable. Les mentions bêta de 9.2 sont actualisées. Les ajouts toast appartiennent à 9.2.0 selon la publication ; la mention 9.1.0-beta.3 a été corrigée. Identifiants techniques et exemples conservés. [Comparaison](/projects/uix/source-audit-20261203-920.json). Les sections datées suivantes sont historiques. Aucun nouveau test HA.
+
 ## Comparaison 6a2bad2 / 675a633
 
 Le **27.11.2026**, comparaison des **69** pages canoniques jusqu'à [6a2bad250e1a](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8). Nouvelles pages : [Configuration](./forge/sparks/config), [Entities](./forge/sparks/entities), [Home Summary](./forge/sparks/home-summary), disponibles à partir de **9.2.0-beta.3**, avec stratégies, inspecteurs, navigation et cinq images. L'allemand propose les guides complets ; le français des synthèses avec les 30 blocs de code originaux inchangés. L'anglais est synchronisé.

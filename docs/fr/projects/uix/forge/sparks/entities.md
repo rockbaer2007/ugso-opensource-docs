@@ -5,8 +5,8 @@ description: Filtrer des entités pour remplir une carte ou collecter des IDs r�
 
 # Entities Spark
 
-::: info Disponible à partir de 9.2.0-beta.3
-Fonction de développement ; base stable 9.1.0. Synthèse française avec exemples canoniques inchangés.
+::: info Disponible à partir de 9.2.0
+Fonction incluse dans UIX 9.2.0 ; Home Assistant 2026.12.0 minimum. Synthèse française avec exemples canoniques inchangés.
 :::
 
 Le Spark remplit une carte Entities, crée des Tiles ou collecte des IDs pour d'autres Sparks. Il utilise les règles du [fork auto-entities de Lint Free Technology](https://github.com/Lint-Free-Technology/lovelace-auto-entities).
@@ -313,4 +313,4 @@ Lecture seule. Pour essayer des patches avec ces IDs, voir [le test des patches]
 
 
 
-> Synthèse française de [UIX / Lint-Free-Technology](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source `dev` / **9.2.0-beta.3**, révision [6a2bad2](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8), vérifiée le 2026-11-27. Base stable **9.1.0**, HA **2026.11.0** minimum. La [documentation anglaise](https://uix.lf.technology/) fait autorité.
+> Synthèse française de [UIX / Lint-Free-Technology](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source `master` / **9.2.0**, révision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), vérifiée le 2026-12-03. Base stable **9.2.0**, HA **2026.12.0** minimum. La [documentation anglaise](https://uix.lf.technology/) fait autorité.

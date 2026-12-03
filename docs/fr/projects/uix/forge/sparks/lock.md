@@ -177,8 +177,8 @@ Contrôle l'apparence de la boîte de dialogue de saisie du code PIN ou de la ph
 
 ### Actions des tentatives incorrectes
 
-::: info Branche de développement à partir de 9.2.0-beta.1
-Les anciennes options `retry_event` / `failed_event` sont remplacées par `retry_action` / `failed_action`. Cela décrit le développement, pas une fonction de la base stable 9.1.0.
+::: info Disponible à partir de 9.2.0
+Les anciennes options `retry_event` / `failed_event` sont remplacées par `retry_action` / `failed_action`. Ces actions sont incluses dans la version stable 9.2.0.
 :::
 
 Définissez `retry_action` pour exécuter une action Home Assistant après chaque code incorrect et `failed_action` au seuil `max_retries`. Ces actions fonctionnent aussi pour les non-administrateurs ; les autorisations du service HA appelé restent applicables. À la dernière tentative incorrecte, UIX exécute `retry_action` avant `failed_action`. Configurez les deux en tenant compte du risque de deux notifications.

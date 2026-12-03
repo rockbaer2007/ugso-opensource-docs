@@ -2,7 +2,7 @@
 description: Définir un comportement structuré pour certaines zones de l’interface Home Assistant avec les contextes UIX.
 ---
 
-> Traduit de la [documentation anglaise d’UIX](https://github.com/Lint-Free-Technology/uix/blob/ea3370d69221e169281f4d6f314d298194862139/docs/source/concepts/context.md) de Lint-Free-Technology/uix sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Comparaison avec la branche de développement `dev`, révision `ea3370d`, effectuée le 29 novembre 2026. La base stable documentée sur ce site reste **9.1.0** ; la sélection étendue des chemins de contexte nécessite **9.2.0-beta.4**. Home Assistant **2026.11.0** minimum.
+> Traduit de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/concepts/context.md) de Lint-Free-Technology/uix sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Comparaison du 3 décembre 2026 avec la version stable **9.2.0**, révision `2f85e9c`. Les chemins de contexte complets sont inclus. Home Assistant **2026.12.0** minimum.
 
 # Contextes UIX
 
@@ -11,7 +11,7 @@ Les contextes UIX définissent un comportement structuré pour un hôte UIX et t
 ## Définir un contexte
 
 ::: info
-Les chemins de contexte complets pour les hôtes et les éléments sont disponibles à partir de **9.2.0-beta.4**.
+Les chemins de contexte complets pour les hôtes et les éléments sont disponibles à partir de **9.2.0**.
 :::
 
 Les liaisons de thème utilisent `uix-<thing>-context-yaml` sur n’importe quelle cible UIX. La valeur est une liste YAML de liaisons. `anchor` utilise la même [sélection de chemin hôte/élément](dom.md#selection-de-chemin-hote-element) que les styles UIX. Une ancre limitée à l’hôte correspond à l’hôte UIX ou à l’un de ses ancêtres et s’applique à l’hôte UIX. Un chemin après le filtre d’hôte sélectionne des hôtes descendants comme périmètres ; un `$` final sélectionne l’hôte de la racine Shadow DOM. La première liaison correspondante est utilisée pour chaque hôte de périmètre. L’hôte sélectionné doit accepter une propriété `hass` pour qu’UIX puisse lui transmettre le contexte.
@@ -43,7 +43,7 @@ Dans le tableau de bord Énergie, cet exemple remplace les composants du nom cor
 ### Exemple de groupe dans un dialogue More-Info
 
 ::: info
-Cet exemple utilise un chemin de contexte complet pour les hôtes et les éléments et fonctionne uniquement à partir de **9.2.0-beta.4**.
+Cet exemple utilise un chemin de contexte complet pour les hôtes et les éléments et fonctionne uniquement à partir de **9.2.0**.
 :::
 
 Pour masquer les noms d’appareil des membres d’un groupe dans un dialogue More-Info, filtrer le dialogue selon son entrée de registre et sélectionner son contenu d’information.

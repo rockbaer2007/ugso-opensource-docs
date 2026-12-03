@@ -4,7 +4,7 @@ description: Premiers pas avec UI eXtension pour Home Assistant.
 ---
 # Démarrage rapide
 
-UIX **9.1.0** nécessite **Home Assistant 2026.11.0 ou ultérieur**. Voir la [version 9.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0).
+UIX **9.2.0** nécessite **Home Assistant 2026.12.0 ou ultérieur**. Voir la [version 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0).
 
 ::: note Utilisateurs de Card-mod
 Si vous migrez depuis Card-mod, consultez la [FAQ](./faq.md), qui répond à la plupart des questions. Pour toute autre question, utilisez les [discussions GitHub](https://github.com/Lint-Free-Technology/uix/discussions).

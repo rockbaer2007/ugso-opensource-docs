@@ -4,7 +4,7 @@ description: "Configuration de UIX Forge : macros, billets, imbrication des mod�
 ---
 # UIX Forge
 
-## Stratégies depuis 9.2.0-beta.3 {#strategies}
+## Stratégies depuis 9.2.0 {#strategies}
 
 `mold: strategy` génère la configuration d'un dashboard, d'une vue ou d'une section sans créer d'élément visible. `element` contient une configuration directe ou une stratégie HA/`custom:`, par exemple `home-overview`. Un dashboard produit `views`, une section `cards`, une vue `cards`/`sections` avec `badges`/`footer`. Un `element` vide donne une configuration vide. Au niveau dashboard, `strategy:` appartient à la racine avec `views: []`.
 
@@ -1685,7 +1685,7 @@ elements:
 ::::
 
 
-## Exemples canoniques complémentaires · 9.2.0-beta.3
+## Exemples canoniques complémentaires · 9.2.0
 
 Exemples inchangés de la référence : les instructions et limites sont expliquées dans les sections précédentes. Adaptez les entités avant utilisation.
 

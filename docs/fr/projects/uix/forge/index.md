@@ -6,7 +6,7 @@ UIX Forge crée des éléments Home Assistant avec des modèles dans la configur
 
 Forge prend en charge les moules `card`, `badge`, `row`, `picture-element`, `section`, `footer` et `card-feature`. Les moules intercontextes permettent d'intégrer un type d'élément dans un autre contexte parent, par exemple une carte utilisée comme ligne dans une carte Entités ; consultez les [moules intercontextes](./forge.md#cross-context-molds). La configuration en couches est disponible pour tous les moules.
 
-Depuis **9.2.0-beta.3**, Forge propose les [stratégies](./forge#strategies), [Entities Spark](./sparks/entities), [Configuration Spark](./sparks/config) et [Home Summary Spark](./sparks/home-summary). La configuration en couches fonctionne aussi avec ces stratégies ; la base stable reste 9.1.0.
+Depuis **9.2.0**, Forge propose les [stratégies](./forge#strategies), [Entities Spark](./sparks/entities), [Configuration Spark](./sparks/config) et [Home Summary Spark](./sparks/home-summary). La configuration en couches fonctionne aussi avec ces stratégies ; la base stable est 9.2.0.
 
 Consultez [Forge](./forge.md) pour la référence complète de la configuration.
 

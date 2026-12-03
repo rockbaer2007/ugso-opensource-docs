@@ -4,6 +4,12 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## Stable UIX 9.2.0 · 2026-12-03
+
+Based on [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), released 2026-12-02, revision `2f85e9c`. **Home Assistant 2026.12.0 or later is required.** All 69 canonical pages, navigation, images and examples are unchanged from `ea3370d`; merge `8fe0b43` is also covered.
+
+Current home pages, quick start, footer, provenance and metadata now identify the stable release. Former 9.2 beta availability notices have been normalized to stable availability. Toast additions belong to 9.2.0 according to the release; the previous 9.1.0-beta.3 notice was corrected editorially. Technical identifiers and code examples are preserved. [Source comparison](/projects/uix/source-audit-20261203-920.json). Dated sections below are historical reviews. No new HA runtime test.
+
 ## Canonical comparison: 6a2bad2 / 675a633
 
 Reviewed on **2026-11-27** through `dev` revision [6a2bad250e1a](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8): **69** canonical pages. German now documents strategies, Configuration/Entities/Home Summary Sparks, inspectors, examples, navigation and five new images. All 30 code blocks in the three new Spark pages are unchanged. English is synchronized; French contains corresponding summaries and original examples. The subsequent beta notes identify availability in **9.2.0-beta.3**.

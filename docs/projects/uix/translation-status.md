@@ -4,6 +4,12 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## Stabiles Release UIX 9.2.0 · 03.12.2026
+
+Basis ist [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), veröffentlicht am 02.12.2026, Revision `2f85e9c`. **Home Assistant ab 2026.12.0 erforderlich.** Alle 69 kanonischen Seiten sowie Navigation, Bilder und Beispiele sind gegenüber `ea3370d` unverändert; der Merge `8fe0b43` ist ebenfalls abgedeckt.
+
+Aktuelle Startseiten, Schnellstart, Footer, Quellenangaben und Metadaten nennen jetzt das stabile Release. Frühere 9.2-Beta-Verfügbarkeitshinweise sind als stabile Funktionen ausgewiesen. Die Toast-Ergänzungen gehören laut Release zu 9.2.0; der bisherige Hinweis auf 9.1.0-beta.3 wurde redaktionell korrigiert. Technische Kennungen und Codebeispiele bleiben erhalten. [Quellenvergleich](/projects/uix/source-audit-20261203-920.json). Die folgenden datierten Abschnitte sind historische Prüfstände. Keine neue HA-Laufzeitprüfung.
+
 ## Abgleich 6a2bad2 / 675a633 – Strategien und neue Sparks
 
 Am **27.11.2026** wurden alle **69** kanonischen Seiten bis [`dev 6a2bad250e1a`](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8) abgeglichen. Die Meldung [`675a6339204d`](https://github.com/Lint-Free-Technology/uix/commit/675a6339204d3791f29b3a9046cc9cd38d70dba7) ergänzt Configuration-, Entities- und Home-Summary-Spark, Strategie-Mold, DOM-Helfer, Foundry-/Template-Verweise und fünf Bilder. Die spätere Meldung kennzeichnet alle drei Sparks ausdrücklich **ab 9.2.0-beta.3**.

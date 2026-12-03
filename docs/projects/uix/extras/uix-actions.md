@@ -109,7 +109,7 @@ tap_action:
             entity_id: light.bed_light
 ```
 
-::: info Ergänzungen ab 9.1.0-beta.3
+::: info Ergänzungen ab UIX 9.2.0
 `supportingText` ergänzt kleinere Zusatzinformationen unter `message` als Text oder Objekt mit `translationKey` und optional `args`. `action.icon` und `secondary_action.icon` akzeptieren Iconnamen oder SVG-Pfade. Ein einzelner SVG-Pfad mit ViewBox `0 0 24 24` wird unterstützt. Nach zwei Sekunden ohne geladenes Icon oder bei ungeeignetem Format erscheint der Text, ersatzweise der Iconname. Bei Icon plus Text ist der Text die barrierefreie Beschriftung. `action.keepOpen` und `secondary_action.keepOpen` halten bei `true` den Toast nach der Aktion offen; Standard ist `false`.
 :::
 
@@ -395,7 +395,7 @@ Die Ersetzungen gelten für `retry_action`, `failed_action`, `locked_action` und
 | `retry_action` | object | — | Normale Home-Assistant-Action nach jeder falschen Codeeingabe. |
 | `failed_action` | object | — | Normale Home-Assistant-Action beim Erreichen von `max_retries`. |
 
-Ab Entwicklungsstand 9.2.0-beta.1 wird `retry_action` nach jeder falschen Eingabe ausgeführt. Erreicht diese `max_retries`, folgt `failed_action`. Beide nehmen normale Home-Assistant-Action-Objekte an, etwa `perform-action` zum Aufruf eines Scripts oder Benachrichtigungsdienstes. Die früheren `retry_event` / `failed_event` sind im aktuellen Entwicklungsstand ersetzt.
+Ab UIX 9.2.0 wird `retry_action` nach jeder falschen Eingabe ausgeführt. Erreicht diese `max_retries`, folgt `failed_action`. Beide nehmen normale Home-Assistant-Action-Objekte an, etwa `perform-action` zum Aufruf eines Scripts oder Benachrichtigungsdienstes. Die früheren `retry_event` / `failed_event` sind in UIX 9.2.0 ersetzt.
 
 ### Code-Dialog
 

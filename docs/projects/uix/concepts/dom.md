@@ -4,7 +4,7 @@ description: Home-Assistant-DOM prüfen und UIX-Selektoren sicher finden.
 ---
 # DOM-Navigation
 
-## Strategie- und Entitätsinspektoren ab 9.2.0-beta.3
+## Strategie- und Entitätsinspektoren ab 9.2.0
 
 ### `uix_dashboard_inspect()` – Dashboard untersuchen {#uix_dashboard_inspect-current-dashboard-helper}
 

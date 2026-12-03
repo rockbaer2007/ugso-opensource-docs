@@ -3,7 +3,7 @@ title: UIX actions
 description: Learn how UIX actions can clear cache, show more-info, toast messages or popovers, protect an action with a code, run JavaScript, and dispatch browser events.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **9.2.0-beta.3**, revision [ea3370d](https://github.com/Lint-Free-Technology/uix/commit/ea3370d69221e169281f4d6f314d298194862139), reviewed 2026-11-29. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **9.2.0**, revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), reviewed 2026-12-03. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX actions
 
@@ -110,7 +110,7 @@ tap_action:
 ## `toast` - show Home Assistant toast notification
 
 ::: info
-`supportingText`, `action.keepOpen` and `action.icon` available in 9.1.0-beta.3
+`supportingText`, `action.keepOpen` and `action.icon` available in UIX 9.2.0
 
 :::
 

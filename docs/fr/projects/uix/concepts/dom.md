@@ -3,7 +3,7 @@ description: Apprenez à examiner le DOM de Home Assistant pour maîtriser UI eX
 ---
 # Navigation dans le DOM
 
-## Inspecteurs depuis 9.2.0-beta.3
+## Inspecteurs depuis 9.2.0
 
 ### Dashboard {#uix_dashboard_inspect-current-dashboard-helper}
 
@@ -632,7 +632,7 @@ uix:
 ::::
 
 
-## Exemples canoniques complémentaires · 9.2.0-beta.3
+## Exemples canoniques complémentaires · 9.2.0
 
 Exemples inchangés de la référence : les instructions et limites sont expliquées dans les sections précédentes. Adaptez les entités avant utilisation.
 

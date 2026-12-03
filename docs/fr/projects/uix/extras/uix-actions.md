@@ -130,7 +130,7 @@ tap_action:
             entity_id: light.bed_light
 ```
 
-::: info À partir de 9.1.0-beta.3
+::: info À partir de 9.2.0
 `supportingText` affiche un texte secondaire sous `message`, sous forme de chaîne ou d'objet `translationKey` avec `args` optionnel. `action.icon` et `secondary_action.icon` acceptent un nom d'icône ou chemin SVG. Un seul chemin avec viewBox `0 0 24 24` est accepté. Après deux secondes sans icône ou pour un format non pris en charge, le texte est utilisé, sinon le nom d'icône. Le texte associé à l'icône est son libellé accessible. `action.keepOpen` et `secondary_action.keepOpen` gardent la notification après l'action si `true` ; valeur initiale `false`.
 :::
 
@@ -443,7 +443,7 @@ Ces substitutions sont disponibles pour `retry_action`, `failed_action`, `locked
 | `retry_action` | object | — | Action Home Assistant classique après chaque code incorrect. |
 | `failed_action` | object | — | Action Home Assistant classique lorsque `max_retries` est atteint. |
 
-À partir de la branche de développement 9.2.0-beta.1, `retry_action` est exécutée après chaque saisie incorrecte. Si celle-ci atteint `max_retries`, `failed_action` suit. Les deux acceptent des objets d’action Home Assistant classiques, par exemple `perform-action` appelant un script ou un service de notification. Les anciennes options `retry_event` / `failed_event` sont remplacées dans le développement actuel.
+À partir d’UIX 9.2.0, `retry_action` est exécutée après chaque saisie incorrecte. Si celle-ci atteint `max_retries`, `failed_action` suit. Les deux acceptent des objets d’action Home Assistant classiques, par exemple `perform-action` appelant un script ou un service de notification. Les anciennes options `retry_event` / `failed_event` sont remplacées dans le développement actuel.
 
 <a id="code-dialog"></a>
 ### Boîte de dialogue du code

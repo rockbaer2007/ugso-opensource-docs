@@ -4,8 +4,8 @@ description: Créer des liens UIX vers des pages Home Assistant et des sites web
 ---
 # Raccourcis personnalisés de barre latérale
 
-::: info UIX 9.1.0
-Les raccourcis internes et externes ainsi que l’ouverture dans un nouvel onglet de bureau font partie de la version stable **9.1.0**. **Home Assistant 2026.11.0 ou ultérieur** est requis.
+::: info Depuis UIX 9.1.0
+Les raccourcis internes et externes ainsi que l’ouverture dans un nouvel onglet de bureau sont disponibles depuis **9.1.0**. La référence actuelle **UIX 9.2.0** nécessite **Home Assistant 2026.12.0 ou ultérieur**.
 :::
 
 UIX peut ajouter des entrées à la barre latérale de Home Assistant pour ouvrir une autre page Home Assistant ou un site web. Cela facilite l’accès aux pages fréquemment utilisées sous les paramètres et aux services web associés.
@@ -34,4 +34,4 @@ Un panneau personnalisé est une redirection, pas une copie de la page ni un ifr
 
 Source : [documentation originale anglaise UIX](https://uix.lf.technology/extras/custom-sidebar-panels/), Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Comparaison des sources du 20 novembre 2026 : [`dev fb36536`](https://github.com/Lint-Free-Technology/uix/commit/fb36536e5836d595637fbf3bc253d5fc0d3ed8d6), dont le contenu documentaire est identique à celui de la version stable [`v9.1.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0).
+Comparaison des sources du 3 décembre 2026 : [`v9.2.0 / 2f85e9c`](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/extras/custom-sidebar-panels.md). L’introduction en 9.1.0 reste indiquée comme historique.

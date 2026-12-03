@@ -1,0 +1,308 @@
+{
+  "reviewed_at": "2026-12-03",
+  "source_locale": "en",
+  "source_branch": "master",
+  "source_revision": "2f85e9c9f5ac42670e165243270cc1e0aa0fd19c",
+  "previous_review_revision": "ea3370d69221e169281f4d6f314d298194862139",
+  "canonical_notification_revision": "8fe0b43ab989740804dcb43998ae999ddbebaf2e",
+  "release": "v9.2.0",
+  "release_published_at": "2026-12-02T20:15:33Z",
+  "minimum_home_assistant_version": "2026.12.0",
+  "docs_tree": "d82121d84b95c2cea52ef2bee7728496d074b868",
+  "canonical_pages": 69,
+  "changed_canonical_pages": [],
+  "navigation_changed": false,
+  "assets_changed": false,
+  "adaptation_changes": [
+    "Stable version and provenance in DE/EN/FR, quick start, shared footer and machine-readable metadata.",
+    "9.2 beta availability notices normalized outside fenced code.",
+    "Toast version notice corrected from upstream 9.1.0-beta.3 to 9.2.0 according to stable release notes.",
+    "Dated historical review sections retained."
+  ],
+  "preserved": [
+    "Canonical raw source hashes",
+    "Fenced code examples",
+    "Technical identifiers and API options",
+    "Existing reviewed editorial clarifications",
+    "Attribution and license"
+  ],
+  "limitations": "Documentation review and build/link checks only; no new Home Assistant runtime test.",
+  "pages": [
+    {
+      "path": "broker/broker.md",
+      "sha256": "a818e69828337d874b81c64f08da994edf57b49eae82decc35d3e9ffe83dc010"
+    },
+    {
+      "path": "broker/directives.md",
+      "sha256": "5db8094eda5b5b010708b60a43dbb95e8d95074138fb2e11a4786c7b936d8d4a"
+    },
+    {
+      "path": "broker/examples.md",
+      "sha256": "01f4c08762b229e64459eb473b2f257af35365d9addf3ec3fb4476c0909b255e"
+    },
+    {
+      "path": "broker/index.md",
+      "sha256": "e1923d3842eb2fa4c0d30c536ab327ac9dff7678c8f7d86c2452db2907b84cfa"
+    },
+    {
+      "path": "broker/interaction-anchors.md",
+      "sha256": "45ea3f4f5d7175c124663cd97a4ce0d4850b49757c92c7b1ad4315d20b3c2a62"
+    },
+    {
+      "path": "broker/realms.md",
+      "sha256": "68f97b56d23dc4d5b860ed5707862868aa5bf99e002e9e80aadc3835c0e6099f"
+    },
+    {
+      "path": "broker/rules.md",
+      "sha256": "5ba15c90733229c2d4fd6d8cc6f7732223e5925222eaf9f42219d50605a693ba"
+    },
+    {
+      "path": "concepts/application.md",
+      "sha256": "24be57e32f05eed9eafede271b99958f51dd94d3435666a2ba5a79f24c7f242a"
+    },
+    {
+      "path": "concepts/context.md",
+      "sha256": "9b7c6ab1dee95d8cac51d21e87d744bde7845ee8b6492f45d2325b17e19065f7"
+    },
+    {
+      "path": "concepts/dom.md",
+      "sha256": "295687e3cadbcb7a05e9b4a165b608f992e389db73ad0a015afcc14a9bb95156"
+    },
+    {
+      "path": "concepts/index.md",
+      "sha256": "937c3655b68cb323270ea157489b5bf9258e631340f4f64f43aa6743c899c87b"
+    },
+    {
+      "path": "contributing.md",
+      "sha256": "150e6f1510ed5365a110a78074c71c1c06cd843fad397e2125bd6c1ce8760864"
+    },
+    {
+      "path": "debugging/cache.md",
+      "sha256": "2c0b0e35f636cce54c1e32c35cc446968af288096494f6a374094748617f364a"
+    },
+    {
+      "path": "debugging/cards.md",
+      "sha256": "9ecd3f31c860c48ba4df124df763e905f956954cb53fc4e5c1dbca2197b9ab25"
+    },
+    {
+      "path": "debugging/index.md",
+      "sha256": "2f01e11d3899a74298d53f65c19910eb7fed27ace176dd8f665e678d19a95ae7"
+    },
+    {
+      "path": "debugging/templates.md",
+      "sha256": "6a952a6baf988706150643862aa36c5e50ccf9280a38672a9ecf308422ad953e"
+    },
+    {
+      "path": "developers/cards.md",
+      "sha256": "b015e562376a5bb3b6c437b48d2b0a1c461419490667859b1c2bad9963806d1d"
+    },
+    {
+      "path": "developers/index.md",
+      "sha256": "79fa211c889c316d7cb435a761bb4e76b23537e81328e511887f02b994cd088e"
+    },
+    {
+      "path": "developers/themes.md",
+      "sha256": "5e789e99c37748da9263f6cedb0a3acd578526f0357a75f0e61fa6f1d4615f08"
+    },
+    {
+      "path": "extras/always-patch-ha-card.md",
+      "sha256": "ba4f021473c9f6d9d56b183c1873c966235ca39b2072a2df5bc6b7784a405e5c"
+    },
+    {
+      "path": "extras/custom-sidebar-panels.md",
+      "sha256": "6f5f3e8d23fecced06d5adab4e96bba1c58e3c439bad0f78d4b0da4def3c57dc"
+    },
+    {
+      "path": "extras/dialog-styling-delay.md",
+      "sha256": "4bbe17331d513ce9a9f49cb527934b444d42dbf778bb788f92e93cf47741679d"
+    },
+    {
+      "path": "extras/disable-entity-picture-image-override.md",
+      "sha256": "cbbf53085b6d1349ac1146b8edb4f10f640111bf7c6f11b530fdb5d12de89528"
+    },
+    {
+      "path": "extras/disable-icon-styling.md",
+      "sha256": "57d81e3b8ac8256cfb91af3e1fdfcded5364cef57d09ccdda67e97c330eb6fb5"
+    },
+    {
+      "path": "extras/frontend-states-throttling.md",
+      "sha256": "bd12e71948743dd03086bd30dddebb223b34ea619548d3ed87d52a85b3d4a00b"
+    },
+    {
+      "path": "extras/hash-template-variable-updates.md",
+      "sha256": "3729c790621fd67e716220c2103e4db85ee67f10275e4a9a3cd2f6e5e69c7903"
+    },
+    {
+      "path": "extras/index.md",
+      "sha256": "c8eb846c6b3b77daf3e2dbc74934c67a4a232d9b80b2fd671e6cf766d186b9f3"
+    },
+    {
+      "path": "extras/style-frame-panels.md",
+      "sha256": "a7965d795649bcf317f0ac7a77f7c2e903d7811f100b639c30c3d6ba1230a6ff"
+    },
+    {
+      "path": "extras/uix-actions.md",
+      "sha256": "1a6ad04097ebca6e38a930e0b36033dc26e6e93e5ba15303ad460446a038385e"
+    },
+    {
+      "path": "faq.md",
+      "sha256": "b32c34ae11c9722a63a3740c9347dba3a72cda5ddd37e9f367afe1f7f6f0f84f"
+    },
+    {
+      "path": "forge/forge.md",
+      "sha256": "672b28465c53f29d480a6e1ed279b461117bb14a1b9c0ae3aeaf288789bd34b3"
+    },
+    {
+      "path": "forge/foundries.md",
+      "sha256": "2394f968e8c025ffd10e2a189e1fa4556c3aab0d337b9693466dfaf7e3007b7d"
+    },
+    {
+      "path": "forge/index.md",
+      "sha256": "de5ad745a16161878e55992ef4311197c61bc2b56eb765c0c40cbba00ca95265"
+    },
+    {
+      "path": "forge/sparks/attribute.md",
+      "sha256": "68e6b5e4963331db637466fe4761ae7a4068f322cbcdd4b17788a77867fc9322"
+    },
+    {
+      "path": "forge/sparks/background.md",
+      "sha256": "e49d60e0bcba955243fe2fa4d7e21eb7c539b22607738b378f608c84c357e2d2"
+    },
+    {
+      "path": "forge/sparks/badge.md",
+      "sha256": "02332988637ea92b1dbe0771307122b6b44ed60887b1bde91c5d4965ca1b51a7"
+    },
+    {
+      "path": "forge/sparks/button.md",
+      "sha256": "3e7eff524e19c14bed60b7c7ab8dfaad080faa638b2e15f1d760be1535d3268b"
+    },
+    {
+      "path": "forge/sparks/config.md",
+      "sha256": "3f25c5f4cca06018ab5b1bed1f57619103e480d412c2ea77aca348bbd1a30714"
+    },
+    {
+      "path": "forge/sparks/entities.md",
+      "sha256": "e2feee0e8177b3c5a1092b19e1c66eabcc48aa02b9c7dee539d47c560ba67f18"
+    },
+    {
+      "path": "forge/sparks/event.md",
+      "sha256": "0482bb06b2f90cc316a5e7c95c173d7b42dedf7382959ef5db54f4e13d48d866"
+    },
+    {
+      "path": "forge/sparks/form.md",
+      "sha256": "0caf7c4d18c954bf9c7d9427f0ad54913abfc1b5758decacdd5b49816beb3ea8"
+    },
+    {
+      "path": "forge/sparks/grid.md",
+      "sha256": "ad3ead5e81d34135f2c02eca4aac0a872eb436eff238f2f5a209e19f02fca96d"
+    },
+    {
+      "path": "forge/sparks/home-summary.md",
+      "sha256": "1d60cafe75a079595b5fc9c04a3fdcf0e33b96b977321cf41943988ca46e1909"
+    },
+    {
+      "path": "forge/sparks/index.md",
+      "sha256": "f056492c8681570d3c7ba8314fecca58ec3133f8b96c98749d6191cca26b432a"
+    },
+    {
+      "path": "forge/sparks/lock.md",
+      "sha256": "427843ba9be2b9872493752e7642e6e21bdb7cd32c6be5dd8fca62a7881c25e6"
+    },
+    {
+      "path": "forge/sparks/map.md",
+      "sha256": "a52e880b76c50e1425cc778b88d0cb95f7874f575689bb880465456f512abd55"
+    },
+    {
+      "path": "forge/sparks/more-info.md",
+      "sha256": "6e157b4563e761900f14f0d013f483fbeb0d2b040008c050a1eb806622ad738c"
+    },
+    {
+      "path": "forge/sparks/overlay-icon.md",
+      "sha256": "3eaeeea7d578592162f4ce5b898c00a1f6ef3aa854b8d79296b35956a9d2c221"
+    },
+    {
+      "path": "forge/sparks/search.md",
+      "sha256": "bdceaab0a26dc768b6b43e5c7e4d162488b3d9f18f3eca0fbd778f67b78a224c"
+    },
+    {
+      "path": "forge/sparks/state-badge.md",
+      "sha256": "dd8b0527f0d457131335d7538ccb5e5a02c524848ad13af5a20ef73e68ed0361"
+    },
+    {
+      "path": "forge/sparks/theme.md",
+      "sha256": "7a7e5bf89538553c753496fd031b2c60c9b135b389b173e4374079c06efa9905"
+    },
+    {
+      "path": "forge/sparks/tile-icon.md",
+      "sha256": "eaf8210dbf464eca19c3a96113bc5f9812128c2dd5803e6df91cb728dc4376a5"
+    },
+    {
+      "path": "forge/sparks/tooltip.md",
+      "sha256": "99270757e5654df38df124323ce90f5d0bbe7ec0de5e2c6256077d6fe033d340"
+    },
+    {
+      "path": "guides.md",
+      "sha256": "389b0bd920cbf6878665d733d6fac8691f275ffaba8e64c392fa8def8aabf24b"
+    },
+    {
+      "path": "index.md",
+      "sha256": "fb3a60fc5f67441b1b931b5e43ddbb0050c5d08e5f3815395c42e2346f9bd94b"
+    },
+    {
+      "path": "license.md",
+      "sha256": "0530ea25594c73fab23fae399bc74c560f694b1cbacf77e9aaebbbabc2683f07"
+    },
+    {
+      "path": "quick-start.md",
+      "sha256": "b9adc178b3c403e8086bab67cffc72dd41d5c32822915dbaf6be567eb49bed66"
+    },
+    {
+      "path": "using/apps.md",
+      "sha256": "a6265560a307cf91b5bd3235ec1504f17d65cc2161ba46bf57bae945436ae334"
+    },
+    {
+      "path": "using/cards.md",
+      "sha256": "03c0d5ca0336e1ca226f033ede2e7c0928b0c9ad3ce759518582836eaf613095"
+    },
+    {
+      "path": "using/custom-panels.md",
+      "sha256": "b06d063a5cead025934f634668fd6d40cf22fd8c2f3658a69c0e79ceb288f28b"
+    },
+    {
+      "path": "using/entities.md",
+      "sha256": "8f206ea5912bcc28824276f05db27f960bfc8c498f38aee3fbec0a93ac34b5c5"
+    },
+    {
+      "path": "using/icons.md",
+      "sha256": "2371a9b147a5c9058110b2a56d7d9ea8dc4e42d7574d96e62dc5a3937180295c"
+    },
+    {
+      "path": "using/images.md",
+      "sha256": "cd93932aee59d37d0fcb07bb81d2eadd25df1db46dc7cfc98517ecf00b4c6e48"
+    },
+    {
+      "path": "using/index.md",
+      "sha256": "f32bfbb04523c547e2cad909f397e652fe6e28a07ccf75140a019bfde4e4355c"
+    },
+    {
+      "path": "using/other.md",
+      "sha256": "314d7f3ead4b1786c8972e4992bd5f4c308a259c8910a5d5496a4a70129181d1"
+    },
+    {
+      "path": "using/section-backgrounds.md",
+      "sha256": "f38124de3a357a0c9a0fd13d6d30c49e8078db9f93304d1561108d684bbeaf84"
+    },
+    {
+      "path": "using/templates.md",
+      "sha256": "dee9217159c670a08c804081bd48229e3765dad17d56b815ccad97d8a2dd9979"
+    },
+    {
+      "path": "using/themes.md",
+      "sha256": "494f6dc6b608d275f739de1b2d0412c21b68dfd4c88794b007fa31d2548f4520"
+    },
+    {
+      "path": "using/view-backgrounds.md",
+      "sha256": "b54c1cefd45ce7e52fd2a0bb29c881cd5858d6ef8711a8b26dac1e3e80b42b5f"
+    }
+  ]
+}

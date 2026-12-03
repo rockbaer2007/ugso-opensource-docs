@@ -3,11 +3,11 @@ title: À propos
 ---
 # UI eXtension pour Home Assistant
 
-::: info État vérifié le 23 novembre 2026 – UIX 9.1.0 stable, documentation dev
-Les **66** pages canoniques ont été comparées à `dev 9528baa` : trois pages ont changé et 63 sont identiques. Le [spark Lock](./forge/sparks/lock), la directive Broker et `locked_action` utilisent désormais `retry_action` / `failed_action` à la place des événements. Les valeurs exactes `$uix.*` insèrent les données utilisateur, navigateur et tentatives. Ces nouveautés sont documentées pour 9.2.0-beta.1 dans le développement ; la base stable du site reste 9.1.0.
+::: info État vérifié le 3 décembre 2026 – UIX 9.2.0 stable
+Les **69** pages canoniques ont été comparées à la version stable **9.2.0**. Stratégies, sparks Configuration/Entities/Home Summary, chemins de contexte complets, options toast et actions de verrouillage sont inclus. **Home Assistant 2026.12.0 ou ultérieur est requis.**
 :::
 
-> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. La base est la version stable [`UIX 9.1.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0), révision [`ca36726`](https://github.com/Lint-Free-Technology/uix/commit/ca3672619a11858bbc7f9165db999c0aaa7cef00). **Home Assistant 2026.11.0 ou ultérieur est requis.**
+> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. La base est la version stable [`UIX 9.2.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), révision [`2f85e9c`](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c). **Home Assistant 2026.12.0 ou ultérieur est requis.**
 
 ![light-logo-icon](./assets/images/mixed.png)
 

@@ -16,10 +16,10 @@ import sys
 import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = 'ea3370d69221e169281f4d6f314d298194862139'
-REVIEWED_AT = '2026-11-29'
-SOURCE_VERSION = '9.2.0-beta.3'
-SOURCE_BRANCH = 'dev'
+REVISION = '2f85e9c9f5ac42670e165243270cc1e0aa0fd19c'
+REVIEWED_AT = '2026-12-03'
+SOURCE_VERSION = '9.2.0'
+SOURCE_BRANCH = 'master'
 
 
 def code_hashes(text):
@@ -164,6 +164,10 @@ def convert(text, relative, source_files):
                     path=path.rstrip('/')
             return ']('+path+(sep+fragment if sep else '')+')'
         value=re.sub(r'\]\(([^)\s]+)\)',page_link,value)
+        # Release v9.2.0 includes these features; retain historical code verbatim.
+        value = re.sub(r'9\.2\.0-beta\.\d+', '9.2.0', value)
+        if relative.as_posix() == 'extras/uix-actions.md':
+            value = value.replace('9.1.0-beta.3', '9.2.0')
         parts[i] = value
     text = ''.join(parts)
     aliases={
@@ -180,7 +184,7 @@ def convert(text, relative, source_files):
     }
     for heading,anchor in aliases.get(relative.as_posix(),{}).items():
         text=re.sub(r'(?m)^(#{2,6} '+re.escape(heading)+r'[^\n]*)$',lambda m:'<a id="'+anchor+'"></a>\n'+m[1],text)
-    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **9.1.0**. Requires Home Assistant 2026.11.0 or later. Markup adapted for this site; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
+    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
     if text.startswith('---\n'):
         end=text.index('\n---',4)+4
         text=text[:end]+'\n'+notice+text[end:].lstrip('\n')
@@ -253,7 +257,7 @@ def main():
                 public_target.parent.mkdir(parents=True,exist_ok=True)
                 if not public_target.exists() or public_target.read_bytes() != file.read_bytes():
                     shutil.copyfile(file,public_target)
-    record_path.write_text(json.dumps({'revision':REVISION,'reviewed_at':REVIEWED_AT,'pages':manifest,'editorial_corrections':corrections,'baseline_revision':previous.get('baseline_revision'),'source_branch':SOURCE_BRANCH,'source_version':SOURCE_VERSION},indent=2)+'\n',encoding='utf-8')
+    record_path.write_text(json.dumps({'revision':REVISION,'reviewed_at':REVIEWED_AT,'pages':manifest,'editorial_corrections':corrections,'release_editorial_review':previous.get('release_editorial_review'),'baseline_revision':previous.get('baseline_revision'),'source_branch':SOURCE_BRANCH,'source_version':SOURCE_VERSION},indent=2)+'\n',encoding='utf-8')
     print(f'Adapted {len(manifest)} canonical English pages; source hashes recorded.')
 
 

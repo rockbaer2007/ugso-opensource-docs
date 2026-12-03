@@ -532,7 +532,7 @@ UIX-Themes können Forge-Molds gezielt stylen. Nutze die bekannten Variablen wie
 
 ## Strategien {#strategies}
 
-Ab **9.2.0-beta.3** liefert `mold: strategy` die Konfiguration eines Dashboards, einer Ansicht oder einer Section. Definiere die eigene Konfiguration unter `element` oder verwende dort beispielsweise `type: home-overview`, um die HA-Ausgabe zu erweitern.
+Ab **9.2.0** liefert `mold: strategy` die Konfiguration eines Dashboards, einer Ansicht oder einer Section. Definiere die eigene Konfiguration unter `element` oder verwende dort beispielsweise `type: home-overview`, um die HA-Ausgabe zu erweitern.
 
 ```yaml
 views:

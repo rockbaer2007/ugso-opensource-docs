@@ -4,8 +4,8 @@ description: UIX-Verknüpfungen zu Home-Assistant-Seiten und externen Webseiten 
 ---
 # Eigene Seitenleisten-Verknüpfungen
 
-::: info UIX 9.1.0
-Interne und externe Seitenleisten-Verknüpfungen sowie die Desktop-Option für einen neuen Tab gehören zur stabilen Version **9.1.0**. Benötigt wird **Home Assistant 2026.11.0 oder neuer**.
+::: info Seit UIX 9.1.0
+Interne und externe Seitenleisten-Verknüpfungen sowie die Desktop-Option für einen neuen Tab sind seit **9.1.0** verfügbar. Die aktuelle Doku-Basis **UIX 9.2.0** benötigt **Home Assistant 2026.12.0 oder neuer**.
 :::
 
 UIX kann eigene Einträge in der Home-Assistant-Seitenleiste hinzufügen, die eine andere Home-Assistant-Seite oder eine Webseite öffnen. Das erleichtert den Zugriff auf häufig verwendete Seiten unter „Einstellungen“ und auf zugehörige Webdienste.
@@ -34,4 +34,4 @@ Ein eigenes Panel ist eine Weiterleitung, keine zweite Kopie der Zielseite und k
 
 Quelle: [englische UIX-Originaldokumentation](https://uix.lf.technology/extras/custom-sidebar-panels/), Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Quellenabgleich vom 20.11.2026: [`dev fb36536`](https://github.com/Lint-Free-Technology/uix/commit/fb36536e5836d595637fbf3bc253d5fc0d3ed8d6), inhaltlich identisch mit der Dokumentation der stabilen Version [`v9.1.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0).
+Quellenabgleich vom 03.12.2026: [`v9.2.0 / 2f85e9c`](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/extras/custom-sidebar-panels.md). Die Einführung in 9.1.0 bleibt als Versionsgeschichte erhalten.
