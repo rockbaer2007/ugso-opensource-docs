@@ -1,5 +1,24 @@
 # Plan fonctionnel
 
+## État du capteur et démarrage du projet · 0.1.151 {#sensorzustand-start}
+
+**Également vérifié sur .193 avec HA Core 2026.12.0 :** mise à jour après une nouvelle sauvegarde complète ; le cœur indique RUNNING. STATE_OUT écrit 33.25 W avec attributs conservés, HA_READY est vrai et PROJECT_START initialise de -1 à 33.25 après redémarrage de l’application. Les 81 projets existants, dossiers et options sont inchangés ; exemple ensuite arrêté, démarrage automatique désactivé.
+
+**Vérifié avec succès sur .193 (04/12/2026) :** valeurs réelles `0.5` et `33.25 W`, attributs conservés, `HA_READY = true` et impulsion de démarrage unique. Après redémarrage de l’application, initialisation automatique de `-1` à `33.25`. Les 81 projets existants, dossiers et options sont inchangés. DE/EN/FR vérifiés ; exemple arrêté, démarrage automatique désactivé. 262 tests Node et 18 tests serveur réussis.
+
+**0.1.151** ajoute **État du capteur** (`SENSOR_STATE`) à `STATE_OUT`. Choisir un `sensor.*` existant dans le sélecteur HA et relier une sortie numérique à `IN` (REAL, accepte aussi INT). `0.5`, `33.25`, les nombres négatifs et zéro sont conservés ; NaN/Infinity sont refusés. Les attributs existants restent intacts.
+
+Le paquet active déjà `homeassistant_api`. Autoriser l’ID dans **WRITE – cibles individuelles**, ou utiliser une autorisation globale WRITE existante. READ seul ne suffit pas. Les entrées nécessitent READ ; WRITE inclut déjà la lecture de sa cible. Aucune autorisation EVENT/MQTT supplémentaire ni intégration de suppression n’est nécessaire. La sélection n’accorde aucun accès. L’application doit fonctionner et le capteur doit exister. Le changement d’état n’est pas une commande matérielle ; une intégration ou un redémarrage HA peut remplacer la valeur.
+
+`STATE_OUT.EN` est BOOL, avec TRUE par défaut pour préserver les anciens plans. FALSE empêche l’écriture. **HA_READY** indique si le cœur est `RUNNING`, sans garantir la disponibilité de chaque appareil ; la simulation utilise sa valeur de démonstration. Son export YAML natif est refusé ; un hôte JavaScript fournit `isHAReady()`.
+
+**PROJECT_START** émet une impulsion après RUNNING et disponibilité des entrées STATE_IN. Relier `Q → STATE_OUT.EN` et un calcul ou `CONST REAL 33.25 → IN`. L’impulsion n’est consommée qu’après confirmation des écritures. Une reconnexion ou un changement d’entrée ne la répète pas ; un redémarrage explicite du projet réinitialise. Sans connexion EN, la sortie reste continue. Les écritures attendent la confirmation ; les évaluations simultanées sont sérialisées, les sorties inchangées ignorées et les erreurs signalées.
+
+Blocks JS **Au démarrage du projet** attend maintenant RUNNING et les états requis avant sa première condition, pendant au maximum 60 secondes puis signale une erreur. Les capteurs initialisés par ce bloc n’ont pas besoin d’une valeur préalable valide. Une initialisation Blockly partiellement exécutée n’est jamais répétée aveuglément. Blocks A conserve son déclencheur HA natif.
+
+L’export YAML utilise le pont événementiel Studio existant : application active et WRITE requis ; l’événement ne confirme pas l’écriture de façon synchrone. L’export JavaScript nécessite `setSensorState(entity, value)` résolu après confirmation. L’export natif de PROJECT_START nécessite une automatisation ; la runtime/l’hôte JavaScript fournit le drapeau boot. Aucun identifiant secret dans l’export ; la simulation n’écrit pas dans HA.
+
+
 ## Nouveaux plans avec nom et dossier {#neue-funktionsplaene}
 
 À partir de **0.1.133**, **Nouveau projet → Plan fonctionnel** ouvre les champs **Nom**, **Dossier** et un **ID** dérivé automatiquement à chaque création. Saisis un nom, choisis un dossier existant puis clique sur **Créer**.

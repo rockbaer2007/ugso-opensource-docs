@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.150 · ioBroker-Import und Datenpunktbaum.
+description: HA Logic Studio Pro 0.1.151 · Sensorzustand und sicherer Projektstart.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,16 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Sensorzustand und sicherer Projektstart · 0.1.151
+
+**Zusätzlich unter HA Core 2026.12.0 auf .193 geprüft:** nach neuer Vollsicherung aktualisiert; Core meldet RUNNING. STATE_OUT schreibt 33.25 W mit erhaltenen Attributen, HA_READY ist wahr, PROJECT_START initialisiert auch nach App-Neustart von -1 auf 33.25. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert; Beispiel anschließend gestoppt, Autostart aus.
+
+**Auf .193 erfolgreich geprüft (04.12.2026):** echte Sensorwerte `0.5` und `33.25 W`, erhaltene Attribute, `HA_READY = true` und einmaliger Startimpuls. Nach App-Neustart automatisch von `-1` auf `33.25` initialisiert. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert. DE/EN/FR geprüft; eigenes Beispiel gestoppt, Autostart aus. 262 Node- und 18 Server-Tests erfolgreich.
+
+**STATE_OUT → Sensorzustand** schreibt Dezimalzahlen wie `0.5` und `33.25` direkt in vorhandene Sensoren und erhält ihre Attribute. Neue Funktionsplan-Bausteine **HA_READY** und **PROJECT_START**, optionaler **EN-Eingang**, bestätigte und geordnete Schreibaufträge. Blocks JS wartet vor der Initialisierung auf HA `RUNNING` und benötigte Zustände. Vorhandene Pläne und Freigaben bleiben erhalten.
+
+[STATE_OUT / HA_READY / PROJECT_START](./user-guide/function-plan#sensorzustand-start) · [ZIP / Changelog 0.1.151](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.151).
 
 ### ioBroker-Import und Datenpunktbaum · 0.1.150
 

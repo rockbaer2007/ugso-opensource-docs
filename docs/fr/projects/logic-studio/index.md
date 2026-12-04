@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.150 · Import ioBroker et arborescence des points.
+description: HA Logic Studio Pro 0.1.151 · État des capteurs et démarrage fiable des projets.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,16 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 [Version de test GitHub et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Sources dans le dépôt commun](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### État du capteur et démarrage du projet · 0.1.151
+
+**Également vérifié sur .193 avec HA Core 2026.12.0 :** mise à jour après une nouvelle sauvegarde complète ; le cœur indique RUNNING. STATE_OUT écrit 33.25 W avec attributs conservés, HA_READY est vrai et PROJECT_START initialise de -1 à 33.25 après redémarrage de l’application. Les 81 projets existants, dossiers et options sont inchangés ; exemple ensuite arrêté, démarrage automatique désactivé.
+
+**Vérifié avec succès sur .193 (04/12/2026) :** valeurs réelles `0.5` et `33.25 W`, attributs conservés, `HA_READY = true` et impulsion de démarrage unique. Après redémarrage de l’application, initialisation automatique de `-1` à `33.25`. Les 81 projets existants, dossiers et options sont inchangés. DE/EN/FR vérifiés ; exemple arrêté, démarrage automatique désactivé. 262 tests Node et 18 tests serveur réussis.
+
+**STATE_OUT → État du capteur** écrit des décimales comme `0.5` et `33.25` dans les capteurs existants en conservant leurs attributs. Nouveaux blocs **HA_READY** et **PROJECT_START**, entrée **EN** optionnelle et écritures ordonnées et confirmées. Blocks JS attend HA `RUNNING` et les états requis avant l’initialisation. Plans et autorisations existants conservés.
+
+[STATE_OUT / HA_READY / PROJECT_START](./user-guide/function-plan#sensorzustand-start) · [ZIP / Changelog 0.1.151](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.151).
 
 ### Import ioBroker et arborescence des points · 0.1.150
 

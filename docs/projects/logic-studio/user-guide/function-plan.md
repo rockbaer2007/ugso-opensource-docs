@@ -1,5 +1,27 @@
 # Funktionsplan
 
+## Sensorzustand und sicherer Projektstart · 0.1.151 {#sensorzustand-start}
+
+**Zusätzlich unter HA Core 2026.12.0 auf .193 geprüft:** nach neuer Vollsicherung aktualisiert; Core meldet RUNNING. STATE_OUT schreibt 33.25 W mit erhaltenen Attributen, HA_READY ist wahr, PROJECT_START initialisiert auch nach App-Neustart von -1 auf 33.25. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert; Beispiel anschließend gestoppt, Autostart aus.
+
+**Auf .193 erfolgreich geprüft (04.12.2026):** echte Sensorwerte `0.5` und `33.25 W`, erhaltene Attribute, `HA_READY = true` und einmaliger Startimpuls. Nach App-Neustart automatisch von `-1` auf `33.25` initialisiert. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert. DE/EN/FR geprüft; eigenes Beispiel gestoppt, Autostart aus. 262 Node- und 18 Server-Tests erfolgreich.
+
+Ab **0.1.151** bietet `STATE_OUT` den Ausgangsmodus **Sensorzustand** (`SENSOR_STATE`). Einen vorhandenen `sensor.*` über die HA-Auswahl wählen und einen Zahlenausgang an `IN` verbinden. `0.5`, `33.25`, negative Zahlen und der Zahlenwert `0` bleiben unverändert; ungültige Zahlen wie NaN/Infinity werden abgelehnt. Der Eingang ist `REAL`; `INT` lässt sich ebenfalls verbinden. Attribute wie Name, Einheit und Geräteklasse bleiben erhalten.
+
+Voraussetzungen in den App-Einstellungen: `homeassistant_api: true` ist bereits im Paket gesetzt. Unter **WRITE – einzelne Ziele** die Sensor-ID freigeben, oder die vorhandene Freigabe **WRITE – alle Ziele** verwenden. READ allein reicht nicht. Für Eingänge zusätzlich READ freigeben; WRITE schließt das Lesen dieses Ziels bereits ein. Kein zusätzlicher EVENT-/MQTT-Schalter und keine Löschintegration nötig. Entitätsauswahl erteilt keine Freigabe. Die App muss laufen, der Zielsensor bereits vorhanden sein. Die Zustandsänderung ist kein Gerätebefehl; Integrationen oder ein HA-Neustart können sie ersetzen.
+
+`STATE_OUT` besitzt zusätzlich `EN` (BOOL). Ohne Verbindung gilt weiterhin `TRUE`; alte Pläne arbeiten unverändert. Mit `FALSE` wird nicht geschrieben.
+
+- **HA_READY / HA bereit:** `Q` zeigt den abgefragten HA-Core-Status `RUNNING`. Dies garantiert nicht die Erreichbarkeit jedes einzelnen Geräts. In der Simulation gilt der Demowert. Native YAML-Ausgabe dieses Bausteins wird ausdrücklich abgelehnt; im JavaScript-Export muss der Host `isHAReady()` bereitstellen.
+- **PROJECT_START / Beim Projektstart:** ein `Q`-Impuls beim Start der Plan-Runtime, erst nach `RUNNING` und verfügbaren `STATE_IN`-Entitäten. `Q` an `STATE_OUT.EN`, Zahl oder Rechnung an `IN` anschließen. Der Impuls bleibt bis zum bestätigten Schreiben erhalten. Nach Erfolg kein weiterer Impuls bei Zustandsänderungen oder Wiederverbindung. Ein expliziter Projektneustart initialisiert neu.
+
+Für eine Initialisierung beispielsweise `CONST REAL 33.25 → STATE_OUT.IN` und `PROJECT_START.Q → STATE_OUT.EN`. Der Ausgang verwendet **Sensorzustand** und eine eigene Test-Sensor-ID. Für dauernde Berechnung `EN` frei lassen. Die Live-Runtime wartet auf die Schreibbestätigung, verarbeitet überlappende Auswertungen nacheinander und schreibt unveränderte Ausgaben nicht erneut. Fehler erscheinen in der Diagnose.
+
+Blocks JS **Beim Projektstart** wartet jetzt ebenfalls vor seiner ersten Bedingung auf `RUNNING` und die verwendeten Zustände (maximal 60 Sekunden, danach sichtbarer Fehler). Sensoren, die der Startblock selbst initialisiert, werden nicht als bereits gültige Eingangswerte vorausgesetzt. Ein teilweise ausgeführter Blockly-Start wird nicht blind wiederholt. Native Blocks A behalten ihren HA-Startauslöser.
+
+YAML-Export für Sensorzustände verwendet die bestehende Studio-Ereignisbrücke: Die App muss laufen und WRITE erlauben; ein abgesendetes Ereignis ist keine synchrone Schreibbestätigung. JavaScript-Export benötigt einen `setSensorState(entity, value)`-Host, der sein Promise erst nach HA-Bestätigung erfüllt. PROJECT_START erfordert beim nativen Export eine Automation; im JavaScript-Host wird das boot-Flag bereitgestellt. Keine Zugangsdaten im Export. Die Simulation schreibt nicht nach HA.
+
+
 ## Neue Funktionspläne mit Name und Ordner {#neue-funktionsplaene}
 
 Ab **0.1.133** öffnet **Neues Projekt → Funktionsplan** bei jeder Neuanlage die Auswahl **Name**, **Ordner** und eine automatisch daraus abgeleitete **ID**. Wähle einen eigenen Namen und einen vorhandenen Ordner und klicke **Erstellen**.

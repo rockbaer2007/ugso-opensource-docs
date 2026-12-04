@@ -1,5 +1,16 @@
 # Blocks JS
 
+## Sensor state and reliable project startup · 0.1.151 {#startup-ready}
+
+**Also verified on .193 with HA Core 2026.12.0:** updated after a fresh full backup; core reports RUNNING. STATE_OUT writes 33.25 W with preserved attributes, HA_READY is true, and PROJECT_START initializes -1 to 33.25 after an app restart. All 81 existing projects, folders and options unchanged; example then stopped with autostart disabled.
+
+**Successfully verified on .193 (2026-12-04):** actual sensor values `0.5` and `33.25 W`, preserved attributes, `HA_READY = true` and a single start pulse. An app restart automatically initialized the value from `-1` to `33.25`. All 81 existing projects, folders and options unchanged. DE/EN/FR checked; own example stopped with autostart disabled. 262 Node and 18 server tests passed.
+
+**When project starts** waits before its first condition for HA core `RUNNING` and required states, for up to 60 seconds. Sensors initialized by that body need no valid prior value. The body then runs once, top to bottom, awaiting write confirmations. Timeouts and rejected writes are errors, not successful initialization. A partially executed startup is not blindly replayed.
+
+[STATE_OUT / HA_READY / PROJECT_START](./function-plan#sensorzustand-start).
+
+
 ## ioBroker import and data point tree · 0.1.150 {#import-datenpunktbaum}
 
 **Successfully verified on .193 (2026-12-02):** helper created with 33.25, all references mapped together, HA selection and one-step undo verified. Actual runtime executes only the active debug block. Mappings and disabled blocks survive reload. All 80 existing projects, folders and options unchanged; own example stopped without autostart. 255 Node and 18 server tests passed.

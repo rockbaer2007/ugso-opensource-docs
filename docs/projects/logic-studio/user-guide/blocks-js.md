@@ -1,5 +1,16 @@
 # Blocks JS
 
+## Sensorzustand und sicherer Projektstart · 0.1.151 {#startup-ready}
+
+**Zusätzlich unter HA Core 2026.12.0 auf .193 geprüft:** nach neuer Vollsicherung aktualisiert; Core meldet RUNNING. STATE_OUT schreibt 33.25 W mit erhaltenen Attributen, HA_READY ist wahr, PROJECT_START initialisiert auch nach App-Neustart von -1 auf 33.25. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert; Beispiel anschließend gestoppt, Autostart aus.
+
+**Auf .193 erfolgreich geprüft (04.12.2026):** echte Sensorwerte `0.5` und `33.25 W`, erhaltene Attribute, `HA_READY = true` und einmaliger Startimpuls. Nach App-Neustart automatisch von `-1` auf `33.25` initialisiert. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert. DE/EN/FR geprüft; eigenes Beispiel gestoppt, Autostart aus. 262 Node- und 18 Server-Tests erfolgreich.
+
+Der Baustein **Beim Projektstart** wartet vor seiner ersten Bedingung auf HA-Core `RUNNING` und die verwendeten Zustände, maximal 60 Sekunden. Eigene zu initialisierende Sensoren müssen vorher keinen gültigen Wert haben. Danach einmal von oben nach unten ausführen und Schreibbestätigungen abwarten. Zeitüberschreitungen und abgelehnte Schreibzugriffe sind Fehler, keine erfolgreiche Initialisierung. Ein teilweise ausgeführter Start wird nicht blind erneut ausgeführt.
+
+[STATE_OUT / HA_READY / PROJECT_START](./function-plan#sensorzustand-start).
+
+
 ## ioBroker-Import und Datenpunktbaum · 0.1.150 {#import-datenpunktbaum}
 
 **Auf .193 erfolgreich geprüft (02.12.2026):** Helfer mit 33.25 angelegt, alle Referenzen gemeinsam zugeordnet, HA-Auswahl und einmaliges Rückgängig geprüft. Echte Runtime führt nur den aktiven Debug-Block aus. Nach Neuladen bleiben Zuordnung und deaktivierte Blöcke erhalten. Alle 80 bisherigen Projekte, Ordner und Optionen unverändert; eigenes Beispiel gestoppt, ohne Autostart. 255 Node- und 18 Server-Tests erfolgreich.

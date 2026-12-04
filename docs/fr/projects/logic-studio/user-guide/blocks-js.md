@@ -1,5 +1,16 @@
 # Blocks JS
 
+## État du capteur et démarrage du projet · 0.1.151 {#startup-ready}
+
+**Également vérifié sur .193 avec HA Core 2026.12.0 :** mise à jour après une nouvelle sauvegarde complète ; le cœur indique RUNNING. STATE_OUT écrit 33.25 W avec attributs conservés, HA_READY est vrai et PROJECT_START initialise de -1 à 33.25 après redémarrage de l’application. Les 81 projets existants, dossiers et options sont inchangés ; exemple ensuite arrêté, démarrage automatique désactivé.
+
+**Vérifié avec succès sur .193 (04/12/2026) :** valeurs réelles `0.5` et `33.25 W`, attributs conservés, `HA_READY = true` et impulsion de démarrage unique. Après redémarrage de l’application, initialisation automatique de `-1` à `33.25`. Les 81 projets existants, dossiers et options sont inchangés. DE/EN/FR vérifiés ; exemple arrêté, démarrage automatique désactivé. 262 tests Node et 18 tests serveur réussis.
+
+**Au démarrage du projet** attend HA `RUNNING` et les états requis avant sa première condition, pendant au maximum 60 secondes. Les capteurs initialisés par ce bloc n’ont pas besoin d’une valeur préalable valide. Le bloc s’exécute ensuite une fois de haut en bas, en attendant les confirmations. Les délais dépassés et écritures refusées sont des erreurs. Un démarrage partiellement exécuté n’est jamais répété aveuglément.
+
+[STATE_OUT / HA_READY / PROJECT_START](./function-plan#sensorzustand-start).
+
+
 ## Import ioBroker et arborescence des points · 0.1.150 {#import-datenpunktbaum}
 
 **Vérifié avec succès sur .193 (02/12/2026) :** assistant créé avec 33.25, références associées ensemble, sélection HA et annulation unique vérifiées. L’exécution réelle ne lance que le bloc debug actif. Associations et blocs désactivés conservés après rechargement. Les 80 projets existants, dossiers et options restent identiques ; exemple arrêté sans démarrage automatique. 255 tests Node et 18 tests serveur réussis.
