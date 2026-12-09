@@ -5685,9 +5685,9 @@
       "target": "en/projects/festtags-card-editor/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-09",
-      "source_sha256": "a704e572a32ad3e4ac34b4188d0a478a98956c03d68164ff8d731ab2dc8e5715",
-      "target_sha256": "6c48bb2b84c4d2b51af7f96f5f1222ff5da3fd47f3eafc785ea45d0cab22f9f1",
-      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained.",
+      "source_sha256": "53b452963a36e31769c8bee99cfcb018e122536841436c76e9156f006c09f273",
+      "target_sha256": "909cf40a976aeaac72c02d0dbcdc71bd1d5b84449f6866f13aea88da5a318198",
+      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained. 0.1.14 save-fix review: old loaded integration detection, required HA restart, verified readback before success, draft retention on missing actions or connection errors, re-entry of already lost values, 54 Python/23 JS tests and isolated old/new-integration browser evidence. No live HA test claimed.",
       "method": "Section-by-section comparison with German source and the observed Chrome test."
     },
     {
@@ -5695,9 +5695,9 @@
       "target": "fr/projects/festtags-card-editor/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-09",
-      "source_sha256": "a704e572a32ad3e4ac34b4188d0a478a98956c03d68164ff8d731ab2dc8e5715",
-      "target_sha256": "7f884ffe1fa7565854341eb69c8dde43bcd09da402e8336f02089526d72876a7",
-      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained.",
+      "source_sha256": "53b452963a36e31769c8bee99cfcb018e122536841436c76e9156f006c09f273",
+      "target_sha256": "ed7fb601f1f46a044cf87e678d848b5964bd5ac1735516895b2d17e037b06c33",
+      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained. 0.1.14 save-fix review: old loaded integration detection, required HA restart, verified readback before success, draft retention on missing actions or connection errors, re-entry of already lost values, 54 Python/23 JS tests and isolated old/new-integration browser evidence. No live HA test claimed.",
       "method": "Section-by-section comparison with German source and the observed Chrome test."
     },
     {

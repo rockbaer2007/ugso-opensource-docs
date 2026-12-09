@@ -5,7 +5,19 @@ description: Programmation de Noël avec cinq commandes, images de fêtes, déco
 
 # Festtags-Card-Editor
 
-**Version 0.1.13** · Éditeur DE/EN · Documentation DE/EN/FR.
+**Version 0.1.14** · Éditeur DE/EN · Documentation DE/EN/FR.
+
+## Si les actions disparaissent après l’enregistrement
+
+**Redémarrer HA après la mise à jour de l’app** pour charger les fichiers copiés.
+Une ancienne intégration encore chargée peut ignorer les nouveaux champs malgré
+une réponse positive ; la carte reste alors vide. **0.1.14** détecte ce cas et
+conserve la saisie avec un conseil de redémarrage. Avec une intégration compatible,
+les actions sont relues et comparées avant confirmation de l’enregistrement.
+Si des valeurs manquent ou si la relecture échoue, la saisie et le statut non
+enregistré sont conservés. Vérifié avec 54 tests Python, 23 tests JavaScript et
+des cas de navigateur isolés avec ancienne/nouvelle intégration. Aucun test sur
+un système HA réel pour cette correction. Après le redémarrage, ressaisir les actions déjà perdues et enregistrer.
 
 ## Actions quotidiennes à heure fixe : commandes 6–9
 
@@ -96,6 +108,6 @@ Sur une installation HA avec la carte **0.1.12**, un GIF chargé et **30 flocons
 
 ## Liens
 
-- [Version et téléchargements ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
+- [Version et téléchargements ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.14)
 - [Sources et guide détaillé](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/fr/projects-mqtt/)

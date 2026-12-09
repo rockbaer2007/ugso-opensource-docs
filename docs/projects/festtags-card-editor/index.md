@@ -5,7 +5,21 @@ description: Weihnachtssteuerung mit fünf Zeitplänen, Festtagsbildern, GIF-Dek
 
 # Festtags-Card-Editor
 
-**Version 0.1.13** · Editor DE/EN · Dokumentation DE/EN/FR.
+**Version 0.1.14** · Editor DE/EN · Dokumentation DE/EN/FR.
+
+## Wenn Einzelaktionen nach dem Speichern leer sind
+
+Nach einem App-Update **HA neu starten**: Die kopierten Integrationsdateien werden
+sonst noch nicht von HA verwendet. Eine alte geladene Integration kann die neuen
+Felder verwerfen und trotzdem „Gespeichert“ melden; dann zeigt auch die Card keine
+Einzelaktionen. **0.1.14** erkennt die fehlende Unterstützung und hält den Entwurf
+mit einem Neustarthinweis fest. Bei einer kompatiblen Integration werden die
+Einzelaktionen nach dem Speichern erneut gelesen und verglichen. Erst dann steht
+„Gespeichert und rückgelesen“. Fehlende Werte oder eine gestörte Rückleseverbindung
+lassen die Eingaben und den Status „Ungespeicherte Änderungen“ erhalten.
+Geprüft mit 54 Python- und 23 JavaScript-Tests sowie Browserfällen für alte/neue
+Integrationen. Kein Live-HA-Test dieser Korrektur. Nach dem Neustart bereits
+verlorene Einzelaktionen erneut eintragen und speichern.
 
 ## Einzelaktionen zur Uhrzeit: Steuerung 6–9
 
@@ -97,6 +111,6 @@ Auf einer HA-Installation mit Card **0.1.12** wurden ein geladenes GIF und **30 
 
 ## Links
 
-- [Release mit ZIPs](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
+- [Release mit ZIPs](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.14)
 - [Quellcode und ausführliche Anleitung](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/projects-mqtt/)

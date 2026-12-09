@@ -5,7 +5,19 @@ description: Christmas scheduling with five controls, observance pictures, GIF d
 
 # Festtags-Card-Editor
 
-**Version 0.1.13** · Editor DE/EN · Documentation DE/EN/FR.
+**Version 0.1.14** · Editor DE/EN · Documentation DE/EN/FR.
+
+## If timed actions disappear after saving
+
+**Restart HA after updating the app** so that HA loads the copied integration
+files. An older loaded integration can discard the new fields despite reporting
+a successful save, leaving the card empty too. **0.1.14** detects missing support
+and retains the draft with a restart hint. With a compatible integration, actions
+are read back and compared after saving before the editor confirms success.
+Missing values or a failed readback keep the draft and unsaved status.
+Verified with 54 Python tests, 23 JavaScript tests and isolated browser cases for
+old/new integrations. No live HA test for this fix. After restarting, re-enter
+any already lost timed actions and save again.
 
 ## Daily timed actions: controls 6–9
 
@@ -96,6 +108,6 @@ On one HA installation with card **0.1.12**, a loaded GIF and **30 simultaneousl
 
 ## Links
 
-- [Release and ZIP downloads](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
+- [Release and ZIP downloads](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.14)
 - [Source and detailed guide](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/en/projects-mqtt/)
