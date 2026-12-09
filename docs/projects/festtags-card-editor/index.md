@@ -5,7 +5,35 @@ description: Weihnachtssteuerung mit fünf Zeitplänen, Festtagsbildern, GIF-Dek
 
 # Festtags-Card-Editor
 
-**Version 0.1.12** · Editor DE/EN · Dokumentation DE/EN/FR.
+**Version 0.1.13** · Editor DE/EN · Dokumentation DE/EN/FR.
+
+## Einzelaktionen zur Uhrzeit: Steuerung 6–9
+
+Steuerung **1–5 bleiben erhalten**: Zeitpläne, Entitäts-IDs und Pausenstatus ändern
+sich durch das Update nicht. Steuerung **6–9** bieten jeweils **zwei unabhängige
+tägliche Einzelaktionen** mit eigener Entität, Uhrzeit und Auswahl **Ein/Aus**.
+Eine leere Entität bleibt unbenutzt. Keine Anfangs-/Endzeit nötig; die Aktionen
+laufen täglich unabhängig vom Saisonzeitraum. Web-Editor und HA-Integrationsoptionen
+bieten dieselben Einstellungen; die Card zeigt beide Aktionen und die nächste Schaltung.
+
+**Beispiel mit [HAIR](https://github.com/DAB-LABS/HAIR):** Steuerung 6, Einzelaktion 2,
+`switch.kerzen_aus`, **22:00**, **Ein**, wenn der Dienst `turn_on` den IR-Ausschaltcode
+sendet. Einzelaktion 1 kann leer bleiben. **Ein** ruft `turn_on`, **Aus** ruft
+`turn_off` auf. In HAIR diskrete Codes zuordnen, keine Toggle-Codes. Der Dienst
+wird täglich auch bei bereits gleichem virtuellem Zustand aufgerufen. Es wird
+kein zusätzlicher Gegenbefehl zum Zurücksetzen des Schalters gesendet.
+
+Gespeicherte Ausführungsmerker verhindern doppelte Versuche bei Neuladen und in
+der wiederholten Winterzeit-Stunde. Nicht vorhandene Sommerzeit-Uhrzeiten werden
+auf die erste gültige Minute verschoben. Keine Nachholung verpasster Zeiten und
+keine automatischen Wiederholungen nach Fehlern oder unklarem Abbruch. Fehler
+erscheinen in der Card; ein gesendeter Befehl bestätigt nicht den IR-Empfang.
+
+Vor dem Update HA sichern, App und enthaltene Integration aktualisieren, HA neu
+starten und die Card-Ressource neu registrieren. Bestehende Bilder und IDs erhalten.
+**Geprüft:** 54 lokale Python-Tests, 19 JavaScript-Tests, Desktop-/Mobilansicht und
+Speichern/Neuladen mit unveränderten fünf Zeitplänen in einem isolierten Browsertest.
+GitHub prüft zusätzlich den Docker-Paketbau. Kein echter IR-Hardwaretest dieser Version.
 
 [English](/en/projects/festtags-card-editor/) · [Français](/fr/projects/festtags-card-editor/)
 
@@ -69,6 +97,6 @@ Auf einer HA-Installation mit Card **0.1.12** wurden ein geladenes GIF und **30 
 
 ## Links
 
-- [Release mit ZIPs](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.12)
+- [Release mit ZIPs](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
 - [Quellcode und ausführliche Anleitung](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/projects-mqtt/)

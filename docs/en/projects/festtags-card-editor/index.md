@@ -5,7 +5,35 @@ description: Christmas scheduling with five controls, observance pictures, GIF d
 
 # Festtags-Card-Editor
 
-**Version 0.1.12** · Editor DE/EN · Documentation DE/EN/FR.
+**Version 0.1.13** · Editor DE/EN · Documentation DE/EN/FR.
+
+## Daily timed actions: controls 6–9
+
+Controls **1–5 remain unchanged**, including their schedules, entity IDs and pause
+settings. Controls **6–9** each add **two independent daily actions**, with a
+separate entity, time and **On/Off** choice. Empty entities remain unused. Each
+action needs only one time and runs daily, independently of the season. The web
+editor and HA integration options expose them; the card shows both actions and
+the next execution.
+
+**[HAIR](https://github.com/DAB-LABS/HAIR) example:** control 6, action 2,
+`switch.kerzen_aus`, **22:00**, **On**, if `turn_on` sends its IR off code. Leave
+action 1 empty if unused. **On** calls `turn_on`; **Off** calls `turn_off`. Map
+discrete codes in HAIR rather than toggle codes. Each daily execution calls the
+service even if the virtual entity already reports that state. No opposite
+command is sent to reset the switch.
+
+Persisted execution claims prevent duplicate attempts on reload and during the
+repeated DST hour. Missing spring-clock times move to the first valid minute.
+Missed times are not caught up; failures or uncertain interruptions are not
+retried automatically. Errors appear on the card. Sending a command does not
+confirm IR reception.
+
+Back up HA, update the app and its integration, restart HA and register the card
+resource again. Existing images and IDs remain. **Verified:** 54 local Python
+tests, 19 JavaScript tests, desktop/mobile layout and save/reload preserving the
+five schedules in an isolated browser test. GitHub also checks the Docker build.
+No physical IR test was performed for this version.
 
 [Deutsch](/projects/festtags-card-editor/) · [Français](/fr/projects/festtags-card-editor/)
 
@@ -68,6 +96,6 @@ On one HA installation with card **0.1.12**, a loaded GIF and **30 simultaneousl
 
 ## Links
 
-- [Release and ZIP downloads](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.12)
+- [Release and ZIP downloads](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
 - [Source and detailed guide](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/en/projects-mqtt/)

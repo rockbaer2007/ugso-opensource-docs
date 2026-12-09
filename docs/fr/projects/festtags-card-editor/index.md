@@ -5,7 +5,35 @@ description: Programmation de Noël avec cinq commandes, images de fêtes, déco
 
 # Festtags-Card-Editor
 
-**Version 0.1.12** · Éditeur DE/EN · Documentation DE/EN/FR.
+**Version 0.1.13** · Éditeur DE/EN · Documentation DE/EN/FR.
+
+## Actions quotidiennes à heure fixe : commandes 6–9
+
+Les commandes **1–5 restent inchangées** : horaires, identifiants et réglages de
+pause conservés. Les commandes **6–9** proposent chacune **deux actions quotidiennes
+indépendantes**, avec une entité, une heure et le choix **Marche/Arrêt**. Une
+entité vide reste inutilisée. Une seule heure suffit ; les actions fonctionnent
+tous les jours sans restriction de saison. L’éditeur web et les options HA les
+proposent ; la carte affiche les deux actions et la prochaine exécution.
+
+**Exemple [HAIR](https://github.com/DAB-LABS/HAIR) :** commande 6, action 2,
+`switch.kerzen_aus`, **22:00**, **Marche**, si `turn_on` envoie le code infrarouge
+d’arrêt. L’action 1 peut rester vide. **Marche** appelle `turn_on`, **Arrêt** appelle
+`turn_off`. Associer des codes distincts, pas une bascule Marche/Arrêt. Le service
+est appelé quotidiennement même si l’entité virtuelle est déjà dans cet état.
+Aucun ordre opposé n’est envoyé pour réinitialiser l’interrupteur.
+
+Des marqueurs enregistrés empêchent les doubles tentatives lors d’un rechargement
+ou de l’heure répétée en hiver. Une heure inexistante au printemps est décalée à
+la première minute valide. Aucun rattrapage des horaires manqués ni répétition
+automatique après erreur ou interruption incertaine. Les erreurs sont affichées
+sur la carte ; l’envoi ne confirme pas la réception infrarouge.
+
+Sauvegarder HA, mettre à jour l’app et son intégration, redémarrer HA et réenregistrer
+la ressource de la carte. Images et identifiants conservés. **Vérifié :** 54 tests
+Python locaux, 19 tests JavaScript, affichage bureau/mobile et conservation des
+cinq horaires après enregistrement/rechargement dans un navigateur isolé.
+GitHub vérifie aussi la construction Docker. Aucun test matériel infrarouge de cette version.
 
 [Deutsch](/projects/festtags-card-editor/) · [English](/en/projects/festtags-card-editor/)
 
@@ -68,6 +96,6 @@ Sur une installation HA avec la carte **0.1.12**, un GIF chargé et **30 flocons
 
 ## Liens
 
-- [Version et téléchargements ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.12)
+- [Version et téléchargements ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/festtags-card-editor-v0.1.13)
 - [Sources et guide détaillé](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/festtags_card_editor)
 - [UGSo HA Apps](/fr/projects-mqtt/)
