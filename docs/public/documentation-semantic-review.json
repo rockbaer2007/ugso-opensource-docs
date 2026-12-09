@@ -5684,20 +5684,20 @@
       "source": "projects/festtags-card-editor/index.md",
       "target": "en/projects/festtags-card-editor/index.md",
       "locale": "en",
-      "reviewed_at": "2026-11-25",
-      "source_sha256": "d2f3634990c0e55c448253e8c3e313bf5d324d58688f9c7d197de2d628003333",
-      "target_sha256": "37ad01116c75e0b1a9ff6d10aff09e72fbe1b345edb241fee7f36f6db68a9aeb",
-      "assessment": "Compared restart/resource steps, five targets, calendar limits, own-file rights and paths, upload limits, live icons, transparency/position, 1-20 CSS pixel diameter, explicit reduced-motion override, visibility pause and confirmed Chrome GIF/30-particle test. UI DE/EN distinguished from documentation DE/EN/FR. No general tablet-performance claim.",
+      "reviewed_at": "2026-12-09",
+      "source_sha256": "a704e572a32ad3e4ac34b4188d0a478a98956c03d68164ff8d731ab2dc8e5715",
+      "target_sha256": "6c48bb2b84c4d2b51af7f96f5f1222ff5da3fd47f3eafc785ea45d0cab22f9f1",
+      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained.",
       "method": "Section-by-section comparison with German source and the observed Chrome test."
     },
     {
       "source": "projects/festtags-card-editor/index.md",
       "target": "fr/projects/festtags-card-editor/index.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-25",
-      "source_sha256": "d2f3634990c0e55c448253e8c3e313bf5d324d58688f9c7d197de2d628003333",
-      "target_sha256": "de53224079f8da533ef13d5b25fc80e85cdd8c9787297fd98d53360838b4ff48",
-      "assessment": "Compared restart/resource steps, five targets, calendar limits, own-file rights and paths, upload limits, live icons, transparency/position, 1-20 CSS pixel diameter, explicit reduced-motion override, visibility pause and confirmed Chrome GIF/30-particle test. UI DE/EN distinguished from documentation DE/EN/FR. No general tablet-performance claim.",
+      "reviewed_at": "2026-12-09",
+      "source_sha256": "a704e572a32ad3e4ac34b4188d0a478a98956c03d68164ff8d731ab2dc8e5715",
+      "target_sha256": "7f884ffe1fa7565854341eb69c8dde43bcd09da402e8336f02089526d72876a7",
+      "assessment": "Compared 0.1.13 daily control pairs 6-9, preservation of schedules/IDs/pause flags 1-5, independent empty slots, turn_on/turn_off and HAIR discrete-code mapping, daily calls despite matching virtual states without reset commands, persisted pre-send claims, DST gap/fold rules, no catchup or automatic error retry, update/restart/resource steps, 54 Python and 19 JS tests plus isolated desktop/mobile save-preservation checks. No live HA/IR test claimed. Existing picture/effect/Chrome 0.1.12 test scope retained.",
       "method": "Section-by-section comparison with German source and the observed Chrome test."
     },
     {
