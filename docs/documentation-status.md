@@ -6,7 +6,7 @@ aside: false
 
 # Sprachstand der Dokumentation
 
-DE / EN / FR · 2026-12-04
+DE / EN / FR · 2026-12-15
 
 Alle deutschen Referenzseiten sind jetzt auch in EN und FR mit Inhalt vorhanden. Die 128 Platzhalter wurden ersetzt und die 20 fehlenden französischen Seiten ergänzt.
 
@@ -16,11 +16,11 @@ Geprüft wurden sämtliche Markdown-Inhaltsseiten, ohne diese drei erzeugten Ber
 
 | Sprache | Seiten vorhanden | Fehlende Seiten | Platzhalter | Offene Prüfhinweise |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 260 | 0 | 0 | 0 |
-| EN | 260 | 0 | 0 | 2 |
-| FR | 260 | 0 | 0 | 1 |
+| DE | 261 | 0 | 0 | 0 |
+| EN | 261 | 0 | 0 | 6 |
+| FR | 261 | 0 | 0 | 1 |
 
-**Technischer Abgleich vom 2026-12-04:** Vorhandene Einzelbewertungen sind an die aktuellen Datei-Prüfsummen gebunden; Änderungen erfordern eine erneute Prüfung. Echte Lücken und widersprüchliche Angaben werden korrigiert, bewusst unterschiedliche Versionshistorien und redaktionelle Gliederungen mit Begründung eingeordnet. Die Tabelle zeigt die noch offenen Hinweise; der JSON-Bericht behält die automatischen Rohsignale bei. „0 offen“ bedeutet geprüft und eingeordnet, nicht wortgleiche Übersetzungen. [Dokumentierte Einzelbewertungen](/documentation-review.json).
+**Technischer Abgleich vom 2026-12-15:** Vorhandene Einzelbewertungen sind an die aktuellen Datei-Prüfsummen gebunden; Änderungen erfordern eine erneute Prüfung. Echte Lücken und widersprüchliche Angaben werden korrigiert, bewusst unterschiedliche Versionshistorien und redaktionelle Gliederungen mit Begründung eingeordnet. Die Tabelle zeigt die noch offenen Hinweise; der JSON-Bericht behält die automatischen Rohsignale bei. „0 offen“ bedeutet geprüft und eingeordnet, nicht wortgleiche Übersetzungen. [Dokumentierte Einzelbewertungen](/documentation-review.json).
 
 
 Die Ergänzungen wurden mit Übersetzungsunterstützung erstellt und technisch gegen die deutsche Vorlage geprüft: Code, Bezeichner, Tabellen und Bilder. 14 weitere Inhaltslücken wurden als ergänzende Referenz geschlossen; vorhandene Seiten und Links bleiben erhalten. Das ist keine vollständige sprachliche Zertifizierung. Verbleibende Prüfhinweise betreffen auch bewusst unterschiedliche Zusammenfassungen und historische Versionsangaben.
@@ -31,7 +31,7 @@ Der vollständige JSON-Bericht enthält für jede Seite die Pfade, SHA-256-Prüf
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Erweiterter Abgleich vom 20.11.2026: 190 EN- und 224 FR-Seiten.** Alle zuvor nur als „Inhalt vorhanden“ ausgewiesenen Dateien wurden vollständig technisch mit ihrer Referenz verglichen: Versionen, Codeblöcke, technische Bezeichner und Verweise. Abweichungen wurden einzeln eingeordnet; eine automatische Sprachsuche wurde durch die Korrektur der gefundenen englischen Textreste ergänzt. **„Technisch abgeglichen“ ist keine vollständige sprachliche oder satzweise Inhaltsfreigabe.** „Unterschied geprüft“ bleibt die frühere Bewertung struktureller Abweichungen. „Erneut prüfen“ erscheint, sobald sich eine der beiden Dateien ändert. [Prüfumfang und Einzelbewertungen](/documentation-content-review.json).
+**Erweiterter Abgleich vom 20.11.2026: 191 EN- und 225 FR-Seiten.** Alle zuvor nur als „Inhalt vorhanden“ ausgewiesenen Dateien wurden vollständig technisch mit ihrer Referenz verglichen: Versionen, Codeblöcke, technische Bezeichner und Verweise. Abweichungen wurden einzeln eingeordnet; eine automatische Sprachsuche wurde durch die Korrektur der gefundenen englischen Textreste ergänzt. **„Technisch abgeglichen“ ist keine vollständige sprachliche oder satzweise Inhaltsfreigabe.** „Unterschied geprüft“ bleibt die frühere Bewertung struktureller Abweichungen. „Erneut prüfen“ erscheint, sobald sich eine der beiden Dateien ändert. [Prüfumfang und Einzelbewertungen](/documentation-content-review.json).
 
 Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und Kamera-Hintergründen, ein JavaScript-Syntaxfehler im Entwicklerbeispiel sowie sieben Sprungmarken und zwei Videolinks. Die Rückfallregel für `active: false` beim Lock Spark ist in DE/FR präzisiert. Beispiele, Medien und vorhandene Anker bleiben erhalten.
 
@@ -41,8 +41,8 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 
 | Sprache | Geprüft | Noch offen |
 | --- | ---: | ---: |
-| EN | 256 | 4 |
-| FR | 256 | 4 |
+| EN | 257 | 4 |
+| FR | 257 | 4 |
 
 ## Vollständiges Seiteninventar
 
@@ -206,23 +206,24 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 | [projects/uix/extras/index.md](/projects/uix/extras/) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/extras/) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/extras/) |
 | [projects/uix/extras/style-custom-panels.md](/projects/uix/extras/style-custom-panels) | [Inhaltlich geprüft](/en/projects/uix/extras/style-custom-panels) | [Inhaltlich geprüft](/fr/projects/uix/extras/style-custom-panels) |
 | [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/extras/style-frame-panels) | [Inhaltlich geprüft](/fr/projects/uix/extras/style-frame-panels) |
-| [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/extras/uix-actions) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/extras/uix-actions) |
+| [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/extras/uix-actions) | [Inhaltlich geprüft](/fr/projects/uix/extras/uix-actions) |
 | [projects/uix/faq.md](/projects/uix/faq) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/faq) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/faq) |
 | [projects/uix/forge/forge.md](/projects/uix/forge/forge) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/forge) | [Inhaltlich geprüft](/fr/projects/uix/forge/forge) |
 | [projects/uix/forge/foundries.md](/projects/uix/forge/foundries) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/foundries) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/forge/foundries) |
 | [projects/uix/forge/index.md](/projects/uix/forge/) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/forge/) |
+| [projects/uix/forge/sparks/alert.md](/projects/uix/forge/sparks/alert) | [Inhaltlich geprüft · Prüfhinweise](/en/projects/uix/forge/sparks/alert) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/alert) |
 | [projects/uix/forge/sparks/attribute.md](/projects/uix/forge/sparks/attribute) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/attribute) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/forge/sparks/attribute) |
 | [projects/uix/forge/sparks/background.md](/projects/uix/forge/sparks/background) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/background) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/background) |
 | [projects/uix/forge/sparks/badge.md](/projects/uix/forge/sparks/badge) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/badge) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/badge) |
 | [projects/uix/forge/sparks/button.md](/projects/uix/forge/sparks/button) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/button) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/forge/sparks/button) |
-| [projects/uix/forge/sparks/config.md](/projects/uix/forge/sparks/config) | [Inhaltlich geprüft](/en/projects/uix/forge/sparks/config) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/config) |
-| [projects/uix/forge/sparks/entities.md](/projects/uix/forge/sparks/entities) | [Inhaltlich geprüft](/en/projects/uix/forge/sparks/entities) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/entities) |
+| [projects/uix/forge/sparks/config.md](/projects/uix/forge/sparks/config) | [Inhaltlich geprüft · Prüfhinweise](/en/projects/uix/forge/sparks/config) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/config) |
+| [projects/uix/forge/sparks/entities.md](/projects/uix/forge/sparks/entities) | [Inhaltlich geprüft · Prüfhinweise](/en/projects/uix/forge/sparks/entities) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/entities) |
 | [projects/uix/forge/sparks/event.md](/projects/uix/forge/sparks/event) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/event) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/event) |
 | [projects/uix/forge/sparks/form.md](/projects/uix/forge/sparks/form) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/form) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/form) |
 | [projects/uix/forge/sparks/grid.md](/projects/uix/forge/sparks/grid) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/grid) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/grid) |
-| [projects/uix/forge/sparks/home-summary.md](/projects/uix/forge/sparks/home-summary) | [Inhaltlich geprüft](/en/projects/uix/forge/sparks/home-summary) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/home-summary) |
+| [projects/uix/forge/sparks/home-summary.md](/projects/uix/forge/sparks/home-summary) | [Inhaltlich geprüft · Prüfhinweise](/en/projects/uix/forge/sparks/home-summary) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/home-summary) |
 | [projects/uix/forge/sparks/index.md](/projects/uix/forge/sparks/) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/) | [Inhaltlich geprüft · Unterschied geprüft](/fr/projects/uix/forge/sparks/) |
-| [projects/uix/forge/sparks/lock.md](/projects/uix/forge/sparks/lock) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/lock) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/lock) |
+| [projects/uix/forge/sparks/lock.md](/projects/uix/forge/sparks/lock) | [Inhaltlich geprüft](/en/projects/uix/forge/sparks/lock) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/lock) |
 | [projects/uix/forge/sparks/map.md](/projects/uix/forge/sparks/map) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/map) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/map) |
 | [projects/uix/forge/sparks/more-info.md](/projects/uix/forge/sparks/more-info) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/more-info) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/more-info) |
 | [projects/uix/forge/sparks/overlay-icon.md](/projects/uix/forge/sparks/overlay-icon) | [Inhaltlich geprüft · Unterschied geprüft](/en/projects/uix/forge/sparks/overlay-icon) | [Inhaltlich geprüft](/fr/projects/uix/forge/sparks/overlay-icon) |

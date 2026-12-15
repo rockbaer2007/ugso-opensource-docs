@@ -16,9 +16,9 @@ Authoritative UIX repository:
 https://github.com/Lint-Free-Technology/uix
 
 Tracked UIX versions for the German and French translations:
-- Stable base: UIX 9.2.0, published 2026-12-02T20:15:33Z, release revision 2f85e9c9f5ac42670e165243270cc1e0aa0fd19c.
+- Stable base: UIX 10.0.0, published 2026-12-15T00:21:29Z, release revision 25e1f32be29c729b7cccba23b3de83df09834adc.
 - Requires Home Assistant 2026.12.0 or newer.
-- All 69 canonical pages compared on 2026-12-03 with v9.2.0. The docs tree matches ea3370d and the master merge 8fe0b43.
+- 70 canonical pages compared on 2026-12-15 through dev a36e175ee1326afbc848e13cf061e0b82026da35; 69 stable pages plus Alert preview. Security banner and migration guidance in DE/EN/FR. Alert and relative-time context require 10.1.0-beta.0.
 - Strategies, Configuration/Entities/Home Summary Sparks, full context paths, toast options and lock actions are available in the stable release.
 - Current provenance and beta availability notices updated; code examples and reviewed editorial corrections retained.
 - Historical review details: https://opensource.ugso-software.de/projects/uix/translation-status

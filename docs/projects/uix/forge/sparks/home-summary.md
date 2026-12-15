@@ -3,6 +3,8 @@ title: Home Summary Spark
 description: Festlegen, welche Entitäten in einer nativen Home-Zusammenfassung gezählt werden.
 ---
 
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/home-summary.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # Home Summary Spark
 
 ::: info Verfügbar ab UIX 9.2.0

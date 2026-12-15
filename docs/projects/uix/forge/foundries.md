@@ -2,6 +2,8 @@
 title: Foundries
 description: Wiederverwendbare Forge-Konfigurationen, native Basis, Vererbung, YAML-Dateien, Billets und Styling.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/foundries.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # Foundries
 
 Ab **9.2.0** kann eine benannte Entities-Spark-Abfrage einmal in einer Foundry gespeichert und für Home-Summary-Karten, Strategie-Patches oder Entities-Karten wiederverwendet werden. Jede Forge führt die gemeinsame Abfrage selbst aus und entscheidet, ob sie IDs sammelt oder eine Liste füllt. Siehe [Entities-Foundry in einem anderen Element verwenden](./sparks/entities#reuse-an-entities-foundry-query-in-another-element).
@@ -24,7 +26,7 @@ Die reservierte Foundry `global` wird automatisch auf alle Forges angewendet. Da
 
 ### YAML File Foundries
 
-Dateien im oder erreichbar vom HA-Konfigurationsverzeichnis eignen sich für größere Sammlungen, Versionsverwaltung, Texteditoren, YAML-Anker, `!include` und `!secret`. Sie werden mit dem nativen HA-YAML-Loader geladen.
+Registrierte YAML-Dateien unterstützen Includes nur im registrierten Verzeichnis und seinen Unterverzeichnissen. Siehe [YAML-Sicherheit](#yaml-security).
 
 #### Dateiformat
 
@@ -111,30 +113,39 @@ element_base:
 
 Die beiden Typen müssen dieselbe konkrete Zeichenkette sein. Dynamische oder abweichende Typen und ein lokales `element.type` sind bei vorhandener Basis ungültig. Nur der passende **geerbte** Typ wird als nativer Anker verwendet und vor dem Zusammensetzen aus der Überlagerung entfernt. Siehe [native Basis](./forge#keep-the-elements-configuration-in-element_base).
 
-## Externe Dateien und Secrets einbinden
+## YAML-Sicherheit {#yaml-security}
 
-In UI Foundries müssen `!include` und `!secret` gequotete Strings sein, weil HA ihre Konfiguration als JSON speichert. In YAML-Dateien sind es normale ungequotete YAML-Tags. Beide Varianten werden vor Template-Auswertung und Merge aufgelöst; eingebundene Dateien können weitere Includes enthalten.
+Foundry- und Broker-Konfigurationen werden an verbundene HA-Benutzer übertragen. Verwende darin keine Passwörter, PINs, Tokens oder sonstigen Geheimnisse, auch nicht über Templates oder Includes. Was an den Browser übertragen wird, bleibt nicht geheim; eine Frontend-Sperre schützt diese Werte nicht.
+
+Registrierte YAML-Dateien unterstützen `!include` und `!include_dir_*` innerhalb des Verzeichnisses der registrierten Datei und seiner Unterverzeichnisse. Include-Pfade sind relativ zur Datei mit dem Tag. Andere Verzeichnisse, verborgene Pfade und `secrets.yaml` sind gesperrt. YAML-Anker und Merge-Schlüssel bleiben verfügbar.
+
+### Parameter in separater Datei {#parameters-in-a-separate-file}
+
+`!uix_param [file, key]` liest einen obersten Schlüssel aus einem separaten YAML-Mapping. Pfade sind relativ zur Datei mit dem Tag und unterliegen denselben Einschränkungen wie Includes. Dateiname und Schlüssel müssen nicht leere Strings sein. Fehlende Datei/Schlüssel, kein Mapping, ungültige Tags oder rekursive Includes machen die registrierte Datei ungültig.
 
 ```yaml
-# YAML-Datei
-forge:
-  uix: !include /config/uix/styles.yaml
+uix_broker:
+  - realm: browser
+    anchor: "&home-assistant"
+    rules:
+      - type: user
+        match: !uix_param [parameters/users.yaml, wall_panel]
+    directives: []
 ```
 
 ```yaml
-# Entsprechende UI Foundry
-forge:
-  uix: "!include /config/uix/styles.yaml"
+# parameters/users.yaml
+wall_panel: "Wall Panel"
+administrator: "Darryn"
 ```
 
-```yaml
-# In secrets.yaml: gate_pin: "1234"
-forge:
-  billets:
-    gate_pin: !secret gate_pin
-```
+Der Wert darf ein Skalar, eine Liste oder ein Mapping sein. Parameter erleichtern Wiederverwendung und Weitergabe, **verhindern aber keine Offenlegung**: Ihr Wert wird an Browser übertragen. `!secret` und `!env_var` bleiben auch in Parameterdateien und Includes blockiert. UI-Konfigurationen lösen `!uix_param` nicht auf; verwende registrierte YAML-Dateien.
 
-In einer UI Foundry schreibe stattdessen `gate_pin: "!secret gate_pin"`. Achte darauf, Secrets nicht versehentlich in öffentliche Beispiele zu übernehmen.
+UIX ersetzt `!secret` und `!env_var` in Foundry-/Broker-Dateien einschließlich Includes durch `null`. UI-Konfigurationen ersetzen auch gequotete Ausdrücke wie `"!secret my_pin"` und `"!include file.yaml"` durch `null`, ohne sie aufzulösen. UIX erstellt eine Reparaturmeldung und protokolliert eine Warnung. Die Reparatur verschwindet nach Aktualisierung/Neuladen, sobald alle registrierten Dateien und UI-Einstellungen geprüft werden können und keine blockierten Secrets mehr enthalten. Home-Assistant-Dashboard-YAML ist davon nicht betroffen.
+
+::: warning Migration auf UIX 10.0.0
+Private Codes gehören in [sichere Sperren](sparks/lock.md#define-secure-locks), wo `!secret` weiterhin unterstützt wird. Frontend-`locks` dürfen direkte Codes enthalten, wenn alle Empfänger sie sehen dürfen. Entferne andere Geheimnisse oder verlagere ihre Verwendung auf das Backend. Eine Frontend-Sperre mit blockiertem `code`/`pin` bleibt gesperrt und zeigt einen Fehler. Prüfe zuvor verwendete Zugangsdaten auf mögliche Offenlegung und ändere sie gegebenenfalls.
+:::
 
 ## Merge-Verhalten
 
@@ -307,58 +318,6 @@ forge:
 element:
   type: tile
   entity: "{{ 'sun.sun' }}"
-```
-
-### Inhalt der eingebundenen Styling-Datei
-
-Die eingebundene Datei liefert den vollständigen Wert für den Schlüssel, den `!include` ersetzt. Im Beispiel ist das die Zuordnung mit `style`.
-
-```yaml
-# /config/uix/my_forge_styles.yaml
-style: "ha-card { background: teal; }"
-```
-
-### Include in einer Datei-Foundry
-
-Datei-Foundries verwenden den nativen Home-Assistant-YAML-Loader; `!include` benötigt dort keine Anführungszeichen.
-
-```yaml
-# In a YAML File Foundry — no quoting needed
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
-      uix: !include uix/my_forge_styles.yaml
-```
-
-### Secrets als Ausgangsdatei
-
-Die Datei `secrets.yaml` liegt im HA-Konfigurationsverzeichnis. Die hier gezeigten Werte sind nur Demonstrationswerte.
-
-```yaml
-# /config/secrets.yaml
-accent_colour: teal
-lock_pin: "1234"
-```
-
-### Secret in einer Datei-Foundry
-
-Die Datei-Foundry liest `accent_colour` mit einem ungequoteten `!secret`-Tag in ein Billet ein. In einer UI Foundry muss der Tag dagegen als String gequotet sein.
-
-```yaml
-# In a YAML File Foundry — no quoting needed
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-      billets:
-        accent: !secret accent_colour
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
 ```
 
 ### Ausgangs-Foundry für das Merge-Beispiel

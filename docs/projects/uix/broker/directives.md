@@ -2,6 +2,8 @@
 title: Directives
 description: Deklarative UIX-Broker-Operationen auf ein ausgewähltes Element anwenden.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/directives.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # Directives
 
 Direktiven laufen nacheinander, nachdem alle Regeln einer Interaktion passen. Jede Direktive führt eine konfigurierte Operation aus und nutzt standardmäßig den Interaction Anchor oder, falls unterstützt, einen ausdrücklich gesetzten Direktiven-Anchor. Außer `block` kann eine Direktive eigene `rules` haben; sie läuft dann nur, wenn alle Regeln passen. Andernfalls überspringt Broker sie und fährt mit der nächsten Direktive fort.
@@ -440,7 +442,7 @@ Da der Tooltip neben dem Ziel liegt, müssen vererbte CSS-Variablen auf dem Elte
 
 ## Lock {#lock}
 
-`lock` legt eine Sperre über den Direktiven-Anchor, bis der aktuelle Benutzer die konfigurierte PIN-, Passphrase- oder Bestätigungsprüfung abgeschlossen hat. Zugriffsabgleich, Fehlversuche, Icons und CSS-Variablen `--uix-lock-*` entsprechen dem [Lock Spark](../forge/sparks/lock).
+Die Direktive überlagert den Anchor mit einer Frontend- oder sicheren Sperre. Lege `household` zuerst unter [sicheren Sperren](../forge/sparks/lock.md#define-secure-locks) an.
 
 ```yaml
 - type: lock
@@ -449,27 +451,27 @@ Da der Tooltip neben dem Ziel liegt, müssen vererbte CSS-Variablen auf dem Elte
   entity: light.living_room
   unlocked_action:
     action: toggle
-  locks:
-    - code: 1234
-      admins: true
+  secure_locks: household
 ```
 
-Standardziel ist der Direktiven-Anchor. `for` wählt ein relativ dazu gelegenes Element; `for: previous` verwendet das unmittelbar zuvor durch `button`, `badge` oder `tile-icon` erzeugte Element. `anchor` ändert den Ausgangspunkt der `for`-Suche.
-
-`locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` und `icon_size` haben dieselbe Bedeutung wie beim Spark. Ab UIX 9.2.0 unterstützen Sperreinträge `retry_action` nach jeder falschen Codeeingabe und `failed_action` beim Erreichen von `max_retries`. Beide sind normale Home-Assistant-Action-Objekte. Beim letzten Fehlversuch wird zuerst `retry_action`, danach `failed_action` ausgeführt. Für Laufzeitwerte in `data` siehe [Ersetzungen in Aktionsdaten](../extras/uix-actions.md#ersetzungen-in-aktionsdaten).
-
-`unlocked_action` ist optional: normale HA-Aktionen verwenden `entity`; `element_tap`, `element_hold` und `element_double_tap` lösen die entsprechende Aktion aus der vorhandenen Element-`config` aus.
-
-`style` ist eine flache Zuordnung von CSS-Namen zu Werten auf der erzeugten Sperre. Die CSS-Variablen sind meist besser geeignet, weil sie auch beim Wechsel zwischen gesperrt, entsperrt und blockiert gelten. Mit `uix` lässt sich das Overlay als UIX-Typ `uix-broker-lock` gestalten; die aufgelösten Sperreinstellungen stehen als `config`, vorherige Ergebnisse als `directive` bereit.
+Standardziel ist der Direktiven-Anchor. `for` wählt einen Nachfahren, `for: previous` das unmittelbar zuvor erzeugte Element; `anchor` ersetzt die Ausgangsbasis der Auswahl.
 
 ```yaml
 - type: button
   icon: mdi:account
 - type: lock
   for: previous
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
+```
+
+`locks`, `secure_locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` und `icon_size` entsprechen dem [Lock Spark](../forge/sparks/lock.md). Beide Sperrarten nicht gleichzeitig konfigurieren. Sichere Sperren können backendseitige `retry_action` und `failed_action` verwenden; siehe [Fehlversuche](../forge/sparks/lock.md#retry-actions).
+
+`unlocked_action` ist optional. Normale HA-Aktionen verwenden `entity`; `element_tap`, `element_hold` und `element_double_tap` lösen die entsprechende Aktion der Elementkonfiguration aus, sofern vorhanden. Die Sperre ersetzt keine HA-Berechtigungen.
+
+`uix` gestaltet die Überlagerung mit dem UIX-Typ `uix-broker-lock`. Die aufgelöste Direktivenkonfiguration ist als `config` verfügbar.
+
+```yaml
+- type: lock
   style:
     "--uix-lock-background": rgba(0, 0, 0, 0.25)
     "--uix-lock-icon-size": 20px
@@ -660,9 +662,7 @@ Ohne `after`/`before` wird das Badge hinter dem Direktiven-Anchor eingefügt.
   icon: mdi:account
 - type: lock
   for: previous
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
 ```
 
 ### Sperr-Overlay mit UIX stylen
@@ -671,13 +671,11 @@ Der UIX-Typ ist `uix-broker-lock`. Aufgelöste Einstellungen stehen als `config`
 
 ```yaml
 - type: lock
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
   uix:
     style: |
       :host {
-        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.locks else 'transparent' }};
+        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.secure_locks else 'transparent' }};
       }
 ```
 

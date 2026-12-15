@@ -99,8 +99,8 @@ def main():
     spec = importlib.util.spec_from_file_location("uix_sync", ROOT / "scripts/sync-uix-english.py")
     sync = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(sync)
-    if len(manifest["pages"]) != 69:
-        errors.append("Canonical review does not cover all 69 source pages")
+    if len(manifest["pages"]) != 70:
+        errors.append("Canonical review must cover 69 stable pages and the Alert preview")
     for entry in manifest["pages"]:
         for prefix in ("projects/uix", "en/projects/uix", "fr/projects/uix"):
             if not (ROOT / "docs" / prefix / entry["path"]).is_file():

@@ -3,7 +3,7 @@ title: Forge
 description: UIX Forge config details including macros, billets, template nesting and UIX Styling.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **9.2.0**, revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), reviewed 2026-12-03. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX Forge
 
@@ -24,7 +24,7 @@ The editor has five tabs.
 - [**Native**](#native) is the normal Home Assistant editor for the card or badge you chose.
 - [**Forge**](#forge) configures Forge itself, with its `mold` locked to the current context, `card` or `badge`.
 - [**Element**](#element) lets you add the templates Forge should change and choose whether each is enabled.
-- [**Foundry**](#foundry) selects a shared Foundry.
+- [**Foundry**](#foundry) selects a shared Foundry. See [YAML security](foundries.md#yaml-security) before using included files or protected values.
 - [**Export**](#export) provides YAML you can copy into a Foundry. The selected tab is the local editor state and is never saved.
 
 When a Foundry is selected, an information notice sits below these tabs and above the current panel to name the Foundry in use and direct you to the **Foundry** tab for its resolved configuration.
@@ -59,7 +59,7 @@ The Forge tab can switch between **Show visual editor** and **Show code editor**
 - **Macros** lists locally configured macro names. Its form edits the name, whether the macro returns a value, parameters (including optional scalar defaults), and template source. Numeric, boolean, and null parameter defaults are preserved. Macros imported from `custom_templates` stay in the Forge code editor so their import source is preserved. When a Foundry is selected, a second table shows resolved macro calls and their return status.
 - **Sparks**, where the top picker adds a registered Spark and each Spark has its own tab. Within it, a second picker offers that Spark's supported options and a source table for configured options. An option is edited as template/code source, an object or list YAML source, or an explicit `null` value. Newly added options show a dismissible notice explaining that they start as `null` and can become a template source or object mapping. Replacing an existing Spark source with an object mapping or `null` asks for confirmation first.
 
-Each Spark declares its supported option names, not typed form fields, so a template remains source rather than being coerced by a selector. The Forge code editor remains the YAML-object editor for complete Spark configurations, including removing Sparks or editing complete Spark source.
+Each Spark declares its supported option names, not typed form fields, so a template remains source rather than being coerced by a selector. The Forge code editor remains the YAML-object editor for complete Spark configurations, including removing Sparks or editing complete Spark source. Lock sparks support frontend and named secure locks; see [Lock spark](sparks/lock.md) for configuration and migration.
 
 Forge and UIX styling YAML editors retain the text you are typing, including comments and temporarily invalid YAML, instead of reformatting it after every keystroke. Invalid Forge, UIX styling, or Native YAML blocks Home Assistant's outer **Save** action until it is corrected.
 
@@ -1265,4 +1265,7 @@ element:
   entities:
     - entity: sun.sun
 ```
+
 :::
+
+Forge supports both frontend and secure locks through the [lock spark](./sparks/lock.md).

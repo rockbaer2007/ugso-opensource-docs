@@ -64,6 +64,9 @@ jobs:
       - name: UIX-Übersetzungsstand prüfen
         run: python scripts/check-uix-translations.py
 
+      - name: UIX-Sicherheitsbanner und Migration prüfen
+        run: python scripts/check-uix-security.py
+
       - name: GitHub-Pages-Artefakt hochladen
         uses: actions/upload-pages-artifact@v4
         with:

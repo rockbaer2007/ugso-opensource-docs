@@ -6,7 +6,7 @@ aside: false
 
 # Documentation language status
 
-DE / EN / FR · 2026-12-04
+DE / EN / FR · 2026-12-15
 
 All German reference pages now have English and French content. The 128 placeholder pages have been replaced and the 20 missing French pages added.
 
@@ -16,11 +16,11 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 260 | 0 | 0 | 0 |
-| EN | 260 | 0 | 0 | 2 |
-| FR | 260 | 0 | 0 | 1 |
+| DE | 261 | 0 | 0 | 0 |
+| EN | 261 | 0 | 0 | 6 |
+| FR | 261 | 0 | 0 | 1 |
 
-**Technical comparison of 2026-12-04:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
+**Technical comparison of 2026-12-15:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
 
 The additions were created with translation assistance and checked technically against the German source: code, identifiers, tables and images. Fourteen further content gaps were filled with supplementary references while preserving existing pages and links. This is not a complete linguistic certification. Remaining review signals also include intentionally different summaries and historical version mentions.
@@ -31,7 +31,7 @@ The complete JSON report records paths, SHA-256 hashes, version differences, str
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Extended comparison of 2026-11-20: 190 EN and 224 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
+**Extended comparison of 2026-11-20: 191 EN and 225 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
 
 Corrections include English prose left in French UIX concepts, macros, themes and camera backgrounds, a JavaScript syntax error in the developer example, seven anchor links and two video links. The Lock Spark active:false fallback is clarified in DE/FR. Examples, media and existing anchors are preserved.
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 256 | 4 |
-| FR | 256 | 4 |
+| EN | 257 | 4 |
+| FR | 257 | 4 |
 
 ## Complete page inventory
 
@@ -206,23 +206,24 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/uix/extras/index.md](/projects/uix/extras/) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/) |
 | [projects/uix/extras/style-custom-panels.md](/projects/uix/extras/style-custom-panels) | [Content reviewed](/en/projects/uix/extras/style-custom-panels) | [Content reviewed](/fr/projects/uix/extras/style-custom-panels) |
 | [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/style-frame-panels) | [Content reviewed](/fr/projects/uix/extras/style-frame-panels) |
-| [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/uix-actions) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/uix-actions) |
+| [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/uix-actions) | [Content reviewed](/fr/projects/uix/extras/uix-actions) |
 | [projects/uix/faq.md](/projects/uix/faq) | [Content reviewed · Difference reviewed](/en/projects/uix/faq) | [Content reviewed · Difference reviewed](/fr/projects/uix/faq) |
 | [projects/uix/forge/forge.md](/projects/uix/forge/forge) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/forge) | [Content reviewed](/fr/projects/uix/forge/forge) |
 | [projects/uix/forge/foundries.md](/projects/uix/forge/foundries) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/foundries) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/foundries) |
 | [projects/uix/forge/index.md](/projects/uix/forge/) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/) |
+| [projects/uix/forge/sparks/alert.md](/projects/uix/forge/sparks/alert) | [Content reviewed · Review signals](/en/projects/uix/forge/sparks/alert) | [Content reviewed](/fr/projects/uix/forge/sparks/alert) |
 | [projects/uix/forge/sparks/attribute.md](/projects/uix/forge/sparks/attribute) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/attribute) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/sparks/attribute) |
 | [projects/uix/forge/sparks/background.md](/projects/uix/forge/sparks/background) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/background) | [Content reviewed](/fr/projects/uix/forge/sparks/background) |
 | [projects/uix/forge/sparks/badge.md](/projects/uix/forge/sparks/badge) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/badge) | [Content reviewed](/fr/projects/uix/forge/sparks/badge) |
 | [projects/uix/forge/sparks/button.md](/projects/uix/forge/sparks/button) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/button) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/sparks/button) |
-| [projects/uix/forge/sparks/config.md](/projects/uix/forge/sparks/config) | [Content reviewed](/en/projects/uix/forge/sparks/config) | [Content reviewed](/fr/projects/uix/forge/sparks/config) |
-| [projects/uix/forge/sparks/entities.md](/projects/uix/forge/sparks/entities) | [Content reviewed](/en/projects/uix/forge/sparks/entities) | [Content reviewed](/fr/projects/uix/forge/sparks/entities) |
+| [projects/uix/forge/sparks/config.md](/projects/uix/forge/sparks/config) | [Content reviewed · Review signals](/en/projects/uix/forge/sparks/config) | [Content reviewed](/fr/projects/uix/forge/sparks/config) |
+| [projects/uix/forge/sparks/entities.md](/projects/uix/forge/sparks/entities) | [Content reviewed · Review signals](/en/projects/uix/forge/sparks/entities) | [Content reviewed](/fr/projects/uix/forge/sparks/entities) |
 | [projects/uix/forge/sparks/event.md](/projects/uix/forge/sparks/event) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/event) | [Content reviewed](/fr/projects/uix/forge/sparks/event) |
 | [projects/uix/forge/sparks/form.md](/projects/uix/forge/sparks/form) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/form) | [Content reviewed](/fr/projects/uix/forge/sparks/form) |
 | [projects/uix/forge/sparks/grid.md](/projects/uix/forge/sparks/grid) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/grid) | [Content reviewed](/fr/projects/uix/forge/sparks/grid) |
-| [projects/uix/forge/sparks/home-summary.md](/projects/uix/forge/sparks/home-summary) | [Content reviewed](/en/projects/uix/forge/sparks/home-summary) | [Content reviewed](/fr/projects/uix/forge/sparks/home-summary) |
+| [projects/uix/forge/sparks/home-summary.md](/projects/uix/forge/sparks/home-summary) | [Content reviewed · Review signals](/en/projects/uix/forge/sparks/home-summary) | [Content reviewed](/fr/projects/uix/forge/sparks/home-summary) |
 | [projects/uix/forge/sparks/index.md](/projects/uix/forge/sparks/) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/sparks/) |
-| [projects/uix/forge/sparks/lock.md](/projects/uix/forge/sparks/lock) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/lock) | [Content reviewed](/fr/projects/uix/forge/sparks/lock) |
+| [projects/uix/forge/sparks/lock.md](/projects/uix/forge/sparks/lock) | [Content reviewed](/en/projects/uix/forge/sparks/lock) | [Content reviewed](/fr/projects/uix/forge/sparks/lock) |
 | [projects/uix/forge/sparks/map.md](/projects/uix/forge/sparks/map) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/map) | [Content reviewed](/fr/projects/uix/forge/sparks/map) |
 | [projects/uix/forge/sparks/more-info.md](/projects/uix/forge/sparks/more-info) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/more-info) | [Content reviewed](/fr/projects/uix/forge/sparks/more-info) |
 | [projects/uix/forge/sparks/overlay-icon.md](/projects/uix/forge/sparks/overlay-icon) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/overlay-icon) | [Content reviewed](/fr/projects/uix/forge/sparks/overlay-icon) |

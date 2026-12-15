@@ -2,7 +2,7 @@
 description: Wie UIX-Kontexte das Verhalten in bestimmten Bereichen der Home-Assistant-Oberfläche festlegen.
 ---
 
-> Übersetzt aus der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/concepts/context.md) von Lint-Free-Technology/uix unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Am 03.12.2026 mit der stabilen Version **9.2.0**, Revision `2f85e9c`, abgeglichen. Vollständige Kontext-Pfade sind darin enthalten. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/concepts/context.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
 
 # UIX-Kontexte
 
@@ -10,15 +10,33 @@ UIX-Kontexte legen ein strukturiertes Verhalten für einen UIX-Host und alle Ele
 
 ## Einen Kontext definieren
 
-::: info
-Vollständige Kontext-Pfade für Hosts und Elemente sind ab **9.2.0** verfügbar.
-:::
-
 Theme-Bindungen verwenden `uix-<thing>-context-yaml` für ein beliebiges UIX-Ziel. Der Wert ist eine YAML-Liste mit Bindungen. `anchor` verwendet dieselbe [Host-/Element-Pfadauswahl](dom.md#host-element-pfad-auswahl) wie beim UIX-Styling. Ein Anker ohne nachfolgenden Elementpfad prüft den UIX-Host oder einen seiner Vorfahren und gilt für den UIX-Host selbst. Ein Pfad hinter dem Host-Filter wählt untergeordnete Hosts als Geltungsbereiche aus; ein abschließendes `$` wählt den Host des Shadow Roots. Für jeden ausgewählten Host gilt die erste passende Bindung. Der ausgewählte Host muss eine Eigenschaft `hass` annehmen können, damit UIX den Kontext übergeben kann.
 
 Ein Element, das bereits `uix:` unterstützt, kann seinen Kontext direkt über `uix.context` definieren. Die direkte Konfiguration hat auf demselben Host Vorrang vor einer passenden Theme-Bindung.
 
 Ein Kontext gilt auch unterhalb seines Hosts. Der Kontext einer Ansicht erreicht daher ihre Karten und Zeilen. Eine Karte oder Zeile kann für ihren eigenen Teilbaum einen spezifischeren Kontext definieren.
+
+## Kontext für relative Zeit {#relative-time-context}
+
+::: info Vorschau
+Verfügbar ab **10.1.0-beta.0**, nicht in der stabilen 10.0.0.
+:::
+
+`relative_time` ändert die Darstellungsform relativer Zeitangaben. Dieses Ansichts-Theme fordert kurze statt standardmäßig langer Angaben für Karten, Zeilen und Badges an:
+
+```yaml
+my-uix-theme:
+  uix-theme: my-uix-theme
+  uix-view-context-yaml: |
+    - anchor: "&hui-view"
+      relative_time:
+        rules:
+          - when:
+              request: default
+            use: short
+```
+
+`when.request` akzeptiert `default`, `long`, `short`; `use` akzeptiert `long` oder `short`. `default` betrifft Zeitangaben ohne explizite Darstellungsform. `when` kann eine Liste sein; die erste passende Regel gilt. Ein spezifischer Kontext wird vor einem geerbten geprüft. Eine direkte `relative_time`-Definition ersetzt die Theme-Definition desselben Hosts. Explizite Kartenformate bleiben erhalten, solange keine Regel darauf passt. Dies gilt auch für relative `last_changed`/`last_updated`-Anzeigen, nicht für andere Zeitformate oder reine Datumsanzeigen. Die Einstellung gehört zu UIX, nicht zum HA-Browserprofil.
 
 ## Kontext für Entitätsnamen
 
@@ -41,10 +59,6 @@ my-uix-theme:
 Das Beispiel ersetzt auf dem Energie-Dashboard die Bestandteile für übergeordnetes Gerät und Gerät durch den Entitätsnamen.
 
 ### Gruppenbeispiel für den More-Info-Dialog
-
-::: info
-Dieses Beispiel verwendet einen vollständigen Kontext-Pfad für Hosts und Elemente und funktioniert erst ab **9.2.0**.
-:::
 
 Um Gerätenamen bei Gruppenmitgliedern im More-Info-Dialog auszublenden, filtere den Dialog anhand seines Registry-Eintrags und wähle seinen Info-Inhalt aus.
 

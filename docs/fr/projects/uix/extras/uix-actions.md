@@ -2,6 +2,8 @@
 title: Actions UIX
 description: "Découvrez les actions UIX : cache, informations détaillées, notifications, popovers, protection par code, JavaScript et événements du navigateur."
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/extras/uix-actions.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Actions UIX
 
 UIX propose plusieurs actions personnalisées utilisables dans les tableaux de bord Home Assistant. Elles sont appelées avec `action: fire-dom-event` ; l'objet `uix:` indique l'action et l'objet `data:` contient ses paramètres. Vous pouvez les utiliser avec toute carte prenant en charge `fire-dom-event`, notamment les cartes standard de Home Assistant.
@@ -356,154 +358,33 @@ tap_action:
 
 Lorsqu'un spark Formulaire de Forge déclenche l'action `javascript`, ses valeurs actuelles sont ajoutées à `data.variables`. Le code y accède avec `variables.<nom_du_champ>`.
 
-## `locked_action` — demander un code ou une confirmation avant l'action
+## `locked_action` : action après validation d’un verrou {#locked_action}
 
-::: info
-Disponible à partir de la version 8.3.0-beta.2.
-
-:::
-Exécute une action Home Assistant classique uniquement après validation du verrou configuré pour l'utilisateur actuel. Cette action convient notamment au redémarrage, à l'ouverture d'un portail ou à la modification d'un réglage important, sans devoir envelopper toute la carte dans un verrou Forge.
+`locked_action` exécute une action HA du frontend après validation d’un verrou du frontend ou sécurisé. Définissez un [verrou sécurisé](../forge/sparks/lock.md#define-secure-locks), puis référencez son identifiant :
 
 ```yaml
-type: button
-name: Restart Home Assistant
 tap_action:
   action: fire-dom-event
   uix:
     action: locked_action
     data:
-      locks:
-        - code: 1234
-          admins: true
+      secure_locks: household
       locked_action:
-        action: perform-action
-        perform_action: homeassistant.restart
+        action: toggle
 ```
 
-::: warning
-`locked_action` protège une interaction dans le frontend ; il ne constitue pas une limite d'autorisation. Toute personne capable de modifier le tableau de bord ou d'inspecter sa configuration chargée peut voir le code et l'action protégée. Pour contrôler les accès, utilisez les permissions Home Assistant et des contrôles côté serveur.
+`secure_locks` accepte un identifiant ou une liste ordonnée. Sinon, `locks` accepte des objets de verrous du frontend avec `permissive` facultatif. Ne combinez pas ces deux clés. `code_dialog` personnalise les libellés ; `entity` fournit la cible de l’action imbriquée. UIX ne lance l’action du frontend qu’après vérification. Les autorisations HA restent applicables ; ce verrou n’empêche pas les appels API autorisés par ailleurs.
 
-:::
-### Référence de configuration
+### Substitutions des données d’action {#action-data-substitutions}
 
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `locked_action` | object | — | **Obligatoire.** Action Home Assistant à exécuter après validation du verrou. |
-| `locks` | list | `[]` | Liste ordonnée de règles de verrouillage. Consultez [Correspondance des verrous](#lock-matching) et [Clés d'une règle](#lock-entry-keys). |
-| `permissive` | boolean | `false` | Si la valeur est `true`, les utilisateurs ne correspondant à aucune règle peuvent exécuter l'action. |
-| `entity` | string | — | Identifiant d'entité transmis à l'action imbriquée, pour les types d'action qui utilisent l'entité de la carte. |
-| `code_dialog` | object | — | Libellés de la demande de code ou de phrase secrète. Consultez [Boîte de dialogue du code](#code-dialog). |
-| `id` | string ou number | — | Identifiant stable utilisé pour suivre les nouvelles tentatives et les blocages. Fortement recommandé avec `retry_delay` ou `max_retries` ; utilisez un identifiant différent pour chaque action protégée. |
-
-`locked_action` accepte tout objet d'action Home Assistant classique, notamment `perform-action`, `toggle`, `more-info`, `navigate` et `fire-dom-event`.
-
-<a id="lock-matching"></a>
-<a id="action-data-substitutions"></a>
-### Substitutions dans les données d’action
-
-Les actions de verrou peuvent insérer des valeurs d’exécution dans `data:`. Il ne s’agit pas d’un rendu de modèle : utilisez un jeton exact `$uix.*` comme valeur, pas `{{ }}` ni un jeton dans une chaîne plus longue. UIX remplace récursivement les valeurs dans les objets et listes, conserve leur type et laisse les chaînes ordinaires intactes. Les noms d’actions, cibles et clés de données ne sont jamais remplacés.
+La `locked_action` du frontend et `unlocked_action` d’un verrou Forge/Broker remplacent les valeurs exactes `$uix.*` récursivement dans les mappings et listes de `data`. Les autres chaînes, noms d’actions, cibles et clés restent inchangés.
 
 | Jeton | Valeur |
 | --- | --- |
-| `$uix.user` ou `$uix.user.name` | Nom de l’utilisateur HA actuel, ou `null` si indisponible. |
-| `$uix.user.id` | Identifiant stable de l’utilisateur, ou `null` si indisponible. |
-| `$uix.user.is_admin` | Booléen indiquant si l’utilisateur est administrateur. |
-| `$uix.retry` ou `$uix.retry.count` | Compteur de saisies incorrectes à partir de 1 ; `0` pour une `locked_action` réussie. |
-| `$uix.browser` ou `$uix.browser_id` | Identifiant Browser Mod, `CAST` pour une session Cast, ou `null` si aucun n’est disponible. |
+| `$uix.user` ou `$uix.user.name` | Nom de l’utilisateur HA actuel ou `null`. |
+| `$uix.user.id` | Identifiant utilisateur ou `null`. |
+| `$uix.user.is_admin` | L’utilisateur est-il administrateur ? |
+| `$uix.retry` ou `$uix.retry.count` | `0` après un déverrouillage réussi. |
+| `$uix.browser` ou `$uix.browser_id` | Identifiant Browser Mod, `CAST` ou `null`. |
 
-Ces substitutions sont disponibles pour `retry_action`, `failed_action`, `locked_action` et `unlocked_action` du spark Lock Forge. Une `perform-action` imbriquée peut ainsi transmettre des champs utiles à un script sans syntaxe de modèle UIX supplémentaire.
-
-### Correspondance des verrous
-
-`locks` est une liste ordonnée. La première règle active correspondante détermine le contrôle demandé. Si aucune règle active ne correspond, la première règle correspondante avec `active: false` autorise l'action sans contrôle.
-
-| Configuration | Utilisateurs concernés |
-| --- | --- |
-| La liste `users` est présente | Utilisateurs dont le nom figure dans la liste. Avec `admins: true`, tous les administrateurs correspondent aussi. |
-| Aucune liste `users` | Tous les utilisateurs non administrateurs, sauf ceux de `except`. |
-| Aucune liste `users` avec `admins: true` | Tous les utilisateurs, sauf ceux de `except`. |
-
-`admins` ajoute les administrateurs à la règle : sans cette option, ils en sont exclus sauf s'ils figurent dans `users`. Si aucune règle ne correspond, `permissive: true` autorise l'action. Avec la valeur par défaut `permissive: false`, les administrateurs contournent le verrou d'interaction et les autres utilisateurs ne peuvent pas exécuter l'action.
-
-<a id="lock-entry-keys"></a>
-### Clés d'une règle de verrouillage
-
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `active` | boolean | `true` | Définissez `false` pour autoriser explicitement les utilisateurs correspondants sans contrôle. |
-| `code` | string ou number | — | Code à saisir. Un code uniquement numérique affiche le pavé numérique Home Assistant ; les autres valeurs utilisent un champ de mot de passe. |
-| `pin` | string ou number | — | Alias de `code`. |
-| `confirmation` | string, boolean ou object | — | Confirmation demandée après le code. `true` utilise le texte par défaut de Home Assistant ; une chaîne définit un texte personnalisé ; un objet peut contenir `title` et `text`. |
-| `users` | liste de chaînes | — | Noms des utilisateurs concernés par cette règle. |
-| `admins` | boolean | `false` | Étend la règle aux administrateurs. Sans liste `users`, elle s'applique alors à tous les utilisateurs. |
-| `except` | liste de chaînes | — | Noms des utilisateurs exemptés d'une règle sans `users`. |
-| `retry_delay` | number ou string | — | Délai après un code erroné avant une nouvelle tentative. Les nombres sont en millisecondes ; les chaînes acceptent des unités comme `"10s"`. |
-| `max_retries` | number | — | Nombre de codes erronés autorisés avant le blocage prolongé. |
-| `max_retries_delay` | number ou string | `30000` | Durée du blocage après `max_retries`. Les nombres sont en millisecondes ; les chaînes acceptent des unités comme `"30s"` ou `"5m"`. |
-| `retry_action` | object | — | Action Home Assistant classique après chaque code incorrect. |
-| `failed_action` | object | — | Action Home Assistant classique lorsque `max_retries` est atteint. |
-
-À partir d’UIX 9.2.0, `retry_action` est exécutée après chaque saisie incorrecte. Si celle-ci atteint `max_retries`, `failed_action` suit. Les deux acceptent des objets d’action Home Assistant classiques, par exemple `perform-action` appelant un script ou un service de notification. Les anciennes options `retry_event` / `failed_event` sont remplacées dans le développement actuel.
-
-<a id="code-dialog"></a>
-### Boîte de dialogue du code
-
-Utilisez `code_dialog` pour personnaliser la demande de code ou de phrase secrète.
-
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `title` | string | Valeur par défaut Home Assistant | Titre de la boîte de dialogue. |
-| `submit_text` | string | Valeur par défaut Home Assistant | Libellé du bouton de confirmation. |
-| `cancel_text` | string | Valeur par défaut Home Assistant | Libellé du bouton d'annulation. |
-
-### Suivi des tentatives
-
-L'état des tentatives est conservé dans la session de navigateur actuelle. Définissez `id` dès que le délai entre les tentatives ou le blocage est important, en particulier si un modèle ou une autre carte personnalisée peut recréer la configuration du tableau de bord : un identifiant explicite reste stable après la recréation du contrôle. Le même identifiant partage le compteur de tentatives ; attribuez donc un identifiant distinct à chaque action protégée.
-
-```yaml
-tap_action:
-  action: fire-dom-event
-  uix:
-    action: locked_action
-    data:
-      id: restart-home-assistant
-      code_dialog:
-        title: Enter administrator PIN
-        submit_text: Restart
-      locks:
-        - code: 1234
-          admins: true
-          max_retries: 3
-          max_retries_delay: 5m
-          retry_action:
-            action: perform-action
-            perform_action: script.notify_uix_lock_attempt
-            data:
-              user: "$uix.user"
-              retry: "$uix.retry"
-              browser_id: "$uix.browser_id"
-      locked_action:
-        action: perform-action
-        perform_action: homeassistant.restart
-```
-
-Définissez le script dans Home Assistant et remplacez `mobile_app_your_phone` par l’action de notification de votre application mobile. Les expressions `{{ }}` ci-dessous sont des modèles de script HA classiques, pas des substitutions UIX.
-
-```yaml
-script:
-  notify_uix_lock_attempt:
-    alias: Notify UIX Lock Attempt
-    fields:
-      user:
-        required: true
-      retry:
-        required: true
-      browser_id:
-        required: false
-    sequence:
-      - action: notify.mobile_app_your_phone
-        data:
-          title: UIX lock attempt
-          message: >-
-            {{ user }} entered an incorrect code (attempt {{ retry }}) from {{ browser_id or "an unknown browser" }}.
-```
+Les actions de tentative et d’échec des verrous sécurisés utilisent plutôt les [modèles Home Assistant natifs](../forge/sparks/lock.md#retry-actions).

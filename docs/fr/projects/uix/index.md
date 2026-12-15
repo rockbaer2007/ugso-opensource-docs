@@ -3,11 +3,11 @@ title: À propos
 ---
 # UI eXtension pour Home Assistant
 
-::: info État vérifié le 3 décembre 2026 – UIX 9.2.0 stable
-Les **69** pages canoniques ont été comparées à la version stable **9.2.0**. Stratégies, sparks Configuration/Entities/Home Summary, chemins de contexte complets, options toast et actions de verrouillage sont inclus. **Home Assistant 2026.12.0 ou ultérieur est requis.**
+::: warning Mise à jour de sécurité UIX 10.0.0
+Effectuez une sauvegarde et consultez les [notes de version](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) sur la sécurité YAML et les verrous sécurisés. Le temps relatif et Alert sont disponibles à partir de **10.1.0-beta.0** seulement.
 :::
 
-> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. La base est la version stable [`UIX 9.2.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), révision [`2f85e9c`](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c). **Home Assistant 2026.12.0 ou ultérieur est requis.**
+> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. La base est la version stable [`UIX 10.0.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0), révision [`25e1f32`](https://github.com/Lint-Free-Technology/uix/commit/25e1f32be29c729b7cccba23b3de83df09834adc). **Home Assistant 2026.12.0 ou ultérieur est requis.**
 
 ![light-logo-icon](./assets/images/mixed.png)
 

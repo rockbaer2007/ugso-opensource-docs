@@ -2,7 +2,7 @@
 description: Définir un comportement structuré pour certaines zones de l’interface Home Assistant avec les contextes UIX.
 ---
 
-> Traduit de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/concepts/context.md) de Lint-Free-Technology/uix sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Comparaison du 3 décembre 2026 avec la version stable **9.2.0**, révision `2f85e9c`. Les chemins de contexte complets sont inclus. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/concepts/context.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
 
 # Contextes UIX
 
@@ -10,15 +10,33 @@ Les contextes UIX définissent un comportement structuré pour un hôte UIX et t
 
 ## Définir un contexte
 
-::: info
-Les chemins de contexte complets pour les hôtes et les éléments sont disponibles à partir de **9.2.0**.
-:::
-
 Les liaisons de thème utilisent `uix-<thing>-context-yaml` sur n’importe quelle cible UIX. La valeur est une liste YAML de liaisons. `anchor` utilise la même [sélection de chemin hôte/élément](dom.md#selection-de-chemin-hote-element) que les styles UIX. Une ancre limitée à l’hôte correspond à l’hôte UIX ou à l’un de ses ancêtres et s’applique à l’hôte UIX. Un chemin après le filtre d’hôte sélectionne des hôtes descendants comme périmètres ; un `$` final sélectionne l’hôte de la racine Shadow DOM. La première liaison correspondante est utilisée pour chaque hôte de périmètre. L’hôte sélectionné doit accepter une propriété `hass` pour qu’UIX puisse lui transmettre le contexte.
 
 Un élément qui accepte déjà `uix:` peut définir directement un contexte avec `uix.context`. Sur un même hôte, la configuration directe prime sur une liaison de thème correspondante.
 
 Un contexte s’applique aussi aux descendants de son hôte. Le contexte d’une vue atteint donc ses cartes et ses lignes. Une carte ou une ligne peut définir un contexte plus précis pour sa propre branche.
+
+## Contexte du temps relatif {#relative-time-context}
+
+::: info Aperçu
+Disponible à partir de **10.1.0-beta.0**, pas dans la version stable 10.0.0.
+:::
+
+`relative_time` modifie le style des horodatages relatifs. Ce thème de vue demande le format court plutôt que le format long par défaut pour les cartes, lignes et badges :
+
+```yaml
+my-uix-theme:
+  uix-theme: my-uix-theme
+  uix-view-context-yaml: |
+    - anchor: "&hui-view"
+      relative_time:
+        rules:
+          - when:
+              request: default
+            use: short
+```
+
+`when.request` accepte `default`, `long`, `short` ; `use` accepte `long` ou `short`. `default` vise les horodatages sans style explicite. `when` peut être une liste ; la première règle correspondante s’applique. Un contexte spécifique est essayé avant un contexte hérité. Une définition directe `relative_time` remplace celle du thème sur le même hôte. Le format explicite d’une carte est préservé tant qu’aucune règle ne le vise. Cela concerne aussi `last_changed`/`last_updated` relatifs, pas les autres formats ni les dates seules. Ce réglage appartient à UIX et non au profil du navigateur HA.
 
 ## Contexte de nom d’entité
 
@@ -41,10 +59,6 @@ my-uix-theme:
 Dans le tableau de bord Énergie, cet exemple remplace les composants du nom correspondant à l’appareil parent et à l’appareil par le seul nom d’entité.
 
 ### Exemple de groupe dans un dialogue More-Info
-
-::: info
-Cet exemple utilise un chemin de contexte complet pour les hôtes et les éléments et fonctionne uniquement à partir de **9.2.0**.
-:::
 
 Pour masquer les noms d’appareil des membres d’un groupe dans un dialogue More-Info, filtrer le dialogue selon son entrée de registre et sélectionner son contenu d’information.
 

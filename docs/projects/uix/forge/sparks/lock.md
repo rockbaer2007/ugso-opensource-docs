@@ -1,60 +1,124 @@
 ---
 title: Lock Spark
+description: Frontend-Sperren und sichere, auf dem Backend verwaltete Sperren für Forge-Elemente.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/lock.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # Lock Spark
 
-Der Lock Spark legt eine Sperrebene über ein Forge-Element oder über ein gezieltes Unterelement. Während der Sperre werden alle Zeigerinteraktionen mit dem Element einschließlich seines gestalteten Rahmens blockiert. Er kann je nach Benutzer, Adminstatus, PIN, Code oder Bestätigung entsperrt werden.
+Der `lock`-Spark überlagert ein Element bis zur erfolgreichen PIN-, Passphrase- oder Bestätigungsabfrage. Dieselben sicheren Sperren verwenden die [Broker-Direktive](../../broker/directives.md#lock) und [`locked_action`](../../extras/uix-actions.md#locked_action).
 
-::: tip
-Der Spark schützt die Bedienung in der Oberfläche. Er ersetzt keine serverseitige Home-Assistant-Berechtigung.
-
+::: warning Bediensperre
+Die Sperre ersetzt keine Home-Assistant-Berechtigung. Wer eine Aktion über eine andere Oberfläche oder API ausführen darf, kann die Überlagerung umgehen.
 :::
-## Grundnutzung
+
+<a id="define-backend-locks"></a>
+## Sichere Sperren definieren {#define-secure-locks}
+
+Sichere Sperren werden in der HA-Oberfläche, in registrierten YAML-Dateien oder kombiniert definiert. Benutzernamen und Codes bleiben auf dem Backend. Frontend-Sperren werden dagegen an den Browser übertragen. Titel und Texte einer Bestätigung erreichen ebenfalls den Browser: Dort sind Geheimnisse und `!secret` nicht erlaubt.
+
+### Sichere Sperren über die Oberfläche
+
+Öffne **Einstellungen → Geräte & Dienste → UI eXtension → Konfigurieren → Manage UI secure locks**. Füge eine eindeutige ID mit ihrer Konfiguration als Objekt hinzu oder bearbeite/lösche vorhandene Sperren. Eine Secret-Referenz im UI-YAML-Editor wird gequotet: `code: "!secret household_lock_code"`.
+
+### Sichere Sperrdateien
+
+Lege eine YAML-Datei mit `uix_locks` als oberstem Mapping an und registriere sie über **Manage secure lock files → Register a secure lock file**. Pfade sind absolut oder relativ zum HA-Konfigurationsverzeichnis. Lege Sperrdateien niemals unter `www` ab und registriere keine Foundry-/Broker-Datei als Sperrdatei. Für private Werte ist `!secret` erlaubt; andere Tags einschließlich `!include` sind hier nicht unterstützt. UIX erstellt keine Standard-Sperrdatei.
+
+Später registrierte Dateien überschreiben gleichnamige Einträge früherer Dateien; UI-Sperren haben Vorrang. Beim Auflösen einer Sperre prüft UIX die Dateien auf Änderungen. Nach einer Bearbeitung laden **Reload secure lock files** oder **Entwicklerwerkzeuge → YAML → UIX Locks** vorhandene Überlagerungen ohne HA-Neustart neu. Der YAML-Knopf meldet auch ungültige oder fehlende Dateien.
 
 ```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      locks:
-        - pin: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.living_room
+uix_locks:
+  household:
+    code: !secret household_lock_code
+    admins: true
+    retry_delay: 2s
+    max_retries: 3
+    max_retries_delay: 30s
+  guest:
+    users: [Guest]
+    code: !secret guest_lock_code
 ```
 
-## Ziel mit `for` wählen
+Quote numerische Codes in `secrets.yaml`, um führende Nullen zu erhalten. Der Browser erfährt lediglich, ob der gewählte Code ausschließlich Ziffern enthält, damit HA die passende Eingabe anzeigen kann. `users` und `except` beziehen sich auf HA-Anzeigenamen. Jeder Name muss genau einen HA-Benutzer bezeichnen, einschließlich inaktiver und Systembenutzer. Fehlende oder mehrdeutige Namen sperren alle Benutzer einschließlich Administratoren, auch mit `@allow`. Nach Umbenennungen Einträge anpassen und doppelte Anzeigenamen auflösen.
 
-Ohne `for` wird das ganze Forge-Element gesperrt. Mit `for` kann ein bestimmtes Element gesperrt werden, zum Beispiel nur das Tile-Icon.
+`admins: true` bezieht Administratoren zusätzlich ein; allgemeine Sperren schließen sie sonst aus. `active: false` kennzeichnet einen passenden inaktiven Eintrag. `active` darf auch ein HA-Template mit booleschem Ergebnis sein. Es läuft auf dem Backend ohne Forge-`config`, Element- oder DOM-Variablen. `confirmation` akzeptiert `true`, Text oder ein Mapping mit `title` und `text`.
+
+Bestätigungstexte unterstützen HA-Templates mit `user`, `browser`, `panel` und `hash`. Bei Forge enthält `config` die Forge-Konfiguration und `config.element` das erzeugte Element. Bei Broker ist `config` die Zielkonfiguration, sofern verfügbar, sonst die Direktive; bei `locked_action` sind es die Aktionsdaten. Ein Template-Fehler verhindert die erfolgreiche Abfrage.
 
 ```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      for: hui-tile-card $ ha-tile-icon
-      locks:
-        - pin: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.living_room
+confirmation:
+  title: First Lock
+  text: "{{ entity_name(config.element.entity) }}"
 ```
 
-::: warning
-In Entities-Karten lassen sich die inline dargestellten Zeilen nur als ganze Zeile sperren; tieferes Overlay-Targeting funktioniert dort nicht. `for` unterstützt ansonsten die UIX-DOM-Pfade einschließlich `$` für Shadow Roots.
+### Optionen sicherer Sperren
 
-Nutze keine PINs für echte Sicherheitsgrenzen. UIX läuft im Browser und kann Bedienfehler vermeiden, aber keine Home-Assistant-Rechte erzwingen.
+| Schlüssel | Standard | Bedeutung |
+| --- | --- | --- |
+| `code` oder `pin` | — | PIN/Passphrase; numerische Werte für führende Nullen quoten. |
+| `users` | — | Explizit zugeordnete Anzeigenamen. |
+| `except` | — | Ausnahmen einer allgemeinen Sperre ohne `users`. |
+| `admins` | `false` | Administratoren zusätzlich einbeziehen. |
+| `active` | `true` | Boolean oder Backend-Template. |
+| `confirmation` | — | `true`, Text oder Mapping mit `title` und `text`; im Browser sichtbar. |
+| `retry_delay` | `0` | Wartezeit nach falschen Codes; effektiv mindestens eine Sekunde. |
+| `max_retries` | — | Fehlversuche bis zur verlängerten Sperre und Fehleraktion. |
+| `max_retries_delay` | `30s` | Verlängerte Sperrdauer. |
+| `retry_action` | — | Backend-Aktion nach jedem falschen Code. |
+| `failed_action` | — | Zusätzliche Backend-Aktion bei `max_retries`. |
 
+## Sperre verwenden {#use-a-lock}
+
+```yaml
+forge:
+  sparks:
+    - type: lock
+      secure_locks: household
+```
+
+Mehrere Richtlinien werden als Liste referenziert. Der reservierte Eintrag `@allow` darf ausschließlich am Ende stehen und erlaubt als Ausweichregel Benutzern ohne passende Sperre den Zugriff.
+
+```yaml
+secure_locks:
+  - household
+  - guest
+  - "@allow"
+```
+
+Zuerst werden aktive Sperren betrachtet. Eine explizite Benutzerzuordnung ist spezifischer als eine allgemeine Sperre; bei Gleichstand entscheidet die Listenreihenfolge. Ohne aktiven Treffer erlaubt ein passender inaktiver Eintrag den Zugriff. Fehlt auch dieser, erlaubt `@allow` den Zugriff; sonst umgehen Administratoren die Sperre und andere Benutzer bleiben gesperrt. Fehlende/doppelte IDs, falsche Position von `@allow`, ungültige Konfiguration oder ein nicht verfügbares Backend lassen das Element gesperrt.
+
+Bei einer nicht auflösbaren Sperre weist UIX Administratoren auf Konfiguration und Verbindung hin; andere Benutzer sollen ihren Administrator kontaktieren. Eine regulär gesperrte Person erhält keinen Konfigurationsfehler.
+
+## Ziel mit `for` wählen {#targeting-specific-elements-with-for}
+
+`for` verwendet die [DOM-Pfadauswahl](../../concepts/dom.md), einschließlich `$` für Shadow Roots. Dieses Beispiel sperrt eine ganze Entitätszeile:
+
+```yaml
+type: entities
+grid_options:
+  columns: 6
+entities:
+  - type: custom:uix-forge
+    forge:
+      mold: row
+      sparks:
+        - type: lock
+          for: $ hui-generic-entity-row
+          secure_locks: household
+    element:
+      entity: light.bed_light
+```
+
+![Gesperrte Entitätszeile](../../assets/page-assets/forge/sparks/lock-for.gif)
+
+::: warning Entitätszeilen
+Zeilen einer Entities Card verwenden `display: inline`. Die Überlagerung kann deshalb nur die gesamte Zeile sperren, keine tieferen Unterelemente.
 :::
-## Badges als Ziel
 
-Wenn eine Sperre auf `hui-badge` zielt, auch bei der üblichen Konfiguration `mold: badge`, wird die Sperrebene direkt an der gerenderten Badge-Oberfläche angebracht. Das Schloss erhält standardmäßig `left: 24px` ohne vertikalen Versatz.
+### Badges als Ziel
 
-Mit `icon_position` lässt sich die Position gezielt ändern. Ein expliziter Wert ersetzt den Badge-Standard vollständig. Gib deshalb auch `left: 24px` an, wenn du nur `top` oder `bottom` ergänzen und die übliche horizontale Position beibehalten möchtest.
+Bei `hui-badge`, auch mit `mold: badge`, liegt die Überlagerung auf dem gerenderten Badge. Standard ist `left: 24px` ohne vertikalen Versatz. Ein eigenes `icon_position` ersetzt diese Vorgabe vollständig; für zusätzlichen Höhenversatz also bei Bedarf `left: 24px` mit angeben.
 
 ```yaml
 type: custom:uix-forge
@@ -65,270 +129,54 @@ forge:
       icon_position:
         top: -10px
         left: 24px
-      locks:
-        - code: 1234
-          admins: true
+      secure_locks: household
 element:
   type: entity
   entity: sensor.backup_next_scheduled_automatic_backup
 ```
 
-## Matching-Logik
+## Frontend-Sperren {#frontend-locks}
 
-`locks` wird in der angegebenen Reihenfolge geprüft. Der erste passende aktive Eintrag bestimmt die Entsperrung. Ein passender Eintrag mit `active: false` ist nur der Rückfall, wenn kein passender aktiver Eintrag folgt. Er überstimmt daher keine später passende aktive Sperre. Ohne passenden Eintrag ist das Element bei `permissive: true` frei; andernfalls umgehen Administratoren die Sperre, während andere Nutzer dauerhaft blockiert bleiben.
-
-| Konfiguration | Wen sie trifft |
-| --- | --- |
-| `users`-Liste vorhanden | Nutzer, deren Name in der Liste steht. Mit `admins: true` zusätzlich Admins. |
-| Keine `users`-Liste | Alle Nicht-Admins, die nicht in `except` stehen. |
-| Keine `users`-Liste und `admins: true` | Alle Nutzer, Admins und Nicht-Admins, sofern sie nicht in `except` stehen. |
-
-## Konfigurationsreferenz
-
-### Top-Level
-
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `type` | string | - | Muss `lock` sein. |
-| `for` | string | `element`, bei Blank Card `uix-forge-blank-card $ div.content` | UIX-Selektor für das Element, über das die Sperre gelegt wird. |
-| `action` | string | `tap` | Geste zum Entsperren: `tap`, `hold` oder `double_tap`. |
-| `duration` | number oder string | `3000` | Dauer bis zum erneuten Sperren nach erfolgreichem Entsperren. Zahlen sind Millisekunden, Strings z. B. `5s`, `1m`, `500ms`. |
-| `icon_locked` | string | `mdi:lock-outline` | Icon im gesperrten Zustand. |
-| `icon_unlocked` | string | - | Icon im entsperrten Zustand. Ohne Wert blendet das Schloss aus. |
-| `icon_locked_color` | string | `--error-color` | Farbe des gesperrten Icons. |
-| `icon_unlocked_color` | string | `--success-color` | Farbe des entsperrten Icons. |
-| `icon_position` | object | Bei Row-Mold `{top: 6, left: 30}`; am `ha-tile-icon` `{top: 3, left: 3}`; am `hui-badge` `{left: 24}` | Pixel-Offsets des Icons. Erlaubt `top` oder `bottom` und `left` oder `right`. Ein expliziter Wert ersetzt den Standard vollständig. |
-| `icon_size` | number oder string | `24px`, bei `ha-tile-icon` `12px` | Icongröße. `--uix-lock-icon-size` hat Vorrang. |
-| `permissive` | boolean | `false` | Bei `true` bleiben Elemente zugänglich, wenn kein Lock-Eintrag zum aktuellen Nutzer passt. |
-| `entity` | string | - | Entity-ID für einfache HA-Aktionen in `unlocked_action`. |
-| `unlocked_action` | object | - | Aktion direkt nach erfolgreichem Entsperren. |
-| `locks` | list | `[]` | Geordnete Liste von Lock-Einträgen. |
-| `code_dialog` | object | - | Optionen für den Code- oder Passphrase-Dialog. |
-
-### `code_dialog`
-
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `title` | string | HA-Standard | Dialogtitel. |
-| `submit_text` | string | HA-Standard | Text des Bestätigungsbuttons. |
-| `cancel_text` | string | HA-Standard | Text des Abbrechen-Buttons. |
-
-### `unlocked_action`
-
-| Wert | Wirkung |
-| --- | --- |
-| `action: element_tap` | Löst die `tap_action` des Zielelements aus. |
-| `action: element_hold` | Löst die `hold_action` des Zielelements aus. |
-| `action: element_double_tap` | Löst die `double_tap_action` des Zielelements aus. |
-| Beliebige HA-Aktion | Führt diese Aktion gegen `entity` aus, z. B. `action: toggle`. |
-
-### Lock-Einträge
-
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `active` | boolean | `true` | `false` gibt passende Nutzer nur frei, wenn kein passender aktiver Eintrag existiert. |
-| `code` | string oder number | - | Einzugebender Code. Zahlen zeigen das HA-Nummernfeld, Text zeigt ein Passwortfeld. |
-| `pin` | string oder number | - | Alias für `code`. |
-| `confirmation` | string oder boolean | - | Bestätigungsdialog. `true` nutzt den HA-Standardtext, ein String nutzt eigenen Text. |
-| `users` | Liste von Strings | - | Nutzernamen, für die dieser Eintrag gilt. |
-| `admins` | boolean | `false` | Additiv. Ohne `users` erfasst `admins: true` alle Nutzer. Mit `users` werden Admins zusätzlich erfasst. |
-| `except` | Liste von Strings | - | Ausnahmen, wenn keine `users`-Liste gesetzt ist. |
-| `retry_delay` | number oder string | - | Wartezeit zwischen falschen Codeversuchen. |
-| `max_retries` | number | - | Anzahl falscher Versuche vor der längeren Sperrzeit. |
-| `max_retries_delay` | number oder string | `30000` | Sperrzeit nach `max_retries`, z. B. `30s` oder `5m`. |
-| `retry_action` | object | - | Normale Home-Assistant-Action nach jeder falschen Codeeingabe. |
-| `failed_action` | object | - | Normale Home-Assistant-Action, wenn eine falsche Eingabe `max_retries` erreicht. |
-
-### Aktionen bei Fehlversuchen
-
-::: info Verfügbar ab UIX 9.2.0
-Die früheren `retry_event` / `failed_event` werden durch `retry_action` / `failed_action` ersetzt. Diese Aktionen sind Bestandteil der stabilen Version 9.2.0.
-:::
-
-Mit `retry_action` führst du nach jedem falschen Code eine normale Home-Assistant-Action aus. `failed_action` läuft zusätzlich beim Grenzwert `max_retries`. Die Aktionen können auch von Nicht-Administratoren verwendet werden; die Berechtigungen des aufgerufenen HA-Dienstes gelten weiterhin. Beim letzten Fehlversuch führt UIX zuerst `retry_action`, dann `failed_action` aus. Konfiguriere beide bewusst, wenn dadurch zwei Meldungen entstehen können.
+Die bisherigen `locks` bleiben unterstützt. Ihre Konfiguration und Codes sind für Empfänger im Browser sichtbar. Verwende `secure_locks`, wenn der Code privat bleiben muss. Beide Schlüssel zusammen sind ungültig und lassen das Element gesperrt.
 
 ```yaml
-locks:
-  - code: 1234
-    admins: true
+forge:
+  sparks:
+    - type: lock
+      locks:
+        - code: "1234"
+          admins: true
+      permissive: true
+```
+
+Frontend-Sperren wählen den ersten passenden aktiven Eintrag, sonst den ersten passenden inaktiven Eintrag. Ohne Treffer erlaubt `permissive: true` den Zugriff; Administratoren umgehen die Sperre standardmäßig ebenfalls. Fehlversuche und Wartezeiten sind lokal im Browser; `retry_action` und `failed_action` sind Frontend-Aktionen. Sichere Sperren verwenden dagegen `secure_locks`, `"@allow"` und Backend-Zustand/-Aktionen.
+
+Ohne `locks` und `secure_locks` gilt die leere Frontend-Liste: Administratoren dürfen zugreifen; andere Benutzer nur mit `permissive: true`. Ein blockierter YAML-Tag in `code` oder `pin` macht die Sperre ungültig. Ersetze den Wert oder migriere auf `secure_locks`. Der frühere Vorschau-Schlüssel `backend_locks` muss in `secure_locks` umbenannt werden; er ist nicht mehr gültig.
+
+## Aktionen bei Fehlversuchen {#retry-actions}
+
+`retry_delay` und `max_retries_delay` akzeptieren Millisekunden als Zahl oder Zeitangaben wie `2s` und `1m`. `max_retries` legt die Fehlversuchsgrenze fest. Nach falschen Eingaben gilt mindestens eine Sekunde Pause. Der Zustand wird während der HA-Laufzeit je Benutzer und Sperre über alle Clients geteilt und beim HA-Neustart zurückgesetzt.
+
+`retry_action` läuft nach jedem falschen Code, `failed_action` zusätzlich beim Grenzwert. Es sind HA-Script-Aktionsmappings, die auf dem Backend im Kontext des authentifizierten Benutzers laufen. Native HA-Templates erhalten `user.id`, `user.name`, `user.is_admin`, `retry` und `browser_id`. Die Browser-ID stammt vom Client und darf keine Berechtigungsentscheidung bestimmen.
+
+```yaml
+uix_locks:
+  household:
+    code: !secret household_lock_code
     max_retries: 3
     failed_action:
-      action: perform-action
-      perform_action: script.notify_uix_lock_attempt
+      action: persistent_notification.create
       data:
-        user: "$uix.user"
-        retry: "$uix.retry"
-        browser_id: "$uix.browser_id"
+        title: UIX lock attempt
+        message: "{{ user.name }} entered an incorrect code {{ retry }} times."
 ```
 
-Dieses aktuelle Beispiel ruft nach der dritten falschen Eingabe ein HA-Script auf. Die exakten `$uix.*`-Werte ersetzen Benutzer, Versuchszähler und Browser-Mod-ID rekursiv und typbewahrend; sie sind keine Jinja-Templates. Lege das folgende Script in HA an und ersetze `mobile_app_your_phone` durch deinen Benachrichtigungsdienst. Die Jinja-Ausdrücke im Script verarbeitet HA, nicht UIX. Für eine Meldung bei jedem Fehlversuch dieselbe Action unter `retry_action` verwenden.
+## Spark-Optionen {#spark-options}
 
-```yaml
-script:
-  notify_uix_lock_attempt:
-    alias: Notify about a UIX lock attempt
-    fields:
-      user:
-        required: true
-      retry:
-        required: true
-      browser_id:
-        required: false
-    sequence:
-      - action: notify.mobile_app_your_phone
-        data:
-          title: UIX lock attempt
-          message: >-
-            {{ user }} entered an incorrect code (attempt {{ retry }}) from {{ browser_id or "an unknown browser" }}.
-```
+`action` wählt `tap`, `hold` oder `double_tap`. `duration` ist die entsperrte Zeit, standardmäßig 3000 Millisekunden. `code_dialog` nimmt `title`, `submit_text`, `cancel_text` an. Das Icon steuern `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` und `icon_size`. `unlocked_action` führt eine normale HA-Aktion gegen `entity` aus oder löst mit `element_tap`, `element_hold` bzw. `element_double_tap` die entsprechende Aktion der Elementkonfiguration aus.
 
-Normale Werte in `data` werden unverändert weitergegeben. Exakte `$uix.*`-Werte können Laufzeitdaten einsetzen; siehe [Ersetzungen in Aktionsdaten](../../extras/uix-actions.md#ersetzungen-in-aktionsdaten). Verwende eine Script-Action für dynamische Nachrichtentexte oder zusätzliche Weiterleitung.
+## Overlay anpassen {#customizing-the-overlay-appearance}
 
-## Beispiele
-
-### Gleiche PIN für alle, inklusive Admins
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      locks:
-        - pin: 1234
-          admins: true
-```
-
-### Keine Sperre für Admins und einen bestimmten Nutzer
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      locks:
-        - pin: 1234
-          except:
-            - Max
-```
-
-### Bestätigung für alle inklusive Admins
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      locks:
-        - confirmation: true
-          admins: true
-```
-
-### PIN für alle, aber nicht für genannte Nutzer
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      locks:
-        - pin: 1234
-          admins: true
-          except:
-            - Wohnzimmer Tablet
-            - Admin
-```
-
-### Unterschiedliche PINs pro Nutzergruppe
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      locks:
-        - pin: 1111
-          users:
-            - Kinderzimmer
-        - pin: 2222
-          users:
-            - Wohnzimmer
-        - active: false
-          admins: true
-```
-
-### Nur bestimmte Nutzer sperren
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      permissive: true
-      locks:
-        - pin: 1234
-          users:
-            - Gast
-```
-
-### Nach Entsperren die Hold-Aktion der Tile Card ausführen
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      unlocked_action:
-        action: element_hold
-      locks:
-        - pin: 1234
-element:
-  type: tile
-  entity: light.living_room
-  hold_action:
-    action: more-info
-```
-
-### Entity direkt nach Entsperren toggeln
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      entity: light.living_room
-      unlocked_action:
-        action: toggle
-      locks:
-        - pin: 1234
-element:
-  type: tile
-  entity: light.living_room
-```
-
-### Nur Tile-Icon sperren
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      for: hui-tile-card $ ha-tile-icon
-      icon_position:
-        top: 3
-        left: 3
-      locks:
-        - pin: 1234
-element:
-  type: tile
-  entity: light.living_room
-```
-
-### Eigene Dialogtexte
-
-```yaml
-forge:
-  sparks:
-    - type: lock
-      code_dialog:
-        title: Freigabe erforderlich
-        submit_text: Entsperren
-        cancel_text: Abbrechen
-      locks:
-        - pin: 1234
-```
-
-## Overlay anpassen
 
 | CSS-Variable | Standard | Beschreibung |
 | --- | --- | --- |
@@ -355,41 +203,61 @@ forge:
 | `--uix-lock-cursor-unlocked` | `--uix-lock-cursor` | Cursor im entsperrten Zustand. |
 | `--uix-lock-cursor-blocked` | `--uix-lock-cursor` | Cursor bei dauerhaft blockiertem Zustand. |
 
+
+
 ### Styling-Beispiele
 
+Die folgenden Beispiele setzen gesperrte/entsperrte Hintergründe und gestalten eine Sperre am Tile-Icon. Die referenzierte Sperre `household` muss vorher angelegt sein.
+
 ```yaml
-uix:
-  style: |
-    :host {
-      --uix-lock-background: rgba(0, 0, 0, 0.35);
-      --uix-lock-icon-background: var(--card-background-color);
-      --uix-lock-icon-border-radius: 999px;
-      --uix-lock-icon-padding: 4px;
-    }
+type: entities
+grid_options:
+  columns: 6
+entities:
+  - type: custom:uix-forge
+    forge:
+      mold: row
+      sparks:
+        - type: lock
+          for: $ hui-generic-entity-row
+          duration: 5s
+          icon_unlocked: mdi:lock-open-variant-outline
+          secure_locks: household
+      uix:
+        style: |
+          :host {
+            --uix-lock-background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cpath fill='red' fill-opacity='.18' d='M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z'/%3E%3C/svg%3E") 0 0/20px 20px repeat, rgba(200,0,0,0.08);
+            --uix-lock-background-unlocked: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cpath fill='green' fill-opacity='.08' d='M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z'/%3E%3C/svg%3E") 0 0/20px 20px repeat, rgba(0,200,0,0.04);
+            --uix-lock-opacity: 1;
+            --uix-lock-border-radius: 8px;
+          }
+    element:
+      entity: light.bed_light
 ```
 
-```yaml
-uix:
-  style: |
-    :host {
-      --uix-lock-icon-size: 14px;
-      --uix-lock-icon-position: 2px 2px;
-    }
-```
-
-## Templates
-
-Lock-Werte können Templates nutzen, wenn du Regeln an Zustandswerte koppeln willst.
+![Overlay-Styling](../../assets/page-assets/forge/sparks/lock-styling.gif)
 
 ```yaml
+type: custom:uix-forge
 forge:
+  mold: card
   sparks:
     - type: lock
-      locks:
-        - pin: "{{ states('input_text.dashboard_pin') }}"
-          admins: true
+      for: hui-tile-card $ ha-tile-icon
+      icon_unlocked: mdi:lock-open-outline
+      duration: 5s
+      secure_locks: household
+  uix:
+    style: |
+      :host {
+        --uix-lock-opacity: 1;
+        --uix-lock-icon-color: white;
+        --uix-lock-icon-background: red;
+        --uix-lock-icon-background-unlocked: green;
+      }
+element:
+  type: tile
+  entity: light.bed_light
 ```
 
-::: tip
-Für robuste Dashboards ist es meist besser, PINs nicht aus frei sichtbaren Helpern zu lesen. Templates eignen sich eher für `active`, `confirmation` oder Benutzergruppenlogik.
-:::
+![Sperre am Tile-Icon](../../assets/page-assets/forge/sparks/lock-styling-tile-badge.gif)

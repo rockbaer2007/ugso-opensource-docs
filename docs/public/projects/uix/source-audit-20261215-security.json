@@ -1,0 +1,32 @@
+{
+  "reviewed_at": "2026-12-15",
+  "previous_review_revision": "2f85e9c9f5ac42670e165243270cc1e0aa0fd19c",
+  "stable_version": "10.0.0",
+  "master_revision": "1e55b016f8796291466301765c353f5252a06412",
+  "documentation_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
+  "preview_version": "10.1.0-beta.0",
+  "canonical_pages": 70,
+  "changed_source_pages": [
+    "docs/source/broker/broker.md",
+    "docs/source/broker/directives.md",
+    "docs/source/concepts/context.md",
+    "docs/source/debugging/index.md",
+    "docs/source/extras/uix-actions.md",
+    "docs/source/forge/forge.md",
+    "docs/source/forge/foundries.md",
+    "docs/source/forge/index.md",
+    "docs/source/forge/sparks/alert.md",
+    "docs/source/forge/sparks/config.md",
+    "docs/source/forge/sparks/entities.md",
+    "docs/source/forge/sparks/home-summary.md",
+    "docs/source/forge/sparks/index.md",
+    "docs/source/forge/sparks/lock.md"
+  ],
+  "notifications": [
+    "06260ef189f32586935b58af7486db90b89f1f29",
+    "1e55b016f8796291466301765c353f5252a06412",
+    "4fd07ef8c16d0349db4ffc5702456a9963db20ab",
+    "335a7cda7ac877487cb518bb0c1121797d815e1f"
+  ],
+  "scope": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
+}

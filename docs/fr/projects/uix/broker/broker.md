@@ -2,6 +2,8 @@
 title: UIX Broker
 description: Configurez les interactions UIX Broker et gérez leurs sources de configuration.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/broker.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # UIX Broker
 
 Une interaction a un `realm`, une valeur `listen`, une interaction `anchor`, un `rules` facultatif et une liste ordonnée de `directives`.
@@ -85,7 +87,7 @@ uix_broker:
 
 Utilisez **Gérer les fichiers Broker** pour enregistrer, désenregistrer ou recharger des fichiers. Les chemins de fichiers peuvent être absolus ou relatifs au répertoire de configuration de Home Assistant. Les fichiers enregistrés sont lus dans l'ordre d'enregistrement, puis les interactions configurées par l'interface utilisateur sont ajoutées. Toutes les interactions sont transmises aux navigateurs connectés sous la forme d'une seule liste.
 
-Les configurations de fichiers YAML utilisent la même résolution YAML de Home Assistant que les Foundries, notamment `!include` et `!secret`. L'action **UIX Broker** dans **Outils → YAML** recharge tous les fichiers Broker enregistrés et signale les erreurs de fichier. Pour les tableaux de bord en mode YAML, l'action **Actualiser** intégrée du tableau de bord
+Les fichiers YAML enregistrés acceptent `!include` et `!uix_param` dans leur dossier et ses sous-dossiers. `!uix_param` sépare une configuration réutilisable, mais ses valeurs sont transmises aux utilisateurs connectés. `!secret` et `!env_var` sont bloqués. Voir les [paramètres et la sécurité YAML](../forge/foundries.md#parameters-in-a-separate-file). **UIX Broker** sous **Outils de développement → YAML** recharge les fichiers et signale les erreurs ; **Refresh** des tableaux de bord YAML les recharge également.
 recharge également les fichiers de courtier enregistrés.
 
 ## Chemins d'exécution des interactions synchrones et asynchrones

@@ -1,49 +1,98 @@
 ---
 title: Spark Lock
-description: "Découvrez le spark lock de UIX Forge : protégez un élément avec une superposition interactive et un code PIN, une phrase secrète ou une confirmation."
-icon: material/lock
+description: Verrous du frontend et verrous sécurisés gérés sur le backend pour les éléments Forge.
 ---
-# :material-lock: Spark Lock
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/lock.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
 
-Le spark `lock` superpose une icône de verrou à tout élément créé avec [UIX Forge](../index.md). Tant que l'élément est verrouillé, toutes les interactions du pointeur avec lui, y compris avec sa bordure stylisée, sont bloquées. L'utilisateur peut le déverrouiller par toucher, appui prolongé ou double toucher, avec éventuellement un code PIN, une phrase secrète ou une simple confirmation. Après la durée `duration` configurée, la superposition verrouille à nouveau l'élément.
+# Spark Lock
 
-Les boîtes de dialogue de saisie, de confirmation et de retour d'information utilisent les boîtes de dialogue natives de Home Assistant.
+Le spark `lock` recouvre un élément jusqu’à la validation d’un code PIN, d’une phrase secrète ou d’une confirmation. Les mêmes verrous sécurisés sont utilisés par la [directive Broker](../../broker/directives.md#lock) et [`locked_action`](../../extras/uix-actions.md#locked_action).
 
----
-
-::: tip
-Tous les exemples complets définissent `admins: true` dans la configuration du verrou, car vous serez administrateur pendant les tests. Sans cela, le verrou pourrait sembler inopérant.
-
+::: warning Verrou d’interface
+Ce verrou ne remplace pas les autorisations Home Assistant. Une personne autorisée à lancer l’action depuis une autre interface ou API peut contourner la superposition.
 :::
-## Utilisation de base
 
-Les exemples de base incluent les administrateurs dans la configuration, en supposant que l'administrateur met en place le spark. Supprimez `admins: true` si les administrateurs doivent contourner le verrou.
+<a id="define-backend-locks"></a>
+## Définir les verrous sécurisés {#define-secure-locks}
+
+Définissez les verrous dans l’interface HA, dans des fichiers YAML enregistrés, ou dans les deux. Les noms d’utilisateurs et les codes restent sur le backend. Les définitions des verrous du frontend sont envoyées au navigateur. Les titres et textes de confirmation lui sont également transmis : aucun secret ni `!secret` n’y est autorisé.
+
+### Configuration par l’interface
+
+Ouvrez **Paramètres → Appareils et services → UI eXtension → Configurer → Manage UI secure locks** pour ajouter, modifier ou supprimer un verrou nommé. Saisissez son identifiant et sa configuration comme objet. Dans cet éditeur YAML, une référence de secret doit être entre guillemets : `code: "!secret household_lock_code"`.
+
+### Fichiers de verrous sécurisés
+
+Créez un fichier YAML avec un mapping racine `uix_locks`, puis enregistrez son chemin via **Manage secure lock files → Register a secure lock file**. Les chemins sont absolus ou relatifs au dossier de configuration HA. Ne placez jamais ces fichiers dans `www` et n’enregistrez pas un fichier Foundry ou Broker comme fichier de verrous. `!secret` est accepté pour les valeurs privées ; les autres tags, dont `!include`, ne sont pas pris en charge ici. UIX ne crée pas de fichier par défaut.
+
+Les fichiers suivants remplacent les identifiants identiques des précédents ; les verrous de l’interface ont priorité. UIX recherche les modifications des fichiers à la résolution d’un verrou. Après modification, **Reload secure lock files** ou **Outils de développement → YAML → UIX Locks** actualisent les superpositions sans redémarrage de HA. Le bouton YAML signale aussi les fichiers absents ou invalides.
 
 ```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      locks:
-        - code: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.bed_light
+uix_locks:
+  household:
+    code: !secret household_lock_code
+    admins: true
+    retry_delay: 2s
+    max_retries: 3
+    max_retries_delay: 30s
+  guest:
+    users: [Guest]
+    code: !secret guest_lock_code
 ```
 
-::: details Animation de l'utilisation de base
-![Résultat de l'exemple](../../assets/page-assets/forge/sparks/lock-basic.gif)
+Dans `secrets.yaml`, mettez les codes numériques entre guillemets pour conserver les zéros initiaux. Le navigateur apprend seulement si le code sélectionné est entièrement numérique, afin de choisir le clavier adapté. `users` et `except` désignent les noms d’affichage HA. Chaque nom doit identifier exactement un utilisateur HA, y compris les comptes inactifs et système. Un nom absent ou ambigu bloque tout le monde, administrateurs compris, même avec `@allow`. Corrigez les références après un changement de nom et résolvez les doublons.
 
-:::
----
+`admins: true` ajoute les administrateurs, exclus par défaut d’un verrou général. `active: false` indique une règle inactive correspondante. `active` accepte aussi un modèle HA booléen, exécuté sur le backend sans `config` Forge, élément ou variable DOM. `confirmation` accepte `true`, un texte ou un mapping avec `title` et `text`.
 
-## Cibler des éléments précis avec `for`
+Les confirmations acceptent les modèles HA avec `user`, `browser`, `panel` et `hash`. Pour Forge, `config` contient la configuration Forge et `config.element` celle de l’élément. Pour Broker, `config` contient celle de la cible si disponible, sinon la directive ; pour `locked_action`, les données de l’action. Une erreur de modèle empêche la validation.
 
-Comme pour les autres sparks, `for` accepte la même [syntaxe de navigation dans le DOM](../../concepts/dom.md) que les styles UIX, y compris `$` pour traverser les limites d'un shadowRoot.
+```yaml
+confirmation:
+  title: First Lock
+  text: "{{ entity_name(config.element.entity) }}"
+```
 
-Dans cet exemple, une ligne de carte Entities est la cible du verrou.
+### Options des verrous sécurisés
+
+| Clé | Défaut | Signification |
+| --- | --- | --- |
+| `code` ou `pin` | — | PIN ou phrase secrète ; guillemets pour conserver les zéros initiaux. |
+| `users` | — | Noms d’affichage explicitement concernés. |
+| `except` | — | Exceptions d’un verrou général sans `users`. |
+| `admins` | `false` | Inclure aussi les administrateurs. |
+| `active` | `true` | Booléen ou modèle du backend. |
+| `confirmation` | — | `true`, texte ou mapping `title`/`text` ; visible dans le navigateur. |
+| `retry_delay` | `0` | Délai après un code incorrect ; au moins une seconde effective. |
+| `max_retries` | — | Seuil de tentatives avant délai prolongé et action d’échec. |
+| `max_retries_delay` | `30s` | Durée du délai prolongé. |
+| `retry_action` | — | Action du backend après chaque code incorrect. |
+| `failed_action` | — | Action supplémentaire au seuil `max_retries`. |
+
+## Utiliser un verrou {#use-a-lock}
+
+```yaml
+forge:
+  sparks:
+    - type: lock
+      secure_locks: household
+```
+
+Une liste permet de référencer plusieurs règles. L’entrée réservée `@allow` est autorisée seulement en dernière position et permet l’accès aux utilisateurs sans verrou correspondant.
+
+```yaml
+secure_locks:
+  - household
+  - guest
+  - "@allow"
+```
+
+UIX examine d’abord les verrous actifs. Une règle nommant explicitement l’utilisateur est plus précise qu’une règle générale ; à égalité, l’ordre de la liste tranche. Sans correspondance active, une règle inactive correspondante autorise l’accès. Sinon `@allow` l’autorise ; en son absence, les administrateurs contournent le verrou et les autres utilisateurs restent bloqués. Un identifiant absent ou dupliqué, `@allow` mal placé, une configuration invalide ou un backend indisponible laissent l’élément verrouillé.
+
+Si un verrou ne peut pas être résolu, UIX demande aux administrateurs de vérifier la configuration et la connexion ; les autres utilisateurs sont invités à contacter leur administrateur. Un utilisateur normalement bloqué ne reçoit pas d’erreur de configuration.
+
+## Choisir une cible avec `for` {#targeting-specific-elements-with-for}
+
+`for` utilise la [navigation DOM](../../concepts/dom.md), dont `$` pour traverser les Shadow Roots. Cet exemple verrouille une ligne entière :
 
 ```yaml
 type: entities
@@ -56,28 +105,20 @@ entities:
       sparks:
         - type: lock
           for: $ hui-generic-entity-row
-          locks:
-            - code: 1234
-              admins: true
+          secure_locks: household
     element:
       entity: light.bed_light
 ```
 
-::: details Exemple de ciblage
-![Résultat de l'exemple](../../assets/page-assets/forge/sparks/lock-for.gif)
+![Ligne verrouillée](../../assets/page-assets/forge/sparks/lock-for.gif)
 
+::: warning Lignes d’entités
+Les lignes d’une carte Entities utilisent `display: inline`. La superposition peut donc verrouiller la ligne entière, mais pas ses éléments internes.
 :::
-::: warning
-Les lignes des cartes Entities sont affichées en ligne (`display: inline`). Il n'est donc pas possible de cibler un élément plus profond, car les superpositions ne fonctionnent pas sur les éléments en ligne. Le spark `lock` ne peut s'appliquer qu'à une ligne d'entité entière.
 
-:::
----
+### Badges comme cibles
 
-## Badges comme cibles
-
-Lorsqu'un verrou cible `hui-badge`, y compris avec la configuration habituelle `mold: badge`, sa superposition est attachée à la surface du badge rendu. L'icône est positionnée par défaut à `left: 24px`, sans décalage vertical.
-
-Utilisez `icon_position` pour régler précisément sa position. Une valeur explicite remplace entièrement le réglage par défaut du badge. Ajoutez donc également `left: 24px` lorsque vous définissez `top` ou `bottom` tout en conservant le positionnement horizontal habituel.
+Pour `hui-badge`, notamment avec `mold: badge`, la superposition est attachée à la surface du badge. Le défaut est `left: 24px` sans décalage vertical. Un `icon_position` explicite remplace entièrement ce défaut ; conservez `left: 24px` si nécessaire lors de l’ajout d’un décalage vertical.
 
 ```yaml
 type: custom:uix-forge
@@ -88,301 +129,54 @@ forge:
       icon_position:
         top: -10px
         left: 24px
-      locks:
-        - code: 1234
-          admins: true
+      secure_locks: household
 element:
   type: entity
   entity: sensor.backup_next_scheduled_automatic_backup
 ```
 
-## Règles de correspondance des verrous
+## Verrous du frontend {#frontend-locks}
 
-`locks` est une liste ordonnée. La **première entrée active correspondante** détermine ce que l'utilisateur doit faire pour déverrouiller l'élément. Les règles de correspondance sont les suivantes :
-
-| Configuration | Utilisateurs concernés |
-| --- | --- |
-| Liste `users` présente | Utilisateurs dont le nom figure dans la liste. Si `admins: true`, les administrateurs sont également concernés. |
-| Aucune liste `users` | Tous les utilisateurs non administrateurs qui ne figurent pas dans la liste `except`. |
-| Aucune liste `users` et `admins: true` | **Tous les utilisateurs**, administrateurs ou non, qui ne figurent pas dans `except`. |
-
-`admins` est un indicateur **additif**. Sans liste `users`, il *étend* la portée par défaut (tous les non-administrateurs) aux administrateurs ; l'entrée concerne alors tout le monde. Par défaut, les administrateurs sont **exclus** des entrées qui ne définissent pas explicitement `admins: true` et ne les mentionnent pas dans `users`.
-
-Lorsqu'une entrée définit `active: false`, les verrous suivants sont examinés pour trouver une correspondance avec `active: true`. Si aucun verrou actif ne correspond à cet utilisateur, la première entrée inactive correspondant à l'utilisateur est retenue ; les utilisateurs concernés **ne sont pas verrouillés** et la superposition est masquée pour eux.
-
-Si aucune entrée ne correspond, y compris une entrée `active: false` :
-
-- `permissive: true` → l'élément est accessible à tous, sans superposition.
-- `permissive: false` (valeur par défaut) → les **administrateurs contournent automatiquement** le verrou ; les autres utilisateurs sont bloqués sans possibilité de déverrouillage.
-
----
-
-## Référence de configuration
-
-### Clés principales
-
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `type` | string | — | Doit être défini sur `lock`. |
-| `for` | string | `element` | Sélecteur UIX de l'élément à recouvrir. Avec la [configuration de carte vide](../forge.md#blank-card-config), la valeur par défaut est `uix-forge-blank-card $ div.content`. Sinon, `element` désigne la racine de l'élément créé avec Forge. |
-| `action` | string | `tap` | Geste qui déclenche le déverrouillage : `tap`, `hold` ou `double_tap`. |
-| `duration` | nombre ou chaîne | `3000` | Délai avant le verrouillage automatique après un déverrouillage réussi. Les nombres sont en millisecondes ; les chaînes acceptent des unités lisibles, par exemple `"5s"`, `"1m"` ou `"500ms"`. |
-| `icon_locked` | string | `mdi:lock-outline` | Icône MDI affichée lorsque l'élément est verrouillé. |
-| `icon_unlocked` | string | — | Icône MDI affichée lorsque l'élément est déverrouillé. Si cette option est absente, l'icône de verrou s'estompe. |
-| `icon_locked_color` | string | `--error-color` | Couleur CSS de l'icône verrouillée. |
-| `icon_unlocked_color` | string | `--success-color` | Couleur CSS de l'icône déverrouillée ; utilisée uniquement si `icon_unlocked` est défini. |
-| `icon_position` | object | Moule `row` : `{top: 6, left: 30}` ; cible `ha-tile-icon` : `{top: 3, left: 3}` ; cible `hui-badge` : `{left: 24}` | Décalages de l'icône dans la superposition. Accepte `top` ou `bottom`, ainsi que `left` ou `right` (une seule valeur par paire). Les nombres sont en pixels ; les chaînes acceptent toute valeur CSS. Une valeur explicite remplace entièrement le réglage par défaut. |
-| `icon_size` | nombre ou chaîne | `12px` pour `ha-tile-icon`, sinon `24px` | Taille de l'icône. Les nombres sont en pixels, par exemple `18` devient `18px` ; les chaînes sont transmises telles quelles, par exemple `"1.5rem"`. La variable CSS `--uix-lock-icon-size`, définie dans UIX Styling ou un thème, est prioritaire. |
-| `permissive` | booléen | `false` | Si `true`, l'élément est accessible lorsqu'aucune entrée de verrou ne correspond à l'utilisateur. |
-| `entity` | string | — | ID d'entité utilisé lorsque `unlocked_action` est une action Home Assistant classique. |
-| `unlocked_action` | object | — | Action exécutée immédiatement après un déverrouillage réussi. |
-| `locks` | liste | `[]` | Liste ordonnée des entrées de verrou (voir ci-dessous). |
-| `code_dialog` | object | — | Options transmises à la boîte de dialogue de saisie du code ou de la phrase secrète (voir ci-dessous). |
-
-### `code_dialog`
-
-Contrôle l'apparence de la boîte de dialogue de saisie du code PIN ou de la phrase secrète. Dans la boîte de dialogue numérique, le titre est mis en évidence et le texte de validation apparaît au survol de la coche. Dans celle de la phrase secrète, toutes les options sont affichées.
-
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `title` | string | Valeur Home Assistant | Titre de la boîte de dialogue. Si l'option est omise, le titre natif de Home Assistant est utilisé. |
-| `submit_text` | string | Valeur Home Assistant | Libellé du bouton de confirmation. Si l'option est omise, le libellé natif de Home Assistant est utilisé. |
-| `cancel_text` | string | Valeur Home Assistant | Libellé du bouton d'annulation. Si l'option est omise, le libellé natif de Home Assistant est utilisé. |
-
-### `unlocked_action`
-
-| Valeur | Effet |
-| --- | --- |
-| `action: element_tap` | Déclenche `tap_action` sur l'élément cible. |
-| `action: element_hold` | Déclenche `hold_action` sur l'élément cible. |
-| `action: element_double_tap` | Déclenche `double_tap_action` sur l'élément cible. |
-| N'importe quel objet d'action HA | Exécute cette action sur `entity`, par exemple `action: toggle`. |
-
-### Clés des entrées de verrou
-
-| Clé | Type | Valeur par défaut | Description |
-| --- | --- | --- | --- |
-| `active` | booléen | `true` | `false` libère les utilisateurs concernés uniquement si aucune entrée active ne leur correspond. |
-| `code` | chaîne ou nombre | — | Code à saisir. Une valeur numérique affiche le pavé numérique Home Assistant ; une chaîne affiche un champ de mot de passe. |
-| `pin` | chaîne ou nombre | — | Alias de `code`. |
-| `confirmation` | chaîne ou booléen | — | Demande de confirmation. Utilisez `true` pour le texte localisé par défaut de Home Assistant ou indiquez un texte personnalisé. |
-| `users` | liste de chaînes | — | Noms des utilisateurs concernés par cette entrée. |
-| `admins` | booléen | `false` | **Indicateur additif.** Sans liste `users`, `admins: true` étend l'entrée à **tous les utilisateurs**, administrateurs compris. Avec une liste `users`, les administrateurs sont également concernés. Ils sont exclus si cette option est absente ou définie sur `false`, sauf s'ils figurent explicitement dans `users`. |
-| `except` | liste de chaînes | — | Utilisateurs exemptés de cette entrée ; cette option est utilisée uniquement sans liste `users`. |
-| `retry_delay` | nombre ou chaîne | — | Délai entre deux tentatives après un code incorrect. Les nombres sont en millisecondes ; les chaînes acceptent des unités lisibles, par exemple `"10s"`. |
-| `max_retries` | nombre | — | Nombre maximal de tentatives incorrectes consécutives avant l'application du délai prolongé. |
-| `max_retries_delay` | nombre ou chaîne | `30000` | Durée du blocage après le nombre maximal de tentatives. Les nombres sont en millisecondes ; les chaînes acceptent des unités lisibles, par exemple `"30s"` ou `"5m"`. |
-| `retry_action` | object | — | Action Home Assistant classique après chaque code incorrect. |
-| `failed_action` | object | — | Action Home Assistant classique lorsqu’un code incorrect atteint `max_retries`. |
-
-### Actions des tentatives incorrectes
-
-::: info Disponible à partir de 9.2.0
-Les anciennes options `retry_event` / `failed_event` sont remplacées par `retry_action` / `failed_action`. Ces actions sont incluses dans la version stable 9.2.0.
-:::
-
-Définissez `retry_action` pour exécuter une action Home Assistant après chaque code incorrect et `failed_action` au seuil `max_retries`. Ces actions fonctionnent aussi pour les non-administrateurs ; les autorisations du service HA appelé restent applicables. À la dernière tentative incorrecte, UIX exécute `retry_action` avant `failed_action`. Configurez les deux en tenant compte du risque de deux notifications.
+Les anciens `locks` restent disponibles. Leurs codes et leur configuration sont visibles par les destinataires dans le navigateur. Utilisez `secure_locks` pour garder un code privé. Associer les deux clés est invalide et laisse l’élément verrouillé.
 
 ```yaml
-locks:
-  - code: 1234
-    admins: true
+forge:
+  sparks:
+    - type: lock
+      locks:
+        - code: "1234"
+          admins: true
+      permissive: true
+```
+
+Le frontend sélectionne la première entrée active correspondante, sinon la première inactive correspondante. Sans correspondance, `permissive: true` autorise l’accès ; les administrateurs contournent également le verrou par défaut. Compteurs et délais sont locaux au navigateur, et `retry_action`/`failed_action` sont des actions du frontend. Les verrous sécurisés utilisent `secure_locks`, `"@allow"` et un état/des actions sur le backend.
+
+Sans `locks` ni `secure_locks`, la liste du frontend est vide : les administrateurs accèdent à l’élément, les autres seulement avec `permissive: true`. Un tag YAML bloqué dans `code` ou `pin` invalide le verrou. Remplacez la valeur ou migrez vers `secure_locks`. L’ancienne clé de préversion `backend_locks` doit devenir `secure_locks` ; elle n’est plus valide.
+
+## Actions des tentatives incorrectes {#retry-actions}
+
+`retry_delay` et `max_retries_delay` acceptent des millisecondes numériques ou des durées comme `2s` et `1m`. `max_retries` définit le seuil. Au moins une seconde est imposée après un code incorrect. L’état est partagé entre clients pour chaque utilisateur et verrou durant l’exécution de HA ; il est réinitialisé au redémarrage de HA.
+
+`retry_action` s’exécute après chaque code incorrect, et `failed_action` s’ajoute au seuil. Ce sont des mappings d’actions de script HA exécutés sur le backend avec le contexte de l’utilisateur authentifié. Les modèles HA natifs reçoivent `user.id`, `user.name`, `user.is_admin`, `retry` et `browser_id`. L’identifiant du navigateur provient du client et ne doit pas servir à décider des autorisations.
+
+```yaml
+uix_locks:
+  household:
+    code: !secret household_lock_code
     max_retries: 3
     failed_action:
-      action: perform-action
-      perform_action: script.notify_uix_lock_attempt
+      action: persistent_notification.create
       data:
-        user: "$uix.user"
-        retry: "$uix.retry"
-        browser_id: "$uix.browser_id"
+        title: UIX lock attempt
+        message: "{{ user.name }} entered an incorrect code {{ retry }} times."
 ```
 
-L'exemple actuel appelle un script après la troisième saisie incorrecte. Les valeurs exactes `$uix.*` transmettent utilisateur, compteur et ID Browser Mod : ce ne sont pas des templates Jinja. Créez ce script dans HA et remplacez `mobile_app_your_phone` par votre service de notification. HA évalue les expressions Jinja du script ; UIX ne fait que les substitutions `$uix.*`. Utilisez la même action sous `retry_action` pour chaque saisie incorrecte.
+## Options du spark {#spark-options}
 
-```yaml
-script:
-  notify_uix_lock_attempt:
-    alias: Notify about a UIX lock attempt
-    fields:
-      user:
-        required: true
-      retry:
-        required: true
-      browser_id:
-        required: false
-    sequence:
-      - action: notify.mobile_app_your_phone
-        data:
-          title: UIX lock attempt
-          message: >-
-            {{ user }} entered an incorrect code (attempt {{ retry }}) from {{ browser_id or "an unknown browser" }}.
-```
+`action` choisit `tap`, `hold` ou `double_tap`. `duration` est la durée déverrouillée, de 3000 millisecondes par défaut. `code_dialog` accepte `title`, `submit_text`, `cancel_text`. L’icône se règle avec `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` et `icon_size`. `unlocked_action` lance une action HA sur `entity`, ou `element_tap`, `element_hold`, `element_double_tap` déclenchent l’action correspondante de l’élément.
 
-Les valeurs ordinaires de `data` sont transmises sans modification. Les valeurs exactes `$uix.*` peuvent insérer des données d’exécution ; voir les [substitutions dans les données](../../extras/uix-actions.md#action-data-substitutions). Utilisez une action de script pour un message dynamique ou un routage supplémentaire.
+## Apparence de la superposition {#customizing-the-overlay-appearance}
 
-## Exemples
-
-### Même code PIN pour tout le monde, administrateurs compris
-
-`admins: true` étend l'entrée à tout le monde : une seule entrée suffit.
-
-```yaml
-locks:
-  - code: 1234
-    admins: true   # applies to all users (non-admins by default + admins because admins: true)
-```
-
-### Aucun verrou pour les administrateurs (par défaut) et un utilisateur précis
-
-Les administrateurs contournent toute entrée qui ne définit pas `admins: true` et ne les mentionne pas dans `users`. Ici, `user1` est explicitement déverrouillé et tous les autres utilisateurs non administrateurs doivent saisir un code PIN :
-
-```yaml
-locks:
-  - active: false
-    users:
-      - user1
-  - code: 1234      # non-admins only (admins are excluded by default)
-```
-
-### Demander confirmation à tout le monde, administrateurs compris
-
-```yaml
-locks:
-  - admins: true
-    confirmation: true
-```
-
-### Code PIN pour tout le monde, sans verrou pour certains utilisateurs
-
-```yaml
-permissive: false
-locks:
-  - active: false
-    users:
-      - trusted_user
-  - code: 1234
-    admins: true   # apply to everyone (including admins)
-```
-
-### Codes PIN différents par groupe d'utilisateurs, avec contournement pour les administrateurs
-
-Comme `admins: true` dans une entrée sans liste `users` concerne *tout le monde*, cette méthode ne permet pas de créer une entrée réservée aux administrateurs. Pour leur attribuer un code PIN distinct, indiquez-les explicitement dans `users` :
-
-```yaml
-locks:
-  - users:
-      - admin_user
-    code: 9876     # admin_user gets this PIN
-  - users:
-      - jim
-      - alison
-    code: 1234
-  - users:
-      - john
-      - jane
-    code: 4567
-```
-
-### Verrouiller uniquement certains utilisateurs (`permissive: true`)
-
-```yaml
-permissive: true
-locks:
-  - users:
-      - jim
-      - alison
-    code: 1234
-```
-
-### Carte Tile : exécuter hold_action au déverrouillage
-
-```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      unlocked_action:
-        action: element_hold
-      locks:
-        - code: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.bed_light
-  hold_action:
-    action: toggle
-```
-
-### Carte Tile : basculer directement l'entité au déverrouillage
-
-```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      entity: light.bed_light
-      unlocked_action:
-        action: toggle
-      locks:
-        - code: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.bed_light
-```
-
----
-
-### Carte Tile : verrouiller uniquement l'icône
-
-Utilisez `for` pour cibler directement `ha-tile-icon` : seule la zone de l'icône est verrouillée, le reste de la tuile reste interactif. Dans ce contexte, l'icône de verrou utilise par défaut une taille de `12px`, une position `top: 3px`, `left: 3px` et `--uix-lock-icon-padding: 2px`, pour imiter un badge placé à gauche de l'icône de tuile.
-
-```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      for: hui-tile-card $ ha-tile-icon
-      locks:
-        - code: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.bed_light
-  tap_action:
-    action: toggle
-```
-
----
-
-### Libellés personnalisés de la boîte de dialogue du code
-
-Utilisez `code_dialog` pour remplacer le titre et les libellés des boutons de la boîte de dialogue de saisie du code PIN ou de la phrase secrète :
-
-```yaml
-type: custom:uix-forge
-forge:
-  mold: card
-  sparks:
-    - type: lock
-      code_dialog:
-        title: 'Enter Pin:'
-        submit_text: 'Unlock'
-        cancel_text: 'Cancel'
-      locks:
-        - code: 1234
-          admins: true
-element:
-  type: tile
-  entity: light.bed_light
-```
-
----
-
-## Personnaliser l'apparence de la superposition
 
 La superposition de verrou utilise les propriétés CSS personnalisées suivantes. Définissez-les dans `uix.style` de l'élément Forge ou dans un thème pour personnaliser son apparence :
 
@@ -411,11 +205,11 @@ La superposition de verrou utilise les propriétés CSS personnalisées suivante
 | `--uix-lock-cursor-unlocked` | `--uix-lock-cursor` | Curseur affiché lorsque la superposition est déverrouillée. |
 | `--uix-lock-cursor-blocked` | `--uix-lock-cursor` | Curseur affiché lorsque l'accès est bloqué définitivement. |
 
+
+
 ### Exemples de style
 
-#### Arrière-plans de la superposition
-
-Cet exemple utilise UIX Styling pour définir les arrière-plans des états verrouillé et déverrouillé, ainsi qu'une opacité réduite. Il utilise également une icône de verrou.
+Ces exemples règlent les arrière-plans verrouillés/déverrouillés et la présentation sur une icône Tile. Créez d’abord le verrou référencé `household`.
 
 ```yaml
 type: entities
@@ -430,10 +224,7 @@ entities:
           for: $ hui-generic-entity-row
           duration: 5s
           icon_unlocked: mdi:lock-open-variant-outline
-          permissive: true
-          locks:
-            - code: 1234
-              admins: true
+          secure_locks: household
       uix:
         style: |
           :host {
@@ -446,13 +237,7 @@ entities:
       entity: light.bed_light
 ```
 
-::: details Exemple de style
-![Résultat de l'exemple](../../assets/page-assets/forge/sparks/lock-styling.gif)
-
-:::
-#### Icône de verrou sur une icône de tuile
-
-Cet exemple utilise UIX Styling pour définir l'arrière-plan de l'icône de verrou. Le verrou cible l'icône d'une tuile et prend l'apparence d'un badge.
+![Style de la superposition](../../assets/page-assets/forge/sparks/lock-styling.gif)
 
 ```yaml
 type: custom:uix-forge
@@ -463,9 +248,7 @@ forge:
       for: hui-tile-card $ ha-tile-icon
       icon_unlocked: mdi:lock-open-outline
       duration: 5s
-      locks:
-        - code: 1234
-          admins: true
+      secure_locks: household
   uix:
     style: |
       :host {
@@ -479,24 +262,4 @@ element:
   entity: light.bed_light
 ```
 
-::: details Exemple de style
-![Résultat de l'exemple](../../assets/page-assets/forge/sparks/lock-styling-tile-badge.gif)
-
-:::
----
-
-## Modèles
-
-Comme toutes les configurations de spark, les entrées `locks` sont traitées comme des modèles Jinja2. Vous pouvez donc rendre `active` conditionnel :
-
-```yaml
-- type: lock
-  locks:
-    - active: "{{ is_state('input_boolean.lock_enabled', 'on') }}"
-      code: 1234
-      admins: true
-```
-
-::: tip
-Utilisez le helper [`uix_forge_path()`](../../concepts/dom.md#uix_forge_path0-forge-helper) dans la console des outils de développement du navigateur pour trouver le sélecteur `for` adapté à l'élément à verrouiller.
-:::
+![Verrou sur l’icône Tile](../../assets/page-assets/forge/sparks/lock-styling-tile-badge.gif)

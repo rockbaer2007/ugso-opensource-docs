@@ -2,6 +2,8 @@
 title: Sparks
 description: Comportements autonomes qui enrichissent un élément créé avec UIX Forge.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/index.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Sparks
 
 Depuis **9.2.0** : [Entities](./entities) filtre des listes ou collecte des IDs, [Configuration](./config) modifie les configurations, [Home Summary](./home-summary) filtre les compteurs Home. Entities et Configuration prennent aussi en charge les [stratégies](../forge#strategies).
@@ -26,3 +28,10 @@ Sparks disponibles :
 - :material-image-outline: [Arrière-plan](background.md) — ajoute derrière un élément un arrière-plan coloré, une image, une vidéo ou un flux de caméra.
 - :material-palette: [Thème](theme.md) — applique un thème frontend à l'élément ou à l'un de ses descendants.
 - [Formulaire](./form) — formulaire Home Assistant avec actions facultatives d'envoi et d'effacement.
+
+
+## Aperçu 10.1.0-beta.0
+
+- [Spark Alert](./alert) crée des cartes et badges d’alerte avec états, couleurs et animation facultative. Non inclus dans la version stable 10.0.0.
+
+Les verrous acceptent les `locks` du frontend et les `secure_locks` privés ; voir [Spark Lock](./lock).

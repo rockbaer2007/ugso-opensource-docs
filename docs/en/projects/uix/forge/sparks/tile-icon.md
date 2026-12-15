@@ -3,7 +3,7 @@ description: Use the tile-icon spark to insert a ha-tile-icon element as a sibli
 icon: material/star-outline
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **9.2.0**, revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), reviewed 2026-12-03. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Tile Icon spark
 
@@ -19,7 +19,7 @@ The icon source can be:
 Optionally the tile icon can be made interactive with tap/hold/double-tap [actions](#actions).
 
 ::: warning Editorial source-code clarification (2026-11-20)
-At the frozen documented revision, an empty `after` falls back to the default Blank Card target. It does not disable that fallback, so setting an empty `after` is not a reliable workaround for `before` on Blank Card. Use explicit `after` placement there. This is a source-code finding, not a new browser runtime test. [Frozen implementation](https://github.com/Lint-Free-Technology/uix/blob/ea3370d69221e169281f4d6f314d298194862139/src/forge/sparks/uix-spark-tile-icon.ts).
+At the frozen documented revision, an empty `after` falls back to the default Blank Card target. It does not disable that fallback, so setting an empty `after` is not a reliable workaround for `before` on Blank Card. Use explicit `after` placement there. This is a source-code finding, not a new browser runtime test. [Frozen implementation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/src/forge/sparks/uix-spark-tile-icon.ts).
 :::
 
 ## Basic usage

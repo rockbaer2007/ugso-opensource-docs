@@ -4,6 +4,10 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## Version de sécurité 10.0.0 et aperçu · 15/12/2026
+
+Les notifications canoniques `06260ef`, `1e55b01`, `4fd07ef` et `335a7cd` sont intégrées. La base stable est **UIX 10.0.0**, `master 1e55b01` ; l’aperçu distinct est comparé jusqu’à **10.1.0-beta.0**, `dev a36e175`. Les **70** pages sources sont couvertes : 69 pages stables et la nouvelle page Alert. Les changements concernent la sécurité YAML, `!uix_param`, `secure_locks`, les tentatives sur le backend et les limites des journaux du navigateur. Le temps relatif et Alert nécessitent l’aperçu. Toutes les pages UIX affichent un bandeau de sécurité localisé. EN est synchronisé et DE/FR ont fait l’objet d’une révision éditoriale. Il ne s’agit pas d’un test d’exécution Home Assistant.
+
 ## Version stable UIX 9.2.0 · 3 décembre 2026
 
 Base : [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), publiée le 02/12/2026, révision `2f85e9c`. **Home Assistant 2026.12.0 minimum.** Les 69 pages canoniques, la navigation, les images et les exemples sont identiques à `ea3370d` ; le merge `8fe0b43` est également couvert.

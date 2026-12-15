@@ -2444,6 +2444,21 @@
     "EN": "/en/projects/uix/forge/",
     "FR": "/fr/projects/uix/forge/"
   },
+  "/projects/uix/forge/sparks/alert": {
+    "DE": "/projects/uix/forge/sparks/alert",
+    "EN": "/en/projects/uix/forge/sparks/alert",
+    "FR": "/fr/projects/uix/forge/sparks/alert"
+  },
+  "/en/projects/uix/forge/sparks/alert": {
+    "DE": "/projects/uix/forge/sparks/alert",
+    "EN": "/en/projects/uix/forge/sparks/alert",
+    "FR": "/fr/projects/uix/forge/sparks/alert"
+  },
+  "/fr/projects/uix/forge/sparks/alert": {
+    "DE": "/projects/uix/forge/sparks/alert",
+    "EN": "/en/projects/uix/forge/sparks/alert",
+    "FR": "/fr/projects/uix/forge/sparks/alert"
+  },
   "/projects/uix/forge/sparks/attribute": {
     "DE": "/projects/uix/forge/sparks/attribute",
     "EN": "/en/projects/uix/forge/sparks/attribute",

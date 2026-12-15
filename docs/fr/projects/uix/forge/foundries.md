@@ -2,6 +2,8 @@
 title: Fonderies
 description: "Les fonderies sont des configurations UIX Forge enregistrées sur le serveur. Elles permettent de définir une configuration Forge et élément réutilisable, puis de l'appliquer à plusieurs éléments."
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/foundries.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Fonderies
 
 Depuis **9.2.0**, un filtre Entities nommé peut être partagé entre un résumé Home, un patch de stratégie et une carte Entities. Chaque Forge exécute sa propre requête et choisit la collecte ou l'écriture d'une liste. Voir [réutiliser une Foundry Entities](./sparks/entities#reuse-an-entities-foundry-query-in-another-element).
@@ -73,7 +75,7 @@ Vous pouvez enregistrer les fonderies dans des fichiers YAML ordinaires situés 
 - permet le contrôle de version (Git, par exemple) ;
 - permet d'utiliser l'éditeur de texte de votre choix ;
 - prend en charge les ancres YAML (`&`) et les clés de fusion (`<<: *`) pour éviter les répétitions ;
-- prend en charge `!include` et `!secret` sans guillemets, car Home Assistant charge le fichier avec son chargeur YAML natif.
+Les fichiers enregistrés suivent les restrictions de [sécurité YAML](#yaml-security), notamment les limites des includes.
 
 #### Format du fichier
 
@@ -195,87 +197,39 @@ element:
 
 `element_base` et `element` sont résolus indépendamment, puis composés si une base est présente. `element_disabled_paths` reste local à l'instance Forge : les fonderies, y compris `global` et `global_<mold>`, ne peuvent pas le définir. Consultez la [configuration en couches](./forge#layered-configuration) et [UIX Forge](./index.md) pour les autres options.
 
-## Inclure des fichiers externes et des secrets
+## Sécurité YAML {#yaml-security}
 
-Les configurations de fonderies prennent en charge les directives YAML de Home Assistant, comme `!include` et `!secret`. Leur fonctionnement diffère légèrement selon que la fonderie est configurée dans l'interface ou dans un fichier YAML.
+Les configurations Foundry et Broker sont transmises aux utilisateurs HA connectés. N’y placez aucun mot de passe, PIN, jeton ou autre secret, même via un modèle ou un fichier inclus. Une valeur envoyée au navigateur n’est plus privée ; un verrou du frontend ne la protège pas.
 
-- **Dans une fonderie de fichier YAML** — Home Assistant charge le fichier avec son chargeur YAML natif ; `!include` et `!secret` fonctionnent comme dans `configuration.yaml`, sans guillemets.
-- **Dans une fonderie via l'interface** — la configuration est saisie comme texte brut dans le navigateur. Son analyseur YAML ne reconnaît pas les balises `!` ; elles doivent donc être entre guillemets comme chaînes de caractères. UIX les résout lors de l'envoi au navigateur.
+Les fichiers enregistrés acceptent `!include` et `!include_dir_*` dans le dossier du fichier enregistré et ses sous-dossiers. Les chemins sont relatifs au fichier contenant le tag. Les autres dossiers, chemins cachés et `secrets.yaml` sont bloqués. Les ancres YAML et clés de fusion restent disponibles.
 
-::: warning "Les guillemets sont obligatoires dans les fonderies via l'interface"
-Dans l'éditeur YAML de l'interface Home Assistant, `!include` et `!secret` **doivent être entre guillemets**. Écrivez par exemple `"!include chemin/vers/fichier.yaml"` ou `"!secret ma_cle"`.
+### Paramètres dans un fichier séparé {#parameters-in-a-separate-file}
 
-Dans les fonderies enregistrées dans des fichiers YAML, utilisez-les sans guillemets, comme dans tout autre fichier YAML Home Assistant.
+`!uix_param [file, key]` sélectionne une clé racine d’un autre mapping YAML. Le chemin est relatif au fichier contenant le tag et suit les restrictions des includes. Le nom de fichier et la clé doivent être des chaînes non vides. Un fichier ou une clé absent, un contenu autre qu’un mapping, un tag invalide ou une inclusion récursive invalident le fichier enregistré.
 
+```yaml
+uix_broker:
+  - realm: browser
+    anchor: "&home-assistant"
+    rules:
+      - type: user
+        match: !uix_param [parameters/users.yaml, wall_panel]
+    directives: []
+```
+
+```yaml
+# parameters/users.yaml
+wall_panel: "Wall Panel"
+administrator: "Darryn"
+```
+
+La valeur peut être un scalaire, une liste ou un mapping. Les paramètres facilitent la réutilisation et le partage, **mais n’empêchent pas la divulgation** : leurs valeurs sont envoyées aux navigateurs. `!secret` et `!env_var` restent bloqués dans les fichiers de paramètres et leurs includes. Les configurations de l’interface ne résolvent pas `!uix_param` ; utilisez un fichier YAML enregistré.
+
+UIX remplace par `null` les tags `!secret` et `!env_var` des fichiers Foundry/Broker et de leurs includes. Les configurations de l’interface remplacent aussi les expressions entre guillemets telles que `"!secret my_pin"` ou `"!include file.yaml"` par `null`, sans les résoudre. UIX crée une réparation et journalise un avertissement. La réparation disparaît après actualisation/rechargement lorsque tous les fichiers et réglages peuvent être vérifiés et ne contiennent plus de secrets bloqués. Le YAML des tableaux de bord Home Assistant n’est pas concerné.
+
+::: warning Migration vers UIX 10.0.0
+Déplacez les codes privés dans les [verrous sécurisés](sparks/lock.md#define-secure-locks), qui acceptent toujours `!secret`. Les `locks` du frontend peuvent contenir un code littéral si tous les destinataires peuvent le voir. Retirez les autres secrets ou conservez leur usage sur le backend. Un `code`/`pin` bloqué laisse le verrou fermé et affiche une erreur. Examinez les identifiants précédemment utilisés et modifiez ceux qui ont pu être exposés.
 :::
-### `!include`
-
-Utilisez `!include` pour remplacer une valeur par le contenu d'un fichier YAML externe. Le chemin est relatif au dossier de configuration Home Assistant.
-
-```yaml
-# /config/uix/my_forge_styles.yaml
-style: "ha-card { background: teal; }"
-```
-
-```yaml
-# Fonderie de fichier YAML — guillemets inutiles
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
-      uix: !include uix/my_forge_styles.yaml
-```
-
-```yaml
-# Fonderie via l'interface — guillemets obligatoires
-forge:
-  mold: card
-element:
-  type: tile
-  entity: "{{ config.entity }}"
-  uix: "!include uix/my_forge_styles.yaml"
-```
-
-Le fichier inclus doit contenir la valeur complète de la clé qu'il remplace. Dans l'exemple, `my_forge_styles.yaml` contient un objet de configuration `uix` (avec une clé `style`) ; après résolution, la clé `uix:` de l'élément reçoit cet objet.
-
-### `!secret`
-
-Utilisez `!secret` pour récupérer une valeur de `secrets.yaml`, dans le dossier de configuration Home Assistant.
-
-```yaml
-# /config/secrets.yaml
-accent_colour: teal
-lock_pin: "1234"
-```
-
-```yaml
-# Fonderie de fichier YAML — guillemets inutiles
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-      billets:
-        accent: !secret accent_colour
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
-```
-
-```yaml
-# Fonderie via l'interface — guillemets obligatoires
-forge:
-  mold: card
-  billets:
-    accent: "!secret accent_colour"
-element:
-  type: tile
-  entity: "{{ config.entity }}"
-```
-
-Pour en savoir plus sur les secrets Home Assistant, consultez <https://www.home-assistant.io/docs/configuration/secrets/>.
 
 ## Fonctionnement de la fusion
 
@@ -566,7 +520,7 @@ La fusion YAML avec `&name` et `<<: *name` est superficielle ; elle ne remplace 
 
 Une Foundry peut déclarer `accent: ~` et `label: ~` dans `forge.billets`. Les modèles doivent traiter explicitement `none`, avec un repli, `default()` ou une condition. Utilisez des noms explicites : les Foundries de l’interface sont enregistrées en JSON et perdent leurs commentaires YAML ; les Foundries de fichiers les conservent.
 
-Un fichier chargé par `!include` fournit la valeur complète de la clé remplacée. Les Foundries de fichiers utilisent le chargeur YAML natif de HA : `!include` et `!secret` y restent non entourés de guillemets. Dans une Foundry de l’interface, ces balises doivent être des chaînes entre guillemets. Le fichier `secrets.yaml` reste dans le dossier de configuration HA ; les valeurs des exemples sont fictives.
+Les fichiers suivent les règles de [sécurité YAML](#yaml-security) ; les références privées ne sont pas résolues dans Foundry/Broker.
 
 ## Exemples complémentaires de la référence allemande {#german-reference-examples}
 
@@ -611,31 +565,6 @@ element_base:
   entity: light.kitchen
 ```
 
-### 4. Inclure des fichiers et secrets externes {#reference-example-4}
-
-```yaml
-# YAML-Datei
-forge:
-  uix: !include /config/uix/styles.yaml
-```
-
-### 5. Fichier YAML {#reference-example-5}
-
-```yaml
-# Entsprechende UI Foundry
-forge:
-  uix: "!include /config/uix/styles.yaml"
-```
-
-### 6. Foundry correspondante dans l’interface {#reference-example-6}
-
-```yaml
-# In secrets.yaml: gate_pin: "1234"
-forge:
-  billets:
-    gate_pin: !secret gate_pin
-```
-
 ### 7. Modèle 2 : définir des billets vides {#reference-example-7}
 
 ```yaml
@@ -677,35 +606,6 @@ uix_foundries:
               text-align: center
         - entity: sensor.{{ id }}_browser_height
           <<: *width                    # reuse the same formatting options
-```
-
-### 10. Include dans une Foundry de fichier {#reference-example-10}
-
-```yaml
-# In a YAML File Foundry — no quoting needed
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
-      uix: !include uix/my_forge_styles.yaml
-```
-
-### 11. Secret dans une Foundry de fichier {#reference-example-11}
-
-```yaml
-# In a YAML File Foundry — no quoting needed
-uix_foundries:
-  my_tile:
-    forge:
-      mold: card
-      billets:
-        accent: !secret accent_colour
-    element:
-      type: tile
-      entity: "{{ config.entity }}"
 ```
 
 ### 12. Résultat de la fusion {#reference-example-12}

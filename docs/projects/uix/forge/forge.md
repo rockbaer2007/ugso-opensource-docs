@@ -2,6 +2,8 @@
 title: UIX Forge
 description: Deutsche Referenz für UIX Forge, Molds, Templates, Billets, Styling und Sparks
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/forge.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # UIX Forge
 
 UIX Forge erzeugt Home-Assistant-Frontend-Elemente aus YAML und erweitert sie optional mit Sparks. Damit kannst du Karten, Zeilen, Badges, Picture-Elements, Sections, Footer und Card-Features erzeugen, ohne eine eigene Custom Card schreiben zu müssen.
@@ -995,3 +997,8 @@ elements:
 - Billets gehören zu `forge.billets` und werden mit ihrem nativen YAML-/Jinja2-Typ injiziert. Der Kommentar <code v-pre>{# uix-forge.ignore #}</code> lässt Forge das betreffende Template unverändert durchreichen. Billet-Interpolation mit `{billet_name}` ist nur in Billet-Wertstrings erlaubt, nicht als Ersatz für Jinja2-Ausdrücke innerhalb von `<<...>>`.
 - Bei `auto-entities` als äußerer Erzeuger wird eine übergebene `entities`-Liste an die Karte durchgereicht, steht aber nicht in `config.element.entities`. Bei Forge als einzelner Entity-Karte steht die übergebene ID in `config.entity`; sie muss bei Bedarf ausdrücklich im Element-Template eingesetzt werden.
 - Bei einer geschmiedeten Section stehen `row_span`, `column_span` und `background` direkt an der Konfigurationswurzel; diese drei Werte unterstützen **keine Templates**. Sichtbarkeit wird über `forge.hidden` gesteuert. Im visuellen Dashboard-Editor zeigt ein roter gestrichelter Rahmen die YAML-konfigurierte Section an; ihre Karten sind dort nur Vorschauen und werden über YAML bearbeitet. Der Footer verwendet dagegen ein fixiertes `<hui-view-footer>` und `display: contents`; er belegt keinen Grid-Platz. Seine Zentrierung bezieht sich auf das Fenster. Asymmetrisches `--uix-forge-footer-padding` gleicht das bei Bedarf aus.
+
+
+## Sichere Sperren und YAML-Sicherheit
+
+Forge unterstützt Frontend-`locks` und benannte private `secure_locks`. Siehe [Konfiguration und Migration](sparks/lock.md#define-secure-locks). Lies vor Includes oder privaten Werten die [YAML-Sicherheitsregeln](foundries.md#yaml-security). Das gilt auch für den Foundry-Reiter und die vollständige Spark-Konfiguration im YAML-Editor.

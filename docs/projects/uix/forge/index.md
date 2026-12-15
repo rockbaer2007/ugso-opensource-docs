@@ -2,6 +2,8 @@
 title: UIX Forge
 description: Überblick über UIX Forge, Molds, Foundries und Sparks.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/index.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # UIX Forge
 
 UIX Forge erzeugt Home-Assistant-Elemente dynamisch. Du definierst eine `forge`-Konfiguration, ein Ziel-`element` und optional zusätzliche `sparks`, die Verhalten oder Darstellung erweitern.
@@ -46,3 +48,10 @@ Verfügbare Sparks:
 - :material-image-outline: [Background](./sparks/background) - Hintergrundfarbe, Bild, Video oder Kamera einfügen.
 - :material-palette: [Theme](./sparks/theme) - Theme auf ein Element anwenden.
 - [Formular](./sparks/form) - Home-Assistant-Formular mit optionalen Absende- und Leeren-Aktionen.
+
+
+## Vorschau 10.1.0-beta.0
+
+- [Alert Spark](./sparks/alert) erzeugt Alarmkarten und Badges mit wählbaren Zuständen, Farben und optionalem Puls. Noch nicht in der stabilen 10.0.0 enthalten.
+
+Sperren unterstützen Frontend-`locks` sowie private `secure_locks`; siehe [Lock Spark](./sparks/lock).

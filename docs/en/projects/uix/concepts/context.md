@@ -2,7 +2,7 @@
 description: Learn how UIX contexts apply structured, scoped behavior to Home Assistant UI areas.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **9.2.0**, revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), reviewed 2026-12-03. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX contexts
 
@@ -10,16 +10,36 @@ UIX contexts apply structured behaviour to a UIX host and everything below it. T
 
 ## Defining a context
 
-::: info
-Full context host/element paths available in 9.2.0.
-
-:::
-
 Theme context bindings use `uix-<thing>-context-yaml` on any UIX target. The value is a YAML list of bindings. The `anchor` uses the same [host/element path selection](dom.md#hostelement-path-selection) syntax as UIX styling. A host-only anchor matches the UIX host or an ancestor and applies to the UIX host. A path following the host filter selects descendant scope hosts, with a final `$` selecting the shadow root's host. The first matching binding for each scope host is used. A selected scope host must accept a `hass` property so UIX can deliver the context.
 
 An element that already accepts a `uix:` configuration can define a context directly with `uix.context`. Direct configuration takes precedence over a matching theme binding on the same host.
 
 Contexts apply below their host, so a view context reaches its cards and rows. A card or row can provide a more specific direct context for its own subtree.
+
+## Relative-time context
+
+::: info
+Relative-time context available in 10.1.0-beta.0
+
+:::
+
+`relative_time` rules change the style requested for Home Assistant relative timestamps. For example, this view context changes the default long style to short for timestamp displays in its cards, rows, and badges:
+
+```yaml
+my-uix-theme:
+  uix-theme: my-uix-theme
+  uix-view-context-yaml: |
+    - anchor: "&hui-view"
+      relative_time:
+        rules:
+          - when:
+              request: default
+            use: short
+```
+
+`when.request` accepts `default`, `long`, or `short`; `use` accepts `long` or `short`. `default` matches a relative timestamp with no explicit style. As with entity-name rules, `when` can be a list, the first matching rule wins, and a more specific context is tried before an inherited context. A direct `relative_time` definition replaces the theme definition on the same host. A card's explicitly configured style is preserved unless a rule matches that style.
+
+The rules apply to Home Assistant's timestamp display, including relative `last_changed` and `last_updated` values. Other timestamp formats and date-only relative displays are unchanged. This context is configured through UIX, not the Home Assistant browser profile.
 
 ## Entity-name context
 
@@ -42,11 +62,6 @@ my-uix-theme:
 The example changes Energy dashboard labels from the parent-device and device parts to the entity part only.
 
 ### More-info group example
-
-::: info
-This example uses full host/element context path and will only work in 9.2.0 or greater.
-
-:::
 
 To remove device names from group members in a more-info dialog, filter the dialog by its registry entry and select the info content.
 

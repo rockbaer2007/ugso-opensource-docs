@@ -3,15 +3,15 @@ title: Übersicht
 ---
 # UI eXtension für Home Assistant
 
-::: info Stand geprüft am 03.12.2026 – UIX 9.2.0 stabil
-Alle **69** kanonischen Seiten wurden mit dem stabilen Release **9.2.0** abgeglichen. Strategien, Configuration-/Entities-/Home-Summary-Spark, vollständige Kontext-Pfade, Toast-Optionen und Sperraktionen sind enthalten. **Home Assistant 2026.12.0 oder neuer ist erforderlich.**
+::: warning Sicherheitsupdate UIX 10.0.0
+Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) zu YAML-Sicherheit und sicheren Sperren. Die Vorschaufunktionen relative Zeit und Alert sind erst ab **10.1.0-beta.0** verfügbar.
 :::
 
 > **Unabhängige Übersetzung**
 > Diese Dokumentation ist eine unabhängige deutsche Übersetzung und wird von UGSo Software gepflegt. Sie ist nicht die offizielle Dokumentation des UIX-Projekts. Maßgeblich bleibt die englische Originaldokumentation unter https://uix.lf.technology/.
 >
-> Basis ist GitHub-Release [`v9.2.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0). Benötigt **Home Assistant 2026.12.0 oder neuer**. Original-Repository [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), Release-Stand [`2f85e9c`](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c).
-> Der aktuelle Dokumentationsabgleich verwendet das stabile Release `v9.2.0`, Revision `2f85e9c`, vom 03.12.2026. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
+> Basis ist GitHub-Release [`v10.0.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0). Benötigt **Home Assistant 2026.12.0 oder neuer**. Original-Repository [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), Release-Stand [`25e1f32`](https://github.com/Lint-Free-Technology/uix/commit/25e1f32be29c729b7cccba23b3de83df09834adc).
+> Der aktuelle Dokumentationsabgleich verwendet das stabile Release `v10.0.0`, Revision `25e1f32`, vom 15.12.2026. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
 >
 > Vielen Dank an das UIX-Projekt für die durchdachte Umsetzung und die sehr gute englische Originaldokumentation, auf der diese deutsche Arbeitsfassung basiert.
 >
@@ -60,4 +60,4 @@ Der beste Einstieg ist der [Schnellstart](./quick-start). Dort findest du Instal
 - [FAQ](./faq)
 
 > **Stand dieser deutschen Doku**
-> Aktueller Quellenabgleich: 03.12.2026, stabile Basis UIX 9.2.0 und Dokumentation aus Release `2f85e9c`. Bei Unklarheiten gilt die englische Originaldokumentation. Frühere Abgleiche sind historische Prüfstände.
+> Aktueller Quellenabgleich: 15.12.2026, stabile Basis UIX 10.0.0 und Dokumentation aus Release `25e1f32`. Bei Unklarheiten gilt die englische Originaldokumentation. Frühere Abgleiche sind historische Prüfstände.

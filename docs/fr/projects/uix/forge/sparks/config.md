@@ -3,6 +3,8 @@ title: Configuration Spark
 description: Modifier la configuration Forge ou la sortie d'une stratégie avant son affichage.
 ---
 
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/config.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Configuration Spark
 
 ::: info Disponible à partir de 9.2.0

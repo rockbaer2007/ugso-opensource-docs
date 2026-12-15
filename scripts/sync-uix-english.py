@@ -16,10 +16,10 @@ import sys
 import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = '2f85e9c9f5ac42670e165243270cc1e0aa0fd19c'
-REVIEWED_AT = '2026-12-03'
-SOURCE_VERSION = '9.2.0'
-SOURCE_BRANCH = 'master'
+REVISION = 'a36e175ee1326afbc848e13cf061e0b82026da35'
+REVIEWED_AT = '2026-12-15'
+SOURCE_VERSION = '10.1.0-beta.0'
+SOURCE_BRANCH = 'dev'
 
 
 def code_hashes(text):
@@ -34,7 +34,7 @@ def reviewed_corrections(text, raw, relative):
     path = relative.as_posix()
     expected_sources = {
         'developers/cards.md': 'b015e562376a5bb3b6c437b48d2b0a1c461419490667859b1c2bad9963806d1d',
-        'forge/sparks/index.md': 'f056492c8681570d3c7ba8314fecca58ec3133f8b96c98749d6191cca26b432a',
+        'forge/sparks/index.md': 'f2ffa30fbf68857c2f96ff475f45ca790c99845adfb417d7dbcf780cca17d823',
         'concepts/application.md': '24be57e32f05eed9eafede271b99958f51dd94d3435666a2ba5a79f24c7f242a',
         'forge/sparks/tile-icon.md': 'eaf8210dbf464eca19c3a96113bc5f9812128c2dd5803e6df91cb728dc4376a5',
         'forge/sparks/state-badge.md': 'dd8b0527f0d457131335d7538ccb5e5a02c524848ad13af5a20ef73e68ed0361',
@@ -181,10 +181,13 @@ def convert(text, relative, source_files):
         },
         'forge/forge.md': {"Keep the element's configuration":'keep-the-elements-configuration-in-element_base'},
         'using/themes.md': {'Local theme override':'local-theme-override-with-uixtheme'},
+        'extras/uix-actions.md': {
+            '`locked_action` - require a code or confirmation before an action': 'locked_action-require-a-code-or-confirmation-before-an-action',
+        },
     }
     for heading,anchor in aliases.get(relative.as_posix(),{}).items():
         text=re.sub(r'(?m)^(#{2,6} '+re.escape(heading)+r'[^\n]*)$',lambda m:'<a id="'+anchor+'"></a>\n'+m[1],text)
-    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
+    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
     if text.startswith('---\n'):
         end=text.index('\n---',4)+4
         text=text[:end]+'\n'+notice+text[end:].lstrip('\n')

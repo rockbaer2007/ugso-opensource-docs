@@ -4,6 +4,10 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## Security release 10.0.0 and preview · 15 December 2026
+
+Canonical notices `06260ef`, `1e55b01`, `4fd07ef` and `335a7cd` are incorporated. The stable baseline is **UIX 10.0.0**, `master 1e55b01`; separately labelled preview documentation is compared through **10.1.0-beta.0**, `dev a36e175`. Coverage includes **70** source pages: 69 stable pages and the new Alert preview page. Updates cover YAML security, `!uix_param`, `secure_locks`, backend retry handling and browser log limits. Relative-time contexts and Alert require the preview. All UIX pages include a localized security banner. English is synchronized and German/French have received an editorial review. This is a documentation review, not a Home Assistant runtime test.
+
 ## Stable UIX 9.2.0 · 2026-12-03
 
 Based on [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), released 2026-12-02, revision `2f85e9c`. **Home Assistant 2026.12.0 or later is required.** All 69 canonical pages, navigation, images and examples are unchanged from `ea3370d`; merge `8fe0b43` is also covered.

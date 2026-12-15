@@ -40,3 +40,10 @@ Sparks disponibles :
 - :material-image-outline: [Arrière-plan](./sparks/background.md) — ajoute un calque d'arrière-plan, couleur, image, vidéo ou caméra, derrière un élément.
 - :material-palette: [Thème](./sparks/theme.md) — applique un thème Frontend à l'élément créé ou à l'un de ses descendants.
 - [Formulaire](./sparks/form) — formulaire Home Assistant avec actions facultatives d'envoi et d'effacement.
+
+
+## Aperçu 10.1.0-beta.0
+
+- [Spark Alert](./sparks/alert) crée des cartes et badges d’alerte avec états, couleurs et animation facultative. Non inclus dans la version stable 10.0.0.
+
+Les verrous acceptent les `locks` du frontend et les `secure_locks` privés ; voir [Spark Lock](./sparks/lock).

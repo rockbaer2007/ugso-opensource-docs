@@ -2,6 +2,8 @@
 title: UIX Actions
 description: UIX-Actions für Cache, More-info, Toasts, Popover, JavaScript und Aktionen mit Code-Abfrage.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/extras/uix-actions.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # UIX Actions
 
 UIX Actions erweitern Home-Assistant-Actions um zusätzliche Frontend-Funktionen. Sie können in normalen Home-Assistant-Action-Konfigurationen genutzt werden, wenn ein Element `fire-dom-event` auslöst und darunter ein `uix`-Action-Block steht.
@@ -311,150 +313,33 @@ tap_action:
 
 Wenn ein Forge-Form-Spark die Aktion `javascript` auslöst, werden seine aktuellen Werte `data.variables` hinzugefügt. Im Code sind sie als `variables.<Feldname>` verfügbar.
 
-## `locked_action`: Aktion erst nach Code oder Bestätigung ausführen
+## `locked_action`: Aktion nach einer Sperrabfrage {#locked_action}
 
-::: info Verfügbar ab UIX 8.3.0-beta.2
-Seit 8.3.0-beta.2 verfügbar und in der stabilen Version UIX 8.4.0 enthalten.
-:::
-
-`locked_action` führt eine normale Home-Assistant-Action erst aus, nachdem der aktuelle Benutzer die konfigurierte Sperre passiert hat. Das eignet sich beispielsweise für Neustarts, Tore oder wichtige Einstellungen, ohne die gesamte Karte in einen Forge Lock zu hüllen.
+`locked_action` führt eine normale HA-Frontend-Aktion nach erfolgreicher Frontend- oder sicherer Sperrabfrage aus. Definiere eine [sichere Sperre](../forge/sparks/lock.md#define-secure-locks) und referenziere ihre ID:
 
 ```yaml
-type: button
-name: Home Assistant neu starten
 tap_action:
   action: fire-dom-event
   uix:
     action: locked_action
     data:
-      locks:
-        - code: 1234
-          admins: true
+      secure_locks: household
       locked_action:
-        action: perform-action
-        perform_action: homeassistant.restart
+        action: toggle
 ```
 
-::: warning Schutz vor versehentlicher Bedienung
-Die Sperre wirkt im Frontend und ist keine Berechtigungsgrenze. Wer das Dashboard bearbeiten oder seine geladene Konfiguration untersuchen kann, sieht den Code und die geschützte Action. Für Zugriffsschutz sind Home-Assistant-Berechtigungen und serverseitige Kontrollen erforderlich.
-:::
+`secure_locks` akzeptiert eine ID oder eine geordnete Liste. Alternativ nimmt `locks` Frontend-Sperrobjekte mit optionalem `permissive` an. Kombiniere diese beiden Schlüssel nicht. `code_dialog` passt die Abfragetexte an; `entity` liefert die Zielentität für die verschachtelte Aktion. UIX führt die Frontend-Aktion erst nach der Prüfung aus. HA-Berechtigungen gelten weiterhin; die Bediensperre verhindert keine anderweitig erlaubten API-Aufrufe.
 
-### Konfiguration
+### Ersetzungen in Aktionsdaten {#action-data-substitutions}
 
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `locked_action` | object | — | **Pflicht:** Home-Assistant-Action nach bestandener Sperre. |
-| `locks` | list | `[]` | Geordnete Liste der Sperreinträge; siehe [Zuordnung](#zuordnung-der-sperren). |
-| `permissive` | boolean | `false` | Bei `true` dürfen Benutzer ohne passenden Eintrag die Aktion ausführen. |
-| `entity` | string | — | Entity-ID für eine verschachtelte Action, die eine Karten-Entity verwendet. |
-| `code_dialog` | object | — | Beschriftungen für die Code-/Passphrase-Abfrage. |
-| `id` | string oder number | — | Stabile Kennung für Fehlversuche und Sperrzeiten; bei `retry_delay` oder `max_retries` dringend empfohlen. Pro geschützter Action eine eigene ID verwenden. |
-
-`locked_action` akzeptiert normale Home-Assistant-Action-Objekte, darunter `perform-action`, `toggle`, `more-info`, `navigate` und `fire-dom-event`.
-
-### Ersetzungen in Aktionsdaten
-
-Sperraktionen können Laufzeitwerte in `data:` einsetzen. Dies ist keine Template-Auswertung: Verwende einen exakten `$uix.*`-Token als Datenwert, nicht `{{ }}` oder einen Token innerhalb eines längeren Textes. UIX ersetzt rekursiv Werte in Objekten und Listen und erhält ihren Datentyp. Normale Strings bleiben unverändert; Aktionsnamen, Ziele und Datenschlüssel werden nicht ersetzt.
+Die Frontend-`locked_action` und `unlocked_action` einer Forge-/Broker-Sperre ersetzen exakte `$uix.*`-Werte rekursiv in `data`-Mappings und Listen. Andere Strings, Aktionsnamen, Ziele und Datenschlüssel bleiben unverändert.
 
 | Token | Wert |
 | --- | --- |
-| `$uix.user` oder `$uix.user.name` | Name des aktuellen HA-Benutzers; `null`, wenn nicht verfügbar. |
-| `$uix.user.id` | Stabile Benutzer-ID; `null`, wenn nicht verfügbar. |
-| `$uix.user.is_admin` | Boolean: Ist der aktuelle Benutzer Administrator? |
-| `$uix.retry` oder `$uix.retry.count` | Fehlversuchszähler ab 1; bei erfolgreicher `locked_action` ist er `0`. |
-| `$uix.browser` oder `$uix.browser_id` | Browser-Mod-ID, `CAST` bei einer Cast-Sitzung oder `null`, wenn beides fehlt. |
+| `$uix.user` oder `$uix.user.name` | Aktueller HA-Benutzername oder `null`. |
+| `$uix.user.id` | Benutzer-ID oder `null`. |
+| `$uix.user.is_admin` | Ist der Benutzer Administrator? |
+| `$uix.retry` oder `$uix.retry.count` | Bei erfolgreicher Entsperrung `0`. |
+| `$uix.browser` oder `$uix.browser_id` | Browser-Mod-ID, `CAST` oder `null`. |
 
-Die Ersetzungen gelten für `retry_action`, `failed_action`, `locked_action` und `unlocked_action` des Forge Lock Sparks. So kann eine verschachtelte `perform-action` nützliche Script-Felder ohne zusätzliche UIX-Template-Syntax übergeben.
-
-### Zuordnung der Sperren
-
-`locks` wird in Reihenfolge geprüft. Der erste passende aktive Eintrag bestimmt die Abfrage. Passt kein aktiver Eintrag, erlaubt der erste passende Eintrag mit `active: false` die Aktion ohne Abfrage.
-
-| Konfiguration | Passende Benutzer |
-| --- | --- |
-| `users` vorhanden | Benutzer mit einem Namen in der Liste; mit `admins: true` zusätzlich alle Administratoren. |
-| Ohne `users` | Alle Nicht-Administratoren außer den unter `except` genannten Benutzern. |
-| Ohne `users`, mit `admins: true` | Alle Benutzer außer den unter `except` genannten Benutzern. |
-
-`admins` erweitert die Zuordnung: Ohne diese Option sind Administratoren ausgeschlossen, sofern sie nicht in `users` stehen. Passt kein Sperreintrag, erlaubt `permissive: true` die Aktion. Beim Standard `permissive: false` umgehen Administratoren die Bediensperre; Nicht-Administratoren dürfen die Aktion nicht ausführen.
-
-### Schlüssel eines Sperreintrags
-
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `active` | boolean | `true` | `false` erlaubt passenden Benutzern die Aktion ohne Abfrage. |
-| `code` | string oder number | — | Einzugebender Code. Rein numerische Codes öffnen den HA-Ziffernblock, andere Werte ein Passwortfeld. |
-| `pin` | string oder number | — | Alias für `code`. |
-| `confirmation` | string, boolean oder object | — | Bestätigung nach einer eventuellen Code-Abfrage. `true` verwendet den HA-Standardtext; ein String eigenen Text, ein Objekt `title` und `text`. |
-| `users` | Liste von Strings | — | Namen der Benutzer, für die der Eintrag gilt. |
-| `admins` | boolean | `false` | Bezieht zusätzlich Administratoren ein; ohne `users` gilt der Eintrag dadurch für alle Benutzer. |
-| `except` | Liste von Strings | — | Ausgenommene Benutzernamen bei Einträgen ohne `users`. |
-| `retry_delay` | number oder string | — | Wartezeit nach falschem Code; Zahl in Millisekunden oder String mit Einheit, etwa `"10s"`. |
-| `max_retries` | number | — | Erlaubte Fehlversuche vor der längeren Sperre. |
-| `max_retries_delay` | number oder string | `30000` | Sperrdauer nach `max_retries`; Millisekunden oder etwa `"30s"` / `"5m"`. |
-| `retry_action` | object | — | Normale Home-Assistant-Action nach jeder falschen Codeeingabe. |
-| `failed_action` | object | — | Normale Home-Assistant-Action beim Erreichen von `max_retries`. |
-
-Ab UIX 9.2.0 wird `retry_action` nach jeder falschen Eingabe ausgeführt. Erreicht diese `max_retries`, folgt `failed_action`. Beide nehmen normale Home-Assistant-Action-Objekte an, etwa `perform-action` zum Aufruf eines Scripts oder Benachrichtigungsdienstes. Die früheren `retry_event` / `failed_event` sind in UIX 9.2.0 ersetzt.
-
-### Code-Dialog
-
-Mit `code_dialog` werden die Texte für Code- und Passphrase-Abfragen angepasst:
-
-| Schlüssel | Typ | Standard | Beschreibung |
-| --- | --- | --- | --- |
-| `title` | string | Home-Assistant-Standard | Dialogtitel. |
-| `submit_text` | string | Home-Assistant-Standard | Beschriftung der Bestätigungsschaltfläche. |
-| `cancel_text` | string | Home-Assistant-Standard | Beschriftung der Abbruchschaltfläche. |
-
-### Fehlversuche und Sperrzeiten
-
-Fehlversuche bleiben in der aktuellen Browser-Session gespeichert. Eine explizite `id` erhält die Zuordnung auch dann, wenn ein Template oder eine Custom Card das Bedienelement neu erzeugt. Gleiche IDs teilen denselben Fehlversuchszähler; verschiedene geschützte Aktionen sollten deshalb verschiedene IDs haben.
-
-```yaml
-tap_action:
-  action: fire-dom-event
-  uix:
-    action: locked_action
-    data:
-      id: restart-home-assistant
-      code_dialog:
-        title: Administrator-PIN eingeben
-        submit_text: Neu starten
-      locks:
-        - code: 1234
-          admins: true
-          max_retries: 3
-          max_retries_delay: 5m
-          retry_action:
-            action: perform-action
-            perform_action: script.notify_uix_lock_attempt
-            data:
-              user: "$uix.user"
-              retry: "$uix.retry"
-              browser_id: "$uix.browser_id"
-      locked_action:
-        action: perform-action
-        perform_action: homeassistant.restart
-```
-
-Definiere das Script in Home Assistant und ersetze `mobile_app_your_phone` durch die Notify-Action deiner Mobil-App. Die folgenden `{{ }}`-Ausdrücke sind normale HA-Script-Templates, keine UIX-Ersetzungen.
-
-```yaml
-script:
-  notify_uix_lock_attempt:
-    alias: Notify UIX Lock Attempt
-    fields:
-      user:
-        required: true
-      retry:
-        required: true
-      browser_id:
-        required: false
-    sequence:
-      - action: notify.mobile_app_your_phone
-        data:
-          title: UIX lock attempt
-          message: >-
-            {{ user }} entered an incorrect code (attempt {{ retry }}) from {{ browser_id or "an unknown browser" }}.
-```
+Wiederholungs- und Fehleraktionen sicherer Sperren verwenden stattdessen [native Home-Assistant-Templates](../forge/sparks/lock.md#retry-actions).

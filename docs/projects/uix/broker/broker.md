@@ -2,6 +2,8 @@
 title: Broker
 description: UIX-Broker-Interaktionen konfigurieren und Konfigurationsquellen verwalten.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/broker.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # UIX Broker
 
 ::: info Versionsstand
@@ -87,7 +89,7 @@ uix_broker:
 
 Über **Manage Broker files** können Dateien registriert, entfernt oder neu geladen werden. Pfade dürfen absolut sein oder relativ zum Home-Assistant-Konfigurationsverzeichnis liegen. Dateien werden in Registrierungsreihenfolge gelesen, danach werden über die UI konfigurierte Interaktionen angehängt. Alle Interaktionen werden als eine Liste an verbundene Browser ausgeliefert.
 
-YAML-Dateien nutzen dieselbe Home-Assistant-YAML-Auflösung wie Foundries, inklusive `!include` und `!secret`. Die Aktion **UIX Broker** unter **Tools -> YAML** lädt registrierte Broker-Dateien neu und meldet Datei-Fehler. Bei YAML-Dashboards lädt auch die eingebaute **Refresh**-Aktion registrierte Broker-Dateien neu.
+Registrierte YAML-Dateien unterstützen `!include` und `!uix_param` im Verzeichnis der registrierten Datei und seinen Unterverzeichnissen. `!uix_param` trennt wiederverwendbare Konfiguration, hält ihre Werte aber nicht geheim: Sie werden an verbundene Benutzer übertragen. `!secret` und `!env_var` sind blockiert. Siehe [Parameter und YAML-Sicherheit](../forge/foundries.md#parameters-in-a-separate-file). **UIX Broker** unter **Entwicklerwerkzeuge → YAML** lädt registrierte Dateien neu und meldet Fehler; bei YAML-Dashboards lädt auch **Refresh** diese Dateien neu.
 
 ## Synchrone und asynchrone Ausführung
 

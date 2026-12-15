@@ -2,6 +2,8 @@
 title: Directives
 description: "Appliquer des opérations déclaratives UIX Broker à un élément sélectionné."
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/directives.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Directives
 
 Les directives s'exécutent une par une après que toutes les règles de l'interaction correspondent. Chaque directive effectue une opération configurée, en utilisant l'ancre d'interaction par défaut ou une ancre de directive explicitement sélectionnée si elle est prise en charge. À l'exception de `block`, une directive peut également avoir son propre `rules` ; la directive ne s'exécute que lorsque toutes correspondent, sinon Broker l'ignore et passe à la directive suivante.
@@ -397,7 +399,7 @@ L'info-bulle est insérée comme élément frère de sa cible. Définissez les v
 
 ## Verrou {#lock}
 
-`lock` superpose une protection à l’ancre jusqu’à ce que l’utilisateur termine la vérification PIN, phrase secrète ou confirmation. Correspondance d’accès, tentatives, icônes et variables `--uix-lock-*` sont celles du [Lock Spark](../forge/sparks/lock).
+La directive recouvre l’ancre avec un verrou du frontend ou sécurisé. Définissez d’abord `household` dans les [verrous sécurisés](../forge/sparks/lock.md#define-secure-locks).
 
 ```yaml
 - type: lock
@@ -406,27 +408,27 @@ L'info-bulle est insérée comme élément frère de sa cible. Définissez les v
   entity: light.living_room
   unlocked_action:
     action: toggle
-  locks:
-    - code: 1234
-      admins: true
+  secure_locks: household
 ```
 
-La cible par défaut est l’ancre de directive. `for` choisit un descendant relatif ; `for: previous` reprend l’élément créé immédiatement avant par `button`, `badge` ou `tile-icon`. `anchor` change la racine de recherche de `for`.
-
-`locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` et `icon_size` ont le même sens que dans le Spark. À partir d’UIX 9.2.0, les règles acceptent `retry_action` après chaque code incorrect et `failed_action` lorsque `max_retries` est atteint. Ce sont des objets d’action Home Assistant classiques. À la dernière tentative incorrecte, `retry_action` est exécutée avant `failed_action`. Pour les valeurs d’exécution dans `data`, voir les [substitutions dans les données](../extras/uix-actions.md#action-data-substitutions).
-
-`unlocked_action` est facultatif : les actions HA normales utilisent `entity` ; `element_tap`, `element_hold` et `element_double_tap` déclenchent l’action correspondante depuis la `config` de l’élément lorsqu’elle existe.
-
-`style` est une table plate de propriétés CSS sur le verrou généré. Les variables CSS sont généralement préférables car elles restent actives pendant les transitions verrouillé, déverrouillé et bloqué. `uix` applique UIX Styling à l’overlay de type `uix-broker-lock` ; les réglages résolus sont disponibles comme `config`, les résultats précédents comme `directive`.
+La cible par défaut est l’ancre de la directive. `for` sélectionne un descendant, `for: previous` l’élément créé juste avant ; `anchor` change la racine de sélection.
 
 ```yaml
 - type: button
   icon: mdi:account
 - type: lock
   for: previous
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
+```
+
+`locks`, `secure_locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position` et `icon_size` suivent le [Spark Lock](../forge/sparks/lock.md). Ne configurez pas les deux types de verrous ensemble. Les verrous sécurisés acceptent `retry_action` et `failed_action` sur le backend ; voir les [tentatives incorrectes](../forge/sparks/lock.md#retry-actions).
+
+`unlocked_action` est facultatif. Les actions HA ordinaires utilisent `entity` ; `element_tap`, `element_hold` et `element_double_tap` déclenchent l’action correspondante de la configuration de l’élément si elle existe. Le verrou ne remplace pas les autorisations HA.
+
+`uix` personnalise la superposition avec le type UIX `uix-broker-lock`. `config` contient la configuration résolue de la directive.
+
+```yaml
+- type: lock
   style:
     "--uix-lock-background": rgba(0, 0, 0, 0.25)
     "--uix-lock-icon-size": 20px
@@ -658,9 +660,7 @@ Sans `after`/`before`, le badge est inséré après l’ancre de la directive.
   icon: mdi:account
 - type: lock
   for: previous
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
 ```
 
 ### Styliser la superposition de verrouillage
@@ -669,13 +669,11 @@ Le type UIX est `uix-broker-lock`. Les paramètres résolus sont disponibles dan
 
 ```yaml
 - type: lock
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
   uix:
     style: |
       :host {
-        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.locks else 'transparent' }};
+        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.secure_locks else 'transparent' }};
       }
 ```
 

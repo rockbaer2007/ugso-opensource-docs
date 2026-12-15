@@ -2,6 +2,8 @@
 title: UIX Forge
 description: "Configuration de UIX Forge : macros, billets, imbrication des modèles et styles UIX."
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/forge.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # UIX Forge
 
 ## Stratégies depuis 9.2.0 {#strategies}
@@ -1741,3 +1743,8 @@ strategy:
       type: markdown
       content: Last updated {{ now() }}
 ```
+
+
+## Verrous sécurisés et sécurité YAML
+
+Forge accepte les `locks` du frontend et les `secure_locks` privés nommés. Voir la [configuration et la migration](sparks/lock.md#define-secure-locks). Consultez la [sécurité YAML](foundries.md#yaml-security) avant d’utiliser des includes ou des valeurs privées, y compris dans l’onglet Foundry et l’éditeur YAML des sparks.

@@ -57,8 +57,8 @@ def main():
                     raise SystemExit(f"Context examples differ from canonical English: {locale}/{path}")
                 if "&{.parentNode.host._entry.platform='group'} ha-more-info-info $" not in text or '`hass`' not in text:
                     raise SystemExit(f"Missing context host path or hass prerequisite: {locale}/{path}")
-                if text.count('::: info\n') < 2 or text.count('9.2.0') < 2 or '9.2.0-beta.' in text:
-                    raise SystemExit(f"Missing stable 9.2.0 availability notices: {locale}/{path}")
+                if '10.1.0-beta.0' not in text or '`relative_time`' not in text:
+                    raise SystemExit(f"Missing relative-time preview notice: {locale}/{path}")
             if path == "broker/rules.md":
                 # These canonical examples use indented code, not fenced blocks.
                 # Guard keys and values independently of translated prose/hash approval.
@@ -87,8 +87,8 @@ def main():
             if previous and previous_pages.get(path, {}).get(locale + "_sha256") != item[locale + "_sha256"]:
                 raise SystemExit(f"Translation changed since the recorded review: {locale}/{path}")
         result.append(item)
-    if len(result) != 69:
-        raise SystemExit("Expected the reviewed 69 canonical source pages")
+    if len(result) != 70:
+        raise SystemExit("Expected 69 stable pages and the Alert preview page")
     if args.write:
         RECORD.write_text(json.dumps({
             "reviewed_at": date.fromisoformat(args.review_date).isoformat() if args.review_date else date.today().isoformat(),

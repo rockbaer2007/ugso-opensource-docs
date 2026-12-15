@@ -3,7 +3,7 @@ title: Directives
 description: Apply declarative UIX Broker operations to a selected element.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **9.2.0**, revision [2f85e9c](https://github.com/Lint-Free-Technology/uix/commit/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c), reviewed 2026-12-03. Stable baseline on this site: **9.2.0**. Requires Home Assistant 2026.12.0 or later. Markup and obsolete beta availability notices adapted for this stable release; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Directives
 
@@ -525,9 +525,7 @@ The tooltip is inserted as a sibling of its target. Set the `--uix-tooltip-*` CS
   entity: light.living_room
   unlocked_action:
     action: toggle
-  locks:
-    - code: 1234
-      admins: true
+  secure_locks: household
 ```
 
 The directive anchor is the locked element by default. Set `for` to a relative selector to lock a descendant, or use `for: previous` directly after an element-producing directive such as `button`, `badge`, or `tile-icon`.
@@ -537,12 +535,10 @@ The directive anchor is the locked element by default. Set `for` to a relative s
   icon: mdi:account
 - type: lock
   for: previous
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
 ```
 
-Use `anchor` to change the directive's root for `for` selectors. `locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position`, and `icon_size` have the same meaning as the Forge lock spark. Lock entries can also set `retry_action` and `failed_action`, which run ordinary Home Assistant actions after a wrong code and when a wrong code reaches `max_retries`, respectively. On the final wrong code, `retry_action` runs before `failed_action`.
+Use `anchor` to change the directive's root for `for` selectors. `locks`, `secure_locks`, `permissive`, `code_dialog`, `action`, `duration`, `icon_locked`, `icon_unlocked`, `icon_locked_color`, `icon_unlocked_color`, `icon_position`, and `icon_size` have the same meaning as the Forge lock spark. Secure lock definitions can set `retry_action` and `failed_action`; see [retry actions](../forge/sparks/lock.md#retry-actions).
 
 `unlocked_action` is optional. A normal Home Assistant action runs against `entity`; `element_tap`, `element_hold`, and `element_double_tap` dispatch the corresponding action from the locked element's `config` when it has one.
 
@@ -560,13 +556,11 @@ Use `uix` for UIX Styling on the generated overlay. Its UIX type is `uix-broker-
 
 ```yaml
 - type: lock
-  locks:
-    - confirmation: true
-      admins: true
+  secure_locks: household
   uix:
     style: |
       :host {
-        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.locks else 'transparent' }};
+        --uix-lock-background: {{ 'rgba(0, 0, 0, 0.35)' if config.secure_locks else 'transparent' }};
       }
 ```
 
