@@ -4,6 +4,8 @@ description: Edit templates visually using the function-plan canvas and save saf
 ---
 # HA template editor
 
+Current corrected version: **0.1.156**. Imported icon names are restricted to known helper types, superseding 0.1.155. Projects and options are preserved.
+
 ## Templates and helpers from 0.1.155
 
 The package tree also lists `input_datetime`, `input_number`, `input_boolean`,
@@ -33,7 +35,7 @@ Still open: `input_select`, `input_button`, `counter`, `schedule`, `group`, furt
 actual template types and graphical fields for attributes, triggers/actions and
 delays. Existing sensor/binary-sensor options remain accessible in full YAML.
 
-[0.1.155 update with ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+[0.1.156 update with ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
 
 ## Graphical templates since 0.1.153
 

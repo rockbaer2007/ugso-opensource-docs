@@ -4,6 +4,8 @@ description: Vorlagen grafisch wie im Funktionsplan bearbeiten und sicher in Tem
 ---
 # HA-Template-Editor
 
+Aktueller korrigierter Stand: **0.1.156**. Importierte Symbolnamen sind auf bekannte Helfer-Typen begrenzt; 0.1.155 wird dadurch ersetzt. Projekte und Optionen bleiben erhalten.
+
 ## Templates und Helfer ab 0.1.155
 
 Der Package-Baum zeigt jetzt auch `input_datetime`, `input_number`, `input_boolean`,
@@ -35,7 +37,7 @@ Noch offen sind `input_select`, `input_button`, `counter`, `schedule`, `group`, 
 echte Template-Typen und grafische Felder für Attribute, Trigger/Aktionen und Verzögerungen.
 Vorhandene Sensor-/Binärsensor-Optionen bleiben im vollständigen YAML zugänglich.
 
-[Update 0.1.155 mit ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+[Update 0.1.156 mit ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
 
 ## Grafische Templates seit 0.1.153
 

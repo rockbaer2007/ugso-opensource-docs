@@ -7786,9 +7786,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.155 DE/EN/FR section against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
-      "source_sha256": "428b8a8dac9e570f00be193e713b152d6cb66ef039638b9b023f2c10732fc9ba",
-      "target_sha256": "25ce39eae3ce6bd517f3ffab1c3de1e78b2859efebf1a093b937b87ecbf795ad"
+      "revalidation_note": "Reviewed 0.1.155/0.1.156 DE/EN/FR sections against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, imported icon whitelist, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
+      "source_sha256": "f6bd03592f8d178179cfcb7aa6436330b9627c0c7e1caff4326928cb6c736af3",
+      "target_sha256": "21fe18727bd9469154383e03506a160fbefdd5c549c0f63938b21b7763425ec4"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -7802,9 +7802,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.155 DE/EN/FR section against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
-      "source_sha256": "428b8a8dac9e570f00be193e713b152d6cb66ef039638b9b023f2c10732fc9ba",
-      "target_sha256": "bc32c889ac822f53cd24877fb67cee166fa15d93981233b71c6a04628d96068d"
+      "revalidation_note": "Reviewed 0.1.155/0.1.156 DE/EN/FR sections against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, imported icon whitelist, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
+      "source_sha256": "f6bd03592f8d178179cfcb7aa6436330b9627c0c7e1caff4326928cb6c736af3",
+      "target_sha256": "6b171be4f69d62fa6be36c46ab036bbca60f397bd2c19c2d83b9520bfa52d975"
     }
   ]
 }

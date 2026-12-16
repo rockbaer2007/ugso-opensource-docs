@@ -4,6 +4,8 @@ description: Modifier les templates graphiquement et enregistrer dans les fichie
 ---
 # Éditeur de templates HA
 
+Version corrigée actuelle : **0.1.156**. Les noms d’icônes importés sont limités aux types d’assistants connus ; cette version remplace 0.1.155. Projets et options conservés.
+
 ## Modèles et assistants depuis 0.1.155
 
 L’arbre des packages affiche également `input_datetime`, `input_number`,
@@ -36,7 +38,7 @@ installation ni modification HA pour cette version. Le test .193 ci-dessous conc
 template et champs graphiques pour attributs, déclencheurs/actions et délais. Les
 options existantes des capteurs/binaires restent accessibles dans le YAML complet.
 
-[Mise à jour 0.1.155 avec ZIP et rapport](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+[Mise à jour 0.1.156 avec ZIP et rapport](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
 
 ## Templates graphiques depuis 0.1.153
 
