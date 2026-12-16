@@ -8,6 +8,8 @@ Arrêt et redémarrage attendent la sortie du processus isolé ; résultats et r
 
 Les points JSON apparaissent comme `JSON → input_text`, sans inventer un type d’assistant HA. JSON initial valide compacté à 255 caractères et 20 niveaux maximum. Valeur invalide, absente ou trop grande : création automatique bloquée. Pour davantage de données, utiliser MQTT/attributs ou stockage externe. Sérialiser explicitement les objets avant écriture et analyser le texte lu si nécessaire. Aucune conversion automatique de toutes les commandes suivantes ni extension d’autorisations ; projets et ID conservés.
 
+Test réussi sur .193 avec HA 2026.12.2 : arrêt/redémarrage a empêché l’ancienne écriture ; la nouvelle exécution a écrit 75 une fois après une pause calculée et est restée à 75 après l’ancienne échéance. Blockly a journalisé PAUSE_OK, TIMEOUT_OK et INTERVAL_OK. Assistant texte JSON compact créé, deux références associées et même texte lu en direct ; valeurs invalides ou trop grandes bloquées. Objets de test supprimés, contrôle HA final réussi. Les 86 projets, cinq dossiers, fichiers YAML initiaux et options restent inchangés ; écriture des templates désactivée. 309 tests Node, 74 tests Python et CI conteneur réussis.
+
 [DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ## Connexion HA partagée et disponibilité · 0.1.152 {#shared-ha}

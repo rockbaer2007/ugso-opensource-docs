@@ -22,6 +22,8 @@ Projektstopp und Neustart warten auf das Ende des isolierten Workers; alte Antwo
 
 JSON-Datenpunkte erscheinen als `JSON → input_text`, nicht als eigener HA-Helfertyp. Ein gültiger Startwert wird kompakt mit maximal 255 Zeichen und 20 Verschachtelungsebenen gespeichert. Fehlerhafte, fehlende oder größere Werte sperren die automatische Helferanlage. Für größere Daten MQTT/Attribute oder eine externe Speicherung nutzen. Objekte ausdrücklich vor dem Schreiben in JSON-Text umwandeln, gelesenen Text bei Bedarf parsen. Keine automatische Konvertierung aller Folgebefehle oder Erweiterung von Freigaben; bestehende Projekte und IDs bleiben erhalten.
 
+Auf .193 unter HA 2026.12.2 erfolgreich geprüft: Stopp/Neustart verhinderte den alten Timer-Schreibzugriff; der neue Lauf schrieb nach berechneter Pause einmal 75 und blieb auch nach der alten Frist bei 75. Blockly lieferte PAUSE_OK, TIMEOUT_OK und INTERVAL_OK. JSON-Helfer mit kompaktem Startwert angelegt, beide Fundstellen zugeordnet und derselbe Text live gelesen; ungültige und zu große Werte sperrten die Anlage. Eigene Tests bereinigt, HA-Prüfung erfolgreich. Alle 86 Projekte, fünf Ordner, ursprünglichen YAML-Dateien und Optionen unverändert; Template-Schreibfreigabe bleibt aus. 309 Node- und 74 Python-Tests sowie Container-CI erfolgreich.
+
 [DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ### Entitätsverwendung, AVG und PLAUS · 0.1.160

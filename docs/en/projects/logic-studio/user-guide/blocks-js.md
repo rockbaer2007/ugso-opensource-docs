@@ -8,6 +8,8 @@ Project stop/restart waits for the isolated worker to exit; stale results and re
 
 JSON points appear as `JSON → input_text`, not a separate HA helper type. Valid initial JSON is compacted to at most 255 characters and 20 nesting levels. Invalid, missing or larger values prevent automatic helper creation. Use MQTT/attributes or external storage for larger data. Explicitly serialize objects before writes and parse read text when needed. No automatic conversion of all later commands or permission expansion; existing projects and IDs remain intact.
 
+Successfully tested on .193 with HA 2026.12.2: stop/restart prevented the old timer write; the new run wrote 75 once after a calculated pause and stayed at 75 beyond the old deadline. Blockly logged PAUSE_OK, TIMEOUT_OK and INTERVAL_OK. Created a compact JSON text helper, mapped both references and read the same text live; invalid and oversized values blocked creation. Own tests removed, final HA configuration check passed. All 86 projects, five folders, original YAML files and options unchanged; template write permission remains off. 309 Node and 74 Python tests plus container CI passed.
+
 [DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ## Shared HA connection and readiness · 0.1.152 {#shared-ha}
