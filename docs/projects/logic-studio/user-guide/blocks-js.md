@@ -1,5 +1,18 @@
 # Blocks JS
 
+## Gemeinsame HA-Verbindung und Bereitschaft · 0.1.152 {#shared-ha}
+
+Die App hält auch ohne laufende Projekte eine gemeinsame HA-WebSocket-Verbindung. JavaScript, TypeScript, Blocks JS, Funktionsplan und Sensorzustand-Brücke teilen Zustände und Bereitschaftsprüfung. Projekte verbinden sich erst nach HA `RUNNING` und dem vollständigen ersten Zustandsabbild. **Beim Projektstart** prüft benötigte Entitäten weiterhin zusätzlich; `unknown`, `unavailable` und fehlende Werte warten, `off` und `0` sind gültig.
+
+Jedes Projekt bleibt getrennt. Projektstopp beendet die gemeinsame Verbindung nicht. Nach Trennung werden Zustände und Abonnements erneuert; unbestätigte Schaltbefehle werden nicht automatisch wiederholt. Ein erfolgreicher Projektstart wird nicht nochmals ausgeführt.
+
+Projekte, IDs, Ordner, Optionen, Freigaben und Autostart-Auswahl bleiben erhalten. Die linke Statusanzeige ist DE/EN/FR. Einzelne REST-Anfragen bleiben unverändert; native Blocks-A-Automationen laufen weiter in HA.
+
+<!-- shared-ha-live-result -->
+Im finalen Stand 0.1.153 auf .193 unter HA 2026.12.2 geprüft: zentrale HA-Bereitschaft ohne laufende Projekte und nach App-Neuaufbau. Lokale Mehrprozess-, Start-, Rechte- und Wiederverbindungstests erfolgreich; bisherige Projekte, Optionen und Autostart-Auswahl erhalten.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/shared-ha.md) · [ZIP 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
+
 ## Sensorzustand und sicherer Projektstart · 0.1.151 {#startup-ready}
 
 **Zusätzlich unter HA Core 2026.12.0 auf .193 geprüft:** nach neuer Vollsicherung aktualisiert; Core meldet RUNNING. STATE_OUT schreibt 33.25 W mit erhaltenen Attributen, HA_READY ist wahr, PROJECT_START initialisiert auch nach App-Neustart von -1 auf 33.25. Alle 81 bisherigen Projekte, Ordner und Optionen unverändert; Beispiel anschließend gestoppt, Autostart aus.

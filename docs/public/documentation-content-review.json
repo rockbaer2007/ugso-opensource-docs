@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-12-15",
+  "reviewed_at": "2026-12-16",
   "coverage": {
-    "en": 191,
-    "fr": 225
+    "en": 192,
+    "fr": 226
   },
   "scope": "408 locale files previously displayed only as Content present. Full-file structural/technical comparison: versions, fenced examples, inline identifiers and Markdown external reference differences; manual triage of all reported differences; local page/image resolution and targeted prose language screening. Built HTML references, anchors, images and downloads are checked by check-content-review.py --built.",
   "limitations": [
@@ -3893,9 +3893,9 @@
       "source": "projects/logic-studio/index.md",
       "target": "en/projects/logic-studio/index.md",
       "locale": "en",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "550581caeb0872b220bfc85843c2a2fff1c2c149f417b9eef92acca1fe019bc7",
-      "target_sha256": "ab585b17a70b3b6eeeea5e85748a4fca41c7d2478d84d2732395681b344139af",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "7d6118237c18859251fa8a26f72266ba116067deaaa0c906661bd6788759af0f",
+      "target_sha256": "d342da727ea7ec7ed545cf28e4c8bf95a4195281e888c1ae6ac390026a6aa91e",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3905,15 +3905,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/index.md",
       "target": "fr/projects/logic-studio/index.md",
       "locale": "fr",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "550581caeb0872b220bfc85843c2a2fff1c2c149f417b9eef92acca1fe019bc7",
-      "target_sha256": "a4f428c437bedb078771d0a8ef6a782596caab71f783bfd829b833b7f4257242",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "7d6118237c18859251fa8a26f72266ba116067deaaa0c906661bd6788759af0f",
+      "target_sha256": "7aebb4894b1378c8655cd2f9f5a6af2334876b5de0f5ba072a8feb352c27a5ea",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -3923,7 +3923,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/user-guide.md",
@@ -4001,9 +4001,9 @@
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "target": "en/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "en",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "9c227874fd9f426c4fc50e3bc4824b034914b71dff652e7792fc3cacbc6ae626",
-      "target_sha256": "6fdea719d2944cadc9098edd5d84e38816e3d8c157c49778ad80c80488ae6fcd",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "96bcae4753efa121151483127c3371425827ac4f3b2c7fd74ae36d97259cd16c",
+      "target_sha256": "dade9ff389b4543d8cc60ea54d26d5ba8fbc723b2223bed8c608d8e9e48d5a5b",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4013,15 +4013,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/user-guide/blocks-js.md",
       "target": "fr/projects/logic-studio/user-guide/blocks-js.md",
       "locale": "fr",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "9c227874fd9f426c4fc50e3bc4824b034914b71dff652e7792fc3cacbc6ae626",
-      "target_sha256": "f3fa5c4d9fdade799f6f476cf86c99c4ba892aca64160475c9e9556d9904336b",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "96bcae4753efa121151483127c3371425827ac4f3b2c7fd74ae36d97259cd16c",
+      "target_sha256": "febfb1614e919da171779d1ef42d6b8fcfe8e754e40fcd38c19c9a219866a94d",
       "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4031,7 +4031,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed matching DE/EN/FR 0.1.148 entity selection and colour temperature: current area/device/direct-label membership, domain filter, READ-only results and 100-result bound for Blocks JS, no added WRITE permissions, native Jinja for Blocks A, empty lists, invalid data, reciprocal Kelvin/Mired conversion, inclusive integer Kelvin clamp, preserved projects/options, successful .193 JS/Blocks JS and native template results. 222 Node and 18 server tests. Catalog has 416 matching block IDs per locale and 1248 rendered SVG entries."
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/user-guide/feedback.md",
@@ -4071,9 +4071,9 @@
       "source": "projects/logic-studio/user-guide/function-plan.md",
       "target": "en/projects/logic-studio/user-guide/function-plan.md",
       "locale": "en",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "8688f96356dbb7ead73dbcc7f53e63ac762480d164a1411c01f1e02f28df24cf",
-      "target_sha256": "d1673c0f751a4fdb4f76ee9886b30149156cd1fda715ca9226817aa088e43a1b",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "be43c47aa7f826f35ea3d00d1e0306cc9e641a40cbc9c2420a52034f33f577c7",
+      "target_sha256": "066fa7292318fed49cc6145162a086aae81c67bf219a0d29d3671f63ac06e375",
       "assessment": "Reviewed 0.1.133 in DE/EN/FR against the shipped implementation and retained HA test report: sensor selection, WRITE, preserved attributes, running-app event bridge, simulated versus live execution, and independent function-plan name/folder/ID/cancel behavior. Existing documentation and historical test scope retained. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4082,15 +4082,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/user-guide/function-plan.md",
       "target": "fr/projects/logic-studio/user-guide/function-plan.md",
       "locale": "fr",
-      "reviewed_at": "2026-12-04",
-      "source_sha256": "8688f96356dbb7ead73dbcc7f53e63ac762480d164a1411c01f1e02f28df24cf",
-      "target_sha256": "f6898ac63ca9d8b49acb874c3bd29fbb5342ed574fb533dad77fbaa75f70b09a",
+      "reviewed_at": "2026-12-16",
+      "source_sha256": "be43c47aa7f826f35ea3d00d1e0306cc9e641a40cbc9c2420a52034f33f577c7",
+      "target_sha256": "aa0df1f86eda5a626d1710c7a16c0854bb1b7c9dfacad4b529abd09bc1e4e283",
       "assessment": "Reviewed 0.1.133 in DE/EN/FR against the shipped implementation and retained HA test report: sensor selection, WRITE, preserved attributes, running-app event bridge, simulated versus live execution, and independent function-plan name/folder/ID/cancel behavior. Existing documentation and historical test scope retained. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4099,7 +4100,8 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained."
     },
     {
       "source": "projects/logic-studio/user-guide/ha-yaml.md",
@@ -7770,6 +7772,38 @@
       "corrections": "active:false fallback clarified to agree with the canonical matching rules; entry heading translated. German reference clarified too.",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+    },
+    {
+      "source": "projects/logic-studio/user-guide/templates.md",
+      "target": "en/projects/logic-studio/user-guide/templates.md",
+      "locale": "en",
+      "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
+      "language_scope": "Technical and reference comparison with localized prose reviewed; not blanket linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "reviewed_at": "2026-12-16",
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained.",
+      "source_sha256": "66959d583b2f7aee374ed3ab257a62186b0beb6c7a326a866249add27000887a",
+      "target_sha256": "a32997be048cc3e5da0aee74dea0a544efa64ddbe6ba9abd00e5111f27ef3002"
+    },
+    {
+      "source": "projects/logic-studio/user-guide/templates.md",
+      "target": "fr/projects/logic-studio/user-guide/templates.md",
+      "locale": "fr",
+      "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
+      "language_scope": "Technical and reference comparison with localized prose reviewed; not blanket linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "reviewed_at": "2026-12-16",
+      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained.",
+      "source_sha256": "66959d583b2f7aee374ed3ab257a62186b0beb6c7a326a866249add27000887a",
+      "target_sha256": "eac0a20a8bddabeca283b661caa919a16876471881a788163258918204d735e2"
     }
   ]
 }

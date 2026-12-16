@@ -1,5 +1,18 @@
 # Plan fonctionnel
 
+## Connexion HA partagée et disponibilité · 0.1.152 {#shared-ha}
+
+L’application maintient une connexion WebSocket HA partagée, même sans projet actif. JavaScript, TypeScript, Blocks JS, les plans fonctionnels et la passerelle d’état des capteurs partagent états et contrôle de disponibilité. Les projets se connectent après HA `RUNNING` et l’instantané initial complet. **Au démarrage du projet** contrôle aussi les entités nécessaires ; les états absents, `unknown` et `unavailable` attendent, tandis que `off` et `0` sont valides.
+
+Les projets restent isolés. Arrêter un projet ne ferme pas la connexion partagée. La reconnexion recharge états et abonnements ; les commandes non confirmées ne sont pas renvoyées automatiquement. Une action de démarrage réussie n’est pas exécutée une seconde fois.
+
+Projets, identifiants, dossiers, options, autorisations et choix de démarrage automatique sont conservés. Le statut latéral existe en DE/EN/FR. Les requêtes REST ponctuelles restent inchangées ; les automatisations natives de Blocks A restent dans HA.
+
+<!-- shared-ha-live-result -->
+Vérifié avec la version finale 0.1.153 sur .193 sous HA 2026.12.2 : disponibilité HA partagée sans projet actif et après reconstruction de l’app. Tests locaux multiprocessus, démarrage, droits et reconnexion réussis ; projets, options et choix de démarrage automatique conservés.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/shared-ha.md) · [ZIP 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
+
 ## État du capteur et démarrage du projet · 0.1.151 {#sensorzustand-start}
 
 **Également vérifié sur .193 avec HA Core 2026.12.0 :** mise à jour après une nouvelle sauvegarde complète ; le cœur indique RUNNING. STATE_OUT écrit 33.25 W avec attributs conservés, HA_READY est vrai et PROJECT_START initialise de -1 à 33.25 après redémarrage de l’application. Les 81 projets existants, dossiers et options sont inchangés ; exemple ensuite arrêté, démarrage automatique désactivé.

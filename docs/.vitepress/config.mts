@@ -161,6 +161,7 @@ const sidebarDe = {
     { text: 'Bausteinübersicht', link: '/projects/logic-studio/block-catalog' },
     { text: 'Bedienungsanleitung', link: '/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Funktionsplan', link: '/projects/logic-studio/user-guide/function-plan' },
+      { text: 'HA-Template-Editor', link: '/projects/logic-studio/user-guide/templates' },
       { text: 'Rules', link: '/projects/logic-studio/user-guide/rules' },
       { text: 'Blocks A', link: '/projects/logic-studio/user-guide/blocks-a' },
       { text: 'Blocks JS', link: '/projects/logic-studio/user-guide/blocks-js' },
@@ -657,6 +658,7 @@ const sidebarEn = {
     { text: 'Block catalog', link: '/en/projects/logic-studio/block-catalog' },
     { text: 'User guide', link: '/en/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Function plan', link: '/en/projects/logic-studio/user-guide/function-plan' },
+      { text: 'HA template editor', link: '/en/projects/logic-studio/user-guide/templates' },
       { text: 'Rules', link: '/en/projects/logic-studio/user-guide/rules' },
       { text: 'Blocks A', link: '/en/projects/logic-studio/user-guide/blocks-a' },
       { text: 'Blocks JS', link: '/en/projects/logic-studio/user-guide/blocks-js' },
@@ -1001,6 +1003,7 @@ const sidebarFr = {
     { text: 'Catalogue des blocs', link: '/fr/projects/logic-studio/block-catalog' },
     { text: 'Guide d’utilisation', link: '/fr/projects/logic-studio/user-guide', collapsed: false, items: [
       { text: 'Plan fonctionnel', link: '/fr/projects/logic-studio/user-guide/function-plan' },
+      { text: 'Éditeur de templates HA', link: '/fr/projects/logic-studio/user-guide/templates' },
       { text: 'Rules', link: '/fr/projects/logic-studio/user-guide/rules' },
       { text: 'Blocks A', link: '/fr/projects/logic-studio/user-guide/blocks-a' },
       { text: 'Blocks JS', link: '/fr/projects/logic-studio/user-guide/blocks-js' },

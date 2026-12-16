@@ -16,9 +16,9 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 261 | 0 | 0 | 0 |
-| EN | 261 | 0 | 0 | 6 |
-| FR | 261 | 0 | 0 | 1 |
+| DE | 262 | 0 | 0 | 0 |
+| EN | 262 | 0 | 0 | 6 |
+| FR | 262 | 0 | 0 | 1 |
 
 **Technical comparison of 2026-12-15:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
@@ -31,7 +31,7 @@ The complete JSON report records paths, SHA-256 hashes, version differences, str
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Extended comparison of 2026-11-20: 191 EN and 225 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
+**Extended comparison of 2026-11-20: 192 EN and 226 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
 
 Corrections include English prose left in French UIX concepts, macros, themes and camera backgrounds, a JavaScript syntax error in the developer example, seven anchor links and two video links. The Lock Spark active:false fallback is clarified in DE/FR. Examples, media and existing anchors are preserved.
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 257 | 4 |
-| FR | 257 | 4 |
+| EN | 258 | 4 |
+| FR | 258 | 4 |
 
 ## Complete page inventory
 
@@ -166,6 +166,7 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/logic-studio/user-guide/ha-yaml.md](/projects/logic-studio/user-guide/ha-yaml) | [Content reviewed](/en/projects/logic-studio/user-guide/ha-yaml) | [Content reviewed](/fr/projects/logic-studio/user-guide/ha-yaml) |
 | [projects/logic-studio/user-guide/javascript.md](/projects/logic-studio/user-guide/javascript) | [Content reviewed](/en/projects/logic-studio/user-guide/javascript) | [Content reviewed](/fr/projects/logic-studio/user-guide/javascript) |
 | [projects/logic-studio/user-guide/rules.md](/projects/logic-studio/user-guide/rules) | [Content reviewed](/en/projects/logic-studio/user-guide/rules) | [Content reviewed](/fr/projects/logic-studio/user-guide/rules) |
+| [projects/logic-studio/user-guide/templates.md](/projects/logic-studio/user-guide/templates) | [Content reviewed](/en/projects/logic-studio/user-guide/templates) | [Content reviewed](/fr/projects/logic-studio/user-guide/templates) |
 | [projects/logic-studio/user-guide/typescript.md](/projects/logic-studio/user-guide/typescript) | [Content reviewed](/en/projects/logic-studio/user-guide/typescript) | [Content reviewed](/fr/projects/logic-studio/user-guide/typescript) |
 | [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Content reviewed · Review signals](/en/projects/mariadb-hygiene-manager/) | [Content reviewed · Review signals](/fr/projects/mariadb-hygiene-manager/) |
 | [projects/mqtt-client/index.md](/projects/mqtt-client/) | [Content reviewed](/en/projects/mqtt-client/) | [Content reviewed](/fr/projects/mqtt-client/) |

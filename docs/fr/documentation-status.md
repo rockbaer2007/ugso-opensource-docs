@@ -16,9 +16,9 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 
 | Langue | Pages existantes | Pages absentes | Textes provisoires | Points restant à examiner |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 261 | 0 | 0 | 0 |
-| EN | 261 | 0 | 0 | 6 |
-| FR | 261 | 0 | 0 | 1 |
+| DE | 262 | 0 | 0 | 0 |
+| EN | 262 | 0 | 0 | 6 |
+| FR | 262 | 0 | 0 | 1 |
 
 **Comparaison technique du 2026-12-15 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
@@ -31,7 +31,7 @@ Le rapport JSON complet contient, pour chaque page, les chemins, empreintes SHA-
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Comparaison étendue du 20 novembre 2026 : 191 pages EN et 225 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
+**Comparaison étendue du 20 novembre 2026 : 192 pages EN et 226 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
 
 Corrections : passages anglais dans les concepts, macros, thèmes et arrière-plans caméra UIX français, erreur de syntaxe JavaScript dans l’exemple développeur, sept liens d’ancrage et deux liens vidéo. La règle de repli active:false du spark Lock est précisée en DE/FR. Les exemples, médias et ancres existants sont conservés.
 
@@ -41,8 +41,8 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 
 | Langue | Vérifié | Restant |
 | --- | ---: | ---: |
-| EN | 257 | 4 |
-| FR | 257 | 4 |
+| EN | 258 | 4 |
+| FR | 258 | 4 |
 
 ## Inventaire complet des pages
 
@@ -166,6 +166,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/logic-studio/user-guide/ha-yaml.md](/projects/logic-studio/user-guide/ha-yaml) | [Contenu vérifié](/en/projects/logic-studio/user-guide/ha-yaml) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/ha-yaml) |
 | [projects/logic-studio/user-guide/javascript.md](/projects/logic-studio/user-guide/javascript) | [Contenu vérifié](/en/projects/logic-studio/user-guide/javascript) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/javascript) |
 | [projects/logic-studio/user-guide/rules.md](/projects/logic-studio/user-guide/rules) | [Contenu vérifié](/en/projects/logic-studio/user-guide/rules) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/rules) |
+| [projects/logic-studio/user-guide/templates.md](/projects/logic-studio/user-guide/templates) | [Contenu vérifié](/en/projects/logic-studio/user-guide/templates) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/templates) |
 | [projects/logic-studio/user-guide/typescript.md](/projects/logic-studio/user-guide/typescript) | [Contenu vérifié](/en/projects/logic-studio/user-guide/typescript) | [Contenu vérifié](/fr/projects/logic-studio/user-guide/typescript) |
 | [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Contenu vérifié · Points à examiner](/en/projects/mariadb-hygiene-manager/) | [Contenu vérifié · Points à examiner](/fr/projects/mariadb-hygiene-manager/) |
 | [projects/mqtt-client/index.md](/projects/mqtt-client/) | [Contenu vérifié](/en/projects/mqtt-client/) | [Contenu vérifié](/fr/projects/mqtt-client/) |

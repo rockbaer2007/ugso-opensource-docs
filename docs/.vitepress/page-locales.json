@@ -1769,6 +1769,21 @@
     "EN": "/en/projects/logic-studio/user-guide/rules",
     "FR": "/fr/projects/logic-studio/user-guide/rules"
   },
+  "/projects/logic-studio/user-guide/templates": {
+    "DE": "/projects/logic-studio/user-guide/templates",
+    "EN": "/en/projects/logic-studio/user-guide/templates",
+    "FR": "/fr/projects/logic-studio/user-guide/templates"
+  },
+  "/en/projects/logic-studio/user-guide/templates": {
+    "DE": "/projects/logic-studio/user-guide/templates",
+    "EN": "/en/projects/logic-studio/user-guide/templates",
+    "FR": "/fr/projects/logic-studio/user-guide/templates"
+  },
+  "/fr/projects/logic-studio/user-guide/templates": {
+    "DE": "/projects/logic-studio/user-guide/templates",
+    "EN": "/en/projects/logic-studio/user-guide/templates",
+    "FR": "/fr/projects/logic-studio/user-guide/templates"
+  },
   "/projects/logic-studio/user-guide/typescript": {
     "DE": "/projects/logic-studio/user-guide/typescript",
     "EN": "/en/projects/logic-studio/user-guide/typescript",

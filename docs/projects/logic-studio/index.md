@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.151 · Sensorzustand und sicherer Projektstart.
+description: HA Logic Studio Pro 0.1.153 · Grafischer HA-Template-Editor und gemeinsame HA-Verbindung.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,32 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### HA-Template-Editor · 0.1.153
+
+Vorlagen im Stil des Funktionsplans bearbeiten: kompakter Dateibaum für Templates
+und Packages, grafische Berechnung mit 29 Bausteinen, YAML/Jinja und Live-Vorschau.
+Neue Templates lassen sich auch an bestehende Package-Dateien ohne bisherigen
+Template-Abschnitt anhängen. Dynamische Fensterhöhe, einklappbare Seitenflächen,
+separate Schreibfreigabe, Sicherung, Änderungsvorschau und HA-Konfigurationsprüfung.
+
+[Anleitung](./user-guide/templates) · [ZIP / Changelog 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
+
+<!-- template-live-result -->
+**Auf .193 unter HA 2026.12.2 erfolgreich geprüft (16.12.2026):** Include-Liste ohne `template:`-Wrapper; bestehendes Package ohne Abschnitt ergänzt; vorhandenen Abschnitt ohne Duplikat erweitert; neue Package-Datei mit genau einem Abschnitt. HA bestätigte 33.25, 41.25, 51.5 und 63.75 sowie automatische Aktualisierung von 6.25 auf 8.5. Konfliktschutz, erneutes Einlesen und DE/EN/FR geprüft. Alle 82 bisherigen Projekte, fünf Ordner und Optionen erhalten; vier eigene Beispiele ergänzt. Schreibfreigabe nach dem Test wieder aus.
+
+### Gemeinsame HA-Verbindung und Bereitschaft · 0.1.152 {#shared-ha}
+
+Die App hält auch ohne laufende Projekte eine gemeinsame HA-WebSocket-Verbindung. JavaScript, TypeScript, Blocks JS, Funktionsplan und Sensorzustand-Brücke teilen Zustände und Bereitschaftsprüfung. Projekte verbinden sich erst nach HA `RUNNING` und dem vollständigen ersten Zustandsabbild. **Beim Projektstart** prüft benötigte Entitäten weiterhin zusätzlich; `unknown`, `unavailable` und fehlende Werte warten, `off` und `0` sind gültig.
+
+Jedes Projekt bleibt getrennt. Projektstopp beendet die gemeinsame Verbindung nicht. Nach Trennung werden Zustände und Abonnements erneuert; unbestätigte Schaltbefehle werden nicht automatisch wiederholt. Ein erfolgreicher Projektstart wird nicht nochmals ausgeführt.
+
+Projekte, IDs, Ordner, Optionen, Freigaben und Autostart-Auswahl bleiben erhalten. Die linke Statusanzeige ist DE/EN/FR. Einzelne REST-Anfragen bleiben unverändert; native Blocks-A-Automationen laufen weiter in HA.
+
+<!-- shared-ha-live-result -->
+Im finalen Stand 0.1.153 auf .193 unter HA 2026.12.2 geprüft: zentrale HA-Bereitschaft ohne laufende Projekte und nach App-Neuaufbau. Lokale Mehrprozess-, Start-, Rechte- und Wiederverbindungstests erfolgreich; bisherige Projekte, Optionen und Autostart-Auswahl erhalten.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/shared-ha.md) · [ZIP 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
 
 ### Sensorzustand und sicherer Projektstart · 0.1.151
 

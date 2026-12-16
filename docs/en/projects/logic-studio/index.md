@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.151 · Sensor states and reliable project startup.
+description: HA Logic Studio Pro 0.1.153 · Visual HA template editor and shared HA connection.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,31 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### HA template editor · 0.1.153
+
+Edit templates using the function-plan canvas: compact template/package tree,
+29 calculation blocks, YAML/Jinja and live preview. Append new templates to
+existing packages without a template section. Dynamic screen height, collapsible
+panels, separate write permission, backups, exact change review and HA validation.
+
+[Guide](./user-guide/templates) · [ZIP / changelog 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
+
+<!-- template-live-result -->
+**Verified on .193 with HA 2026.12.2 (16 December 2026):** an include list without a `template:` wrapper; an existing package without the section; an existing section without duplication; and a new package with exactly one section. HA confirmed 33.25, 41.25, 51.5 and 63.75 plus automatic updates from 6.25 to 8.5. Conflict protection, source reload and DE/EN/FR verified. All 82 existing projects, five folders and options preserved; four examples added. Write permission disabled again after testing.
+
+### Shared HA connection and readiness · 0.1.152 {#shared-ha}
+
+The app maintains one shared HA WebSocket even without running projects. JavaScript, TypeScript, Blocks JS, function plans and the sensor-state bridge share states and readiness checks. Projects connect after HA `RUNNING` and the complete initial snapshot. **When project starts** still additionally checks required entities; missing states, `unknown` and `unavailable` wait, while `off` and `0` are valid.
+
+Projects remain isolated. Stopping a project does not close the shared connection. Reconnection refreshes states and subscriptions; unconfirmed commands are not automatically replayed. A successful project-start action is not run again.
+
+Projects, IDs, folders, options, permissions and autostart selections are preserved. The sidebar status supports DE/EN/FR. Individual REST requests remain unchanged; native Blocks A automations still run in HA.
+
+<!-- shared-ha-live-result -->
+Verified in the final 0.1.153 build on .193 with HA 2026.12.2: shared HA readiness without running projects and after rebuilding the app. Local multi-process, startup, permission and reconnect tests passed; existing projects, options and autostart selections preserved.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/shared-ha.md) · [ZIP 0.1.153](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.153).
 
 ### Sensor state and reliable project startup · 0.1.151
 
