@@ -4,7 +4,60 @@ description: Vorlagen grafisch wie im Funktionsplan bearbeiten und sicher in Tem
 ---
 # HA-Template-Editor
 
-Aktuelle Version: **0.1.157**. Projekte und Optionen bleiben erhalten.
+Aktuelle Version: **0.1.158**. Projekte und Optionen bleiben erhalten.
+
+## Native Sensorplattformen ab 0.1.158
+
+**Neue Logik → HA-Template** bietet zusätzlich sechs native `sensor:`-Plattformen,
+jeweils mit eigenem Symbol im Baum, Tab und Editor:
+
+| Plattform | Bearbeitbare Eigenschaften |
+|---|---|
+| `integration` | Energie aus Leistung: Quelle, Rundung, Integrationsmethode, maximales Intervall; Einheit bei neuen Sensoren |
+| `derivative` | Änderungsrate: Quelle, Rundung, Zeitfenster und Aktualisierungsintervall |
+| `statistics` | Quelle, Kennwert, Anzahl/Alter der Messwerte, Genauigkeit und Perzentil |
+| `filter` | Quelle und geordnete Filterkette; Parameter bearbeiten, Filter ergänzen, entfernen und verschieben |
+| `min_max` | Mehrere Quellen, Minimum/Maximum/letzter Wert/Mittelwert/Median/Spannweite/Summe und Rundung |
+| `history_stats` | Quellentität, Zustand als Text oder Liste, Zeit/Anteil/Anzahl und genau zwei von Beginn/Ende/Dauer |
+
+Die HA-Entitätsauswahl ergänzt die manuelle Quell-ID. Zeitangaben sind als Sekunden,
+HH:MM:SS oder YAML-Mapping möglich; History-Stats-Zeitvorlagen bleiben Jinja-Text.
+Zusätzliche Optionen bleiben im vollständigen YAML zugänglich. Filterreihenfolge
+und Parameter bleiben beim Verschieben zusammen.
+
+Bestehende Definitionen werden in Packages, direkt eingebundenen Sensorlisten und
+Inline-`sensor:`-Abschnitten der configuration.yaml erkannt. Neue Einträge an diese
+Listen anhängen oder ein neues Package mit genau einem `sensor:`-Abschnitt erstellen.
+Reine Template-Listen sind keine Sensorplattform-Ziele. Unbekannte Plattformen und
+andere Dateiinhalte bleiben erhalten; unsicher bearbeitbare Flow-/Alias-Strukturen
+werden abgelehnt.
+
+Bestehende Namen, Plattformen, IDs und statistikprägende Einheiten, Geräte-/Zustandsklassen
+und Kennwerte sind gesperrt. Für eine andere Messgröße einen neuen Sensor erstellen.
+Quell-/Berechnungsänderungen bewusst prüfen: Sie beeinflussen zukünftige Werte.
+Es gibt keine Statistik-Löschung oder Zurücksetzung von Zählerständen.
+
+Speichern benötigt **Templates bearbeiten**, genaue Dateivorschau, Sicherung,
+Versionskontrolle und erfolgreiche HA-Konfigurationsprüfung. Fehler stellen die
+Originaldatei wieder her. Reload verwendet die tatsächliche Plattform, beispielsweise
+`integration.reload`, niemals `sensor.reload`. Fehlt die Aktion, zeigt der Editor
+die nötige manuelle Aktion; ein erstmals geladener Bereich kann einen geplanten
+Core-Neustart benötigen. Die App startet HA nicht automatisch neu und ändert keine
+Runtime-Freigaben. Historienauswertungen sind durch die Recorder-Aufbewahrung begrenzt.
+
+**Auf .193 unter HA 2026.12.2 geprüft (16.12.2026):** Alle sechs Plattformen
+geöffnet, geändert und mit erfolgreicher HA-Konfigurationsprüfung gespeichert.
+Fünf Plattformen ließen sich neu laden; `integration.reload` ist dort nicht vorhanden,
+der Editor verlangt korrekt eine manuelle Aktion. Nach freigegebenem Core-Neustart
+blieb der Integral-Zählerstand erhalten. Virtuelle Quellen 100/200 W und 50 W
+bestätigten Summe 150/250 W, Mittelwert 150 W, Filter 133.333 W, positive Ableitung
+und einen gezählten Zustandszeitraum. Neue Package-Datei und weiterer Sensor im
+gleichen `sensor:`-Abschnitt geprüft; HA-Quellenauswahl und DE/EN/FR funktionieren.
+Umbenennen bestehender Sensoren wurde abgelehnt. Alle 86 ursprünglichen Projekte,
+fünf Ordner und fünf YAML-Dateien unverändert; Schreibfreigabe wieder aus und
+Speichern gesperrt. Lokal 288 Node- und 58 Python-Tests sowie Docker-Prüfung in CI erfolgreich.
+
+[ZIP und Prüfbericht 0.1.158](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.158).
 
 ## Weitere Helfer und Entwurfs-Papierkorb ab 0.1.157
 

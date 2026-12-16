@@ -9789,9 +9789,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "7d6118237c18859251fa8a26f72266ba116067deaaa0c906661bd6788759af0f",
-          "words": 15050,
-          "headings": 37,
+          "sha256": "b6a6bed9d0d69dfbd9d1b79031f211b5fbaadc83fabb130ca9c26ab717bc1b37",
+          "words": 15128,
+          "headings": 38,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9850,6 +9850,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.158",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9913,9 +9914,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "d342da727ea7ec7ed545cf28e4c8bf95a4195281e888c1ae6ac390026a6aa91e",
-          "words": 15852,
-          "headings": 37,
+          "sha256": "fdb1f817dc14480bb26f77100948ec67180663ef1b8ef79a6e55d4f245f850da",
+          "words": 15936,
+          "headings": 38,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9974,6 +9975,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.158",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10050,9 +10052,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "7aebb4894b1378c8655cd2f9f5a6af2334876b5de0f5ba072a8feb352c27a5ea",
-          "words": 17931,
-          "headings": 37,
+          "sha256": "a913b76e0dcd5708f2994e013b3b2817aa4683523d8b31d2e452dcaec28ceaa2",
+          "words": 18018,
+          "headings": 38,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10111,6 +10113,7 @@
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.158",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10889,14 +10892,15 @@
         "de": {
           "path": "projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
-          "words": 1338,
-          "headings": 9,
+          "sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
+          "words": 1788,
+          "headings": 10,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
+            "0.1.158",
             "2026.12.2"
           ],
           "unresolved_local_references": []
@@ -10904,14 +10908,15 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "9b204dabe0df44d4070192e5647aa6f70426d9ec846469936aa67dd38ec0aca4",
-          "words": 1365,
-          "headings": 9,
+          "sha256": "d693ee76cadb1dbea465e8307e6ded89b61aded0357d68b3156be526753214df",
+          "words": 1817,
+          "headings": 10,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
+            "0.1.158",
             "2026.12.2"
           ],
           "unresolved_local_references": [],
@@ -10937,14 +10942,15 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "3097a467ff29985bcaa871e1535dbb91e45877ee89dbdf032b111d7cd2f68263",
-          "words": 1460,
-          "headings": 9,
+          "sha256": "a145c3ede56209fe1113fde553bf88eec5eeead67d49ea43b4f105ee6fde9c22",
+          "words": 1932,
+          "headings": 10,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
+            "0.1.158",
             "2026.12.2"
           ],
           "unresolved_local_references": [],

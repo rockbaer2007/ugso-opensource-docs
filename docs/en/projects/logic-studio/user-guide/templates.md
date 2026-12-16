@@ -4,7 +4,57 @@ description: Edit templates visually using the function-plan canvas and save saf
 ---
 # HA template editor
 
-Current version: **0.1.157**. Projects and options are preserved.
+Current version: **0.1.158**. Projects and options are preserved.
+
+## Native sensor platforms from 0.1.158
+
+**New logic → HA template** additionally offers six native `sensor:` platforms,
+each with a distinct tree, tab and editor icon:
+
+| Platform | Editable properties |
+|---|---|
+| `integration` | Energy from power: source, rounding, integration method, maximum interval; units for new sensors |
+| `derivative` | Rate of change: source, rounding, time window and update interval |
+| `statistics` | Source, characteristic, sample count/age, precision and percentile |
+| `filter` | Source and ordered filter chain; edit parameters, add, remove and move filters |
+| `min_max` | Multiple sources, minimum/maximum/last/mean/median/range/sum and rounding |
+| `history_stats` | Source entity, text/list states, time/ratio/count and exactly two of start/end/duration |
+
+HA entity selection supplements manual source IDs. Durations accept seconds,
+HH:MM:SS or YAML mappings; History Stats time templates remain Jinja text.
+Advanced options remain accessible in full YAML. Moving a filter retains its
+parameters and chain order.
+
+Existing definitions are discovered in packages, directly included sensor lists
+and inline `sensor:` sections in configuration.yaml. Append to these lists or create
+a new package with exactly one `sensor:` section. Plain template lists are not
+sensor-platform destinations. Unknown platforms and unrelated contents remain
+intact; unsafe flow/alias layouts are rejected.
+
+Existing names, platforms, IDs, statistic-defining units, device/state classes and
+characteristics are locked. Create a new sensor for a different measurement.
+Review source/calculation changes carefully: they affect future values.
+There is no statistics deletion or accumulated-value reset.
+
+Saving requires **Edit templates**, exact full-file review, backup, revision guard
+and successful HA configuration checking. Failed validation restores the original.
+Reload targets the actual platform, for example `integration.reload`, never
+`sensor.reload`. Missing actions request manual reload/restart; a first platform
+load may require a planned Core restart. The app never restarts HA automatically
+or changes runtime permissions. History Stats is limited by recorder retention.
+
+**Verified on .193 with HA 2026.12.2 (16 December 2026):** All six platforms
+opened, edited and saved with successful HA configuration checking. Five platforms
+reloaded; `integration.reload` is absent, correctly requesting manual action.
+An approved Core restart preserved the integral's accumulated value. Virtual
+sources 100/200 W and 50 W confirmed sums 150/250 W, mean 150 W, filter 133.333 W,
+positive derivative and one counted state interval. New package and another sensor
+in the same `sensor:` section verified; HA source selection and DE/EN/FR work.
+Existing-sensor renaming was rejected. All 86 original projects, five folders and
+five YAML files unchanged; write permission off again and saving disabled.
+288 Node and 58 Python tests passed locally, plus the Docker checks in CI.
+
+[ZIP and test report 0.1.158](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.158).
 
 ## Additional helpers and draft trash icon from 0.1.157
 

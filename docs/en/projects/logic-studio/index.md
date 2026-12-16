@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.153 · Visual HA template editor and shared HA connection.
+description: HA Logic Studio Pro 0.1.158 · Edit templates, YAML helpers and six native sensor platforms.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,16 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Sensor platforms and helpers · 0.1.158
+
+Edit `integration`, `derivative`, `statistics`, `filter`, `min_max` and `history_stats`
+using distinct icons and forms. Append new sensors to packages or included sensor
+lists. Filter chains, durations and HA source selection; existing IDs and
+statistic-defining options are protected. All twelve previously supported
+helper/MQTT domains and the draft trash icon remain available.
+
+[Guide](./user-guide/templates) · [ZIP / changelog 0.1.158](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.158).
 
 ### HA template editor · 0.1.153
 

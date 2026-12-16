@@ -5883,9 +5883,9 @@
       "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
       "method": "Section-by-section comparison of the new guide and translated labels against implementation and recorded live tests.",
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR plus completed .193 HA 2026.12.2 runtime follow-up after new full backup and approved Core restart: counter 7/10/13/10/reset7, all-members classic-group behavior and group.reload passed. Counter.reload is absent even after domain loading, so YAML counters require a planned Core restart; explicitly corrected the earlier first-load-only explanation. Own temporary YAML/entities removed, full project exports and five original YAML hashes identical, options preserved/write permission off throughout. Earlier 285 Node/49 Python tests and initial editor checks retained with accurate historical scopes. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
-      "source_sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
-      "target_sha256": "9b204dabe0df44d4070192e5647aa6f70426d9ec846469936aa67dd38ec0aca4"
+      "revalidation_note": "Reviewed 0.1.158 DE/EN/FR native sensor platform additions against the implemented editor and completed .193 HA 2026.12.2 tests: all six forms saved and validated; five platform reloads succeeded, integration.reload is absent and requires planned Core restart. Virtual-source calculations, new package and append, identity refusal, HA picker, locale switching and integral persistence across actual Core restart passed. Original 86 projects/five folders and five original YAML hashes identical; write permission off. Existing historical scopes and fenced examples unchanged. No recorder purge or existing statistics/IDs modified.",
+      "source_sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
+      "target_sha256": "d693ee76cadb1dbea465e8307e6ded89b61aded0357d68b3156be526753214df"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -5894,9 +5894,9 @@
       "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
       "method": "Section-by-section comparison of the new guide and translated labels against implementation and recorded live tests.",
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR plus completed .193 HA 2026.12.2 runtime follow-up after new full backup and approved Core restart: counter 7/10/13/10/reset7, all-members classic-group behavior and group.reload passed. Counter.reload is absent even after domain loading, so YAML counters require a planned Core restart; explicitly corrected the earlier first-load-only explanation. Own temporary YAML/entities removed, full project exports and five original YAML hashes identical, options preserved/write permission off throughout. Earlier 285 Node/49 Python tests and initial editor checks retained with accurate historical scopes. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
-      "source_sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
-      "target_sha256": "3097a467ff29985bcaa871e1535dbb91e45877ee89dbdf032b111d7cd2f68263"
+      "revalidation_note": "Reviewed 0.1.158 DE/EN/FR native sensor platform additions against the implemented editor and completed .193 HA 2026.12.2 tests: all six forms saved and validated; five platform reloads succeeded, integration.reload is absent and requires planned Core restart. Virtual-source calculations, new package and append, identity refusal, HA picker, locale switching and integral persistence across actual Core restart passed. Original 86 projects/five folders and five original YAML hashes identical; write permission off. Existing historical scopes and fenced examples unchanged. No recorder purge or existing statistics/IDs modified.",
+      "source_sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
+      "target_sha256": "a145c3ede56209fe1113fde553bf88eec5eeead67d49ea43b4f105ee6fde9c22"
     }
   ]
 }

@@ -4,7 +4,57 @@ description: Modifier les templates graphiquement et enregistrer dans les fichie
 ---
 # Éditeur de templates HA
 
-Version actuelle : **0.1.157**. Projets et options conservés.
+Version actuelle : **0.1.158**. Projets et options conservés.
+
+## Plateformes de capteurs natives depuis 0.1.158
+
+**Nouvelle logique → Template HA** propose six plateformes natives `sensor:`,
+avec des icônes distinctes dans l’arbre, l’onglet et l’éditeur :
+
+| Plateforme | Propriétés modifiables |
+|---|---|
+| `integration` | Énergie depuis la puissance : source, arrondi, méthode et intervalle maximal ; unités pour les nouveaux capteurs |
+| `derivative` | Taux de variation : source, arrondi, fenêtre temporelle et intervalle |
+| `statistics` | Source, caractéristique, nombre/âge des mesures, précision et percentile |
+| `filter` | Source et chaîne ordonnée ; paramètres, ajout, suppression et déplacement des filtres |
+| `min_max` | Sources multiples, minimum/maximum/dernier/moyenne/médiane/étendue/somme et arrondi |
+| `history_stats` | Source, états texte/liste, durée/proportion/nombre et exactement deux paramètres début/fin/durée |
+
+La sélection des entités HA complète les identifiants manuels. Les durées acceptent
+secondes, HH:MM:SS ou mappings YAML ; les modèles temporels restent du texte Jinja.
+Les options avancées restent accessibles dans le YAML complet. Déplacer un filtre
+conserve ses paramètres et l’ordre de la chaîne.
+
+Détection dans les packages, listes de capteurs incluses directement et sections
+`sensor:` de configuration.yaml. Ajouter aux listes existantes ou créer un package
+avec une seule section `sensor:`. Les listes de templates ne sont pas des destinations
+de plateformes. Plateformes inconnues et autres contenus conservés ; structures
+flow/alias non modifiables sans risque refusées.
+
+Noms, plateformes, identifiants, unités, classes et caractéristiques statistiques
+existants sont protégés. Créer un nouveau capteur pour une autre mesure. Examiner
+les changements de source/calcul : ils influencent les valeurs futures. Aucune
+suppression de statistiques ni remise à zéro des cumuls.
+
+L’enregistrement exige **Modifier les templates**, aperçu exact du fichier,
+sauvegarde, contrôle de version et validation HA. Un échec restaure l’original.
+Le rechargement vise la plateforme réelle, par exemple `integration.reload`, jamais
+`sensor.reload`. Si l’action manque, l’éditeur demande une action manuelle ; un premier
+chargement peut nécessiter un redémarrage Core planifié. Aucun redémarrage automatique
+ni changement des autorisations runtime. History Stats dépend de la rétention Recorder.
+
+**Vérifié sur .193 avec HA 2026.12.2 (16 décembre 2026) :** Six plateformes
+ouvertes, modifiées et enregistrées avec validation HA réussie. Cinq plateformes
+rechargées ; `integration.reload` est absent et l’éditeur demande correctement une
+action manuelle. Le cumul de l’intégrale est conservé après redémarrage Core autorisé.
+Sources virtuelles 100/200 W et 50 W : sommes 150/250 W, moyenne 150 W, filtre
+133.333 W, dérivée positive et un intervalle d’état compté. Nouveau package puis
+ajout d’un capteur dans la même section `sensor:` vérifiés ; sélection HA et DE/EN/FR
+fonctionnels. Renommage existant refusé. Les 86 projets, cinq dossiers et cinq
+fichiers YAML d’origine restent identiques. Autorisation d’écriture désactivée et
+enregistrement bloqué. 288 tests Node et 58 tests Python locaux réussis, avec contrôle Docker en CI.
+
+[ZIP et rapport de test 0.1.158](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.158).
 
 ## Assistants supplémentaires et corbeille des brouillons depuis 0.1.157
 

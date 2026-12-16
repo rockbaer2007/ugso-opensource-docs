@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.153 · Éditeur graphique de templates et connexion HA partagée.
+description: HA Logic Studio Pro 0.1.158 · Modifier les templates, assistants YAML et six plateformes natives de capteurs.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,16 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 [Version de test GitHub et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Sources dans le dépôt commun](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Plateformes de capteurs et assistants · 0.1.158
+
+Modifier `integration`, `derivative`, `statistics`, `filter`, `min_max` et `history_stats`
+avec des icônes et formulaires distincts. Ajouter des capteurs aux packages ou listes
+incluses. Chaînes de filtres, durées et sélection des sources HA ; identifiants et
+options statistiques existants protégés. Les douze domaines assistants/MQTT déjà
+pris en charge et la corbeille des brouillons restent disponibles.
+
+[Guide](./user-guide/templates) · [ZIP / changelog 0.1.158](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.158).
 
 ### Éditeur de templates HA · 0.1.153
 
