@@ -4,7 +4,38 @@ description: Vorlagen grafisch wie im Funktionsplan bearbeiten und sicher in Tem
 ---
 # HA-Template-Editor
 
-Aktueller korrigierter Stand: **0.1.156**. Importierte Symbolnamen sind auf bekannte Helfer-Typen begrenzt; 0.1.155 wird dadurch ersetzt. Projekte und Optionen bleiben erhalten.
+Aktuelle Version: **0.1.157**. Projekte und Optionen bleiben erhalten.
+
+## Weitere Helfer und Entwurfs-Papierkorb ab 0.1.157
+
+Zusätzlich zu den bisherigen sieben Bereichen gibt es `input_select`, `input_button`,
+`counter`, `schedule` und klassische `group:`-Definitionen mit eigenen Symbolen.
+Auswahloptionen/Gruppenmitglieder werden zeilenweise eingegeben; `on`, `off` und `0`
+bleiben Zeichenketten. Zähler verwenden Ganzzahlen und erhalten `restore`.
+Wochenpläne bieten Zeitfenster je Tag. Bis `24:00` ist erlaubt; überlappende und
+rückwärts laufende Fenster werden abgelehnt. Nachtschichten auf zwei Tage verteilen.
+Zusatzdaten eines Zeitfensters bleiben im vollständigen YAML erhalten.
+Leere vorhandene Tasterdefinitionen (`null` oder `{}`) sind ebenfalls bearbeitbar.
+Bearbeiten betätigt keinen Taster und schaltet keine Gruppenmitglieder.
+
+`group:` meint hier klassische YAML-Gruppen. Moderne `light:`-/`sensor:`-Gruppen
+mit `platform: group` werden dadurch nicht umgewandelt und bleiben unverändert.
+
+Unter **Entwürfe** entfernt der Papierkorb nach Bestätigung nur das Studio-Projekt.
+Bereits gespeicherte HA-YAML bleibt erhalten. Eingelesene Dateieinträge erhalten
+keine Datei-Löschfunktion. Lokal sind 285 Node- und 49 Python-Tests erfolgreich.
+
+**Auf .193 mit HA 2026.12.2 geprüft, 16.12.2026:** Alle fünf neuen Helfertypen
+geöffnet, bearbeitet und mit erfolgreicher HA-Konfigurationsprüfung gespeichert.
+Neue Package-Datei und Anhängen weiterer Helfer ohne doppelte Bereichsschlüssel
+bestätigt. HA zeigte Auswahl `off`, unbetätigten Taster `unknown` und Wochenplan
+`on` samt Zusatzdaten. Zähler und klassische Gruppe waren zuvor nicht geladen;
+ihre Neuladeaktionen fehlen, daher bleibt deren erster HA-Lauf nach geplantem
+Core-Neustart separat zu prüfen. Kein Core-Neustart für diesen Test.
+Konfliktschutz, abgewiesene Zeitüberschneidung, DE/EN/FR sowie Abbrechen/Löschen
+eines eigenen Testentwurfs nach Neuladen bestätigt. Alle 86 ursprünglichen Projekte,
+fünf Ordner und fünf YAML-Dateien unverändert. Schreibfreigabe wieder aus;
+Speichern ist auch nach erneutem Öffnen gesperrt.
 
 ## Templates und Helfer ab 0.1.155
 
@@ -29,15 +60,19 @@ erhalten. Helper laden ihren eigenen Bereich neu. `utility_meter` verlangt einen
 geplanten HA-Neustart; die App startet HA niemals automatisch neu. Runtime-Rechte
 bleiben unverändert. UI-/Discovery-Entitäten ohne YAML-Definition werden nicht erfasst.
 
+Ist ein Helferbereich in HA noch nie geladen worden, kann dessen Neuladeaktion
+fehlen. Dann bestätigt der Editor nur Speichern und Konfigurationsprüfung und
+fordert zum gezielten Neuladen oder einem geplanten HA-Neustart auf. Ein App-Neustart
+ersetzt diesen ersten HA-Start des Bereichs nicht.
+
 **Prüfstand 16.12.2026:** 283 Node- und 47 Python-Tests sowie lokale Browserprüfung
 erfolgreich. .197 wurde ausschließlich lesend geprüft; keine Installation oder
 HA-Dateiänderung für diesen Stand. Der unten dokumentierte .193-Test betrifft 0.1.153.
 
-Noch offen sind `input_select`, `input_button`, `counter`, `schedule`, `group`, weitere
-echte Template-Typen und grafische Felder für Attribute, Trigger/Aktionen und Verzögerungen.
+Offen bleiben moderne Plattformgruppen, weitere echte Template-Typen und grafische Felder für Attribute, Trigger/Aktionen und Verzögerungen.
 Vorhandene Sensor-/Binärsensor-Optionen bleiben im vollständigen YAML zugänglich.
 
-[Update 0.1.156 mit ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
+[Veröffentlichtes Update mit ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.157)
 
 ## Grafische Templates seit 0.1.153
 

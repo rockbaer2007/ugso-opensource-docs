@@ -4,7 +4,37 @@ description: Modifier les templates graphiquement et enregistrer dans les fichie
 ---
 # Éditeur de templates HA
 
-Version corrigée actuelle : **0.1.156**. Les noms d’icônes importés sont limités aux types d’assistants connus ; cette version remplace 0.1.155. Projets et options conservés.
+Version actuelle : **0.1.157**. Projets et options conservés.
+
+## Assistants supplémentaires et corbeille des brouillons depuis 0.1.157
+
+Outre les sept domaines précédents, `input_select`, `input_button`, `counter`,
+`schedule` et les définitions classiques `group:` disposent d’icônes distinctes.
+Options/membres : une entrée par ligne ; `on`, `off` et `0` restent des chaînes.
+Les compteurs utilisent des entiers et conservent `restore`. Le planning propose
+des plages par jour avec fin à `24:00` possible. Chevauchements et plages inversées
+sont refusés ; couper les plages nocturnes entre deux jours. Les données supplémentaires
+restent dans le YAML complet. Les boutons existants vides (`null` ou `{}`) sont
+modifiables. Modifier ne déclenche aucun bouton et ne commande aucun membre.
+
+`group:` désigne les groupes YAML classiques. Les groupes modernes `light:`/`sensor:`
+avec `platform: group` restent inchangés, sans conversion.
+
+Dans **Brouillons**, la corbeille supprime seulement le projet Studio après confirmation.
+Le YAML HA reste intact ; aucune suppression de fichier depuis les lignes sources.
+285 tests Node et 49 tests Python réussis localement.
+
+**Vérifié sur .193 avec HA 2026.12.2, le 16 décembre 2026 :** Les cinq nouveaux
+types ont été ouverts, modifiés et enregistrés avec validation HA réussie.
+Nouveau package et ajout d’un autre assistant sans clé de domaine en double.
+HA affichait sélection `off`, bouton non pressé `unknown` et planning `on` avec
+données supplémentaires. Compteur et groupe classique n’avaient pas été chargés ;
+leurs actions de rechargement manquent. Leur premier chargement réel après un
+redémarrage Core planifié reste donc à vérifier séparément. Aucun redémarrage Core.
+Conflits, plages superposées, DE/EN/FR et annulation/suppression d’un brouillon
+de test après rechargement vérifiés. Les 86 projets, cinq dossiers et cinq fichiers
+YAML d’origine sont identiques. Droit d’écriture désactivé à nouveau ;
+Enregistrer dans HA reste désactivé après réouverture.
 
 ## Modèles et assistants depuis 0.1.155
 
@@ -30,15 +60,19 @@ nécessite un redémarrage HA planifié ; l’application ne redémarre jamais H
 automatiquement. Les droits runtime restent inchangés. Les entités UI/discovery
 sans définition YAML ne figurent pas dans cet éditeur.
 
+Si HA n’a jamais chargé un domaine d’assistants, son action de rechargement peut
+manquer. L’éditeur confirme alors seulement l’enregistrement et la validation,
+puis demande un rechargement ciblé ou un redémarrage HA planifié. Redémarrer
+l’application ne charge pas ce domaine dans HA.
+
 **Vérification du 16 décembre 2026 :** 283 tests Node, 47 tests Python et contrôle
 local dans le navigateur réussis. .197 a été consulté en lecture seule, sans
 installation ni modification HA pour cette version. Le test .193 ci-dessous concerne 0.1.153.
 
-À venir : `input_select`, `input_button`, `counter`, `schedule`, `group`, autres types
-template et champs graphiques pour attributs, déclencheurs/actions et délais. Les
+À venir : groupes de plateforme modernes, autres types template et champs graphiques pour attributs, déclencheurs/actions et délais. Les
 options existantes des capteurs/binaires restent accessibles dans le YAML complet.
 
-[Mise à jour 0.1.156 avec ZIP et rapport](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
+[Mise à jour publiée avec ZIP et rapport](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.157)
 
 ## Templates graphiques depuis 0.1.153
 

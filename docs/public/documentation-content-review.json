@@ -7786,9 +7786,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.155/0.1.156 DE/EN/FR sections against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, imported icon whitelist, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
-      "source_sha256": "f6bd03592f8d178179cfcb7aa6436330b9627c0c7e1caff4326928cb6c736af3",
-      "target_sha256": "21fe18727bd9469154383e03506a160fbefdd5c549c0f63938b21b7763425ec4"
+      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR against implementation, 285 Node/49 Python tests and .193 HA 2026.12.2 verification: all five helpers edited/saved/config-checked, new/existing packages, preserved lists/comments/schedule data, revision and overlap rejection, draft cancel/delete/reload, DE/EN/FR forms. HA states confirmed select/button/schedule; first counter/classic-group runtime load explicitly untested because reload services absent and Core not restarted. Original 86 projects/5 folders/5 YAML files preserved; write permission restored off, refreshed UI blocks save. Historical 0.1.155/156/.197 and 0.1.153/.193 scopes retained. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
+      "source_sha256": "e7170f2735d7eed43dd415d59fab17da0ba4c7774e12d7fd0ee1a1e3418575fc",
+      "target_sha256": "b73d443bc2f51cc234aa6c4e0def6b2036df3307e99dfca96a85b0e6d0770554"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -7802,9 +7802,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.155/0.1.156 DE/EN/FR sections against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, imported icon whitelist, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
-      "source_sha256": "f6bd03592f8d178179cfcb7aa6436330b9627c0c7e1caff4326928cb6c736af3",
-      "target_sha256": "6b171be4f69d62fa6be36c46ab036bbca60f397bd2c19c2d83b9520bfa52d975"
+      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR against implementation, 285 Node/49 Python tests and .193 HA 2026.12.2 verification: all five helpers edited/saved/config-checked, new/existing packages, preserved lists/comments/schedule data, revision and overlap rejection, draft cancel/delete/reload, DE/EN/FR forms. HA states confirmed select/button/schedule; first counter/classic-group runtime load explicitly untested because reload services absent and Core not restarted. Original 86 projects/5 folders/5 YAML files preserved; write permission restored off, refreshed UI blocks save. Historical 0.1.155/156/.197 and 0.1.153/.193 scopes retained. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
+      "source_sha256": "e7170f2735d7eed43dd415d59fab17da0ba4c7774e12d7fd0ee1a1e3418575fc",
+      "target_sha256": "17e30677b1f57d91b5d38f7fa2ff069a70a8428618a9d009dfb5466f1e89460f"
     }
   ]
 }

@@ -4,7 +4,37 @@ description: Edit templates visually using the function-plan canvas and save saf
 ---
 # HA template editor
 
-Current corrected version: **0.1.156**. Imported icon names are restricted to known helper types, superseding 0.1.155. Projects and options are preserved.
+Current version: **0.1.157**. Projects and options are preserved.
+
+## Additional helpers and draft trash icon from 0.1.157
+
+Alongside the previous seven domains, `input_select`, `input_button`, `counter`,
+`schedule` and classic `group:` definitions have distinct icons. Options/members
+use one line per entry; `on`, `off` and `0` remain strings. Counters use integers
+and retain `restore`. Weekly schedules have per-day time blocks. Ending at `24:00`
+is allowed; overlaps and reversed blocks are rejected. Split overnight blocks
+across days. Additional slot data remains in full YAML. Existing empty button
+definitions (`null` or `{}`) can also be edited. Editing never presses a button
+or controls group members.
+
+`group:` means classic YAML groups. Modern `light:`/`sensor:` groups with
+`platform: group` are not converted and remain unchanged.
+
+Under **Drafts**, the trash icon removes only the Studio project after confirmation.
+Saved HA YAML remains intact; file-source rows do not expose file deletion.
+285 Node and 49 Python tests passed locally.
+
+**Verified on .193 with HA 2026.12.2, 16 December 2026:** Opened, edited and saved
+all five new helper types with successful HA configuration checks. Created a new
+package and appended another helper without duplicate domain keys. HA showed
+selection `off`, unpressed button `unknown` and schedule `on` with additional data.
+Counter and classic group had not been loaded before; their reload actions were
+absent, so their first HA runtime load after a planned Core restart remains a
+separate check. No Core restart was performed for this test.
+Revision conflicts, overlapping time blocks, DE/EN/FR and cancelling/deleting an
+own disposable draft across reload were verified. All 86 original projects, five
+folders and five YAML files remained identical. Write permission is off again;
+Save to HA stays disabled after reopening the editor.
 
 ## Templates and helpers from 0.1.155
 
@@ -27,15 +57,18 @@ configuration. Unrelated sections remain intact. Helpers reload their own domain
 Runtime permissions remain unchanged. UI/discovery entities without YAML definitions
 are outside this editor.
 
+If HA has never loaded a helper domain, its reload action may be absent. The editor
+then confirms only saving and configuration validation and requests a targeted reload
+or a planned HA restart. Restarting the app does not load that domain into HA.
+
 **Verification, 16 December 2026:** 283 Node tests, 47 Python tests and local browser
 inspection passed. .197 was inspected read-only; no installation or HA file changes
 for this version. The .193 test documented below applies to 0.1.153.
 
-Still open: `input_select`, `input_button`, `counter`, `schedule`, `group`, further
-actual template types and graphical fields for attributes, triggers/actions and
+Still open: modern platform groups, further actual template types and graphical fields for attributes, triggers/actions and
 delays. Existing sensor/binary-sensor options remain accessible in full YAML.
 
-[0.1.156 update with ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.156)
+[Published update with ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.157)
 
 ## Graphical templates since 0.1.153
 
