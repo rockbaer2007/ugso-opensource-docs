@@ -9789,9 +9789,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "9cf4bf1ab8c6f27a052bc21f884b63bffd0399aca0fd77bc92703dabe5231105",
-          "words": 15215,
-          "headings": 39,
+          "sha256": "c2c07f4d9f4ff6b32d1cb8b6d8afaae73cd49d9bf390fc25c42e785c85d586a2",
+          "words": 15367,
+          "headings": 40,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9852,6 +9852,7 @@
             "0.1.153",
             "0.1.158",
             "0.1.159",
+            "0.1.160",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9915,9 +9916,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "7843de909143b4765d93fab67854cf8d770b9056a8dfffae5c54bc4fb5296ce6",
-          "words": 16026,
-          "headings": 39,
+          "sha256": "aa4e9f24a60426f9b9e43593110b6cc11d50788b4b512d42bac9f1e60d9456cf",
+          "words": 16183,
+          "headings": 40,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9978,6 +9979,7 @@
             "0.1.153",
             "0.1.158",
             "0.1.159",
+            "0.1.160",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10054,9 +10056,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "268ca9eacec657a7aacfde7dc9de755721c2925abe1706c84b753031cdad7945",
-          "words": 18121,
-          "headings": 39,
+          "sha256": "10a7796ae4652604b7dc918102d0ae0a5790521853f013f3569342e733848b3e",
+          "words": 18294,
+          "headings": 40,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10117,6 +10119,7 @@
             "0.1.153",
             "0.1.158",
             "0.1.159",
+            "0.1.160",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10575,15 +10578,16 @@
         "de": {
           "path": "projects/logic-studio/user-guide/function-plan.md",
           "status": "content-present",
-          "sha256": "be43c47aa7f826f35ea3d00d1e0306cc9e641a40cbc9c2420a52034f33f577c7",
-          "words": 1302,
-          "headings": 21,
+          "sha256": "887241d192d268dad681c5f34b91077273e388c2647d2a49189a29ec7c555138",
+          "words": 1643,
+          "headings": 22,
           "examples": 0,
           "versions": [
             "0.1.133",
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.160",
             "2026.12.0",
             "2026.12.2"
           ],
@@ -10592,15 +10596,16 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/function-plan.md",
           "status": "content-present",
-          "sha256": "066fa7292318fed49cc6145162a086aae81c67bf219a0d29d3671f63ac06e375",
-          "words": 1234,
-          "headings": 21,
+          "sha256": "e17ecdee13faf72cf731d57df3b58e90688908a68fb20806ea67ac028df074d7",
+          "words": 1586,
+          "headings": 22,
           "examples": 0,
           "versions": [
             "0.1.133",
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.160",
             "2026.12.0",
             "2026.12.2"
           ],
@@ -10627,15 +10632,16 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/function-plan.md",
           "status": "content-present",
-          "sha256": "aa0df1f86eda5a626d1710c7a16c0854bb1b7c9dfacad4b529abd09bc1e4e283",
-          "words": 1358,
-          "headings": 21,
+          "sha256": "e8beb0d84409c8e3ebdec57f17e95f0bbe1f94e2af833fdf05933aea0bb2bc1e",
+          "words": 1738,
+          "headings": 22,
           "examples": 0,
           "versions": [
             "0.1.133",
             "0.1.151",
             "0.1.152",
             "0.1.153",
+            "0.1.160",
             "2026.12.0",
             "2026.12.2"
           ],

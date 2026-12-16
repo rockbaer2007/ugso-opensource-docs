@@ -1,5 +1,34 @@
 # Function plan
 
+## Entity usage, AVG and PLAUS · 0.1.160 {#usage-math}
+
+**Entity usage** next to project search finds complete HA IDs in Studio projects,
+including unsaved edits. Matches show project, source line or field path and an excerpt.
+Click to select the JS/TS line or Blockly/function-plan block. Other structured fields
+show their path. Search never saves or operates a device. Comments may match; external
+HA automations, dashboards, template files not opened as projects and dynamically
+assembled IDs are not fully covered. Maximum 500 matches.
+
+**Arithmetic** includes **AVG** and **PLAUS**, each with 2–16 measurement inputs.
+Set their count in Properties; DELTA is not counted as a measurement input.
+
+| Block / output | Meaning |
+|---|---|
+| AVG.OUT | Arithmetic mean of all inputs, not a time-based moving average |
+| PLAUS.MIN / MAX / AVG | Results from values strictly less than DELTA away from at least one other input |
+| PLAUS.ERR | TRUE when no matching pair exists; all inputs are then used |
+| PLAUS.DELTA = 0 | Use all inputs, ERR = FALSE |
+
+Example: -1.4, 2.8, 2.2 with DELTA 3 → MIN 2.2, MAX 2.8, AVG 2.5, ERR FALSE.
+1 and 4 with DELTA 3 → AVG 2.5, ERR TRUE. ERR does not suppress outputs automatically;
+connect through NOT to STATE_OUT.EN if required. Finite numbers only and DELTA ≥ 0.
+Simulation, live runtime and JavaScript/HA-YAML exports are supported. Simulation
+operates no devices. Check targets and WRITE permissions before live use.
+
+Successfully tested on .193 with HA 2026.12.2: AVG 1.2; PLAUS with DELTA 3: 2.5 / ERR FALSE, with 0.1: 1.2 / ERR TRUE, with 0: 1.2 / ERR FALSE. Native HA YAML output also executed. Search and navigation checked for function plans, Blockly and unsaved JavaScript. Own tests cleaned up; all 86 projects, five folders, original YAML files and permissions unchanged. Template write permission remains off.
+
+[ZIP / test report 0.1.160](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.160) · [Detailed DE/EN/FR guide](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/usage-math.md).
+
 ## Shared HA connection and readiness · 0.1.152 {#shared-ha}
 
 The app maintains one shared HA WebSocket even without running projects. JavaScript, TypeScript, Blocks JS, function plans and the sensor-state bridge share states and readiness checks. Projects connect after HA `RUNNING` and the complete initial snapshot. **When project starts** still additionally checks required entities; missing states, `unknown` and `unavailable` wait, while `off` and `0` are valid.

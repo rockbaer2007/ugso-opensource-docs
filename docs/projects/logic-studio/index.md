@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.159 · Zusätzliche Template-Optionen grafisch bearbeiten.
+description: HA Logic Studio Pro 0.1.160 · Entitätsverwendung suchen und AVG/PLAUS im Funktionsplan nutzen.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,17 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Entitätsverwendung, AVG und PLAUS · 0.1.160
+
+Studio-Projekte einschließlich ungespeicherter Änderungen nach HA-Entitäten durchsuchen.
+Fundstellen öffnen die Codezeile oder den Blockly-/Funktionsplan-Baustein. AVG und PLAUS
+mit 2–16 Messeingängen, DELTA und MIN/MAX/AVG/ERR sind in Simulation, Runtime und Export
+verfügbar. Bestehende Projekte und Berechnungen bleiben erhalten.
+
+Auf .193 unter HA 2026.12.2 erfolgreich geprüft: AVG 1.2; PLAUS bei DELTA 3: 2.5 / ERR FALSE, bei 0.1: 1.2 / ERR TRUE, bei 0: 1.2 / ERR FALSE. Native HA-YAML-Ausgabe ebenfalls ausgeführt. Suche und Navigation für Funktionsplan, Blockly und ungespeicherten JavaScript-Code geprüft. Eigene Tests bereinigt; alle 86 Projekte, fünf Ordner, ursprünglichen YAML-Dateien und Freigaben unverändert. Template-Schreibfreigabe bleibt aus.
+
+[Anleitung und Grenzen der Suche](./user-guide/function-plan#usage-math) · [ZIP / Prüfbericht 0.1.160](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.160).
 
 ### Zusätzliche Template-Optionen · 0.1.159
 

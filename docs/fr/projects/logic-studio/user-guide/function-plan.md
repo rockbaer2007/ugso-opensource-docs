@@ -1,5 +1,36 @@
 # Plan fonctionnel
 
+## Utilisation des entités, AVG et PLAUS · 0.1.160 {#usage-math}
+
+**Utilisation des entités**, à côté de la recherche de projets, trouve les identifiants
+HA complets dans les projets Studio, modifications non enregistrées comprises.
+Les résultats indiquent projet, ligne ou chemin et extrait. Un clic sélectionne la
+ligne JS/TS ou le bloc Blockly/plan fonctionnel. Les autres champs structurés affichent
+leur chemin. La recherche n’enregistre rien et ne commande aucun appareil. Les commentaires
+peuvent correspondre ; automatisations HA externes, tableaux de bord, fichiers template
+non ouverts comme projets et identifiants construits dynamiquement ne sont pas entièrement
+couverts. 500 résultats maximum.
+
+**Arithmétique** comprend **AVG** et **PLAUS**, chacun avec 2–16 entrées de mesure.
+Choisir leur nombre dans Propriétés ; DELTA ne compte pas comme entrée de mesure.
+
+| Bloc / sortie | Signification |
+|---|---|
+| AVG.OUT | Moyenne arithmétique de toutes les entrées, pas une moyenne temporelle |
+| PLAUS.MIN / MAX / AVG | Résultats des valeurs à distance strictement inférieure à DELTA d’au moins une autre entrée |
+| PLAUS.ERR | TRUE si aucune paire ne correspond ; toutes les entrées sont alors utilisées |
+| PLAUS.DELTA = 0 | Utiliser toutes les entrées, ERR = FALSE |
+
+Exemple : -1.4, 2.8, 2.2 avec DELTA 3 → MIN 2.2, MAX 2.8, AVG 2.5, ERR FALSE.
+1 et 4 avec DELTA 3 → AVG 2.5, ERR TRUE. ERR ne bloque pas automatiquement les sorties ;
+le relier via NOT à STATE_OUT.EN si nécessaire. Nombres finis uniquement et DELTA ≥ 0.
+Simulation, runtime et exports JavaScript/HA-YAML pris en charge. La simulation ne
+commande aucun appareil. Vérifier cibles et autorisations WRITE avant utilisation.
+
+Test réussi sur .193 avec HA 2026.12.2 : AVG 1.2 ; PLAUS avec DELTA 3 : 2.5 / ERR FALSE, avec 0.1 : 1.2 / ERR TRUE, avec 0 : 1.2 / ERR FALSE. La sortie YAML native HA a aussi été exécutée. Recherche et navigation vérifiées pour les schémas fonctionnels, Blockly et JavaScript non enregistré. Tests propres supprimés ; les 86 projets, cinq dossiers, fichiers YAML initiaux et autorisations restent inchangés. L’écriture des templates reste désactivée.
+
+[ZIP / rapport de test 0.1.160](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.160) · [Guide détaillé DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/usage-math.md).
+
 ## Connexion HA partagée et disponibilité · 0.1.152 {#shared-ha}
 
 L’application maintient une connexion WebSocket HA partagée, même sans projet actif. JavaScript, TypeScript, Blocks JS, les plans fonctionnels et la passerelle d’état des capteurs partagent états et contrôle de disponibilité. Les projets se connectent après HA `RUNNING` et l’instantané initial complet. **Au démarrage du projet** contrôle aussi les entités nécessaires ; les états absents, `unknown` et `unavailable` attendent, tandis que `off` et `0` sont valides.

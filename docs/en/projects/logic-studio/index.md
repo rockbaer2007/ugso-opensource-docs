@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.159 · Edit additional template options graphically.
+description: HA Logic Studio Pro 0.1.160 · Find entity usage and use AVG/PLAUS in function plans.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,17 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Entity usage, AVG and PLAUS · 0.1.160
+
+Search Studio projects including unsaved edits for HA entities. Matches open the source
+line or Blockly/function-plan block. AVG and PLAUS with 2–16 measurement inputs, DELTA
+and MIN/MAX/AVG/ERR are available in simulation, runtime and export. Existing projects
+and calculations are preserved.
+
+Successfully tested on .193 with HA 2026.12.2: AVG 1.2; PLAUS with DELTA 3: 2.5 / ERR FALSE, with 0.1: 1.2 / ERR TRUE, with 0: 1.2 / ERR FALSE. Native HA YAML output also executed. Search and navigation checked for function plans, Blockly and unsaved JavaScript. Own tests cleaned up; all 86 projects, five folders, original YAML files and permissions unchanged. Template write permission remains off.
+
+[Guide and search limitations](./user-guide/function-plan#usage-math) · [ZIP / test report 0.1.160](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.160).
 
 ### Additional template options · 0.1.159
 
