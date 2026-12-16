@@ -4,6 +4,41 @@ description: Vorlagen grafisch wie im Funktionsplan bearbeiten und sicher in Tem
 ---
 # HA-Template-Editor
 
+## Templates und Helfer ab 0.1.155
+
+Der Package-Baum zeigt jetzt auch `input_datetime`, `input_number`, `input_boolean`,
+`input_text`, `timer`, `utility_meter` und MQTT-Entitäten. Jeder Bereich hat ein
+eigenes Symbol im Baum, Tab und Editor. Vorhandene Definitionen anklicken oder
+unter **Neue Logik → HA-Template** einen neuen Helfer wählen. Neue Helfer können
+in vorhandene Packages oder neue Dateien im eingebundenen Package-Ordner eingefügt
+werden. Eine Template-Liste ist kein gültiges Helfer-Ziel.
+
+Helfer verwenden Eigenschaften und vollständiges Entitäts-YAML nebeneinander.
+Unbekannte Optionen, MQTT-Verfügbarkeit und Wertvorlagen bleiben erhalten.
+`initial` ist ein optionaler Startwert; neue Helfer erhalten ihn nicht automatisch.
+Bestehende Entitätsschlüssel, Unique-IDs und MQTT-Typen werden nicht umbenannt.
+Echte Template-Sensoren behalten den grafischen Funktionsplan.
+
+**Entwurf speichern** speichert nur das Studio-Projekt. **YAML-Code anzeigen**
+zeigt die gesamte geplante Zieldatei schreibgeschützt. **Änderungen prüfen → In HA
+speichern** verlangt die bestehende Option **Templates bearbeiten**, Sicherung,
+Dateiversionsprüfung und gültige HA-Konfiguration. Andere Abschnitte bleiben
+erhalten. Helper laden ihren eigenen Bereich neu. `utility_meter` verlangt einen
+geplanten HA-Neustart; die App startet HA niemals automatisch neu. Runtime-Rechte
+bleiben unverändert. UI-/Discovery-Entitäten ohne YAML-Definition werden nicht erfasst.
+
+**Prüfstand 16.12.2026:** 283 Node- und 47 Python-Tests sowie lokale Browserprüfung
+erfolgreich. .197 wurde ausschließlich lesend geprüft; keine Installation oder
+HA-Dateiänderung für diesen Stand. Der unten dokumentierte .193-Test betrifft 0.1.153.
+
+Noch offen sind `input_select`, `input_button`, `counter`, `schedule`, `group`, weitere
+echte Template-Typen und grafische Felder für Attribute, Trigger/Aktionen und Verzögerungen.
+Vorhandene Sensor-/Binärsensor-Optionen bleiben im vollständigen YAML zugänglich.
+
+[Update 0.1.155 mit ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+
+## Grafische Templates seit 0.1.153
+
 Ab **Logic Studio Pro 0.1.153** gibt es unter **Neue Logik erstellen** den Typ
 **HA-Template**. Er nutzt dieselbe Zeichenfläche und dieselben Bausteinfarben wie
 der Funktionsplan. Sensoren und Binärsensoren werden direkt von HA berechnet;
@@ -11,8 +46,8 @@ dafür muss kein Studio-Projekt laufen.
 
 ## Dateien und Ordnerbaum
 
-**HA-Templates → template.yaml** zeigt die enthaltenen Vorlagen.
-**HA-Templates → Packages → Dateiname.yaml** zeigt Templates je Package.
+**Templates und Helfer → template.yaml** zeigt die enthaltenen Vorlagen.
+**Templates und Helfer → Packages → Dateiname.yaml** zeigt Templates je Package.
 Die Einträge verwenden Ordnersymbole, kompakte Projektzeilen und Öffnen-Symbole.
 
 Neue Templates fragen nach dem Ziel. Erlaubt sind eine eingebundene Template-Datei,

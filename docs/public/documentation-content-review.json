@@ -7786,9 +7786,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained.",
-      "source_sha256": "66959d583b2f7aee374ed3ab257a62186b0beb6c7a326a866249add27000887a",
-      "target_sha256": "a32997be048cc3e5da0aee74dea0a544efa64ddbe6ba9abd00e5111f27ef3002"
+      "revalidation_note": "Reviewed 0.1.155 DE/EN/FR section against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
+      "source_sha256": "428b8a8dac9e570f00be193e713b152d6cb66ef039638b9b023f2c10732fc9ba",
+      "target_sha256": "25ce39eae3ce6bd517f3ffab1c3de1e78b2859efebf1a093b937b87ecbf795ad"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -7802,9 +7802,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.153 changes against implementation and .193 HA 2026.12.2 test evidence: shared readiness scope, native HA template evaluation, 27 reused plus two template blocks, list/package/new-package insertion, preserved IDs and unrelated sections, conflict and rollback handling, restored write permission, read-only full-file YAML popup, code/block direction labels and precisely scoped live results. Existing historical claims retained.",
-      "source_sha256": "66959d583b2f7aee374ed3ab257a62186b0beb6c7a326a866249add27000887a",
-      "target_sha256": "eac0a20a8bddabeca283b661caa919a16876471881a788163258918204d735e2"
+      "revalidation_note": "Reviewed 0.1.155 DE/EN/FR section against implementation and local 283 Node/47 Python test evidence: seven package domains, distinct icons, forms/full YAML, existing identity and optional initial behavior, package-only creation, backups/exact review/conflict/check/rollback, domain reload and manually scheduled Utility Meter restart. Explicit read-only .197 scope; historical 0.1.153 live results preserved. Further helpers and actual template types clearly remain open. All previous fenced examples unchanged.",
+      "source_sha256": "428b8a8dac9e570f00be193e713b152d6cb66ef039638b9b023f2c10732fc9ba",
+      "target_sha256": "bc32c889ac822f53cd24877fb67cee166fa15d93981233b71c6a04628d96068d"
     }
   ]
 }

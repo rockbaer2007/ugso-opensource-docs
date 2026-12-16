@@ -4,6 +4,39 @@ description: Edit templates visually using the function-plan canvas and save saf
 ---
 # HA template editor
 
+## Templates and helpers from 0.1.155
+
+The package tree also lists `input_datetime`, `input_number`, `input_boolean`,
+`input_text`, `timer`, `utility_meter` and MQTT entities, each with a distinct icon
+in the tree, tab and editor. Open an existing definition or choose a new helper
+under **New logic → HA template**. New helpers target existing packages or new
+files inside an included package directory. Template lists are not helper destinations.
+
+Helpers use properties and full entity YAML side by side. Unknown options, MQTT
+availability and value templates are preserved. `initial` is an optional startup
+value; new helpers do not get one implicitly. Existing entity keys, unique IDs and
+MQTT types cannot be renamed. Actual template sensors keep their graphical function plan.
+
+**Save draft** saves only the Studio project. **Show YAML code** displays the entire
+planned destination file read-only. **Review changes → Save to HA** requires the
+existing **Edit templates** option, a backup, file revision check and valid HA
+configuration. Unrelated sections remain intact. Helpers reload their own domain.
+`utility_meter` requires a planned HA restart; the app never restarts HA automatically.
+Runtime permissions remain unchanged. UI/discovery entities without YAML definitions
+are outside this editor.
+
+**Verification, 16 December 2026:** 283 Node tests, 47 Python tests and local browser
+inspection passed. .197 was inspected read-only; no installation or HA file changes
+for this version. The .193 test documented below applies to 0.1.153.
+
+Still open: `input_select`, `input_button`, `counter`, `schedule`, `group`, further
+actual template types and graphical fields for attributes, triggers/actions and
+delays. Existing sensor/binary-sensor options remain accessible in full YAML.
+
+[0.1.155 update with ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+
+## Graphical templates since 0.1.153
+
 From **Logic Studio Pro 0.1.153**, **Create new logic → HA template** opens a
 visual sensor and binary-sensor editor. It shares the function-plan canvas,
 block colors and typed connections. HA evaluates the resulting templates;
@@ -11,8 +44,8 @@ no Studio project needs to keep running.
 
 ## Files and tree
 
-**HA templates → template.yaml** lists its templates.
-**HA templates → Packages → filename.yaml** lists templates per package.
+**Templates and helpers → template.yaml** lists its templates.
+**Templates and helpers → Packages → filename.yaml** lists templates per package.
 Folder icons, compact project rows and small open icons match the project list.
 
 New templates ask for a destination: an included template file, any existing

@@ -4,6 +4,42 @@ description: Modifier les templates graphiquement et enregistrer dans les fichie
 ---
 # Éditeur de templates HA
 
+## Modèles et assistants depuis 0.1.155
+
+L’arbre des packages affiche également `input_datetime`, `input_number`,
+`input_boolean`, `input_text`, `timer`, `utility_meter` et les entités MQTT. Chaque
+domaine dispose d’une icône distincte dans l’arbre, l’onglet et l’éditeur. Ouvrir une
+définition existante ou choisir un assistant via **Nouvelle logique → Template HA**.
+Les nouveaux assistants visent un package existant ou un nouveau fichier dans un
+dossier inclus. Les listes de templates ne sont pas des destinations d’assistants.
+
+Les assistants utilisent les propriétés et le YAML complet côte à côte. Les options
+inconnues, disponibilités MQTT et modèles de valeur sont conservés. `initial` est
+une valeur facultative au démarrage ; aucun ajout implicite pour les nouveaux
+assistants. Les clés d’entité, identifiants uniques et types MQTT existants ne sont
+pas renommés. Les vrais capteurs template conservent leur plan fonctionnel graphique.
+
+**Enregistrer le brouillon** sauvegarde seulement le projet Studio. **Afficher le
+code YAML** présente tout le fichier prévu en lecture seule. **Vérifier les modifications
+→ Enregistrer dans HA** exige l’option existante **Modifier les templates**, une
+sauvegarde, le contrôle de version et une configuration HA valide. Les autres
+sections sont conservées. Chaque assistant recharge son domaine. `utility_meter`
+nécessite un redémarrage HA planifié ; l’application ne redémarre jamais HA
+automatiquement. Les droits runtime restent inchangés. Les entités UI/discovery
+sans définition YAML ne figurent pas dans cet éditeur.
+
+**Vérification du 16 décembre 2026 :** 283 tests Node, 47 tests Python et contrôle
+local dans le navigateur réussis. .197 a été consulté en lecture seule, sans
+installation ni modification HA pour cette version. Le test .193 ci-dessous concerne 0.1.153.
+
+À venir : `input_select`, `input_button`, `counter`, `schedule`, `group`, autres types
+template et champs graphiques pour attributs, déclencheurs/actions et délais. Les
+options existantes des capteurs/binaires restent accessibles dans le YAML complet.
+
+[Mise à jour 0.1.155 avec ZIP et rapport](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.155)
+
+## Templates graphiques depuis 0.1.153
+
 Depuis **Logic Studio Pro 0.1.153**, **Créer une logique → Template HA** ouvre un
 éditeur de capteurs et capteurs binaires. Il reprend la zone graphique, les
 couleurs et les connexions typées du plan fonctionnel. HA évalue les templates ;
@@ -11,8 +47,8 @@ aucun projet Studio ne doit rester actif.
 
 ## Fichiers et arborescence
 
-**Templates HA → template.yaml** liste les templates du fichier.
-**Templates HA → Packages → fichier.yaml** les classe par package.
+**Modèles et assistants → template.yaml** liste les templates du fichier.
+**Modèles et assistants → Packages → fichier.yaml** les classe par package.
 Icônes de dossiers, lignes compactes et petites icônes d’ouverture reprennent
 le style des projets.
 
