@@ -28,9 +28,10 @@ Saved HA YAML remains intact; file-source rows do not expose file deletion.
 all five new helper types with successful HA configuration checks. Created a new
 package and appended another helper without duplicate domain keys. HA showed
 selection `off`, unpressed button `unknown` and schedule `on` with additional data.
-Counter and classic group had not been loaded before; their reload actions were
-absent, so their first HA runtime load after a planned Core restart remains a
-separate check. No Core restart was performed for this test.
+After another full backup and an explicitly approved Core restart, the counter
+passed `7 → 10 → 13 → 10` and reset to `7`. The classic group stayed off with only
+one member on and turned on when both were on. `group.reload` preserved its members
+and state. All own temporary helpers were removed afterwards.
 Revision conflicts, overlapping time blocks, DE/EN/FR and cancelling/deleting an
 own disposable draft across reload were verified. All 86 original projects, five
 folders and five YAML files remained identical. Write permission is off again;
@@ -60,6 +61,13 @@ are outside this editor.
 If HA has never loaded a helper domain, its reload action may be absent. The editor
 then confirms only saving and configuration validation and requests a targeted reload
 or a planned HA restart. Restarting the app does not load that domain into HA.
+
+**Counters on HA 2026.12.2:** There is no `counter.reload` action, even after the
+domain is loaded. YAML counter changes need a planned Core restart. The editor's
+manual-action notice therefore also applies to later changes. Classic groups
+support `group.reload`.
+
+[Counter and group runtime follow-up](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/RUNTIME-TESTREPORT-0.1.157.md)
 
 **Verification, 16 December 2026:** 283 Node tests, 47 Python tests and local browser
 inspection passed. .197 was inspected read-only; no installation or HA file changes

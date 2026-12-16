@@ -10889,8 +10889,8 @@
         "de": {
           "path": "projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "e7170f2735d7eed43dd415d59fab17da0ba4c7774e12d7fd0ee1a1e3418575fc",
-          "words": 1253,
+          "sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
+          "words": 1338,
           "headings": 9,
           "examples": 1,
           "versions": [
@@ -10904,8 +10904,8 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "b73d443bc2f51cc234aa6c4e0def6b2036df3307e99dfca96a85b0e6d0770554",
-          "words": 1284,
+          "sha256": "9b204dabe0df44d4070192e5647aa6f70426d9ec846469936aa67dd38ec0aca4",
+          "words": 1365,
           "headings": 9,
           "examples": 1,
           "versions": [
@@ -10937,8 +10937,8 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "17e30677b1f57d91b5d38f7fa2ff069a70a8428618a9d009dfb5466f1e89460f",
-          "words": 1369,
+          "sha256": "3097a467ff29985bcaa871e1535dbb91e45877ee89dbdf032b111d7cd2f68263",
+          "words": 1460,
           "headings": 9,
           "examples": 1,
           "versions": [

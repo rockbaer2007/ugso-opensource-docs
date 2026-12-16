@@ -7786,9 +7786,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR against implementation, 285 Node/49 Python tests and .193 HA 2026.12.2 verification: all five helpers edited/saved/config-checked, new/existing packages, preserved lists/comments/schedule data, revision and overlap rejection, draft cancel/delete/reload, DE/EN/FR forms. HA states confirmed select/button/schedule; first counter/classic-group runtime load explicitly untested because reload services absent and Core not restarted. Original 86 projects/5 folders/5 YAML files preserved; write permission restored off, refreshed UI blocks save. Historical 0.1.155/156/.197 and 0.1.153/.193 scopes retained. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
-      "source_sha256": "e7170f2735d7eed43dd415d59fab17da0ba4c7774e12d7fd0ee1a1e3418575fc",
-      "target_sha256": "b73d443bc2f51cc234aa6c4e0def6b2036df3307e99dfca96a85b0e6d0770554"
+      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR plus completed .193 HA 2026.12.2 runtime follow-up after new full backup and approved Core restart: counter 7/10/13/10/reset7, all-members classic-group behavior and group.reload passed. Counter.reload is absent even after domain loading, so YAML counters require a planned Core restart; explicitly corrected the earlier first-load-only explanation. Own temporary YAML/entities removed, full project exports and five original YAML hashes identical, options preserved/write permission off throughout. Earlier 285 Node/49 Python tests and initial editor checks retained with accurate historical scopes. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
+      "source_sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
+      "target_sha256": "9b204dabe0df44d4070192e5647aa6f70426d9ec846469936aa67dd38ec0aca4"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -7802,9 +7802,9 @@
         "nonidentical_source_code_blocks": 0
       },
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR against implementation, 285 Node/49 Python tests and .193 HA 2026.12.2 verification: all five helpers edited/saved/config-checked, new/existing packages, preserved lists/comments/schedule data, revision and overlap rejection, draft cancel/delete/reload, DE/EN/FR forms. HA states confirmed select/button/schedule; first counter/classic-group runtime load explicitly untested because reload services absent and Core not restarted. Original 86 projects/5 folders/5 YAML files preserved; write permission restored off, refreshed UI blocks save. Historical 0.1.155/156/.197 and 0.1.153/.193 scopes retained. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
-      "source_sha256": "e7170f2735d7eed43dd415d59fab17da0ba4c7774e12d7fd0ee1a1e3418575fc",
-      "target_sha256": "17e30677b1f57d91b5d38f7fa2ff069a70a8428618a9d009dfb5466f1e89460f"
+      "revalidation_note": "Reviewed 0.1.157 DE/EN/FR plus completed .193 HA 2026.12.2 runtime follow-up after new full backup and approved Core restart: counter 7/10/13/10/reset7, all-members classic-group behavior and group.reload passed. Counter.reload is absent even after domain loading, so YAML counters require a planned Core restart; explicitly corrected the earlier first-load-only explanation. Own temporary YAML/entities removed, full project exports and five original YAML hashes identical, options preserved/write permission off throughout. Earlier 285 Node/49 Python tests and initial editor checks retained with accurate historical scopes. Modern platform groups/further template types remain open. Existing fenced examples unchanged.",
+      "source_sha256": "2facb318420d7d18f802c8eebf7d191a7e3ce62e7b9916d31ae50a8d4ffab0e5",
+      "target_sha256": "3097a467ff29985bcaa871e1535dbb91e45877ee89dbdf032b111d7cd2f68263"
     }
   ]
 }

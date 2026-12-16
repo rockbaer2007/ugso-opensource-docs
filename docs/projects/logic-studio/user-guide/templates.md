@@ -29,9 +29,10 @@ keine Datei-Löschfunktion. Lokal sind 285 Node- und 49 Python-Tests erfolgreich
 geöffnet, bearbeitet und mit erfolgreicher HA-Konfigurationsprüfung gespeichert.
 Neue Package-Datei und Anhängen weiterer Helfer ohne doppelte Bereichsschlüssel
 bestätigt. HA zeigte Auswahl `off`, unbetätigten Taster `unknown` und Wochenplan
-`on` samt Zusatzdaten. Zähler und klassische Gruppe waren zuvor nicht geladen;
-ihre Neuladeaktionen fehlen, daher bleibt deren erster HA-Lauf nach geplantem
-Core-Neustart separat zu prüfen. Kein Core-Neustart für diesen Test.
+`on` samt Zusatzdaten. Nach zusätzlicher Vollsicherung und freigegebenem Core-Neustart
+auch Zähler `7 → 10 → 13 → 10`, Reset auf `7` und die klassische Gruppe geprüft:
+Bei nur einem Mitglied an bleibt sie aus; erst beide an ergibt an. `group.reload`
+erhält Mitglieder und Zustand. Alle eigenen Testhelfer wurden anschließend entfernt.
 Konfliktschutz, abgewiesene Zeitüberschneidung, DE/EN/FR sowie Abbrechen/Löschen
 eines eigenen Testentwurfs nach Neuladen bestätigt. Alle 86 ursprünglichen Projekte,
 fünf Ordner und fünf YAML-Dateien unverändert. Schreibfreigabe wieder aus;
@@ -64,6 +65,13 @@ Ist ein Helferbereich in HA noch nie geladen worden, kann dessen Neuladeaktion
 fehlen. Dann bestätigt der Editor nur Speichern und Konfigurationsprüfung und
 fordert zum gezielten Neuladen oder einem geplanten HA-Neustart auf. Ein App-Neustart
 ersetzt diesen ersten HA-Start des Bereichs nicht.
+
+**Zähler unter HA 2026.12.2:** Es gibt grundsätzlich keine `counter.reload`-Aktion,
+auch wenn der Bereich bereits geladen ist. Änderungen an YAML-Zählern benötigen
+einen geplanten Core-Neustart. Die manuelle Aufforderung des Editors gilt hier
+also auch bei späteren Änderungen. Klassische Gruppen unterstützen `group.reload`.
+
+[Laufzeit-Nachtest für Zähler und Gruppen](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/RUNTIME-TESTREPORT-0.1.157.md)
 
 **Prüfstand 16.12.2026:** 283 Node- und 47 Python-Tests sowie lokale Browserprüfung
 erfolgreich. .197 wurde ausschließlich lesend geprüft; keine Installation oder

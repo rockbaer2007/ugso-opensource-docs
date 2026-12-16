@@ -28,9 +28,10 @@ Le YAML HA reste intact ; aucune suppression de fichier depuis les lignes source
 types ont été ouverts, modifiés et enregistrés avec validation HA réussie.
 Nouveau package et ajout d’un autre assistant sans clé de domaine en double.
 HA affichait sélection `off`, bouton non pressé `unknown` et planning `on` avec
-données supplémentaires. Compteur et groupe classique n’avaient pas été chargés ;
-leurs actions de rechargement manquent. Leur premier chargement réel après un
-redémarrage Core planifié reste donc à vérifier séparément. Aucun redémarrage Core.
+données supplémentaires. Après une nouvelle sauvegarde complète et un redémarrage
+Core autorisé, le compteur a confirmé `7 → 10 → 13 → 10` et remise à `7`.
+Le groupe classique reste éteint avec un seul membre allumé et s’allume avec les
+deux. `group.reload` conserve membres et état. Tous les assistants de test ont été retirés.
 Conflits, plages superposées, DE/EN/FR et annulation/suppression d’un brouillon
 de test après rechargement vérifiés. Les 86 projets, cinq dossiers et cinq fichiers
 YAML d’origine sont identiques. Droit d’écriture désactivé à nouveau ;
@@ -64,6 +65,13 @@ Si HA n’a jamais chargé un domaine d’assistants, son action de rechargement
 manquer. L’éditeur confirme alors seulement l’enregistrement et la validation,
 puis demande un rechargement ciblé ou un redémarrage HA planifié. Redémarrer
 l’application ne charge pas ce domaine dans HA.
+
+**Compteurs sous HA 2026.12.2 :** Aucune action `counter.reload` n’existe, même
+après chargement du domaine. Les modifications YAML des compteurs exigent un
+redémarrage Core planifié. Le message d’action manuelle de l’éditeur s’applique
+donc aussi aux modifications suivantes. Les groupes classiques acceptent `group.reload`.
+
+[Rapport complémentaire compteurs et groupes](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/RUNTIME-TESTREPORT-0.1.157.md)
 
 **Vérification du 16 décembre 2026 :** 283 tests Node, 47 tests Python et contrôle
 local dans le navigateur réussis. .197 a été consulté en lecture seule, sans
