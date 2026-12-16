@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.160 · Entitätsverwendung suchen und AVG/PLAUS im Funktionsplan nutzen.
+description: HA Logic Studio Pro 0.1.161 · Sichere Projektläufe, variable Timer und JSON-Import.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Skriptstopp, variable Timer und JSON-Import · 0.1.161
+
+Projektstopp und Neustart warten auf das Ende des isolierten Workers; alte Antworten und Wiederverbindungen können keinen neuen Lauf fortsetzen. Bereits an HA gesendete Aktionen lassen sich nicht zurücknehmen. Variable Blockly-Timeouts und Intervalle werden korrekt importiert. Pause und Timer erwarten ganze Millisekunden (0–2147483647, Intervall größer null); numerische Zustandstexte vorher in Zahlen umwandeln. Live-Verarbeitung mindestens im 50-ms-Takt, Simulation mit virtueller Zeit.
+
+JSON-Datenpunkte erscheinen als `JSON → input_text`, nicht als eigener HA-Helfertyp. Ein gültiger Startwert wird kompakt mit maximal 255 Zeichen und 20 Verschachtelungsebenen gespeichert. Fehlerhafte, fehlende oder größere Werte sperren die automatische Helferanlage. Für größere Daten MQTT/Attribute oder eine externe Speicherung nutzen. Objekte ausdrücklich vor dem Schreiben in JSON-Text umwandeln, gelesenen Text bei Bedarf parsen. Keine automatische Konvertierung aller Folgebefehle oder Erweiterung von Freigaben; bestehende Projekte und IDs bleiben erhalten.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ### Entitätsverwendung, AVG und PLAUS · 0.1.160
 

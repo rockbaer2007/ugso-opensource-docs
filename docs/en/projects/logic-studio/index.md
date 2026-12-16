@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.160 · Find entity usage and use AVG/PLAUS in function plans.
+description: HA Logic Studio Pro 0.1.161 · Project lifecycle, variable timers and JSON import.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Project stop, variable timers and JSON import · 0.1.161
+
+Project stop/restart waits for the isolated worker to exit; stale results and reconnections cannot continue a new run. Stop cannot undo commands already sent to HA. Variable Blockly timeouts and intervals import correctly. Pauses and timers require integer milliseconds (0–2147483647, interval greater than zero); explicitly convert numeric state strings first. Live processing has a minimum 50-ms cadence; simulation uses virtual time.
+
+JSON points appear as `JSON → input_text`, not a separate HA helper type. Valid initial JSON is compacted to at most 255 characters and 20 nesting levels. Invalid, missing or larger values prevent automatic helper creation. Use MQTT/attributes or external storage for larger data. Explicitly serialize objects before writes and parse read text when needed. No automatic conversion of all later commands or permission expansion; existing projects and IDs remain intact.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ### Entity usage, AVG and PLAUS · 0.1.160
 

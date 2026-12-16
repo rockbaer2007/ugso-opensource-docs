@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.160 · Rechercher les entités utilisées et utiliser AVG/PLAUS dans les plans.
+description: HA Logic Studio Pro 0.1.161 · Arrêt de projet, minuteurs variables et import JSON.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,14 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 [Version de test GitHub et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Sources dans le dépôt commun](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Arrêt de projet, minuteurs variables et import JSON · 0.1.161
+
+Arrêt et redémarrage attendent la sortie du processus isolé ; résultats et reconnexions tardifs ne peuvent pas poursuivre une nouvelle exécution. L’arrêt n’annule pas les commandes déjà envoyées à HA. Délais et intervalles Blockly variables sont importés correctement. Pause et minuteurs : millisecondes entières (0–2147483647, intervalle positif) ; convertir explicitement les états textuels numériques. Cadence réelle minimale de 50 ms ; simulation en temps virtuel.
+
+Les points JSON apparaissent comme `JSON → input_text`, sans inventer un type d’assistant HA. JSON initial valide compacté à 255 caractères et 20 niveaux maximum. Valeur invalide, absente ou trop grande : création automatique bloquée. Pour davantage de données, utiliser MQTT/attributs ou stockage externe. Sérialiser explicitement les objets avant écriture et analyser le texte lu si nécessaire. Aucune conversion automatique de toutes les commandes suivantes ni extension d’autorisations ; projets et ID conservés.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
 
 ### Utilisation des entités, AVG et PLAUS · 0.1.160
 

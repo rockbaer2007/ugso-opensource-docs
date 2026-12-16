@@ -1,5 +1,13 @@
 # Blocks JS
 
+## Project stop, variable timers and JSON import · 0.1.161 {#lifecycle-import}
+
+Project stop/restart waits for the isolated worker to exit; stale results and reconnections cannot continue a new run. Stop cannot undo commands already sent to HA. Variable Blockly timeouts and intervals import correctly. Pauses and timers require integer milliseconds (0–2147483647, interval greater than zero); explicitly convert numeric state strings first. Live processing has a minimum 50-ms cadence; simulation uses virtual time.
+
+JSON points appear as `JSON → input_text`, not a separate HA helper type. Valid initial JSON is compacted to at most 255 characters and 20 nesting levels. Invalid, missing or larger values prevent automatic helper creation. Use MQTT/attributes or external storage for larger data. Explicitly serialize objects before writes and parse read text when needed. No automatic conversion of all later commands or permission expansion; existing projects and IDs remain intact.
+
+[DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/lifecycle-import.md) · [ZIP 0.1.161](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.161).
+
 ## Shared HA connection and readiness · 0.1.152 {#shared-ha}
 
 The app maintains one shared HA WebSocket even without running projects. JavaScript, TypeScript, Blocks JS, function plans and the sensor-state bridge share states and readiness checks. Projects connect after HA `RUNNING` and the complete initial snapshot. **When project starts** still additionally checks required entities; missing states, `unknown` and `unavailable` wait, while `off` and `0` are valid.
