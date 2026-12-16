@@ -4,7 +4,54 @@ description: Edit templates visually using the function-plan canvas and save saf
 ---
 # HA template editor
 
-Current version: **0.1.158**. Projects and options are preserved.
+Current version: **0.1.159**. Projects and options are preserved.
+
+## Additional template options from 0.1.159
+
+**Template options** in the toolbar opens a dialog with collapsible sections beside
+the existing function-plan canvas. Edit named, typed attributes: text/Jinja, number,
+boolean, object, list or null. Add, rename or remove nested fields and reorder lists.
+Jinja stays text and is never executed while editing.
+
+Binary sensors offer separate **on/off delays** (`delay_on`/`delay_off`): seconds as
+a number, HH:MM:SS/Jinja as text, or a duration object containing e.g. `seconds`.
+Sensors offer **last_reset** and state class. `last_reset` requires `state_class: total`,
+a numeric state and matching units/classes. The editor never resets current
+accumulated values or deletes existing statistics.
+
+The right column edits **shared triggers, conditions, actions, variables and trigger
+variables**, listing every affected entity in the template block. Select an entry
+type, add it and edit its fields/nested lists. Shared changes also affect entities
+not open in the editor and require explicit confirmation before reviewing changes.
+
+Legacy singular keys `trigger`/`condition`/`action` are retained; new sections use
+plural forms. Other shared fields, block unique-ID prefixes, entity IDs and sibling
+definitions remain intact. Secret/include fields are not rewritten. New templates
+create a new block instead of silently joining an existing shared block.
+
+Trigger variables use limited templates without functions such as `states()` and
+are evaluated on loading. Shared variables resolve on loading for state-based
+templates and before actions for trigger-based templates. Actions may supply
+variables for subsequent entity calculations.
+
+**Editing never executes actions.** After validated saving and `template.reload`,
+HA activates configured triggers/actions, which may then run when triggered. Live
+preview evaluates only the state expression without recreating trigger/action
+context. **Blocks → code** still replaces only `state` and optionally `availability`.
+
+Draft saving and full-file YAML preview remain available. Writing requires current
+permission, backup, exact review, revision guard and HA configuration checking with
+rollback on failure. Reload other open projects in the block after shared changes.
+
+[ZIP and test report 0.1.159](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.159) · [HA reference](https://www.home-assistant.io/integrations/template/).
+
+**Live test of 0.1.159 on .193 / HA 2026.12.2 (16 December 2026):** All five shared
+sections edited graphically, reviewed, saved and reloaded. Both test sensors returned
+6.0; the condition prevented an update at 0. Attributes and `last_reset` correct;
+on/off delays confirmed at 3/4 seconds. Comments and the sibling calculation preserved.
+All 361 local tests and container checks passed. Own test objects cleaned up, write
+permission disabled; 86 projects, five folders and five original YAML files unchanged.
+No Core restart required.
 
 ## Native sensor platforms from 0.1.158
 

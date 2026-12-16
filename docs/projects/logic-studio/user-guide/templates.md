@@ -4,7 +4,60 @@ description: Vorlagen grafisch wie im Funktionsplan bearbeiten und sicher in Tem
 ---
 # HA-Template-Editor
 
-Aktuelle Version: **0.1.158**. Projekte und Optionen bleiben erhalten.
+Aktuelle Version: **0.1.159**. Projekte und Optionen bleiben erhalten.
+
+## Zusätzliche Template-Optionen ab 0.1.159
+
+**Template-Optionen** in der Werkzeugleiste öffnet einen Dialog mit einklappbaren
+Abschnitten neben dem bestehenden Funktionsplan. Attribute werden als benannte,
+typisierte Werte bearbeitet: Text/Jinja, Zahl, Logikwert, Objekt, Liste oder Leerwert.
+Verschachtelte Felder hinzufügen, umbenennen oder entfernen; Listen lassen sich
+ordnen. Jinja bleibt Text und wird beim Bearbeiten nicht ausgeführt.
+
+Bei Binärsensoren lassen sich **Verzögerung Ein/Aus** (`delay_on`/`delay_off`)
+einzeln zuschalten: Sekunden als Zahl, HH:MM:SS/Jinja als Text oder eine Dauer als
+Objekt, beispielsweise mit dem Feld `seconds`. Bei Sensoren gibt es **last_reset**
+und die Zustandsklasse. `last_reset` benötigt `state_class: total`, einen numerischen
+Zustand und passende Einheiten/Klassen. Der Editor setzt keinen aktuellen Zählerstand
+zurück und löscht keine vorhandenen Statistiken.
+
+Die rechte Dialoghälfte bearbeitet **gemeinsame Trigger, Bedingungen, Aktionen,
+Variablen und Trigger-Variablen**. Sie nennt alle betroffenen Entitäten dieses
+Template-Blocks. Eintragstyp wählen, hinzufügen und die Felder bzw. verschachtelten
+Listen bearbeiten. Gemeinsame Änderungen gelten auch für nicht geöffnete Entitäten
+und benötigen vor der Änderungsvorschau eine ausdrückliche Bestätigung.
+
+Vorhandene Singular-Schlüssel `trigger`/`condition`/`action` bleiben erhalten;
+neue Abschnitte verwenden Pluralformen. Andere gemeinsame Felder, Block-Unique-ID-
+Präfixe, Entitäts-IDs und andere Template-Definitionen bleiben erhalten. Bereiche
+mit `!secret` oder Includes werden nicht umgeschrieben. Ein neues Template erzeugt
+einen neuen Block und wird nicht automatisch einem bestehenden gemeinsamen Block zugeordnet.
+
+Trigger-Variablen erlauben nur eingeschränkte Templates ohne etwa `states()` und
+werden beim Laden ausgewertet. Gemeinsame Variablen werden bei zustandsbasierten
+Templates beim Laden, bei triggerbasierten vor den Aktionen ausgewertet. Aktionen
+können Variablen für die anschließende Entitätsberechnung liefern.
+
+**Bearbeiten führt keine Aktionen aus.** Nach geprüftem Speichern und `template.reload`
+übernimmt HA die Trigger/Aktionen; diese können dann entsprechend ihrer Auslöser
+laufen. Die Live-Vorschau wertet nur die Zustandsvorlage aus und stellt keinen
+Trigger-/Aktionskontext nach. **Bausteine → Code** ersetzt weiterhin nur `state`
+und gegebenenfalls `availability`; andere Optionen bleiben erhalten.
+
+Entwurf und vollständige YAML-Vorschau bleiben verfügbar. Zum Schreiben gelten
+die aktuelle Freigabe, Sicherung, genaue Änderungsvorschau, Dateiversionsprüfung
+und HA-Konfigurationsprüfung mit Wiederherstellung bei Fehlern. Andere geöffnete
+Projekte desselben Blocks nach gemeinsamen Änderungen neu einlesen.
+
+[ZIP und Prüfbericht 0.1.159](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.159) · [HA-Referenz](https://www.home-assistant.io/integrations/template/).
+
+**Praxistest 0.1.159 auf .193 / HA 2026.12.2 (16.12.2026):** Alle fünf gemeinsamen
+Abschnitte grafisch geändert, geprüft gespeichert und neu geladen. Beide Testsensoren
+lieferten 6.0; die Bedingung verhinderte eine Aktualisierung bei 0. Attribute und
+`last_reset` korrekt, Ein-/Ausschaltverzögerung mit 3/4 Sekunden bestätigt. Kommentare
+und benachbarte Berechnung erhalten. 361 lokale Tests und Containerprüfung erfolgreich.
+Eigene Testobjekte bereinigt, Schreibfreigabe aus; 86 Projekte, fünf Ordner und fünf
+ursprüngliche YAML-Dateien unverändert. Kein Core-Neustart nötig.
 
 ## Native Sensorplattformen ab 0.1.158
 

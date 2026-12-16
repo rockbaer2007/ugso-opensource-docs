@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.158 · Edit templates, YAML helpers and six native sensor platforms.
+description: HA Logic Studio Pro 0.1.159 · Edit additional template options graphically.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,16 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Additional template options · 0.1.159
+
+Edit attributes, binary sensor delays and `last_reset`, plus shared triggers,
+conditions, actions and variables in a structured dialog. Affected entities are
+listed; shared changes require confirmation. Diff review, backup and HA validation
+remain mandatory. Successfully tested on .193 with HA 2026.12.2; write permission
+disabled afterwards. All 86 projects, five folders and original YAML files unchanged.
+
+[Guide](./user-guide/templates) · [ZIP / test report 0.1.159](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.159).
 
 ### Sensor platforms and helpers · 0.1.158
 

@@ -4,7 +4,56 @@ description: Modifier les templates graphiquement et enregistrer dans les fichie
 ---
 # Éditeur de templates HA
 
-Version actuelle : **0.1.158**. Projets et options conservés.
+Version actuelle : **0.1.159**. Projets et options conservés.
+
+## Options supplémentaires du template depuis 0.1.159
+
+**Options du template** ouvre un dialogue à sections repliables depuis la barre du
+plan fonctionnel existant. Modifier les attributs nommés et typés : texte/Jinja,
+nombre, booléen, objet, liste ou null. Ajouter, renommer ou supprimer les champs
+imbriqués et ordonner les listes. Jinja reste du texte, sans exécution pendant l’édition.
+
+Les capteurs binaires proposent des **délais d’activation/désactivation** séparés
+(`delay_on`/`delay_off`) : secondes numériques, texte HH:MM:SS/Jinja ou objet de
+durée contenant par exemple `seconds`. Les capteurs proposent **last_reset** et
+la classe d’état. `last_reset` exige `state_class: total`, un état numérique et des
+unités/classes adaptées. Aucun cumul remis à zéro ni statistique existante supprimée.
+
+La colonne droite modifie **déclencheurs, conditions, actions, variables et variables
+de déclencheur partagés**. Toutes les entités concernées du bloc sont listées.
+Choisir un type, ajouter une entrée puis modifier ses champs/listes imbriqués.
+Les changements communs affectent aussi les entités non ouvertes et exigent une
+confirmation explicite avant l’aperçu des modifications.
+
+Clés historiques singulières `trigger`/`condition`/`action` conservées ; nouvelles
+sections au pluriel. Autres champs communs, préfixes unique-ID, identifiants et
+définitions voisines conservés. Champs secret/include non réécrits. Un nouveau
+template crée un nouveau bloc sans rejoindre silencieusement un bloc partagé.
+
+Les variables de déclencheur utilisent des templates limités sans `states()` et
+sont évaluées au chargement. Les variables communes sont résolues au chargement
+pour les templates d’état, avant les actions pour les templates déclenchés. Les
+actions peuvent fournir des variables au calcul des entités.
+
+**Aucune action exécutée pendant l’édition.** Après enregistrement validé et
+`template.reload`, HA active les déclencheurs/actions qui peuvent ensuite fonctionner.
+L’aperçu évalue seulement l’état sans reproduire le contexte déclencheur/action.
+**Blocs → code** remplace seulement `state` et éventuellement `availability`.
+
+Brouillon et aperçu YAML complet restent disponibles. Écriture avec autorisation
+actuelle, sauvegarde, aperçu exact, contrôle de version et validation HA avec
+restauration en cas d’échec. Relire les autres projets du bloc après une modification commune.
+
+[ZIP et rapport de test 0.1.159](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.159) · [Référence HA](https://www.home-assistant.io/integrations/template/).
+
+**Test de 0.1.159 sur .193 / HA 2026.12.2 (16 décembre 2026) :** Les cinq sections
+partagées ont été modifiées graphiquement, vérifiées, enregistrées et rechargées.
+Les deux capteurs de test ont affiché 6.0 ; la condition a empêché une mise à jour à 0.
+Attributs et `last_reset` corrects ; délais marche/arrêt confirmés à 3/4 secondes.
+Commentaires et calcul voisin conservés. Les 361 tests locaux et vérifications du
+conteneur ont réussi. Objets de test supprimés, autorisation d’écriture désactivée ;
+86 projets, cinq dossiers et cinq fichiers YAML d’origine inchangés. Aucun redémarrage
+du cœur nécessaire.
 
 ## Plateformes de capteurs natives depuis 0.1.158
 

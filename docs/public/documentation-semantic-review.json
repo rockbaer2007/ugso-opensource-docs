@@ -5883,9 +5883,9 @@
       "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
       "method": "Section-by-section comparison of the new guide and translated labels against implementation and recorded live tests.",
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.158 DE/EN/FR native sensor platform additions against the implemented editor and completed .193 HA 2026.12.2 tests: all six forms saved and validated; five platform reloads succeeded, integration.reload is absent and requires planned Core restart. Virtual-source calculations, new package and append, identity refusal, HA picker, locale switching and integral persistence across actual Core restart passed. Original 86 projects/five folders and five original YAML hashes identical; write permission off. Existing historical scopes and fenced examples unchanged. No recorder purge or existing statistics/IDs modified.",
-      "source_sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
-      "target_sha256": "d693ee76cadb1dbea465e8307e6ded89b61aded0357d68b3156be526753214df"
+      "revalidation_note": "Reviewed 0.1.159 DE/EN/FR graphical template options against implementation and completed .193 HA 2026.12.2 tests: attributes, last_reset with total, binary delays, all five shared sections and explicit scope confirmation. Reviewed saves/reloads succeeded, shared event calculations returned 6.0, condition rejected zero, delays 3/4 seconds confirmed. Nested comments and sibling calculation preserved. 293 Node and 68 Python tests plus container CI passed. Own test objects cleaned up, template write permission restored off, 86 projects/five folders byte-identical and five original YAML hashes identical. Older scopes and fenced examples unchanged; existing statistics untouched.",
+      "source_sha256": "fadee62f03868bbf177de41919a402a189d0e18cf9a8861f826bba60e4e7a143",
+      "target_sha256": "92c18d86f1f5d18a4ce136500b1de076513b8dd6b43b9d993cd82a94bdd80042"
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",
@@ -5894,9 +5894,9 @@
       "assessment": "Compared all new guide sections in DE/EN/FR: files/tree, supported blocks, examples, limits, safe save, screen size, live test scope and read-only YAML preview.",
       "method": "Section-by-section comparison of the new guide and translated labels against implementation and recorded live tests.",
       "reviewed_at": "2026-12-16",
-      "revalidation_note": "Reviewed 0.1.158 DE/EN/FR native sensor platform additions against the implemented editor and completed .193 HA 2026.12.2 tests: all six forms saved and validated; five platform reloads succeeded, integration.reload is absent and requires planned Core restart. Virtual-source calculations, new package and append, identity refusal, HA picker, locale switching and integral persistence across actual Core restart passed. Original 86 projects/five folders and five original YAML hashes identical; write permission off. Existing historical scopes and fenced examples unchanged. No recorder purge or existing statistics/IDs modified.",
-      "source_sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
-      "target_sha256": "a145c3ede56209fe1113fde553bf88eec5eeead67d49ea43b4f105ee6fde9c22"
+      "revalidation_note": "Reviewed 0.1.159 DE/EN/FR graphical template options against implementation and completed .193 HA 2026.12.2 tests: attributes, last_reset with total, binary delays, all five shared sections and explicit scope confirmation. Reviewed saves/reloads succeeded, shared event calculations returned 6.0, condition rejected zero, delays 3/4 seconds confirmed. Nested comments and sibling calculation preserved. 293 Node and 68 Python tests plus container CI passed. Own test objects cleaned up, template write permission restored off, 86 projects/five folders byte-identical and five original YAML hashes identical. Older scopes and fenced examples unchanged; existing statistics untouched.",
+      "source_sha256": "fadee62f03868bbf177de41919a402a189d0e18cf9a8861f826bba60e4e7a143",
+      "target_sha256": "4c219ada92752dc82cbe0f3629ca2440713fed3bf6a19664ae5c7d1830fea19a"
     }
   ]
 }

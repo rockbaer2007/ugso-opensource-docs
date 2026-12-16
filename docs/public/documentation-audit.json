@@ -9789,9 +9789,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "b6a6bed9d0d69dfbd9d1b79031f211b5fbaadc83fabb130ca9c26ab717bc1b37",
-          "words": 15128,
-          "headings": 38,
+          "sha256": "9cf4bf1ab8c6f27a052bc21f884b63bffd0399aca0fd77bc92703dabe5231105",
+          "words": 15215,
+          "headings": 39,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9851,6 +9851,7 @@
             "0.1.152",
             "0.1.153",
             "0.1.158",
+            "0.1.159",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9914,9 +9915,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "fdb1f817dc14480bb26f77100948ec67180663ef1b8ef79a6e55d4f245f850da",
-          "words": 15936,
-          "headings": 38,
+          "sha256": "7843de909143b4765d93fab67854cf8d770b9056a8dfffae5c54bc4fb5296ce6",
+          "words": 16026,
+          "headings": 39,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9976,6 +9977,7 @@
             "0.1.152",
             "0.1.153",
             "0.1.158",
+            "0.1.159",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10052,9 +10054,9 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "a913b76e0dcd5708f2994e013b3b2817aa4683523d8b31d2e452dcaec28ceaa2",
-          "words": 18018,
-          "headings": 38,
+          "sha256": "268ca9eacec657a7aacfde7dc9de755721c2925abe1706c84b753031cdad7945",
+          "words": 18121,
+          "headings": 39,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10114,6 +10116,7 @@
             "0.1.152",
             "0.1.153",
             "0.1.158",
+            "0.1.159",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10892,15 +10895,16 @@
         "de": {
           "path": "projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "33bcb10ac3731af38fd276540da727025a82c97a259f9c75616290122c68f573",
-          "words": 1788,
-          "headings": 10,
+          "sha256": "fadee62f03868bbf177de41919a402a189d0e18cf9a8861f826bba60e4e7a143",
+          "words": 2231,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
             "0.1.158",
+            "0.1.159",
             "2026.12.2"
           ],
           "unresolved_local_references": []
@@ -10908,15 +10912,16 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "d693ee76cadb1dbea465e8307e6ded89b61aded0357d68b3156be526753214df",
-          "words": 1817,
-          "headings": 10,
+          "sha256": "92c18d86f1f5d18a4ce136500b1de076513b8dd6b43b9d993cd82a94bdd80042",
+          "words": 2258,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
             "0.1.158",
+            "0.1.159",
             "2026.12.2"
           ],
           "unresolved_local_references": [],
@@ -10942,15 +10947,16 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/templates.md",
           "status": "content-present",
-          "sha256": "a145c3ede56209fe1113fde553bf88eec5eeead67d49ea43b4f105ee6fde9c22",
-          "words": 1932,
-          "headings": 10,
+          "sha256": "4c219ada92752dc82cbe0f3629ca2440713fed3bf6a19664ae5c7d1830fea19a",
+          "words": 2390,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.153",
             "0.1.155",
             "0.1.157",
             "0.1.158",
+            "0.1.159",
             "2026.12.2"
           ],
           "unresolved_local_references": [],
