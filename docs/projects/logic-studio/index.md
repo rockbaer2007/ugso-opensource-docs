@@ -16,6 +16,8 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 
 ### Skriptstopp, variable Timer und JSON-Import · 0.1.161
 
+Unter **Timeouts** ergänzen **Pause in ms** und **Dauer** die festen Zeitfelder. **Dauer** rechnet Zahlen aus ms/s/min um. Bekannte Blockly-Variablennamen direkt in ursprünglichen ioBroker-Zeitfeldern werden ebenfalls übernommen. Unbekannte Namen und freie Codeausdrücke bleiben nicht ausführbare Platzhalter zur manuellen Prüfung; Textfeld-Code wird nicht ausgeführt. Die dynamische Pause wartet auch innerhalb eigener Funktionen korrekt.
+
 Projektstopp und Neustart warten auf das Ende des isolierten Workers; alte Antworten und Wiederverbindungen können keinen neuen Lauf fortsetzen. Bereits an HA gesendete Aktionen lassen sich nicht zurücknehmen. Variable Blockly-Timeouts und Intervalle werden korrekt importiert. Pause und Timer erwarten ganze Millisekunden (0–2147483647, Intervall größer null); numerische Zustandstexte vorher in Zahlen umwandeln. Live-Verarbeitung mindestens im 50-ms-Takt, Simulation mit virtueller Zeit.
 
 JSON-Datenpunkte erscheinen als `JSON → input_text`, nicht als eigener HA-Helfertyp. Ein gültiger Startwert wird kompakt mit maximal 255 Zeichen und 20 Verschachtelungsebenen gespeichert. Fehlerhafte, fehlende oder größere Werte sperren die automatische Helferanlage. Für größere Daten MQTT/Attribute oder eine externe Speicherung nutzen. Objekte ausdrücklich vor dem Schreiben in JSON-Text umwandeln, gelesenen Text bei Bedarf parsen. Keine automatische Konvertierung aller Folgebefehle oder Erweiterung von Freigaben; bestehende Projekte und IDs bleiben erhalten.

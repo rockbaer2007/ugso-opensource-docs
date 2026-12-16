@@ -16,6 +16,8 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 
 ### Arrêt de projet, minuteurs variables et import JSON · 0.1.161
 
+Dans **Délais**, **Pause en ms** et **Durée** complètent les champs fixes. **Durée** convertit les nombres depuis ms/s/min. L’import reconnaît aussi les noms de variables Blockly déclarées dans les champs temporels ioBroker. Noms inconnus et code arbitraire restent non exécutables pour vérification manuelle ; aucun code de champ texte n’est évalué. Les fonctions personnalisées attendent aussi correctement la pause dynamique.
+
 Arrêt et redémarrage attendent la sortie du processus isolé ; résultats et reconnexions tardifs ne peuvent pas poursuivre une nouvelle exécution. L’arrêt n’annule pas les commandes déjà envoyées à HA. Délais et intervalles Blockly variables sont importés correctement. Pause et minuteurs : millisecondes entières (0–2147483647, intervalle positif) ; convertir explicitement les états textuels numériques. Cadence réelle minimale de 50 ms ; simulation en temps virtuel.
 
 Les points JSON apparaissent comme `JSON → input_text`, sans inventer un type d’assistant HA. JSON initial valide compacté à 255 caractères et 20 niveaux maximum. Valeur invalide, absente ou trop grande : création automatique bloquée. Pour davantage de données, utiliser MQTT/attributs ou stockage externe. Sérialiser explicitement les objets avant écriture et analyser le texte lu si nécessaire. Aucune conversion automatique de toutes les commandes suivantes ni extension d’autorisations ; projets et ID conservés.

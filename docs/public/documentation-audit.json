@@ -9789,8 +9789,8 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "5b5d2d3ffbe4c8b43c81c8352319053dc8ae629c0e3b715c4573a8d11870e3e9",
-          "words": 15551,
+          "sha256": "b30ad8b51a1bc743cff021b658269d11e1afcc1bacd31595af90164f56f50995",
+          "words": 15607,
           "headings": 41,
           "examples": 2,
           "versions": [
@@ -9917,8 +9917,8 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "eb0b412df7d4ab179f3dc4052b25725b2c69b8bcc7ab1475dadecfcaf172833b",
-          "words": 16367,
+          "sha256": "4887b5d51f1518d6b1ddefa337e7b05fb5497991d628fcf6035a128dd3a2f557",
+          "words": 16424,
           "headings": 41,
           "examples": 2,
           "versions": [
@@ -10058,8 +10058,8 @@
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "338f615e246ba521154b4ba270030caa6341224a2b0cbaeae65f335a5566ac12",
-          "words": 18481,
+          "sha256": "ad22f9298722ae796ba463788f79637000241f1cdb9ef79c903dc2d8e1cf471d",
+          "words": 18543,
           "headings": 41,
           "examples": 2,
           "versions": [
@@ -10367,8 +10367,8 @@
         "de": {
           "path": "projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "9ccb476290c8f295b1209ae3b6db321ed095e14823adf1c492320ca2f17b7950",
-          "words": 6825,
+          "sha256": "9e28a1dbce568005e1839bab44367fee772194a3c327d5bec1bee19125b7e424",
+          "words": 6881,
           "headings": 43,
           "examples": 6,
           "versions": [
@@ -10402,8 +10402,8 @@
         "en": {
           "path": "en/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "395526a6b8775b32486a82b7ef926ebf7d44cdb2a94cce696a997cfc57779630",
-          "words": 6900,
+          "sha256": "5598910111dcbed41833aefdbc9b883178f438f3259366a4862116bd73ae7663",
+          "words": 6957,
           "headings": 43,
           "examples": 6,
           "versions": [
@@ -10455,8 +10455,8 @@
         "fr": {
           "path": "fr/projects/logic-studio/user-guide/blocks-js.md",
           "status": "content-present",
-          "sha256": "8da3443fc033522d3c3e017a909a55771ad9ed7158885abf8acfa5fa67530ffd",
-          "words": 7613,
+          "sha256": "def192c2c43c67d7f327d040d7b5e63b57a954ccb95955d12ce8f5b7c8e9477d",
+          "words": 7675,
           "headings": 43,
           "examples": 6,
           "versions": [
