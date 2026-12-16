@@ -4,6 +4,14 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## Release-Tag 10.0.0 erneut geprüft · 16.12.2026
+
+Alle **69 Markdown-Seiten** des unveränderlichen Tags [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) sind vorhanden. Gegenüber dem bereits dokumentierten Vorschau-Stand `a36e175` sind **62 Seiten inhaltlich identisch**; sieben unterscheiden sich durch Verfügbarkeitshinweise, relative Zeit oder die Alert-Verlinkung. Die zusätzliche Alert-Seite gehört nur zur Vorschau. Die Quellprüfsummen wurden unter Berücksichtigung von LF/CRLF gegen Git verglichen; Assets sind zwischen diesen Ständen unverändert.
+
+Ergänzt wurden eine [Upgrade-Checkliste](./index#upgrade-10-0-0), ausdrückliche Administratorhinweise bei Foundries/Broker und Links zum Sicherheitshinweis. Veraltete aktuelle Versionsangaben im Schnellstart und in Infokästen sind korrigiert. Die Migration erklärt weiterhin blockierte Secret-/Umgebungswerte, Include-Grenzen, öffentliche Parameter, private Sperren, HA-Neustart und Prüfung mit unterschiedlichen Benutzerrechten. Sicherheitsbanner und Vorschau-Abgrenzung bleiben erhalten. EN/FR sind entsprechend ergänzt; bestehende Codebeispiele unverändert.
+
+[Prüfprotokoll des Release-Abgleichs](/projects/uix/source-audit-20261216-1000.json). Geprüft wurden Quellenabdeckung, technische Referenzen, Beispiele, Sprachverweise, Links und Build. Keine neue HA-Laufzeitprüfung und keine unabhängige sprachliche Zertifizierung. Die folgenden Abschnitte sind historische Prüfstände.
+
 ## Sicherheitsrelease 10.0.0 und Vorschau · 15.12.2026
 
 Die kanonischen Meldungen `06260ef`, `1e55b01`, `4fd07ef` und `335a7cd` sind eingepflegt. Stabile Basis ist **UIX 10.0.0**, `master 1e55b01`; der getrennt gekennzeichnete Vorschau-Abgleich reicht bis **10.1.0-beta.0**, `dev a36e175`. Alle **70** Quellseiten sind erfasst: 69 stabile Seiten und die neue Alert-Vorschauseite. Änderungen betreffen insbesondere YAML-Sicherheit, `!uix_param`, `secure_locks`, Backend-Fehlversuche und Browser-Loggrenzen. Relative Zeit und Alert benötigen die Vorschau. Ein sprachabhängiger Sicherheitsbanner ist auf allen UIX-Seiten eingebaut. EN ist synchronisiert, DE/FR sind redaktionell geprüft. Dies ist ein Dokumentationsabgleich, kein HA-Laufzeittest.

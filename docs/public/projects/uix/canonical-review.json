@@ -5,7 +5,7 @@
     {
       "path": "broker/broker.md",
       "sha256": "d8f9b36c5a73183fb8117e5417a67b3ef2ea8d0f50a60e33f4bc65435ced7496",
-      "english_sha256": "d95dc712644e24b6cd0915092172670dd65f889d0c9abf684c26f1e5d873493f",
+      "english_sha256": "07e7f7f34f841b607d1da0cd8192220144a59ee41a27d7f781110aacabd44f03",
       "code_sha256": [
         "01d284d5fa19ba5c3c9c66637cf1cc3c24582025ca515c418c1b1f3eac142aed",
         "c647f727f595be720df5e26982d54215c76b3a1b5aefb7f03671b0f7094b58d0",
@@ -421,7 +421,7 @@
     {
       "path": "forge/foundries.md",
       "sha256": "d7df97e7c7237b10ebee98c62970f13ef92f5e91f5ecf2f81b44f3231b39d54f",
-      "english_sha256": "dd92b33f5c4968b68eb347f4a86aae873da07d408f02098b8a23e90db4a40f6e",
+      "english_sha256": "18c666f94a4b21c8a933050f6c9691f60349f428822952bac632bd8299c7cbf9",
       "code_sha256": [
         "1a6b3a90b6f3ba74af8f4590114d459f6bddba1edb315bb8fe107819516f15f8",
         "3380a977d0470db957240673df5dc6e5e62d9ad02325887233189a5fed552bfa",
@@ -766,7 +766,7 @@
     {
       "path": "index.md",
       "sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30",
-      "english_sha256": "4e17405dce16389a02740e696d740ce0de6aa72312f2e3db7cc5f5376e2241b5",
+      "english_sha256": "99ae041f2fdb2b3abeca28abc63a6118792c040f819681878a305917b040e71b",
       "code_sha256": []
     },
     {
@@ -778,7 +778,7 @@
     {
       "path": "quick-start.md",
       "sha256": "044597020399a57006501934fa13b052ab91855b45848fd06cce18b05097e920",
-      "english_sha256": "179152ac2b81717f6fcbab8982dde6aeb86550dca0b57ba38fa0a8da3266dbda",
+      "english_sha256": "fb59e8cd75ec6725e5103087ecad22b35ead9d04fc85af856614a899f81f805d",
       "code_sha256": [
         "1436dc051be334d769348265b9b1eead430d18e94d0447909983f7c949ba6374",
         "794ff5b4aa4c1db255670815d3626fd5015650d0e314618504920f1588fcb8bd"

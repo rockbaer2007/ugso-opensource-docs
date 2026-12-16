@@ -12,12 +12,28 @@ spec.loader.exec_module(sync)
 manifest = json.loads((DOCS / 'public/projects/uix/canonical-review.json').read_text(encoding='utf-8'))
 entries = {p['path']: p for p in manifest['pages']}
 release = 'https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0'
+audit = json.loads((DOCS / 'public/projects/uix/source-audit-20261216-1000.json').read_text(encoding='utf-8'))
+metadata = json.loads((DOCS / 'public/projects/uix/uix-docs.json').read_text(encoding='utf-8'))
+assert audit['release_revision'] == metadata['source_revision'] == metadata['stable_review_revision']
+assert audit['stable_pages'] == metadata['stable_review_pages'] == len(audit['pages']) == 69
+assert {row['path'] for row in audit['pages']} == set(entries) - {'forge/sparks/alert.md'}
+assert sum(row['identical_content'] for row in audit['pages']) == audit['identical_pages'] == 62
+assert audit['additional_preview_pages'] == ['forge/sparks/alert.md'] and not audit['assets_changed']
+assert audit['fenced_examples_preserved_in_all_210_locale_pages'] is True
 count = 0
 for locale, prefix, title in [
     ('de', 'projects/uix', 'UIX-Sicherheitsupdate'),
     ('en', 'en/projects/uix', 'UIX security update'),
     ('fr', 'fr/projects/uix', 'Mise à jour de sécurité UIX'),
 ]:
+    home = (DOCS / prefix / 'index.md').read_text(encoding='utf-8')
+    assert '{#upgrade-10-0-0}' in home and 'GHSA-x6wc-cq9w-jrmq' in home, (locale, 'release checklist missing')
+    assert all(value in home for value in ['!secret', '!env_var', 'secure_locks', '!uix_param', 'secrets.yaml']), (locale, 'migration option missing')
+    quick = (DOCS / prefix / 'quick-start.md').read_text(encoding='utf-8')
+    assert '10.0.0' in quick and '#upgrade-10-0-0' in quick, (locale, 'quick start not current')
+    admin_title = {'de': 'Administratorrechte ab 10.0.0', 'en': 'Administrator access from 10.0.0', 'fr': 'Droits administrateur depuis 10.0.0'}[locale]
+    for path in ['forge/foundries.md', 'broker/broker.md']:
+        assert admin_title in (DOCS / prefix / path).read_text(encoding='utf-8'), (locale, path, 'management rights missing')
     for path in ['forge/sparks/lock.md', 'forge/sparks/alert.md']:
         text = (DOCS / prefix / path).read_text(encoding='utf-8')
         assert sync.code_hashes(text) == entries[path]['code_sha256'], (locale, path, 'canonical example changed')

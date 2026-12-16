@@ -6,6 +6,10 @@ description: Configurez les interactions UIX Broker et gérez leurs sources de c
 
 # UIX Broker
 
+::: warning Droits administrateur depuis 10.0.0
+Les commandes de gestion du Broker nécessitent les droits administrateur Home Assistant. Les utilisateurs des tableaux de bord reçoivent toujours la configuration nécessaire à leur affichage. Cela ne protège pas les valeurs déjà transmises au navigateur. Voir la [liste de migration](../index#upgrade-10-0-0).
+:::
+
 Une interaction a un `realm`, une valeur `listen`, une interaction `anchor`, un `rules` facultatif et une liste ordonnée de `directives`.
 
 ```yaml

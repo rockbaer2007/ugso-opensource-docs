@@ -22,6 +22,31 @@ SOURCE_VERSION = '10.1.0-beta.0'
 SOURCE_BRANCH = 'dev'
 
 
+def release_guidance(text, relative):
+    """Local, prose-only supplement from the frozen v10.0.0 release notes."""
+    path = relative.as_posix()
+    if path == 'index.md':
+        text += '''
+## Upgrade to 10.0.0 {#upgrade-10-0-0}
+
+The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) addresses the problems described in the [security advisory](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq). Before upgrading:
+
+1. Back up the complete Home Assistant configuration.
+2. Use an HA administrator account for Foundry and Broker management. Ordinary dashboard users still receive the configuration needed to display their dashboards.
+3. Review Foundry/Broker YAML, includes and quoted tag expressions for `!secret` and `!env_var`. These values are blocked; check HA repairs after upgrading. Home Assistant dashboard YAML is unaffected.
+4. Check paths relative to the file containing each include. They must stay within the registered directory and its subdirectories; hidden paths and `secrets.yaml` are blocked.
+5. Move private codes to [`secure_locks`](./forge/sparks/lock#define-secure-locks), where `!secret` is supported. Frontend `locks` and [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) do not keep values secret. Review potentially exposed credentials and change them where appropriate.
+6. **Restart Home Assistant**, reload changed UIX configuration and check dashboards/locks with the intended administrator and non-administrator accounts. UIX locks do not replace HA permissions.
+
+Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert and relative-time context remain preview features from 10.1.0-beta.0**, not stable 10.0.0 features.
+'''
+    elif path == 'quick-start.md':
+        text += '\nEditorial release guidance (16 December 2026): use stable **UIX 10.0.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.\n'
+    elif path in {'forge/foundries.md', 'broker/broker.md'}:
+        text += '\n::: warning Administrator access from 10.0.0\nFoundry and Broker management commands require Home Assistant administrator access. Dashboard users still receive the configuration needed for display. Restricting management does not keep values sent to browsers secret. See the [upgrade checklist](../index#upgrade-10-0-0). This is an editorial supplement from the release notes.\n:::\n'
+    return text
+
+
 def code_hashes(text):
     text = text.replace('\r\n', '\n')
     return [
@@ -235,7 +260,7 @@ def main():
                 corrections['reviewed_at']=REVIEWED_AT
         original_code=code_hashes(raw.decode('utf-8'))
         assert code_hashes(converted)==original_code, f'Code changed before reviewed corrections: {relative}'
-        converted=reviewed_corrections(converted,raw,relative)
+        converted=release_guidance(reviewed_corrections(converted,raw,relative),relative)
         adapted_code=code_hashes(converted)
         item={'path':relative.as_posix(),'sha256':hashlib.sha256(raw).hexdigest(),'english_sha256':hashlib.sha256(converted.encode()).hexdigest(),'code_sha256':original_code}
         if relative.as_posix() == 'developers/cards.md':

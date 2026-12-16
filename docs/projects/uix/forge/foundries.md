@@ -11,7 +11,7 @@ Ab **9.2.0** kann eine benannte Entities-Spark-Abfrage einmal in einer Foundry g
 Eine **Foundry** ist eine benannte Forge-Konfiguration in Home Assistant. Definiere `forge`, `element` und bei vom Forge-Editor exportierten nativen Einstellungen optional `element_base` einmal und verwende sie mit dem obersten Schlüssel `foundry:` mehrfach. Lokale Werte überschreiben die Vorlage.
 
 ::: info Versionsstand
-Inhaltlich abgeglichen mit dem [UIX-9.2.0-Original `2f85e9c`](https://github.com/Lint-Free-Technology/uix/blob/2f85e9c9f5ac42670e165243270cc1e0aa0fd19c/docs/source/forge/foundries.md). Native Basis und visueller Editor sind seit **9.0.0** verfügbar.
+Stabile Basis ist [UIX 10.0.0, Release `25e1f32`](https://github.com/Lint-Free-Technology/uix/blob/25e1f32be29c729b7cccba23b3de83df09834adc/docs/source/forge/foundries.md). Native Basis und visueller Editor sind seit **9.0.0** verfügbar.
 :::
 
 ## Global Foundries {#global-foundries}
@@ -19,6 +19,10 @@ Inhaltlich abgeglichen mit dem [UIX-9.2.0-Original `2f85e9c`](https://github.com
 Die reservierte Foundry `global` wird automatisch auf alle Forges angewendet. Danach folgt `global_<mold>`, etwa `global_card`, `global_badge` oder `global_row`. Der Mold ergibt sich aus der lokalen Konfiguration oder der ausdrücklich ausgewählten Foundry. Damit lassen sich gemeinsame Makros, Sparks und Standardstile festlegen, ohne jede Karte mit einer Foundry-Referenz zu versehen.
 
 ## Foundries verwalten
+
+::: warning Administratorrechte ab 10.0.0
+Foundry-Verwaltungsbefehle benötigen Home-Assistant-Administratorrechte. Dashboard-Benutzer erhalten weiterhin die zur Anzeige benötigte Konfiguration. Die Beschränkung der Verwaltung macht an Browser übertragene Werte nicht geheim. Siehe [Upgrade-Checkliste](../index#upgrade-10-0-0) und [YAML-Sicherheit](#yaml-security).
+:::
 
 ### UI Foundries
 

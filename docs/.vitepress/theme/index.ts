@@ -281,10 +281,10 @@ const UgsoLayout = defineComponent({
                   h(
                     'span',
                     isEnglish
-                      ? `Stable security release: UIX ${uixMetadata.stable_version}, Home Assistant 2026.12.0 minimum. All 70 canonical pages compared on 15 December 2026 through dev ${uixMetadata.documentation_revision.slice(0, 7)}. Alert and relative-time context require preview ${uixMetadata.preview_version}. The English original remains authoritative.`
+                      ? `Stable security release: UIX ${uixMetadata.stable_version}, Home Assistant 2026.12.0 minimum. All ${uixMetadata.stable_review_pages} release pages rechecked on ${uixMetadata.reviewed_at}; additional preview dev ${uixMetadata.documentation_revision.slice(0, 7)} remains labelled. Alert and relative-time context require preview ${uixMetadata.preview_version}. The English original remains authoritative.`
                       : isFrench
-                      ? `Version de sécurité stable : UIX ${uixMetadata.stable_version}, HA 2026.12.0 minimum. Les 70 pages sont comparées le 15/12/2026 jusqu’à dev ${uixMetadata.documentation_revision.slice(0, 7)}. Alert et le temps relatif nécessitent l’aperçu ${uixMetadata.preview_version}. L’original anglais fait autorité.`
-                      : `Stabiles Sicherheitsrelease: UIX ${uixMetadata.stable_version}, HA ab 2026.12.0. Alle 70 Quellseiten am 15.12.2026 bis dev ${uixMetadata.documentation_revision.slice(0, 7)} verglichen. Alert und relative Zeit benötigen Vorschau ${uixMetadata.preview_version}. Maßgeblich bleibt die englische Originaldokumentation.`
+                      ? `Version de sécurité stable : UIX ${uixMetadata.stable_version}, HA 2026.12.0 minimum. Les ${uixMetadata.stable_review_pages} pages publiées sont revérifiées le ${uixMetadata.reviewed_at} ; l’aperçu dev ${uixMetadata.documentation_revision.slice(0, 7)} reste distinct. Alert et le temps relatif nécessitent l’aperçu ${uixMetadata.preview_version}. L’original anglais fait autorité.`
+                      : `Stabiles Sicherheitsrelease: UIX ${uixMetadata.stable_version}, HA ab 2026.12.0. Alle ${uixMetadata.stable_review_pages} Release-Seiten am ${uixMetadata.reviewed_at} erneut geprüft; zusätzliche Vorschau dev ${uixMetadata.documentation_revision.slice(0, 7)} bleibt gekennzeichnet. Alert und relative Zeit benötigen Vorschau ${uixMetadata.preview_version}. Maßgeblich bleibt die englische Originaldokumentation.`
                   ),
                   h('span', [
                     h('a', { href: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical English documentation' : isFrench ? 'Documentation originale en anglais' : 'Englische Originaldoku'),

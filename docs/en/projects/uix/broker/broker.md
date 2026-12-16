@@ -152,3 +152,7 @@ Browser realm interaction:
 ```
 
 See [Light button on Home dashboard menu item on sidebar](./examples.md#light-button-on-home-dashboard-menu-item-on-sidebar) for a full example.
+
+::: warning Administrator access from 10.0.0
+Foundry and Broker management commands require Home Assistant administrator access. Dashboard users still receive the configuration needed for display. Restricting management does not keep values sent to browsers secret. See the [upgrade checklist](../index#upgrade-10-0-0). This is an editorial supplement from the release notes.
+:::

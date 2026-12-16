@@ -4,6 +4,14 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## Tag 10.0.0 revérifié · 16/12/2026
+
+Les **69 pages Markdown** du tag immuable [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) sont présentes. Par rapport à l’aperçu documenté `a36e175`, **62 pages ont un contenu identique** ; sept diffèrent par les indications de disponibilité, le temps relatif ou les liens Alert. La page Alert supplémentaire reste un aperçu. Les empreintes sources ont été comparées à Git en tenant compte de LF/CRLF ; les médias sont inchangés entre ces révisions.
+
+Ajout d’une [liste de migration](./index#upgrade-10-0-0), des droits administrateur explicites pour gérer Foundries/Broker et des liens vers l’avis de sécurité. Correction des anciennes versions présentées comme actuelles dans le démarrage rapide et les encadrés. La migration couvre les valeurs secrètes/d’environnement bloquées, les limites d’inclusion, les paramètres publics, les verrous privés, le redémarrage HA et les contrôles avec différents droits utilisateur. Bandeaux de sécurité et distinction des aperçus conservés. DE/EN sont alignés ; exemples de code existants inchangés.
+
+[Rapport du contrôle de version](/projects/uix/source-audit-20261216-1000.json). Portée : couverture des sources, références techniques, exemples, liens de langues, liens et compilation. Aucun nouveau test d’exécution HA ni certification linguistique indépendante. Les entrées suivantes sont historiques.
+
 ## Version de sécurité 10.0.0 et aperçu · 15/12/2026
 
 Les notifications canoniques `06260ef`, `1e55b01`, `4fd07ef` et `335a7cd` sont intégrées. La base stable est **UIX 10.0.0**, `master 1e55b01` ; l’aperçu distinct est comparé jusqu’à **10.1.0-beta.0**, `dev a36e175`. Les **70** pages sources sont couvertes : 69 pages stables et la nouvelle page Alert. Les changements concernent la sécurité YAML, `!uix_param`, `secure_locks`, les tentatives sur le backend et les limites des journaux du navigateur. Le temps relatif et Alert nécessitent l’aperçu. Toutes les pages UIX affichent un bandeau de sécurité localisé. EN est synchronisé et DE/FR ont fait l’objet d’une révision éditoriale. Il ne s’agit pas d’un test d’exécution Home Assistant.

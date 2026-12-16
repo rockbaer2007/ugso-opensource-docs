@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-15",
+  "reviewed_at": "2026-12-16",
   "source_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
@@ -17,9 +17,9 @@
         "reentrant",
         "rules"
       ],
-      "de_sha256": "00d0a1de77f827fc8bcb89a636d279be05ab54a29e61815173a31b7ed6ba3bc6",
+      "de_sha256": "bccb84afd92e0c3ae32cb9edf5c65d94bd4a93f5dabaa523bcb469879d7780e1",
       "de_example_blocks": 6,
-      "fr_sha256": "7972dd98b0d9959ff4e79baac08e7057b0a026354f9c73448037eb15044f0251",
+      "fr_sha256": "729c7f90bb35790c642839f0632e8006c6de119feda95c25dc5904f664008c5b",
       "fr_example_blocks": 6
     },
     {
@@ -415,9 +415,9 @@
       "path": "forge/foundries.md",
       "source_sha256": "d7df97e7c7237b10ebee98c62970f13ef92f5e91f5ecf2f81b44f3231b39d54f",
       "table_identifiers": [],
-      "de_sha256": "0556f0e777cf9263eeaab040c8bbe50601c98621b65fa816b133e2262754d7d3",
+      "de_sha256": "8ff86601f8b32bf5d4c67bd89ed98031db7253d11b97f259e45802f12f1f6d03",
       "de_example_blocks": 24,
-      "fr_sha256": "2672777be7ea72b6ed272c3ed136e302298e453a1c2c714a1689c288cf5952d8",
+      "fr_sha256": "2050b0bda10b4b1b925f3bc7f1c70b2732a6e8c58ec435859852f986698e9595",
       "fr_example_blocks": 35
     },
     {
@@ -1080,9 +1080,9 @@
       "path": "index.md",
       "source_sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30",
       "table_identifiers": [],
-      "de_sha256": "835d8c3c71b3beb86fd61bb7895aa7ba17d0300e6741fa85c56eaecacc16d702",
+      "de_sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
       "de_example_blocks": 0,
-      "fr_sha256": "e642e4e7bab2641390aeda04446b2f08b1bc758476902b23ca7a91cf93c19af6",
+      "fr_sha256": "2cdf95281533ca0ae5e89d849ac2910f4a27f20c6240e1f36c81cee508890a03",
       "fr_example_blocks": 0
     },
     {
@@ -1098,9 +1098,9 @@
       "path": "quick-start.md",
       "source_sha256": "044597020399a57006501934fa13b052ab91855b45848fd06cce18b05097e920",
       "table_identifiers": [],
-      "de_sha256": "6e88734c4d5ea3e885f81502bcb0e6876e02c4907e25b67318d3fbd3f858f277",
+      "de_sha256": "c59aef49a2c259d6e1590813637ed7c7fa2d79df4fa4666bdd48cef30d019970",
       "de_example_blocks": 2,
-      "fr_sha256": "ae95ade73b0a765241a13c3988c549d73bc5d8b2277109ddcf676de608539dcf",
+      "fr_sha256": "a46312ec95ff2a6dc02264a48c2a9933412048e50935980b29514b80ad643d7e",
       "fr_example_blocks": 2
     },
     {

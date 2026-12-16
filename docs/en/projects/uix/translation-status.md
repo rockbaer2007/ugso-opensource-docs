@@ -4,6 +4,14 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## Release tag 10.0.0 rechecked · 16 December 2026
+
+All **69 Markdown pages** from immutable tag [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) are present. Compared with documented preview `a36e175`, **62 pages have identical content**; seven differ in availability notices, relative-time context or Alert links. The additional Alert page is preview-only. Source hashes were compared against Git with LF/CRLF normalization; assets are unchanged between these revisions.
+
+Added an [upgrade checklist](./index#upgrade-10-0-0), explicit administrator requirements for Foundry/Broker management and security-advisory links. Corrected stale current-version notices in the quick start and information boxes. Migration covers blocked secret/environment values, include boundaries, public parameters, private locks, HA restart and checks with different user permissions. Security banners and preview separation remain. DE/FR are aligned; existing code examples are unchanged.
+
+[Release comparison report](/projects/uix/source-audit-20261216-1000.json). Scope: source coverage, technical references, examples, language links, links and build. No new HA runtime test or independent linguistic certification. The following entries are historical reviews.
+
 ## Security release 10.0.0 and preview · 15 December 2026
 
 Canonical notices `06260ef`, `1e55b01`, `4fd07ef` and `335a7cd` are incorporated. The stable baseline is **UIX 10.0.0**, `master 1e55b01`; separately labelled preview documentation is compared through **10.1.0-beta.0**, `dev a36e175`. Coverage includes **70** source pages: 69 stable pages and the new Alert preview page. Updates cover YAML security, `!uix_param`, `secure_locks`, backend retry handling and browser log limits. Relative-time contexts and Alert require the preview. All UIX pages include a localized security banner. English is synchronized and German/French have received an editorial review. This is a documentation review, not a Home Assistant runtime test.

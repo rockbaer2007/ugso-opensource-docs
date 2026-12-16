@@ -3,6 +3,19 @@ title: À propos
 ---
 # UI eXtension pour Home Assistant
 
+## Passer à 10.0.0 {#upgrade-10-0-0}
+
+La [version de sécurité 10.0.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) corrige les problèmes décrits dans l’[avis de sécurité](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq). Avant la mise à jour :
+
+1. Sauvegarder complètement la configuration Home Assistant.
+2. Utiliser un compte administrateur HA pour gérer les Foundries et le Broker. Les utilisateurs ordinaires reçoivent toujours la configuration nécessaire à leurs tableaux de bord.
+3. Vérifier `!secret` et `!env_var` dans le YAML Foundry/Broker, les inclusions et les expressions de tags entre guillemets. Ces valeurs sont bloquées ; consulter les réparations HA après la mise à jour. Le YAML des tableaux de bord HA n’est pas concerné.
+4. Vérifier les chemins relatifs au fichier contenant chaque inclusion. Ils doivent rester dans le dossier enregistré ou ses sous-dossiers ; les chemins cachés et `secrets.yaml` sont bloqués.
+5. Déplacer les codes privés vers [`secure_locks`](./forge/sparks/lock#define-secure-locks), où `!secret` est permis. Les `locks` frontend et [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) ne rendent pas les valeurs privées. Vérifier et, si nécessaire, remplacer les identifiants potentiellement divulgués.
+6. **Redémarrer Home Assistant**, recharger la configuration UIX modifiée, puis contrôler tableaux de bord et verrous avec les comptes administrateur et non administrateur prévus. Un verrou UIX ne remplace pas les autorisations HA.
+
+Les messages du navigateur vers le journal HA sont aussi [limités et nettoyés](./debugging/index). **Alert et le temps relatif restent des fonctions d’aperçu à partir de 10.1.0-beta.0**, pas de la version stable 10.0.0.
+
 ::: warning Mise à jour de sécurité UIX 10.0.0
 Effectuez une sauvegarde et consultez les [notes de version](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) sur la sécurité YAML et les verrous sécurisés. Le temps relatif et Alert sont disponibles à partir de **10.1.0-beta.0** seulement.
 :::

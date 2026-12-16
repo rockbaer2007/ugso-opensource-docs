@@ -508,3 +508,7 @@ element:
 ```
 
 ![Example global foundry using macro](/projects/uix/assets/page-assets/forge/foundries-global-macro.gif)
+
+::: warning Administrator access from 10.0.0
+Foundry and Broker management commands require Home Assistant administrator access. Dashboard users still receive the configuration needed for display. Restricting management does not keep values sent to browsers secret. See the [upgrade checklist](../index#upgrade-10-0-0). This is an editorial supplement from the release notes.
+:::

@@ -6,6 +6,10 @@ description: "Les fonderies sont des configurations UIX Forge enregistrées sur 
 
 # Fonderies
 
+::: warning Droits administrateur depuis 10.0.0
+Les commandes de gestion des Foundries nécessitent les droits administrateur Home Assistant. Les utilisateurs des tableaux de bord reçoivent toujours la configuration nécessaire à leur affichage. Restreindre la gestion ne rend pas privées les valeurs transmises au navigateur. Voir la [liste de migration](../index#upgrade-10-0-0).
+:::
+
 Depuis **9.2.0**, un filtre Entities nommé peut être partagé entre un résumé Home, un patch de stratégie et une carte Entities. Chaque Forge exécute sa propre requête et choisit la collecte ou l'écriture d'une liste. Voir [réutiliser une Foundry Entities](./sparks/entities#reuse-an-entities-foundry-query-in-another-element).
 
 Une **fonderie** est une configuration UIX Forge nommée et enregistrée dans Home Assistant. Elle sert de base réutilisable : définissez une fois les configurations `forge` et `element`, attribuez-leur un nom, puis référencez-les dans autant d'éléments que nécessaire avec la clé `foundry:`. La configuration locale de l'élément est fusionnée avec cette base ; vous pouvez donc remplacer chaque valeur pour une instance donnée.

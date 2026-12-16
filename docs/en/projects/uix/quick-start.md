@@ -76,3 +76,5 @@ element:
 ```
 
 ![First UIX Forge](/projects/uix/assets/page-assets/quick-start/basic-first-forge.gif)
+
+Editorial release guidance (16 December 2026): use stable **UIX 10.0.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.

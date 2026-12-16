@@ -28,3 +28,16 @@ Go to [Quick Start](./quick-start.md) for installation instructions and a short 
 - [Using UIX Styling](./using/index.md)
 - [Using UIX Forge](./forge/index.md)
 - [FAQ](/en/projects/uix/faq)
+
+## Upgrade to 10.0.0 {#upgrade-10-0-0}
+
+The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) addresses the problems described in the [security advisory](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq). Before upgrading:
+
+1. Back up the complete Home Assistant configuration.
+2. Use an HA administrator account for Foundry and Broker management. Ordinary dashboard users still receive the configuration needed to display their dashboards.
+3. Review Foundry/Broker YAML, includes and quoted tag expressions for `!secret` and `!env_var`. These values are blocked; check HA repairs after upgrading. Home Assistant dashboard YAML is unaffected.
+4. Check paths relative to the file containing each include. They must stay within the registered directory and its subdirectories; hidden paths and `secrets.yaml` are blocked.
+5. Move private codes to [`secure_locks`](./forge/sparks/lock#define-secure-locks), where `!secret` is supported. Frontend `locks` and [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) do not keep values secret. Review potentially exposed credentials and change them where appropriate.
+6. **Restart Home Assistant**, reload changed UIX configuration and check dashboards/locks with the intended administrator and non-administrator accounts. UIX locks do not replace HA permissions.
+
+Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert and relative-time context remain preview features from 10.1.0-beta.0**, not stable 10.0.0 features.

@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-15",
+  "reviewed_at": "2026-12-16",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 262,
@@ -18,7 +18,7 @@
       "content-present": 262,
       "existing_pages": 262,
       "unmatched_pages": 0,
-      "review_signals": 70,
+      "review_signals": 69,
       "reviewed_findings": 74,
       "technically_compared": 192,
       "content_reviewed": 258,
@@ -28,7 +28,7 @@
       "content-present": 262,
       "existing_pages": 262,
       "unmatched_pages": 0,
-      "review_signals": 30,
+      "review_signals": 29,
       "reviewed_findings": 47,
       "technically_compared": 226,
       "content_reviewed": 258,
@@ -11956,23 +11956,22 @@
         "de": {
           "path": "projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "00d0a1de77f827fc8bcb89a636d279be05ab54a29e61815173a31b7ed6ba3bc6",
-          "words": 877,
+          "sha256": "bccb84afd92e0c3ae32cb9edf5c65d94bd4a93f5dabaa523bcb469879d7780e1",
+          "words": 920,
           "headings": 7,
           "examples": 6,
           "versions": [
             "10.0.0",
             "10.1.0-beta.0",
-            "2026.12.0",
-            "9.0.0"
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "d95dc712644e24b6cd0915092172670dd65f889d0c9abf684c26f1e5d873493f",
-          "words": 1013,
+          "sha256": "07e7f7f34f841b607d1da0cd8192220144a59ee41a27d7f781110aacabd44f03",
+          "words": 1067,
           "headings": 7,
           "examples": 6,
           "versions": [
@@ -11982,9 +11981,7 @@
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [
-              "9.0.0"
-            ],
+            "versions_only_in_de": [],
             "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
@@ -11997,15 +11994,15 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         },
         "fr": {
           "path": "fr/projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "7972dd98b0d9959ff4e79baac08e7057b0a026354f9c73448037eb15044f0251",
-          "words": 1184,
+          "sha256": "729c7f90bb35790c642839f0632e8006c6de119feda95c25dc5904f664008c5b",
+          "words": 1237,
           "headings": 7,
           "examples": 6,
           "versions": [
@@ -12015,9 +12012,7 @@
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [
-              "9.0.0"
-            ],
+            "versions_only_in_de": [],
             "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
@@ -12030,7 +12025,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         }
@@ -14608,8 +14603,8 @@
         "de": {
           "path": "projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "0556f0e777cf9263eeaab040c8bbe50601c98621b65fa816b133e2262754d7d3",
-          "words": 1366,
+          "sha256": "8ff86601f8b32bf5d4c67bd89ed98031db7253d11b97f259e45802f12f1f6d03",
+          "words": 1410,
           "headings": 39,
           "examples": 24,
           "versions": [
@@ -14624,8 +14619,8 @@
         "en": {
           "path": "en/projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "dd92b33f5c4968b68eb347f4a86aae873da07d408f02098b8a23e90db4a40f6e",
-          "words": 2033,
+          "sha256": "18c666f94a4b21c8a933050f6c9691f60349f428822952bac632bd8299c7cbf9",
+          "words": 2087,
           "headings": 29,
           "examples": 24,
           "versions": [
@@ -14651,15 +14646,15 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         },
         "fr": {
           "path": "fr/projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "2672777be7ea72b6ed272c3ed136e302298e453a1c2c714a1689c288cf5952d8",
-          "words": 2267,
+          "sha256": "2050b0bda10b4b1b925f3bc7f1c70b2732a6e8c58ec435859852f986698e9595",
+          "words": 2322,
           "headings": 43,
           "examples": 35,
           "versions": [
@@ -14687,7 +14682,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         }
@@ -16598,9 +16593,9 @@
         "de": {
           "path": "projects/uix/index.md",
           "status": "content-present",
-          "sha256": "835d8c3c71b3beb86fd61bb7895aa7ba17d0300e6741fa85c56eaecacc16d702",
-          "words": 615,
-          "headings": 5,
+          "sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
+          "words": 864,
+          "headings": 6,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16612,9 +16607,9 @@
         "en": {
           "path": "en/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "4e17405dce16389a02740e696d740ce0de6aa72312f2e3db7cc5f5376e2241b5",
-          "words": 366,
-          "headings": 4,
+          "sha256": "99ae041f2fdb2b3abeca28abc63a6118792c040f819681878a305917b040e71b",
+          "words": 605,
+          "headings": 5,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16636,16 +16631,16 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         },
         "fr": {
           "path": "fr/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "e642e4e7bab2641390aeda04446b2f08b1bc758476902b23ca7a91cf93c19af6",
-          "words": 581,
-          "headings": 5,
+          "sha256": "2cdf95281533ca0ae5e89d849ac2910f4a27f20c6240e1f36c81cee508890a03",
+          "words": 859,
+          "headings": 6,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16662,13 +16657,13 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         }
@@ -16758,21 +16753,21 @@
         "de": {
           "path": "projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "6e88734c4d5ea3e885f81502bcb0e6876e02c4907e25b67318d3fbd3f858f277",
-          "words": 379,
+          "sha256": "c59aef49a2c259d6e1590813637ed7c7fa2d79df4fa4666bdd48cef30d019970",
+          "words": 428,
           "headings": 8,
           "examples": 2,
           "versions": [
-            "2026.12.0",
-            "9.2.0"
+            "10.0.0",
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "179152ac2b81717f6fcbab8982dde6aeb86550dca0b57ba38fa0a8da3266dbda",
-          "words": 523,
+          "sha256": "fb59e8cd75ec6725e5103087ecad22b35ead9d04fc85af856614a899f81f805d",
+          "words": 575,
           "headings": 5,
           "examples": 2,
           "versions": [
@@ -16782,11 +16777,8 @@
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [
-              "9.2.0"
-            ],
+            "versions_only_in_de": [],
             "versions_only_in_translation": [
-              "10.0.0",
               "10.1.0-beta.0"
             ],
             "fewer_examples": false,
@@ -16800,20 +16792,20 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         },
         "fr": {
           "path": "fr/projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "ae95ade73b0a765241a13c3988c549d73bc5d8b2277109ddcf676de608539dcf",
-          "words": 413,
+          "sha256": "a46312ec95ff2a6dc02264a48c2a9933412048e50935980b29514b80ad643d7e",
+          "words": 471,
           "headings": 7,
           "examples": 2,
           "versions": [
-            "2026.12.0",
-            "9.2.0"
+            "10.0.0",
+            "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -16830,7 +16822,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         }
@@ -16842,9 +16834,9 @@
         "de": {
           "path": "projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "af56cc9fe05571138b39c54dc34c51cd24ce3a09be8b95b6db484cf4989470c1",
-          "words": 4673,
-          "headings": 32,
+          "sha256": "565656fa92c67b6a230223de42b4d0f9f0a6f8e3e877bd07cc13c0da53ce52c1",
+          "words": 4856,
+          "headings": 33,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16884,9 +16876,9 @@
         "en": {
           "path": "en/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "4ee93fcb090bb621b9066905dc2b209c04743449b165865682a20a19a410490a",
-          "words": 2778,
-          "headings": 18,
+          "sha256": "ef58da5a085642e399cc422aa969854aa83d3f3d0e30b568662edc9e79ee76c2",
+          "words": 2960,
+          "headings": 19,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16937,16 +16929,16 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         },
         "fr": {
           "path": "fr/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "43416d19f49154f8deea1ea0636b640b78c27987ae55474e6ee86a6b43fec1d6",
-          "words": 4818,
-          "headings": 29,
+          "sha256": "b2930c9b71f22ccf3b2ee47990aa243c90d86d2cd67733340b3c89a53ecbf824",
+          "words": 5034,
+          "headings": 30,
           "examples": 0,
           "versions": [
             "10.0.0",
@@ -16997,7 +16989,7 @@
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-15",
+            "reviewed_at": "2026-12-16",
             "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim."
           }
         }

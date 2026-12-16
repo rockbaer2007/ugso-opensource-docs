@@ -3,6 +3,19 @@ title: Übersicht
 ---
 # UI eXtension für Home Assistant
 
+## Upgrade auf 10.0.0 {#upgrade-10-0-0}
+
+Das [Sicherheitsrelease 10.0.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) behebt die im [Sicherheitshinweis](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq) beschriebenen Probleme. Vor dem Update:
+
+1. Die Home-Assistant-Konfiguration vollständig sichern.
+2. Foundry- und Broker-Verwaltung künftig mit einem HA-Administratorkonto ausführen. Normale Dashboard-Benutzer erhalten weiterhin die zur Anzeige benötigte Konfiguration.
+3. Foundry-/Broker-YAML einschließlich Includes und gequoteter Tag-Ausdrücke auf `!secret` und `!env_var` prüfen. Diese Werte werden blockiert; nach dem Update HA-Reparaturmeldungen beachten. Dashboard-YAML von HA ist hiervon nicht betroffen.
+4. Include-Pfade relativ zur jeweils einbindenden Datei prüfen. Sie müssen im registrierten Verzeichnis oder seinen Unterverzeichnissen bleiben; verborgene Pfade und `secrets.yaml` sind gesperrt.
+5. Private Sperrcodes nach [`secure_locks`](./forge/sparks/lock#define-secure-locks) verschieben. Dort ist `!secret` erlaubt. Frontend-`locks` und [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) halten Werte nicht geheim. Möglicherweise offengelegte Zugangsdaten prüfen und gegebenenfalls ändern.
+6. Nach dem Update **Home Assistant neu starten**, geänderte UIX-Konfiguration neu laden und Dashboards/Sperren mit den vorgesehenen Administrator- und Nichtadministrator-Konten prüfen. Eine UIX-Sperre ersetzt keine HA-Berechtigungen.
+
+Browser-Meldungen an das HA-Protokoll sind außerdem [begrenzt und bereinigt](./debugging/index). **Alert und relative Zeit bleiben Vorschaufunktionen ab 10.1.0-beta.0**, keine Funktionen des stabilen Releases 10.0.0.
+
 ::: warning Sicherheitsupdate UIX 10.0.0
 Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) zu YAML-Sicherheit und sicheren Sperren. Die Vorschaufunktionen relative Zeit und Alert sind erst ab **10.1.0-beta.0** verfügbar.
 :::
@@ -11,7 +24,7 @@ Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://gith
 > Diese Dokumentation ist eine unabhängige deutsche Übersetzung und wird von UGSo Software gepflegt. Sie ist nicht die offizielle Dokumentation des UIX-Projekts. Maßgeblich bleibt die englische Originaldokumentation unter https://uix.lf.technology/.
 >
 > Basis ist GitHub-Release [`v10.0.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0). Benötigt **Home Assistant 2026.12.0 oder neuer**. Original-Repository [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), Release-Stand [`25e1f32`](https://github.com/Lint-Free-Technology/uix/commit/25e1f32be29c729b7cccba23b3de83df09834adc).
-> Der aktuelle Dokumentationsabgleich verwendet das stabile Release `v10.0.0`, Revision `25e1f32`, vom 15.12.2026. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
+> Am 16.12.2026 mit allen 69 Dokumentationsseiten des stabilen Releases `v10.0.0`, Revision `25e1f32`, verglichen. Getrennt gekennzeichnete Vorschau aus `dev a36e175` bleibt zusätzlich dokumentiert. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
 >
 > Vielen Dank an das UIX-Projekt für die durchdachte Umsetzung und die sehr gute englische Originaldokumentation, auf der diese deutsche Arbeitsfassung basiert.
 >
@@ -60,4 +73,4 @@ Der beste Einstieg ist der [Schnellstart](./quick-start). Dort findest du Instal
 - [FAQ](./faq)
 
 > **Stand dieser deutschen Doku**
-> Aktueller Quellenabgleich: 15.12.2026, stabile Basis UIX 10.0.0 und Dokumentation aus Release `25e1f32`. Bei Unklarheiten gilt die englische Originaldokumentation. Frühere Abgleiche sind historische Prüfstände.
+> Aktueller stabiler Quellenabgleich: 16.12.2026, UIX 10.0.0 / `25e1f32`. Die zusätzlich dokumentierte Vorschau `a36e175` ist ausdrücklich abgegrenzt. Bei Unklarheiten gilt die englische Originaldokumentation. Frühere Abgleiche sind historische Prüfstände.

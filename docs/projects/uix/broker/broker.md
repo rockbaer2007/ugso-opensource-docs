@@ -7,7 +7,7 @@ description: UIX-Broker-Interaktionen konfigurieren und Konfigurationsquellen ve
 # UIX Broker
 
 ::: info Versionsstand
-Versionsstand: UIX 9.0.0. Frühere Beta-Versionshinweise kennzeichnen die Einführung einzelner Funktionen; diese sind in der stabilen Version enthalten.
+Stabile Basis: UIX 10.0.0. Frühere Versionsangaben kennzeichnen die Einführung einzelner Funktionen. Die Sicherheitsänderungen für Verwaltung und YAML gelten ab 10.0.0.
 :::
 
 Eine Interaktion besteht aus `realm`, `listen`, einem Interaktions-`anchor`, optionalen `rules` und einer geordneten Liste von `directives`.
@@ -68,6 +68,10 @@ Nachdem UIX Broker seine Konfiguration angewendet hat, löst er auf `window` das
 Siehe [Werkzeug-Button zum Sidebar-Titel hinzufügen](./examples#werkzeug-button-zum-sidebar-titel-hinzufugen) für ein Beispiel mit diesem Event.
 
 ## Konfigurationsquellen
+
+::: warning Administratorrechte ab 10.0.0
+Broker-Verwaltungsbefehle benötigen Home-Assistant-Administratorrechte. Dashboard-Benutzer erhalten weiterhin die zur Anzeige benötigte Konfiguration. Das schützt keine Werte, die bereits an Browser übertragen werden. Siehe [Upgrade-Checkliste](../index#upgrade-10-0-0).
+:::
 
 Interaktionen können auf mehreren Wegen konfiguriert werden:
 
