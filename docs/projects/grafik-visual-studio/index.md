@@ -5,6 +5,13 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.303:** Responsive Sektionen, Auflösungsprofile und
+Seiteneinstellungen mit DE/EN/FR-Dialog. Bestehende freie Layouts bleiben erhalten.
+[Bedienung, Grenzen und Prüfstand](./editor#responsive-layout). Auf .193 mit
+HA 2026.12.2 getestet: Umbrüche, verbundene Widgets, Profile, Einpassen, Navigation
+und Speicherung. Projekte und Einstellungen erhalten.
+[ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 **Studio 0.1.302:** gemeinsame HA-Push-Verbindung mit Bereitschaftsanzeige
 und projektübergreifende Entitätsverwendungssuche mit direkten Widget-Verweisen.
 Projekte und Einstellungen bleiben erhalten. [Bedienung und Grenzen](./editor#ha-session-usage).

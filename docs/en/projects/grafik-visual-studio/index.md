@@ -5,6 +5,13 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.303:** Responsive sections, resolution profiles and page
+settings with a DE/EN/FR dialog. Existing free layouts are preserved.
+[Usage, limits and verification](./editor#responsive-layout). Tested on .193 with
+HA 2026.12.2: wrapping, connected widgets, profiles, fitting, navigation and
+persistence. Projects and settings preserved.
+[ZIP and verification report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 **Studio 0.1.302:** shared HA push session with readiness indicator and
 cross-project entity-usage search linking directly to widgets. Existing projects
 and settings preserved. [Usage and limits](./editor#ha-session-usage).

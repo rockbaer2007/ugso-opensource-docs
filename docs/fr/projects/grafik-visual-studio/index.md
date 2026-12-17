@@ -5,6 +5,13 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.303 :** sections adaptatives, profils de résolution et
+réglages de page avec dialogue DE/EN/FR. Les dispositions libres sont préservées.
+[Utilisation, limites et vérification](./editor#responsive-layout). Testé sur .193
+avec HA 2026.12.2 : réorganisation, widgets connectés, profils, adaptation, navigation
+et enregistrement. Projets et réglages préservés.
+[ZIP et rapport de vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 **Studio 0.1.302 :** connexion HA push partagée avec état de disponibilité
 et recherche d’utilisation des entités dans les projets, avec liens vers les widgets.
 Projets/paramètres conservés. [Utilisation et limites](./editor#ha-session-usage).

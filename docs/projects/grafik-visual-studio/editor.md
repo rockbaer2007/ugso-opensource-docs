@@ -4,6 +4,48 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Responsive Sektionen und Seiteneinstellungen {#responsive-layout}
+
+**0.1.303:** **Seitenlayout** neben den Seitenreitern oder unter
+**ANSICHT** öffnet den Dialog in DE/EN/FR. Bestehende Seiten behalten ihre freie
+Positionierung. Zuerst Widgets im Editor auswählen (Strg+Shift+Klick für Mehrfachauswahl),
+dann eine Sektion erstellen und **Ausgewählte Widgets zuordnen** wählen. Unter
+Seiteneinstellungen **Sektionen mit Umbruch** aktivieren und speichern.
+
+Nur die Runtime ordnet neu an. Verbundene Widgets, Leitungen, Sammler und
+Editorgruppen bleiben zusammen; die erste Sektion hat bei Überschneidungen Vorrang.
+Breite Sektionen werden gleichmäßig verkleinert, niemals vergrößert. Nicht
+zugeordnete Widgets bleiben in einer zusätzlichen Sektion sichtbar. Namen dienen
+der Organisation ohne sichtbare Überschriften. Reihenfolge/Zuordnung ändern keine
+gespeicherten Widgetpositionen oder IDs. Eigene Tab-Flächen bleiben frei.
+
+Optionale Profile nach verfügbarer Fensterbreite: Telefon bis 767 px (390 × 844,
+eine Spalte), Tablet bis 1199 px (1280 × 800, zwei Spalten), sonst Desktop
+(1920 × 1080, drei Spalten). Grenzen, Abmessungen und Spaltenzahl sind editierbar.
+Freie Seiten verwenden Profilabmessungen; Sektionen verwenden die verfügbare Breite
+und Profilspalten. Ohne Profile bestimmt die Spaltenbreite den Umbruch. Innenabstand
+sowie Spalten- und Reihenlücken sind einstellbar. Freie Seiten können zusätzlich
+auf Fensterbreite verkleinert oder vollständig eingepasst werden.
+
+Originalgröße und Zentrierung bleiben Standard. Seitennavigation, optionale
+Anwendungsleiste und eine Runtime-Startseite sind einstellbar; explizite Seitenlinks
+haben Vorrang vor der Startseite. **Übernehmen** ändert den Entwurf, **Speichern**
+oder Auto-Save sichert ihn. Undo, Seiten-/Projektexport und Versionsverlauf erhalten
+die Einstellungen. Grenzen: 32 Sektionen, bis zwölf Profilspalten. Prozentpositionen,
+feste globale CSS-Regeln und eigene Transformationen benötigen eine Sichtprüfung;
+Widget-Inhalte werden nicht automatisch neu gestaltet. Keine HA-Geräteaktionen.
+
+Lokal geprüft: 420 Node- und 151 Python-Tests erfolgreich, 46/1 Tests umgebungsbedingt
+übersprungen. Browser: 390 × 844, 1024 × 768 und 1600 × 900, Umbruch und freie
+Altseite sowie Dialog DE/EN/FR. Nach Vollsicherung (384,84 MB) auf .193 mit HA
+2026.12.2 geprüft: Profilgrenzen 767/768 px, verbundene Leitungen, eigene Grenzen
+600/1000 px und drei Tablet-Spalten bei 900 px, Innenabstand 24 px, Einpassen
+960 × 540 mit Faktor 0,5, Startseite und expliziter Seitenlink, Navigation aus,
+eingebettete Runtime sowie Speicherung, Versionsverlauf und Projektpaket.
+Originalprojekte bytegleich, Optionen und App-Schalter unverändert. Eigenes
+Testprojekt wiederherstellbar gelöscht; keine Geräteaktionen.
+[ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 ## Gemeinsame HA-Verbindung und Verwendungssuche {#ha-session-usage}
 
 **0.1.302:** Eine serverseitige HA-WebSocket-Verbindung versorgt die Editor- und

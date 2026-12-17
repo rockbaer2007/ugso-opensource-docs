@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "0cdc1246fdfabb4d12af070fe5a3c0edef22f7c5284e489b01d51710eb4bbe8c",
-          "words": 2910,
-          "headings": 12,
+          "sha256": "b595be92ff197e458dbe5be8b51f8fccf1b2a5df3c1c17134d1c348d8b3ff5a3",
+          "words": 3275,
+          "headings": 13,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6770,6 +6770,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6781,9 +6782,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "fe1143496a6289a37ad39b0b0c51ea40eeebce6beda988f0a6972125f29ca67e",
-          "words": 2903,
-          "headings": 12,
+          "sha256": "5073c3887029fba0505dd34e594ed9d3af83b1300a91f2cfc574db82d923f785",
+          "words": 3292,
+          "headings": 13,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6804,6 +6805,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6821,21 +6823,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "d405b33bf4d99095180c6c0837da8153ee57928fd7c476a3b46691610b967304",
-          "words": 4035,
-          "headings": 12,
+          "sha256": "3df099febbcc06ee71b5661983f80352f6d7d2907cfa96de17ef8f7eb8f18c40",
+          "words": 4464,
+          "headings": 13,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6856,6 +6858,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6873,13 +6876,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained."
           }
         }
       }
@@ -7047,8 +7050,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "371c8707cf9be2e45b566564d7e6e632f77fa9c5b9fc01fa54876441b63689dd",
-          "words": 2865,
+          "sha256": "0c86d995c23c71bbfb1a2f33f1780b9d71b9d50ca8e2634420aa8b4369137a7a",
+          "words": 2930,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7080,6 +7083,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7091,8 +7095,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "d57e34072706b3f7e06804b9a98d316e4eba1b266e797b424eb3dd1b29a00900",
-          "words": 2965,
+          "sha256": "818472f6ea4bdcdc5d8d7c1f88546cd08be03db530e74b43bc0283d37a142404",
+          "words": 3034,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7124,6 +7128,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7141,20 +7146,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "fe00984b40f963d0c9471a1763cd2d536e092023c7b7c2679d1565fc889c2863",
-          "words": 4365,
+          "sha256": "2e71fd22c32495c5a32b4f524444f80925238d288ba156dc3517462d6c649265",
+          "words": 4436,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7186,6 +7191,7 @@
             "0.1.300",
             "0.1.301",
             "0.1.302",
+            "0.1.303",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7203,13 +7209,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
+            "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained."
           }
         }
       }

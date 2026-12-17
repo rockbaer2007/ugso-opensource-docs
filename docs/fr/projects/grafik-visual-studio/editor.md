@@ -4,6 +4,49 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Sections adaptatives et réglages de page {#responsive-layout}
+
+**0.1.303 :** **Disposition de la page**, près des onglets ou sous **VUE**,
+ouvre un dialogue DE/EN/FR. Les pages existantes gardent leur positionnement libre.
+Sélectionner d’abord les widgets dans l’éditeur (Ctrl+Maj+clic pour une sélection
+multiple), créer une section et les affecter. Activer **Sections avec retour à la
+ligne** dans les réglages, puis enregistrer.
+
+Seul le runtime réorganise la page. Widgets connectés, lignes, collecteurs et
+groupes restent ensemble ; la première section est prioritaire. Les sections trop
+larges sont réduites uniformément, jamais agrandies. Les widgets sans affectation
+restent visibles dans une section supplémentaire. Les noms ne deviennent pas des
+titres. Réordonner ou réaffecter conserve positions et ID. Les surfaces d’onglets
+propres gardent leur disposition libre.
+
+Profils optionnels selon la largeur disponible : téléphone jusqu’à 767 px
+(390 × 844, une colonne), tablette jusqu’à 1199 px (1280 × 800, deux colonnes),
+sinon ordinateur (1920 × 1080, trois colonnes). Limites, dimensions et colonnes sont
+modifiables. Les pages libres utilisent les dimensions du profil ; les sections
+utilisent la largeur disponible et ses colonnes. Sans profil, la largeur de colonne
+détermine le retour à la ligne. Marges et écarts sont réglables. Les pages libres
+peuvent aussi être réduites à la largeur ou adaptées à la fenêtre.
+
+Taille originale et centrage restent les valeurs par défaut. Navigation, barre
+d’application optionnelle et page d’accueil runtime sont réglables ; un lien de
+page explicite est prioritaire. **Appliquer** modifie le brouillon ; **Enregistrer**
+ou l’enregistrement automatique le conserve. Annulation, export des pages/projets
+et historique préservent ces réglages. Limites : 32 sections, douze colonnes.
+Positions en pourcentage, CSS global fixe et transformations personnalisées
+nécessitent un contrôle visuel ; le contenu des widgets n’est pas remanié
+automatiquement. Aucune commande d’appareil HA.
+
+Vérification locale : 420 tests Node et 151 tests Python réussis, 46/1 tests ignorés
+selon l’environnement. Navigateur : 390 × 844, 1024 × 768 et 1600 × 900, réorganisation,
+page libre inchangée et dialogue DE/EN/FR. Après sauvegarde complète (384,84 Mo),
+vérifié sur .193 avec HA 2026.12.2 : limites 767/768 px, lignes connectées, limites
+personnalisées 600/1000 px et trois colonnes tablette à 900 px, marge 24 px,
+adaptation 960 × 540 avec facteur 0,5, accueil et liens explicites, navigation
+masquée, runtime intégré, enregistrement, historique et paquet de projet.
+Projets originaux identiques octet par octet, options et interrupteurs de l’app
+inchangés. Projet de test supprimé de façon récupérable ; aucune commande d’appareil.
+[ZIP et rapport de vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 ## Connexion HA partagée et recherche d’utilisation {#ha-session-usage}
 
 **0.1.302 :** une connexion WebSocket HA côté serveur alimente les fenêtres

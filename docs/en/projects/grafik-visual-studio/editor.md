@@ -4,6 +4,45 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Responsive sections and page settings {#responsive-layout}
+
+**0.1.303:** **Page layout**, beside the page tabs or under **VIEW**, opens
+a DE/EN/FR dialog. Existing pages retain free positioning. Select widgets in the
+editor first (Ctrl+Shift+click for multiple selection), create a section and assign the
+selected widgets. Enable **Wrapping sections** in page settings and save.
+
+Only runtime reflows. Connected widgets, lines, collectors and editor groups stay
+together; the first section wins overlapping assignments. Wide sections shrink
+uniformly and never enlarge. Unassigned widgets remain visible in an additional
+section. Names organize settings without visible headings. Ordering/assigning
+sections does not change stored widget positions or IDs. Owned tab surfaces stay free.
+
+Optional profiles follow available window width: phone up to 767 px (390 × 844,
+one column), tablet up to 1199 px (1280 × 800, two columns), otherwise desktop
+(1920 × 1080, three columns). Breakpoints, dimensions and column counts are editable.
+Free layouts use profile dimensions; sections use available width and profile
+columns. Without profiles, column width controls wrapping. Padding, column gaps
+and row gaps are adjustable. Free pages can additionally shrink to window width
+or fit inside the window.
+
+Original size and centered alignment remain defaults. Page navigation, an optional
+app bar and one runtime home page are configurable; explicit page links override
+the home page. **Apply** changes the draft; **Save** or auto-save persists it. Undo,
+page/project export and history preserve settings. Limits: 32 sections, up to twelve
+profile columns. Percentage positions, fixed global CSS and custom transforms
+require visual checks; widget contents are not redesigned automatically. No HA
+device actions.
+
+Local verification: 420 Node and 151 Python tests passed, 46/1 environment-dependent
+tests skipped. Browser: 390 × 844, 1024 × 768 and 1600 × 900, wrapping, unchanged
+free page and DE/EN/FR dialog. After a full backup (384.84 MB), verified on .193
+with HA 2026.12.2: 767/768 px boundaries, connected lines, custom 600/1000 px limits
+and three tablet columns at 900 px, 24 px padding, 960 × 540 fit at scale 0.5,
+home page and explicit page links, navigation off, inline runtime, persistence,
+history and project package. Original project bytes, options and app switches
+unchanged. Own test project soft-deleted; no device actions.
+[ZIP and verification report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.303).
+
 ## Shared HA session and usage search {#ha-session-usage}
 
 **0.1.302:** One server-owned HA WebSocket supplies the app's editor/runtime
