@@ -4,6 +4,38 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Connexion HA partagée et recherche d’utilisation {#ha-session-usage}
+
+**0.1.302 :** une connexion WebSocket HA côté serveur alimente les fenêtres
+éditeur/runtime de cette app. **HA prêt** exige authentification, abonnement
+confirmé, état HA `running` et premier ensemble d’états chargé. Certaines
+intégrations/entités peuvent toutefois rester indisponibles.
+
+Les événements actualisent le cache partagé. Les sources visibles reçoivent des
+notifications HTTP bornées (20 secondes maximum ; regroupement au plus deux fois
+par seconde). Filtres d’attributs conservés ; notifications sans valeurs d’attributs
+ni identifiants de connexion. Un contrôle toutes les 30 secondes conserve prévisions,
+données du visiteur et reprise. Jusqu’à 1 000 sources par navigateur sont suivies
+directement ; les autres utilisent ce contrôle, avec indication dans l’état de
+connexion. Les navigateurs masqués suspendent les requêtes. Une coupure efface les
+anciennes valeurs ; la reconnexion recharge tous les états, avec attente de 1 à
+30 secondes. Actions hors ligne refusées, jamais mises en attente ; aucun nouvel
+essai automatique d’une action au résultat incertain. Sorties runtime optionnelles
+conservées ; aucune action nouvelle créée par la connexion elle-même.
+
+**Projets → Utilisation des entités :** saisir un ID complet puis **Rechercher**.
+Résultats par projet actif enregistré/page/widget/champ, y compris les pages
+d’onglets propres imbriquées. Liaisons et texte libre distingués. Un lien ouvre un
+nouvel onglet avec le widget sélectionné, sans perdre le brouillon initial. Aucun
+remplacement automatique.
+
+Brouillons non enregistrés, archives de versions, projets supprimés et automatisations
+HA externes exclus. Aucun résultat n’autorise pas à supprimer une entité. Limites :
+1 000 fichiers, 1 Mo par fichier, 100 résultats par page, navigation jusqu’à 10 000
+résultats. Fichiers ignorés et limites signalés. Nouveaux dialogues/états DE/EN/FR ;
+interface générale DE/EN. Projets, IDs et paramètres non migrés. Vérifié localement ;
+test réel .193 et publication encore en attente.
+
 ## Paquets et versions de projet {#project-packages-history}
 
 **Studio 0.1.301 :** **Projets** ajoute **Exporter le paquet du projet**,

@@ -5,6 +5,11 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.302 (prepared):** shared HA push session with readiness indicator and
+cross-project entity-usage search linking directly to widgets. Existing projects
+and settings preserved. [Usage and limits](./editor#ha-session-usage).
+Locally verified; live .193 verification and publication remain pending.
+
 **Studio 0.1.301:** Complete project packages (`.gvsp.zip`) with local media,
 widget packages, checksums and entity mapping, plus automatic project versions,
 comparison, restore and save-conflict protection. Existing projects/settings are

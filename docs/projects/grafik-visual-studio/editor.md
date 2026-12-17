@@ -4,6 +4,39 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Gemeinsame HA-Verbindung und Verwendungssuche {#ha-session-usage}
+
+**0.1.302:** Eine serverseitige HA-WebSocket-Verbindung versorgt die Editor- und
+Runtime-Fenster dieser App. **HA bereit** erscheint erst nach Anmeldung, bestätigtem
+Ereignisabonnement, HA-Status `running` und erstem Zustandsabgleich. Einzelne
+Integrationen/Entitäten können trotzdem nicht verfügbar sein.
+
+Zustandsereignisse aktualisieren den gemeinsamen Cache. Sichtbare Quellen werden
+über begrenzte HTTP-Warteanfragen benachrichtigt (maximal 20 Sekunden; Änderungen
+höchstens zweimal pro Sekunde zusammengeführt). Attribute bleiben gefiltert;
+Benachrichtigungen enthalten keine Attributwerte oder Zugangsdaten. Ein
+30-Sekunden-Kontrollabruf erhält Prognosen, Betrachterdaten und Wiederanlauf.
+Bis zu 1.000 Quellen je Browser werden direkt beobachtet; weitere Quellen folgen
+dem Kontrollabruf, mit Hinweis im Verbindungsstatus. Versteckte Browser pausieren.
+Bei Abbruch werden alte Werte verworfen; Wiederanmeldung lädt einen vollständigen
+neuen Bestand, mit Wartezeiten von 1 bis 30 Sekunden. Schaltaufträge werden offline
+abgewiesen, nie gesammelt; unsichere Ergebnisse werden nicht automatisch wiederholt.
+Bestehende optionale Runtime-Ausgänge bleiben erhalten, ohne neue eigene Aktionen.
+
+**Projekte → Entitätsverwendung:** vollständige Entitäts-ID eingeben und **Suchen**.
+Die Suche zeigt gespeicherte aktive Projekte, Seiten, Widgets und Feldpfade;
+eigene verschachtelte Tab-Seiten sind enthalten. Bindungen und Textvorkommen sind
+gekennzeichnet. Ein Treffer öffnet einen neuen Editor-Tab mit ausgewähltem Widget,
+ohne den bisherigen Entwurf zu verlassen. Keine automatische Ersetzung.
+
+Nicht durchsucht werden ungespeicherte Entwürfe, Versionsarchive, gelöschte Projekte
+oder HA-Automationen außerhalb des Studios. Kein Treffer ist deshalb keine
+Löschfreigabe. Grenzen: 1.000 Dateien, 1 MB je Datei, 100 Treffer je UI-Seite,
+Navigation bis 10.000 Treffer. Übersprungene Dateien/Prüfgrenzen werden gemeldet.
+Neue Anzeigen und Dialoge: DE/EN/FR; allgemeine Oberfläche weiterhin DE/EN.
+Projekte, IDs und Einstellungen werden nicht migriert. Lokal geprüft; Live-Test
+auf .193 und Veröffentlichung stehen noch aus.
+
 ## Projektpakete und Projektversionen {#project-packages-history}
 
 **Studio 0.1.301:** Im Dialog **Projekte** gibt es **Projektpaket exportieren**,

@@ -2666,9 +2666,9 @@
       "target": "en/projects/grafik-visual-studio/editor.md",
       "locale": "en",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "36c0bbba9f5b1f1ddc5c4e55efea82d997ec4f9152b94054bd149018731a3bbe",
-      "target_sha256": "920f3f89c23e17785d9fdafac3d9455996d6f143d901f3267007d6e5d76d5adf",
-      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "source_sha256": "1674a6d5076d0d640ae92e698486812c81beeb042263361b22f9a29e29d1022a",
+      "target_sha256": "741f05c4d52ae4e852443d64a932441c9ee552723e80b6280dd0b523a8440187",
+      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2678,17 +2678,17 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-12-17",
-      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
-      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained."
+      "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
+      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "36c0bbba9f5b1f1ddc5c4e55efea82d997ec4f9152b94054bd149018731a3bbe",
-      "target_sha256": "5cb0524774002b030c6333812f9bcbc0f526c5d67883163ce0c482ea8530b972",
-      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "source_sha256": "1674a6d5076d0d640ae92e698486812c81beeb042263361b22f9a29e29d1022a",
+      "target_sha256": "64a8b66ec6b21dd0c8964e8714866d4c3531d86bcae1c2157f250590a7ed1a8a",
+      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2698,8 +2698,8 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-12-17",
-      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
-      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained."
+      "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
+      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -2780,9 +2780,9 @@
       "target": "en/projects/grafik-visual-studio/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "330e97081bc0fe96c0b788a45a6e5f66970c3f026bf758e52365be8f23d17879",
-      "target_sha256": "49b7ad33af82234a4101ec40722467fe4e980b77fdc7fa19a581770bc302e3ef",
-      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
+      "target_sha256": "00e45e23f2f758421c5b4e5febb2012be8ab78e9904990fba3aa313aa7ed5773",
+      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2796,17 +2796,17 @@
       ],
       "corrections": null,
       "revalidated_at": "2026-12-17",
-      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
-      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained."
+      "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
+      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "330e97081bc0fe96c0b788a45a6e5f66970c3f026bf758e52365be8f23d17879",
-      "target_sha256": "83db9473b41796828334af7608e9b9b80a1566a00d572e017583179635a84449",
-      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against implementation and tests: media/dependency scope, checksums and limits, explicit package consent, entity mapping, isolated copies, no automatic HA actions, baseline and 30-version retention, restore guards and conflicts. The matching live-test paragraphs distinguish the successful .193 API round trip and editor restore from the browser-automation file chooser limitation; original project SHA-256 unchanged. Unchanged sections retain their earlier review.",
+      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
+      "target_sha256": "f21cce64dc400e26cb133c8894b95830a0ecfba4dd7aab5e42196afa3b6275a9",
+      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2820,8 +2820,8 @@
       ],
       "corrections": null,
       "revalidated_at": "2026-12-17",
-      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
-      "method": "Manual DE/EN/FR comparison against project_library.py, project-library.js, passing local tests and live .193 logs/UI observations, including the limited file-chooser result. Unchanged content and locale references retained."
+      "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
+      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
