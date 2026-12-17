@@ -33,7 +33,7 @@ Ein aktivierter **Sammelpunkt** kann von einer anderen Linie als Start oder Ziel
 | Ganze Linie verschieben | Auf die Linie drücken und ziehen. Vorherige Start-/Ziel-Andockungen werden dabei gelöst. |
 | Linienpunkt hinzufügen | Linie ohne Ziehen anklicken, Punkttyp wählen und mit **OK** bestätigen. |
 
-Das Widget ist experimentell. Die Darstellung von Kreuzungen und synchronisierten Animationen kann je nach Pfadverlauf und Browser noch verfeinert werden.
+Die Darstellung von Kreuzungen und synchronisierten Animationen kann je nach Pfadverlauf und Browser noch verfeinert werden.
 
 ## SVG LineBox als unsichtbarer Verteiler {#linebox-als-unsichtbarer-verteiler}
 

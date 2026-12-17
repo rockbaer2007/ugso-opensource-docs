@@ -33,7 +33,7 @@ An enabled **Sammelpunkt** can be chosen as the start or destination of another 
 | Move the whole line | Press and drag the line. Existing start/end docking is detached. |
 | Add a line point | Click the line without dragging, choose a point type and confirm with **OK**. |
 
-This widget is experimental. Crossing effects and synchronized animation may still need refinement for some paths and browsers.
+Crossing effects and synchronized animation may still need refinement for some paths and browsers.
 
 ## SVG LineBox as an invisible distributor {#linebox-as-an-invisible-distributor}
 

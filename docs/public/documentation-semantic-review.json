@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained.",
-      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
-      "target_sha256": "00e45e23f2f758421c5b4e5febb2012be8ab78e9904990fba3aa313aa7ed5773"
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
+      "target_sha256": "86e362aa73c0b3a8632e14ad24146b1f95973c5377b1943a9827112fb7659b84"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained.",
-      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
-      "target_sha256": "f21cce64dc400e26cb133c8894b95830a0ecfba4dd7aab5e42196afa3b6275a9"
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
+      "target_sha256": "b30feb7a46665b3352cb329075b993b843f499cb300c3b417b7a1ef78d49927b"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
@@ -1714,21 +1714,21 @@
       "source": "projects/grafik-visual-studio/svg-line.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/svg-line.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twelvedockingpoints, Ctrl/Alt/Shift interactions,6pxthreshold, fourpaths/outputonly octagon, runtimehiding at z<=-100 and branch inheritance agree. Animationmanual0.2-20s/numeric0.05-20Hz/target0.05-5Hz, signedzero/missing semantics and default-off automation agree. FR absolutevalue threshold and keyboardlabels corrected; separate step4 restored. Full EN reread after initial truncation.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "8d4f8b1ad1b409caf11020aeca2a4d5ac49f474a42ed83bf187ea3956a8b4152",
-      "target_sha256": "6dc77bec2ffd84f27b6589e4fc0ec661961a83fef9431fe6e61b5212af64c814"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "42d2bb05e0a7be574b781e55db59e6382fa29260c01929e2716f024feb8bafb1",
+      "target_sha256": "fb567cbbf6e68ba60e092e03748621449f30c1ff97565b1dd9e07046d4e9d077"
     },
     {
       "source": "projects/grafik-visual-studio/svg-line.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/svg-line.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twelvedockingpoints, Ctrl/Alt/Shift interactions,6pxthreshold, fourpaths/outputonly octagon, runtimehiding at z<=-100 and branch inheritance agree. Animationmanual0.2-20s/numeric0.05-20Hz/target0.05-5Hz, signedzero/missing semantics and default-off automation agree. FR absolutevalue threshold and keyboardlabels corrected; separate step4 restored. Full EN reread after initial truncation.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "8d4f8b1ad1b409caf11020aeca2a4d5ac49f474a42ed83bf187ea3956a8b4152",
-      "target_sha256": "e9faf9af7b50af4220ea74aed44fff3418a1c83bb1749d11d4055249e99284a6"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "42d2bb05e0a7be574b781e55db59e6382fa29260c01929e2716f024feb8bafb1",
+      "target_sha256": "d9b2aa27f046bd24c920f008623af7bb63210466af56671de971aaabed5b3064"
     },
     {
       "source": "projects/grafik-visual-studio/svg-linebox-math.md",
@@ -1854,21 +1854,21 @@
       "source": "projects/grafik-visual-studio/zeichnen.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/zeichnen.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twelve docks/fourpath types/collector explicit coupling, numeric andbooldirections, divisor0.05-20, branch timing/color inheritance and keyboard controls agree. French duplicate anchor, neutral role and settings becoming active after detaching repaired. Signed linebox examples/helper feedback and compatibility IDs retained; omitted EN paragraph fully reread.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "62daac83b3177cc709496898656cd1e2f622d7b84692ef348e331aaeb9b3999c",
-      "target_sha256": "4e39b0121cf5f910c311f6836ac9a7b6e2370e7bd8beb9735aa577e92ea735ce"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "7c831565c6cc08bb4f135b10a74ad9129f3f724a1ce9d50fd20743d5737daf2d",
+      "target_sha256": "48ffaf07875dd37771e94994c7d4bee525cc1779a2aacef0b80086a95b48d5b6"
     },
     {
       "source": "projects/grafik-visual-studio/zeichnen.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/zeichnen.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Twelve docks/fourpath types/collector explicit coupling, numeric andbooldirections, divisor0.05-20, branch timing/color inheritance and keyboard controls agree. French duplicate anchor, neutral role and settings becoming active after detaching repaired. Signed linebox examples/helper feedback and compatibility IDs retained; omitted EN paragraph fully reread.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "62daac83b3177cc709496898656cd1e2f622d7b84692ef348e331aaeb9b3999c",
-      "target_sha256": "685523e667898979a875b3f6d4ceb6409825ff5a080a600c8160c7724ed725b3"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
+      "source_sha256": "7c831565c6cc08bb4f135b10a74ad9129f3f724a1ce9d50fd20743d5737daf2d",
+      "target_sha256": "b456654ac432fd2dffd7c2cad386c0c00f2af830dbe6e117fa883e103faefe66"
     },
     {
       "source": "projects/hadash/ansicht-exportieren.md",

@@ -107,4 +107,4 @@ Cycles per second measure animation repetitions, not pixel speed. Line style, an
 
 Under **Crossing and z-index**, choose **overlay**, **gap**, or **bridge/arc**, and **automatic**, **above**, **below**, or **manual** stacking. A higher z-index appears in front of a lower one. **Pass clicks through** affects runtime interaction. Neither crossing style nor z-index connects lines; use a collector or [SVG LineBox](./svg-linebox) for that.
 
-SVG-Line remains experimental. Crossing effects and synchronized animation can vary with path shape and browser.
+Crossing effects and synchronized animation can vary with path shape and browser.

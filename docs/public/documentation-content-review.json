@@ -2780,9 +2780,9 @@
       "target": "en/projects/grafik-visual-studio/index.md",
       "locale": "en",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
-      "target_sha256": "00e45e23f2f758421c5b4e5febb2012be8ab78e9904990fba3aa313aa7ed5773",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
+      "target_sha256": "86e362aa73c0b3a8632e14ad24146b1f95973c5377b1943a9827112fb7659b84",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2797,16 +2797,16 @@
       "corrections": null,
       "revalidated_at": "2026-12-17",
       "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-17",
-      "source_sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
-      "target_sha256": "f21cce64dc400e26cb133c8894b95830a0ecfba4dd7aab5e42196afa3b6275a9",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
+      "target_sha256": "b30feb7a46665b3352cb329075b993b843f499cb300c3b417b7a1ef78d49927b",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2821,7 +2821,7 @@
       "corrections": null,
       "revalidated_at": "2026-12-17",
       "revalidation_note": "Reviewed additions only; unchanged prior assessments retained.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained."
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
@@ -3089,10 +3089,10 @@
       "source": "projects/grafik-visual-studio/svg-line.md",
       "target": "en/projects/grafik-visual-studio/svg-line.md",
       "locale": "en",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "8d4f8b1ad1b409caf11020aeca2a4d5ac49f474a42ed83bf187ea3956a8b4152",
-      "target_sha256": "6dc77bec2ffd84f27b6589e4fc0ec661961a83fef9431fe6e61b5212af64c814",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "42d2bb05e0a7be574b781e55db59e6382fa29260c01929e2716f024feb8bafb1",
+      "target_sha256": "fb567cbbf6e68ba60e092e03748621449f30c1ff97565b1dd9e07046d4e9d077",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -3102,16 +3102,17 @@
       "difference_assessment": [
         "Compared the differing blocks: localized demonstration names, comments, example paths/IDs, output text or consistently renamed local variables; API fields and operations are retained. These are example substitutions, not missing blocks."
       ],
-      "corrections": null
+      "corrections": null,
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/grafik-visual-studio/svg-line.md",
       "target": "fr/projects/grafik-visual-studio/svg-line.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "8d4f8b1ad1b409caf11020aeca2a4d5ac49f474a42ed83bf187ea3956a8b4152",
-      "target_sha256": "e9faf9af7b50af4220ea74aed44fff3418a1c83bb1749d11d4055249e99284a6",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "42d2bb05e0a7be574b781e55db59e6382fa29260c01929e2716f024feb8bafb1",
+      "target_sha256": "d9b2aa27f046bd24c920f008623af7bb63210466af56671de971aaabed5b3064",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -3121,7 +3122,8 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/grafik-visual-studio/svg-linebox-math.md",
@@ -3439,10 +3441,10 @@
       "source": "projects/grafik-visual-studio/zeichnen.md",
       "target": "en/projects/grafik-visual-studio/zeichnen.md",
       "locale": "en",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "62daac83b3177cc709496898656cd1e2f622d7b84692ef348e331aaeb9b3999c",
-      "target_sha256": "4e39b0121cf5f910c311f6836ac9a7b6e2370e7bd8beb9735aa577e92ea735ce",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "7c831565c6cc08bb4f135b10a74ad9129f3f724a1ce9d50fd20743d5737daf2d",
+      "target_sha256": "48ffaf07875dd37771e94994c7d4bee525cc1779a2aacef0b80086a95b48d5b6",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -3450,16 +3452,17 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/grafik-visual-studio/zeichnen.md",
       "target": "fr/projects/grafik-visual-studio/zeichnen.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "62daac83b3177cc709496898656cd1e2f622d7b84692ef348e331aaeb9b3999c",
-      "target_sha256": "685523e667898979a875b3f6d4ceb6409825ff5a080a600c8160c7724ed725b3",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "7c831565c6cc08bb4f135b10a74ad9129f3f724a1ce9d50fd20743d5737daf2d",
+      "target_sha256": "b456654ac432fd2dffd7c2cad386c0c00f2af830dbe6e117fa883e103faefe66",
+      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -3469,7 +3472,8 @@
       "difference_assessment": [],
       "corrections": null,
       "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
+      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations."
     },
     {
       "source": "projects/hadash/ansicht-exportieren.md",

@@ -107,4 +107,4 @@ Mit **Hauptlinie / Flussgruppe** ordnest du eine Linie einer anderen zu. **Anima
 
 Unter **Kreuzung und z-index** stehen **Überlagerung**, **Lücke** und **Brücke / Bogen** sowie **Automatisch**, **Darüber**, **Darunter** oder **Manuell** für die Stapelung zur Verfügung. Ein höherer z-index liegt sichtbar vor einem niedrigeren. **Klicks durchlassen** beeinflusst die Interaktion in der Runtime. Kreuzungsdarstellung und z-index verbinden Linien nicht; dazu brauchst du einen Sammelpunkt oder die [SVG LineBox](./svg-linebox).
 
-SVG-Line ist noch experimentell; insbesondere Kreuzungseffekte und synchronisierte Animation können sich je nach Pfad und Browser unterscheiden.
+Kreuzungseffekte und synchronisierte Animation können sich je nach Pfad und Browser unterscheiden.

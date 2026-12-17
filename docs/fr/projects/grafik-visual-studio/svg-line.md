@@ -107,4 +107,4 @@ La fonction **Ligne principale / Groupe de flux** permet d'associer une ligne à
 
 Les paramètres **Croisement et z-index** permettent de gérer l'affichage des intersections via les options **Superposition**, **Lacune** ou **Pont / Arche**, ainsi que de définir l'empilement (z-index) via les modes **Automatique**, **Au-dessus**, **En dessous** ou **Manuel**. Un élément doté d'un z-index plus élevé s'affiche visuellement devant un élément ayant un z-index plus faible. L'option **Laisser passer les clics** influe sur l'interactivité lors de l'exécution (runtime). La gestion des croisements et le z-index ne créent pas de connexion physique entre les lignes ; pour cela, il est nécessaire d'utiliser un point de convergence ou le composant [SVG LineBox](/fr/projects/grafik-visual-studio/svg-linebox).
 
-La fonctionnalité SVG-Line est encore au stade expérimental ; le rendu des croisements et des animations synchronisées peut varier en fonction du tracé et du navigateur utilisé.
+Le rendu des croisements et des animations synchronisées peut varier en fonction du tracé et du navigateur utilisé.

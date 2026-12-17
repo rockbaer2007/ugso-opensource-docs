@@ -33,7 +33,7 @@ Un **point de regroupement** activé peut servir de point de départ ou d'arriv�
 | Déplacer la ligne entière | Cliquer sur la ligne et la faire glisser. Les points d'ancrage de départ ou d'arrivée existants seront alors supprimés. |
 | Ajouter un point sur la ligne | Cliquer sur la ligne (sans faire glisser), choisir le type de point et confirmer avec **OK**. |
 
-Ce widget est en phase expérimentale. L'affichage des croisements et des animations synchronisées peut encore faire l'objet d'améliorations, en fonction du tracé du chemin et du navigateur utilisé.
+L'affichage des croisements et des animations synchronisées peut encore faire l'objet d'améliorations, en fonction du tracé du chemin et du navigateur utilisé.
 
 ## SVG LineBox en tant que répartiteur invisible {#linebox-als-unsichtbarer-verteiler}
 

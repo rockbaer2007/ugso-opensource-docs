@@ -70,7 +70,7 @@ Studio detects newer approved package versions when opening package settings or 
 
 Widget packages, tool packages and helper tools are provided centrally in the [UGSo package catalog at visualstudio.ugso-software.de](https://visualstudio.ugso-software.de/?lang=en). These include Technic, Weather/Heating, the Colorpicker, and **Widget Test** and **Tools Test** for checking package installation. The **Packer for Windows and Linux** is listed under **Helper tools**. Descriptions and instructions remain on this open-source site; package files are provided through the catalog subdomain.
 
-**A different kind of Home Assistant dashboard.** Grafik Visual Studio is an experimental Home Assistant app with a freeform editing surface and a separate runtime. It is still in early development; its project format and controls may change. It is not yet intended for production dashboards.
+**A different kind of Home Assistant dashboard.** Grafik Visual Studio is a Home Assistant app with a freeform editing surface, widgets and a separate runtime. Planned extensions are tracked in the project roadmap.
 
 [Editor and keyboard shortcuts](./editor) · [All 74 widgets](./widgets) · [SVG-Line](./svg-line) · [SVG LineBox with videos](./svg-linebox) · [SVG LineBox Math](./svg-linebox-math) · [Widget package interface](./widget-packages) · [Tool package interface](./tool-packages) · [Package packer](./packer) · [Source and Home Assistant app](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/ha_grafik_visual_studio)
 
@@ -135,6 +135,6 @@ A dedicated Home Assistant integration is planned to expose HA calendars as JSON
 
 Supported bindings read actual HA states in the editor and runtime; compatible controls write through explicitly mapped HA actions. Available functions depend on the domain, device capabilities and permissions. Display widgets remain read-only; missing or unavailable values are not confirmed live readings. Sources, attributes and units must match the integration. Recorder history does not replace HA long-term statistics. Group visibility is a presentation rule based on the known Ingress identity, not additional API authorization. External embedding depends on authentication and browser rules. The editor filter only affects the editor.
 
-The app provides one standard Home Assistant Ingress entry. Separate sidebar entries for editor and runtime require the additional experimental integration from `custom_components/ha_grafik_visual_studio`, which requires Home Assistant OS or Supervised with Supervisor. The [repository README](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/README.md) explains the installation.
+The app provides one standard Home Assistant Ingress entry. Separate sidebar entries for editor and runtime require the additional integration from `custom_components/ha_grafik_visual_studio`, which requires Home Assistant OS or Supervised with Supervisor. The [repository README](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/README.md) explains the installation.
 
 The interface draws inspiration from VIS2. Grafik Visual Studio is an independent implementation; it does not ship VIS2 code or widgets.
