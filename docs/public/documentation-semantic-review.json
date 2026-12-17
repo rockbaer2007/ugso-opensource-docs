@@ -1494,21 +1494,21 @@
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read complete DE/EN/FR guides: 291clipboard and290deletion focusguards,287checkboxversus286zthreshold,300pageimport references,299inlineRuntime,flatgroups/locks,50undo,selection moves,docking12/collector distinctions,6pxdrag,language shellversuswidget and identity-basedvisibility agree. Removed contradictory obsolete globalclipboard claim, scoped language distinction and stale DE group-open statement to implemented visibility guidance. No new runtime test.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "e77420743aea7c15d66eb39932b69e8c0dfbaaf0fbba40bee13af6996755e6f1"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained.",
+      "source_sha256": "390ded5add64a1ecd44243079ed8c96d934e89250f03eb97b063f22f2b94df09",
+      "target_sha256": "6cfa76cf3f41e5c4afc30fcf7f6c055028fb0c288dfa69cf07ffb4f5736fd2dc"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read complete DE/EN/FR guides: 291clipboard and290deletion focusguards,287checkboxversus286zthreshold,300pageimport references,299inlineRuntime,flatgroups/locks,50undo,selection moves,docking12/collector distinctions,6pxdrag,language shellversuswidget and identity-basedvisibility agree. Removed contradictory obsolete globalclipboard claim, scoped language distinction and stale DE group-open statement to implemented visibility guidance. No new runtime test.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "d663245728451749f8090841a5337e05bed6367c329e8c95621e7efd6b3451d1"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained.",
+      "source_sha256": "390ded5add64a1ecd44243079ed8c96d934e89250f03eb97b063f22f2b94df09",
+      "target_sha256": "b54f95991257a047cbcd36649b223d110bc9492b18a2596f610ebc08bb050c74"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1554,21 +1554,21 @@
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "FullDEENFR overviewread: Studio300pageimport versus299inlineRuntime,297devices/296language, optionalpackagecataloglicenses/private90day uploads/typechecks, userinstallednotautoupdated packages,controlversusreadonly/identityvisibility and standalonefuturegoals agree. Qualify old299checkpoint belowcurrent300intro; FR cataloglinks followlanguage and obsolete snapshotwording corrected. No new runtimeimplementation orhardwareverification claimed.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "a80bc1146e34a0d34bee06338c80a42bf75e2288466e777cd788ccb9e718c86d"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained.",
+      "source_sha256": "d914f34b9f65fa31b1902e7b02eb25ade4800af1ee09513d82e3d19c5c80edfd",
+      "target_sha256": "407effa939817b6a797bdc9f5a846946f6c86a709eb0f14d22777d02506b0ead"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "FullDEENFR overviewread: Studio300pageimport versus299inlineRuntime,297devices/296language, optionalpackagecataloglicenses/private90day uploads/typechecks, userinstallednotautoupdated packages,controlversusreadonly/identityvisibility and standalonefuturegoals agree. Qualify old299checkpoint belowcurrent300intro; FR cataloglinks followlanguage and obsolete snapshotwording corrected. No new runtimeimplementation orhardwareverification claimed.",
-      "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "8fd34c6c72ff3e2574e4fe13dfdf6742bfdb400c4d7e9302581fedf0512d325b"
+      "reviewed_at": "2026-12-17",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained.",
+      "source_sha256": "d914f34b9f65fa31b1902e7b02eb25ade4800af1ee09513d82e3d19c5c80edfd",
+      "target_sha256": "f9f347bc6ad2f5c6d1af1f90a9fd32ea5b9bbdeb04b857982dc846624b933829"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

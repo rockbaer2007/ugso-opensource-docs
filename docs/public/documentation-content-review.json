@@ -2665,10 +2665,10 @@
       "source": "projects/grafik-visual-studio/editor.md",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "locale": "en",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "e77420743aea7c15d66eb39932b69e8c0dfbaaf0fbba40bee13af6996755e6f1",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "390ded5add64a1ecd44243079ed8c96d934e89250f03eb97b063f22f2b94df09",
+      "target_sha256": "6cfa76cf3f41e5c4afc30fcf7f6c055028fb0c288dfa69cf07ffb4f5736fd2dc",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2677,17 +2677,18 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-17",
+      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained."
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "e0b457a8f0a2aa59ef15e170419ac698053cf0e2c7fcf807b2bc5528b48a61b8",
-      "target_sha256": "d663245728451749f8090841a5337e05bed6367c329e8c95621e7efd6b3451d1",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "390ded5add64a1ecd44243079ed8c96d934e89250f03eb97b063f22f2b94df09",
+      "target_sha256": "b54f95991257a047cbcd36649b223d110bc9492b18a2596f610ebc08bb050c74",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2696,8 +2697,9 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-17",
+      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained."
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -2777,10 +2779,10 @@
       "source": "projects/grafik-visual-studio/index.md",
       "target": "en/projects/grafik-visual-studio/index.md",
       "locale": "en",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "a80bc1146e34a0d34bee06338c80a42bf75e2288466e777cd788ccb9e718c86d",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "d914f34b9f65fa31b1902e7b02eb25ade4800af1ee09513d82e3d19c5c80edfd",
+      "target_sha256": "407effa939817b6a797bdc9f5a846946f6c86a709eb0f14d22777d02506b0ead",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2793,17 +2795,18 @@
         "Source-only external URLs were checked against the target references: localized documentation/demo URLs, localized external guides, source attribution elsewhere or a local equivalent instead of the German absolute URL. This comparison does not check remote server availability."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-17",
+      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained."
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "locale": "fr",
-      "reviewed_at": "2026-11-20",
-      "source_sha256": "e7386d2e43f3318eeeb8068787e01ccd82f3aafe3f734d9daca086f46ab751fb",
-      "target_sha256": "8fd34c6c72ff3e2574e4fe13dfdf6742bfdb400c4d7e9302581fedf0512d325b",
-      "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+      "reviewed_at": "2026-12-17",
+      "source_sha256": "d914f34b9f65fa31b1902e7b02eb25ade4800af1ee09513d82e3d19c5c80edfd",
+      "target_sha256": "f9f347bc6ad2f5c6d1af1f90a9fd32ea5b9bbdeb04b857982dc846624b933829",
+      "assessment": "Compared the new 0.1.301 project ZIP/history sections in DE/EN/FR against the implementation and local verification: media/dependency scope, checksums and limits, explicit missing-package consent, no existing-package replacement, entity mapping, separate resource copies, no automatic runtime/HA actions, baseline and 30-version retention, restore guards, save conflicts and pending .193 live verification. Unchanged sections retain their earlier review; no new live-test claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
         "missing_inline": [],
@@ -2816,8 +2819,9 @@
         "Source-only external URLs were checked against the target references: localized documentation/demo URLs, localized external guides, source attribution elsewhere or a local equivalent instead of the German absolute URL. This comparison does not check remote server availability."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-17",
+      "revalidation_note": "Reviewed additions only; pre-existing technical differences and their assessments retained.",
+      "method": "Manual comparison of the added DE/EN/FR paragraphs and technical values against project_library.py, project-library.js and passing local tests. Existing unchanged content and locale-specific references retained."
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

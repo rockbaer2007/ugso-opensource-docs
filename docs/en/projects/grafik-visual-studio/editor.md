@@ -4,6 +4,53 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Project packages and versions {#project-packages-history}
+
+**Studio 0.1.301:** **Projects** adds **Export project package**, **Import project
+package** and **Project versions**, each with a DE/EN/FR language selector.
+The general Studio shell remains DE/EN.
+
+The `.gvsp.zip` includes the complete project with pages/settings, referenced
+media under `/local/studio/`, required installed widget packages reconstructed
+as validated `.wg` files, versions/licenses and SHA-256 checksums. Export the
+active draft without saving it. **Include local media** can be disabled. External
+URLs, other HA files, authentication, global Studio settings and global tool
+packages are excluded. User widget text and URLs remain unchanged: ZIPs are not
+anonymized.
+
+Select the archive and **Check file**. Preview resources, package versions and
+entity mapping. Missing entities are marked when HA is available. Installing
+missing included data packages requires explicit consent; different installed
+versions block import until reviewed separately. Accept missing media explicitly
+or cancel. **Import as new project** always creates a new ID and a separate
+directory under `/local/studio/imports/`. Existing projects, files and packages
+are not overwritten; internal widget/page references are retained. Import and
+restore do not start a runtime or execute HA actions. A deliberately opened
+runtime can subsequently execute writable widgets as usual.
+
+Limits: 50 MB ZIP, 100 MB expanded, 20 MB per resource, 1 MB project definition.
+Omitted media keep their references. The server retains at most ten temporary
+import previews.
+
+Changed definitions are versioned automatically, including before rename/delete.
+Existing projects receive a baseline on their first edit, not retroactive
+history. Unchanged saves add no version. Retention: **30 versions per project**;
+media/package installations are not versioned. Use ZIP or HA backups for those.
+
+Choose a version, inspect its comparison and confirm. The current project is
+saved first; other projects remain unchanged. Deleted projects have a separate
+collapsible list. Unsaved changes in that project or an active inline preview
+block restore. Reload external runtime windows deliberately after restoring.
+
+Saves/restores check a content revision. A second editor's newer save preserves
+the local draft and raises a conflict. Export that draft, then reload the project.
+Reload old editor tabs after updating because saving now requires a revision.
+
+Prepared verification: **406 Node tests and 133 Python tests passed**; 46 browser
+tests without their dedicated environment and one optional Python test skipped.
+Additional browser checks covered resource import, version comparison/restore
+and DE/EN/FR dialogs. Live verification on .193 is pending.
+
 From **0.1.296**, the remaining packages/displays offer project/per-widget DE/EN/FR languages and optional [HA sources, units and Climate controls](./ha-quellen-climate). The overall Studio shell remains DE/EN; existing settings remain valid.
 
 From **Studio 0.1.299**, collapsible **Recently used** sits directly below search: up to twelve widget types, the same palette thumbnails and a browser-local collapse preference. **▶ / ■ beside the page tabs** start/stop runtime over the canvas; **New tab** still opens the separate window. [Current usage and verified results](./palette-runtime).

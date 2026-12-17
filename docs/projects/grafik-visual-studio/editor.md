@@ -4,6 +4,58 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Projektpakete und Projektversionen {#project-packages-history}
+
+**Studio 0.1.301:** Im Dialog **Projekte** gibt es **Projektpaket exportieren**,
+**Projektpaket importieren** und **Projektversionen**, jeweils mit eigener
+Sprachauswahl DE/EN/FR. Die allgemeine Studio-Oberfläche bleibt DE/EN.
+
+Das `.gvsp.zip` enthält das gesamte Projekt mit Seiten/Einstellungen,
+referenzierte Medien unter `/local/studio/`, benötigte installierte Widget-Pakete
+als erneut geprüfte `.wg`-Dateien, Versions-/Lizenzangaben und SHA-256-Prüfsummen.
+Der aktive Entwurf kann ohne Speichern exportiert werden. **Lokale Medien
+einschließen** ist abschaltbar. Externe URLs, andere HA-Dateien, Anmeldungen,
+globale Studio-Einstellungen und globale Tool-Pakete werden nicht mitgenommen.
+Eigene Widgettexte und URLs bleiben unverändert: Das ZIP ist nicht anonymisiert.
+
+Beim Import die Datei wählen und **Datei prüfen** drücken. Die Vorschau zeigt
+Ressourcen, Paketversionen und die Entitätszuordnung. Fehlende Entitäten werden
+markiert, wenn HA erreichbar ist. Fehlende beigefügte Datenpakete benötigen
+eine eigene Zustimmung; abweichende installierte Paketversionen blockieren den
+Import bis zur separaten Prüfung. Fehlende Medien ausdrücklich akzeptieren oder
+den Import abbrechen. **Als neues Projekt importieren** erstellt immer eine neue
+ID und einen eigenen Ordner unter `/local/studio/imports/`. Vorhandene Projekte,
+Dateien und Pakete werden nicht überschrieben; interne Widget-/Seitenverweise
+bleiben erhalten. Import und Wiederherstellung starten keine Runtime und führen
+keine HA-Aktionen aus. Eine später bewusst geöffnete Runtime kann wie bisher
+schreibende Widgets ausführen.
+
+Grenzen: 50 MB ZIP, 100 MB entpackt, 20 MB je Ressource, 1 MB Projektdefinition.
+Nicht mitgelieferte Medien behalten ihre Verweise. Es bleiben höchstens zehn
+temporäre Importvorschauen auf dem Server.
+
+Der Versionsverlauf sichert geänderte Definitionen automatisch, auch vor
+Umbenennen und Löschen. Bestehende Projekte erhalten beim ersten Ändern einen
+Ausgangsstand; frühere Stände entstehen nicht rückwirkend. Unverändertes Speichern
+erzeugt keine weitere Version. Maximal **30 Versionen je Projekt**; Medien und
+Paketinstallationen sind nicht versioniert. Dafür das ZIP oder HA-Backup verwenden.
+
+Version auswählen, Vergleich prüfen und die Übernahme bestätigen. Der aktuelle
+Stand wird zuvor gesichert; andere Projekte bleiben erhalten. Gelöschte Projekte
+stehen in einer eigenen aufklappbaren Liste. Ungespeicherte Änderungen am
+betroffenen Projekt oder eine laufende Inline-Vorschau sperren die Übernahme.
+Externe Runtime-Fenster nach Wiederherstellung bewusst neu laden.
+
+Speichern und Wiederherstellen prüfen eine Inhaltsrevision. Bei Änderungen aus
+einem zweiten Editorfenster bleibt der eigene Entwurf erhalten. Als Projektpaket
+exportieren, danach das Projekt neu laden. Alte offene Editorfenster nach dem
+Update neu laden, da Speichern jetzt eine Revision erfordert.
+
+Vorbereiteter Prüfstand: **406 Node-Tests und 133 Python-Tests erfolgreich**;
+46 Browserprüfungen ohne eigene Testumgebung und ein optionaler Python-Test
+übersprungen. Zusätzliche Browserprüfung von Ressourcenimport, Versionsvergleich,
+Wiederherstellung und DE/EN/FR. Live-Test auf .193 steht noch aus.
+
 Ab **0.1.296** gibt es eine Projekt-/Widget-Sprache DE/EN/FR für die verbleibenden Pakete und Anzeigen sowie optionale [HA-Quellen, Einheiten und Climate-Bedienelemente](./ha-quellen-climate). Die allgemeine Studio-Oberfläche bleibt DE/EN; alte Einstellungen bleiben gültig.
 
 Ab **Studio 0.1.299** steht **Zuletzt benutzt** einklappbar direkt unter der Suche: bis zu zwölf Widgettypen, dieselben Miniaturen wie in der Palette und browserlokal gespeicherter Klappzustand. **▶ / ■ neben den Seitenreitern** starten beziehungsweise stoppen die Runtime über der Arbeitsfläche; **Neuer Tab** bleibt für das separate Fenster. [Aktuelle Bedienung und geprüfter Stand](./palette-runtime).

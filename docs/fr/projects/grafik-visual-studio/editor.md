@@ -4,6 +4,57 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Paquets et versions de projet {#project-packages-history}
+
+**Studio 0.1.301 :** **Projets** ajoute **Exporter le paquet du projet**,
+**Importer un paquet de projet** et **Versions du projet**, avec sélecteur
+DE/EN/FR. L’interface générale du Studio reste DE/EN.
+
+Le `.gvsp.zip` contient le projet complet (pages/paramètres), les médias
+référencés sous `/local/studio/`, les paquets de widgets nécessaires reconstruits
+en `.wg` validés, leurs versions/licences et les sommes SHA-256. Le brouillon
+actif peut être exporté sans l’enregistrer. **Inclure les médias locaux** peut
+être désactivé. URL externes, autres fichiers HA, identifiants de connexion,
+paramètres globaux du Studio et outils globaux sont exclus. Les textes et URL
+personnels restent inchangés : le ZIP n’est pas anonymisé.
+
+Choisissez le ZIP puis **Vérifier le fichier**. Examinez ressources, versions et
+correspondance des entités. Les entités manquantes sont signalées lorsque HA est
+accessible. Installer les paquets de données joints manquants exige un accord
+explicite ; une version différente déjà installée bloque l’import jusqu’à examen
+séparé. Acceptez les médias manquants explicitement ou annulez. **Importer comme
+nouveau projet** crée toujours un nouvel ID et un dossier distinct sous
+`/local/studio/imports/`. Projets, fichiers et paquets existants ne sont pas
+remplacés ; les références internes sont conservées. Import et restauration ne
+démarrent pas la runtime et n’exécutent aucune action HA. Une runtime ouverte
+volontairement peut ensuite exécuter les widgets en écriture habituels.
+
+Limites : ZIP de 50 Mo, 100 Mo décompressés, 20 Mo par ressource, définition de
+projet de 1 Mo. Les médias omis conservent leurs références. Le serveur conserve
+au maximum dix aperçus d’import temporaires.
+
+Les définitions modifiées sont versionnées automatiquement, notamment avant
+renommage/suppression. Le premier changement conserve l’état initial d’un projet
+existant, sans historique rétroactif. Un enregistrement identique n’ajoute rien.
+Conservation : **30 versions par projet** ; médias/installations de paquets non
+versionnés. Utilisez un ZIP ou une sauvegarde HA pour ceux-ci.
+
+Choisissez une version, examinez les différences et confirmez. L’état actuel est
+d’abord conservé ; les autres projets restent inchangés. Les projets supprimés
+ont une liste récupérable repliable. Des modifications non enregistrées de ce
+projet ou un aperçu intégré actif bloquent la restauration. Rechargez
+volontairement les fenêtres runtime externes après restauration.
+
+Chaque enregistrement/restauration vérifie une révision du contenu. Si une autre
+fenêtre a enregistré, le brouillon local est conservé et un conflit est signalé.
+Exportez-le puis rechargez le projet. Rechargez les anciens onglets après mise
+à jour car une révision est désormais nécessaire pour enregistrer.
+
+Vérifications préparatoires : **406 tests Node et 133 tests Python réussis** ;
+46 tests navigateur sans leur environnement dédié et un test Python facultatif
+ignorés. Vérifications navigateur supplémentaires : import de ressources,
+comparaison/restauration et dialogues DE/EN/FR. Test réel sur .193 encore en attente.
+
 À partir de **0.1.296**, une langue (DE/EN/FR) peut être définie pour le projet ou le widget, s'appliquant aux paquets et affichages restants, ainsi qu'aux éléments optionnels tels que les [sources HA, les unités et les commandes de climatisation](/fr/projects/grafik-visual-studio/ha-quellen-climate). L'interface générale du Studio reste disponible en DE/EN ; les anciens paramètres demeurent valides.
 
 Depuis **Studio 0.1.299**, **Utilisés récemment** est repliable sous la recherche : jusqu’à douze types de widgets, les mêmes miniatures que la palette et un état de repli conservé dans le navigateur. **▶ / ■ près des onglets** démarrent/arrêtent la runtime sur la surface ; **Nouvel onglet** conserve la fenêtre séparée. [Utilisation actuelle et résultats](./palette-runtime).

@@ -5,6 +5,13 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.301:** Complete project packages (`.gvsp.zip`) with local media,
+widget packages, checksums and entity mapping, plus automatic project versions,
+comparison, restore and save-conflict protection. Existing projects/settings are
+preserved. [Usage and limits](./editor#project-packages-history).
+Prepared checkpoint: 406 Node tests and 133 Python tests passed; live verification
+on .193 is pending. The new dialogs support DE/EN/FR.
+
 **Studio 0.1.300 (November 12, 2026).** Import and export pages beside the page tabs. Internal widget references on import and duplication were verified on the [ARM test system (Pi 5)](/en/collection/test-systems#testsystem-arm) and [PC (64) test system](/en/collection/test-systems#testsystem-pc) after full backups. [Editor guide](./editor) · [GitHub update](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.300).
 
 **Studio 0.1.299:** [Recently used, miniature palette and runtime start/stop](./palette-runtime). Up to twelve distinct recently inserted widget types persist in the browser. Runtime starts beside the page tabs over the canvas; the separate window remains available. Settings and projects are retained.
@@ -15,12 +22,11 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 Remaining work:
 
-1. **Complete project export/import:** A portable project package including local media and package information, checks for missing dependencies and restoration without overwriting existing projects. Widget JSON export is not a complete project package.
 2. **Practical device and tablet tests:** Verify advanced Climate controls, Recorder data, Companion, sleep/wake and connection loss on actual hardware in addition to automated checks. Existing tests do not establish complete device coverage.
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Recommended next step:** Begin project export/import with a resource inventory and import preview, then verify transfer between the ARM test system (Pi 5) and PC (64) test system. This is a recommendation; this documentation update does not implement a new program feature.
+**Recommended next step:** A central HA connection with push updates and project-wide entity usage search. These are proposals, not available features.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
