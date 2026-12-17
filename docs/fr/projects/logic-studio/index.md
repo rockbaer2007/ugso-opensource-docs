@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.161 · Arrêt de projet, minuteurs variables et import JSON.
+description: HA Logic Studio Pro 0.1.162 · Bibliothèque de recettes et versions de projet.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,12 @@ Installer d’abord sur un système de test et créer une sauvegarde complète. 
 [Version de test GitHub et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Sources dans le dépôt commun](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Bibliothèque de recettes et versions du projet · 0.1.162
+
+**Bibliothèque de recettes** et **Versions du projet** ont des entrées dédiées à côté des projets. Quatre recettes incluses proposent une association des appareils/entités et un aperçu du code. Les mises à jour comparent ancien modèle, projet local et nouveau modèle ; remplacer les modifications locales demande une autorisation explicite. Les nouvelles recettes restent des brouillons arrêtés. L’historique conserve jusqu’à 30 versions par utilisateur/projet et restaure un projet individuellement, même supprimé. Les projets actifs, changements non enregistrés et conflits entre navigateurs bloquent la reprise. Le démarrage automatique du projet choisi est désactivé ; fichiers HA, autres projets, options et données du runtime restent inchangés.
+
+[Guide : recettes et versions](./user-guide#recipes-versions) · [ZIP 0.1.162](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.162). L’historique commence avec cette version et ne remplace pas une sauvegarde HA.
 
 ### Arrêt de projet, minuteurs variables et import JSON · 0.1.161
 

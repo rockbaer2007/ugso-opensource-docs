@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.161 · Project lifecycle, variable timers and JSON import.
+description: HA Logic Studio Pro 0.1.162 · Recipe library and project versions.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,12 @@ Install on a test system first and create a full backup beforehand. Native detai
 [GitHub test release and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Source in the shared repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Recipe library and project versions · 0.1.162
+
+**Recipe library** and **Project versions** have dedicated entries beside the project tree. Four shipped recipes offer device/entity mapping and a code preview. Recipe updates compare the original template, local project and new template; replacing local edits needs explicit approval. New recipes remain stopped drafts. History keeps up to 30 versions per user/project and restores individual projects, including deleted ones. Running projects, unsaved edits and conflicting browser revisions block replacement. Autostart for the selected project is disabled; HA files, other projects, options and runtime data remain intact.
+
+[Guide: recipes and versions](./user-guide#recipes-versions) · [ZIP 0.1.162](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.162). History starts with this release and does not replace an HA backup.
 
 ### Project stop, variable timers and JSON import · 0.1.161
 

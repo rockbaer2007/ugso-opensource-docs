@@ -1,6 +1,6 @@
 ---
 title: Logic Studio
-description: HA Logic Studio Pro 0.1.161 · Sichere Projektläufe, variable Timer und JSON-Import.
+description: HA Logic Studio Pro 0.1.162 · Rezeptbibliothek und Projektversionen.
 ---
 # <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
 
@@ -13,6 +13,12 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
 ## HA Logic Studio Pro
+
+### Rezeptbibliothek und Projektversionen · 0.1.162
+
+**Rezeptbibliothek** und **Projektversionen** haben eigene Einträge neben dem Projektbaum. Vier mitgelieferte Rezepte bieten Geräte-/Entitätszuordnung und Code-Vorschau. Rezeptupdates zeigen Ausgangsvorlage, lokalen Stand und neue Vorlage; lokale Änderungen werden nur nach ausdrücklicher Auswahl ersetzt. Neue Rezepte bleiben ungestartete Entwürfe. Der Projektverlauf hält bis zu 30 Stände pro Benutzer/Projekt vor und kann ein einzelnes Projekt wiederherstellen, auch nach dessen Löschung. Laufende Projekte, ungespeicherte Änderungen und konkurrierende Browserstände blockieren die Übernahme. Autostart des gewählten Projekts wird ausgeschaltet; HA-Dateien, andere Projekte, Optionen und Runtime-Daten bleiben erhalten.
+
+[Anleitung: Rezepte und Versionen](./user-guide#recipes-versions) · [ZIP 0.1.162](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.162). Der Verlauf beginnt mit dieser Version und ersetzt kein HA-Backup.
 
 ### Skriptstopp, variable Timer und JSON-Import · 0.1.161
 
