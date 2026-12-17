@@ -5,10 +5,13 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
-**Studio 0.1.302 (vorbereitet):** gemeinsame HA-Push-Verbindung mit Bereitschaftsanzeige
+**Studio 0.1.302:** gemeinsame HA-Push-Verbindung mit Bereitschaftsanzeige
 und projektübergreifende Entitätsverwendungssuche mit direkten Widget-Verweisen.
 Projekte und Einstellungen bleiben erhalten. [Bedienung und Grenzen](./editor#ha-session-usage).
-Lokal geprüft; Live-Test auf .193 und Veröffentlichung stehen noch aus.
+Auf .193 mit HA 2026.12.2 geprüft: Live-Werte, gemeinsame Verbindung, Suchtreffer in
+zwei Projekten und verschachtelten Tabs, DE/EN/FR sowie Wiederanmeldung nach App-Neustart.
+Ursprüngliche Projekte und Einstellungen erhalten; Experimentell-Kennzeichnung entfernt.
+[ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.302).
 
 **Studio 0.1.301:** Vollständige Projektpakete (`.gvsp.zip`) mit lokalen Medien,
 Widget-Paketen, Prüfsummen und Entitätszuordnung sowie automatische Projektversionen

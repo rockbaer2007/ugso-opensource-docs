@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained.",
-      "source_sha256": "1674a6d5076d0d640ae92e698486812c81beeb042263361b22f9a29e29d1022a",
-      "target_sha256": "741f05c4d52ae4e852443d64a932441c9ee552723e80b6280dd0b523a8440187"
+      "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+      "method": "Manual technical and locale comparison against successful local tests and live .193 API/browser verification.",
+      "source_sha256": "0cdc1246fdfabb4d12af070fe5a3c0edef22f7c5284e489b01d51710eb4bbe8c",
+      "target_sha256": "fe1143496a6289a37ad39b0b0c51ea40eeebce6beda988f0a6972125f29ca67e"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
-      "method": "Manual comparison of new DE/EN/FR technical paragraphs and values against code, passing local tests and an isolated browser simulation. Existing unchanged content and locale references retained.",
-      "source_sha256": "1674a6d5076d0d640ae92e698486812c81beeb042263361b22f9a29e29d1022a",
-      "target_sha256": "64a8b66ec6b21dd0c8964e8714866d4c3531d86bcae1c2157f250590a7ed1a8a"
+      "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+      "method": "Manual technical and locale comparison against successful local tests and live .193 API/browser verification.",
+      "source_sha256": "0cdc1246fdfabb4d12af070fe5a3c0edef22f7c5284e489b01d51710eb4bbe8c",
+      "target_sha256": "d405b33bf4d99095180c6c0837da8153ee57928fd7c476a3b46691610b967304"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
-      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
-      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
-      "target_sha256": "86e362aa73c0b3a8632e14ad24146b1f95973c5377b1943a9827112fb7659b84"
+      "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+      "method": "Manual technical and locale comparison against successful local tests and live .193 API/browser verification.",
+      "source_sha256": "371c8707cf9be2e45b566564d7e6e632f77fa9c5b9fc01fa54876441b63689dd",
+      "target_sha256": "d57e34072706b3f7e06804b9a98d316e4eba1b266e797b424eb3dd1b29a00900"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
-      "method": "Manual comparison of all changed DE/EN/FR status paragraphs and preserved feature limitations.",
-      "source_sha256": "6c2fb6b05fd69011cbbe5029a9e890a065c047c5f1b44bb8a391b5a911e38f10",
-      "target_sha256": "b30feb7a46665b3352cb329075b993b843f499cb300c3b417b7a1ef78d49927b"
+      "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
+      "method": "Manual technical and locale comparison against successful local tests and live .193 API/browser verification.",
+      "source_sha256": "371c8707cf9be2e45b566564d7e6e632f77fa9c5b9fc01fa54876441b63689dd",
+      "target_sha256": "fe00984b40f963d0c9471a1763cd2d536e092023c7b7c2679d1565fc889c2863"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

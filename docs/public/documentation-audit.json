@@ -6747,8 +6747,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "1674a6d5076d0d640ae92e698486812c81beeb042263361b22f9a29e29d1022a",
-          "words": 2871,
+          "sha256": "0cdc1246fdfabb4d12af070fe5a3c0edef22f7c5284e489b01d51710eb4bbe8c",
+          "words": 2910,
           "headings": 12,
           "examples": 0,
           "versions": [
@@ -6781,8 +6781,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "741f05c4d52ae4e852443d64a932441c9ee552723e80b6280dd0b523a8440187",
-          "words": 2857,
+          "sha256": "fe1143496a6289a37ad39b0b0c51ea40eeebce6beda988f0a6972125f29ca67e",
+          "words": 2903,
           "headings": 12,
           "examples": 0,
           "versions": [
@@ -6821,20 +6821,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged."
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "64a8b66ec6b21dd0c8964e8714866d4c3531d86bcae1c2157f250590a7ed1a8a",
-          "words": 3992,
+          "sha256": "d405b33bf4d99095180c6c0837da8153ee57928fd7c476a3b46691610b967304",
+          "words": 4035,
           "headings": 12,
           "examples": 0,
           "versions": [
@@ -6873,13 +6873,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged."
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
           }
         }
       }
@@ -7047,8 +7047,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "4b2398382672fae4ce8d35becdf2c027f2c3857e64d520d0ac3ce6fbf1043c79",
-          "words": 2838,
+          "sha256": "371c8707cf9be2e45b566564d7e6e632f77fa9c5b9fc01fa54876441b63689dd",
+          "words": 2865,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7091,8 +7091,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "00e45e23f2f758421c5b4e5febb2012be8ab78e9904990fba3aa313aa7ed5773",
-          "words": 2933,
+          "sha256": "d57e34072706b3f7e06804b9a98d316e4eba1b266e797b424eb3dd1b29a00900",
+          "words": 2965,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7141,20 +7141,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged."
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "f21cce64dc400e26cb133c8894b95830a0ecfba4dd7aab5e42196afa3b6275a9",
-          "words": 4348,
+          "sha256": "fe00984b40f963d0c9471a1763cd2d536e092023c7b7c2679d1565fc889c2863",
+          "words": 4365,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7203,13 +7203,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged.",
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-17",
-            "assessment": "Compared the added 0.1.302 DE/EN/FR sections against ha_session.py, ha-live.js, entity_usage.py and browser results: shared server session, readiness gates, filtered notifications, selected-source limit/watchdog, reconnect without action replay, active saved-project scope, nested tab/widget links and scan limits. Local tests and pending .193 verification are distinguished. The previously reviewed 0.1.301 sections remain unchanged."
+            "assessment": "Compared DE/EN/FR 0.1.302 release text with source and live .193 HA 2026.12.2 evidence: single shared ready session, test-state updates 11/22/33, separate runtime, two projects, nested selected widget, DE/EN/FR search, app restart recovery and unchanged original project bytes/settings. Temporary fixtures cleaned up; actual feature limits retained."
           }
         }
       }
@@ -7896,8 +7896,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/svg-line.md",
           "status": "content-present",
-          "sha256": "8d4f8b1ad1b409caf11020aeca2a4d5ac49f474a42ed83bf187ea3956a8b4152",
-          "words": 1671,
+          "sha256": "42d2bb05e0a7be574b781e55db59e6382fa29260c01929e2716f024feb8bafb1",
+          "words": 1665,
           "headings": 10,
           "examples": 1,
           "versions": [
@@ -7912,8 +7912,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/svg-line.md",
           "status": "content-present",
-          "sha256": "6dc77bec2ffd84f27b6589e4fc0ec661961a83fef9431fe6e61b5212af64c814",
-          "words": 1653,
+          "sha256": "fb567cbbf6e68ba60e092e03748621449f30c1ff97565b1dd9e07046d4e9d077",
+          "words": 1649,
           "headings": 10,
           "examples": 1,
           "versions": [
@@ -7933,21 +7933,21 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Twelvedockingpoints, Ctrl/Alt/Shift interactions,6pxthreshold, fourpaths/outputonly octagon, runtimehiding at z<=-100 and branch inheritance agree. Animationmanual0.2-20s/numeric0.05-20Hz/target0.05-5Hz, signedzero/missing semantics and default-off automation agree. FR absolutevalue threshold and keyboardlabels corrected; separate step4 restored. Full EN reread after initial truncation."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/svg-line.md",
           "status": "content-present",
-          "sha256": "e9faf9af7b50af4220ea74aed44fff3418a1c83bb1749d11d4055249e99284a6",
-          "words": 2605,
+          "sha256": "d9b2aa27f046bd24c920f008623af7bb63210466af56671de971aaabed5b3064",
+          "words": 2596,
           "headings": 10,
           "examples": 1,
           "versions": [
@@ -7967,14 +7967,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Twelvedockingpoints, Ctrl/Alt/Shift interactions,6pxthreshold, fourpaths/outputonly octagon, runtimehiding at z<=-100 and branch inheritance agree. Animationmanual0.2-20s/numeric0.05-20Hz/target0.05-5Hz, signedzero/missing semantics and default-off automation agree. FR absolutevalue threshold and keyboardlabels corrected; separate step4 restored. Full EN reread after initial truncation."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302."
           }
         }
       }
@@ -8790,8 +8790,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/zeichnen.md",
           "status": "content-present",
-          "sha256": "62daac83b3177cc709496898656cd1e2f622d7b84692ef348e331aaeb9b3999c",
-          "words": 1198,
+          "sha256": "7c831565c6cc08bb4f135b10a74ad9129f3f724a1ce9d50fd20743d5737daf2d",
+          "words": 1194,
           "headings": 5,
           "examples": 0,
           "versions": [],
@@ -8800,8 +8800,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/zeichnen.md",
           "status": "content-present",
-          "sha256": "4e39b0121cf5f910c311f6836ac9a7b6e2370e7bd8beb9735aa577e92ea735ce",
-          "words": 1233,
+          "sha256": "48ffaf07875dd37771e94994c7d4bee525cc1779a2aacef0b80086a95b48d5b6",
+          "words": 1229,
           "headings": 5,
           "examples": 0,
           "versions": [],
@@ -8815,21 +8815,21 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Twelve docks/fourpath types/collector explicit coupling, numeric andbooldirections, divisor0.05-20, branch timing/color inheritance and keyboard controls agree. French duplicate anchor, neutral role and settings becoming active after detaching repaired. Signed linebox examples/helper feedback and compatibility IDs retained; omitted EN paragraph fully reread."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/zeichnen.md",
           "status": "content-present",
-          "sha256": "685523e667898979a875b3f6d4ceb6409825ff5a080a600c8160c7724ed725b3",
-          "words": 1798,
+          "sha256": "b456654ac432fd2dffd7c2cad386c0c00f2af830dbe6e117fa883e103faefe66",
+          "words": 1792,
           "headings": 5,
           "examples": 0,
           "versions": [],
@@ -8843,14 +8843,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Twelve docks/fourpath types/collector explicit coupling, numeric andbooldirections, divisor0.05-20, branch timing/color inheritance and keyboard controls agree. French duplicate anchor, neutral role and settings becoming active after detaching repaired. Signed linebox examples/helper feedback and compatibility IDs retained; omitted EN paragraph fully reread."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Reviewed DE/EN/FR status wording: remove experimental labels for the app, sidebar integration and SVG-Line; retain concrete rendering caveats and existing pending live-test notes for 0.1.302."
           }
         }
       }

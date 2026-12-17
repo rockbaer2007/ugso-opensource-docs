@@ -31,8 +31,11 @@ Unsaved drafts, version archives, deleted projects and external HA automations a
 excluded. No match is not permission to delete an entity. Limits: 1,000 files,
 1 MB per file, 100 results per UI page, navigation up to 10,000 results. Skipped
 files/scan limits are reported. New UI supports DE/EN/FR; general shell remains
-DE/EN. Existing projects, IDs and settings are not migrated. Locally verified;
-live .193 verification and publication remain pending.
+DE/EN. Existing projects, IDs and settings are not migrated. Verified on .193 with
+HA 2026.12.2: one shared connection, values 11 → 22 → 33 in the editor and separate
+runtime, three bindings across two projects, selected target in two nested tabs
+and DE/EN/FR search. Ready after an app restart. Original project files byte-identical
+and app switches unchanged; test objects cleaned up.
 
 ## Project packages and versions {#project-packages-history}
 

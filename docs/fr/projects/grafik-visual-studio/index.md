@@ -5,10 +5,13 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
-**Studio 0.1.302 (préparé) :** connexion HA push partagée avec état de disponibilité
+**Studio 0.1.302 :** connexion HA push partagée avec état de disponibilité
 et recherche d’utilisation des entités dans les projets, avec liens vers les widgets.
 Projets/paramètres conservés. [Utilisation et limites](./editor#ha-session-usage).
-Vérifié localement ; test réel .193 et publication encore en attente.
+Vérifié sur .193 avec HA 2026.12.2 : valeurs en direct, connexion partagée, recherche
+dans deux projets et onglets imbriqués, DE/EN/FR et disponibilité après redémarrage de l’app.
+Projets/réglages originaux conservés ; mention expérimentale retirée.
+[ZIP et rapport de vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.302).
 
 **Studio 0.1.301 :** paquets complets (`.gvsp.zip`) avec médias locaux, paquets de
 widgets, sommes de contrôle et correspondance des entités ; historique automatique,

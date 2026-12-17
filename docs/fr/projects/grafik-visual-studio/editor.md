@@ -33,8 +33,11 @@ Brouillons non enregistrés, archives de versions, projets supprimés et automat
 HA externes exclus. Aucun résultat n’autorise pas à supprimer une entité. Limites :
 1 000 fichiers, 1 Mo par fichier, 100 résultats par page, navigation jusqu’à 10 000
 résultats. Fichiers ignorés et limites signalés. Nouveaux dialogues/états DE/EN/FR ;
-interface générale DE/EN. Projets, IDs et paramètres non migrés. Vérifié localement ;
-test réel .193 et publication encore en attente.
+interface générale DE/EN. Projets, IDs et paramètres non migrés. Vérifié sur .193 avec
+HA 2026.12.2 : une connexion partagée, valeurs 11 → 22 → 33 dans l’éditeur et runtime
+séparé, trois liaisons dans deux projets, widget sélectionné dans deux onglets
+imbriqués et recherche DE/EN/FR. Prêt après redémarrage de l’app. Fichiers originaux
+identiques et réglages conservés ; objets de test nettoyés.
 
 ## Paquets et versions de projet {#project-packages-history}
 

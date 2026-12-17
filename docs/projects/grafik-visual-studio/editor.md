@@ -34,8 +34,11 @@ oder HA-Automationen außerhalb des Studios. Kein Treffer ist deshalb keine
 Löschfreigabe. Grenzen: 1.000 Dateien, 1 MB je Datei, 100 Treffer je UI-Seite,
 Navigation bis 10.000 Treffer. Übersprungene Dateien/Prüfgrenzen werden gemeldet.
 Neue Anzeigen und Dialoge: DE/EN/FR; allgemeine Oberfläche weiterhin DE/EN.
-Projekte, IDs und Einstellungen werden nicht migriert. Lokal geprüft; Live-Test
-auf .193 und Veröffentlichung stehen noch aus.
+Projekte, IDs und Einstellungen werden nicht migriert. Auf .193 mit HA 2026.12.2
+geprüft: genau eine gemeinsame Verbindung, Werte 11 → 22 → 33 im Editor und separate
+Runtime, drei Bindungen in zwei Projekten, Zielwidget in zweifach verschachtelten
+Tabs und Suche DE/EN/FR. Nach App-Neustart erneut bereit. Originale Projektdateien
+bytegleich und App-Schalter unverändert; Testobjekte bereinigt.
 
 ## Projektpakete und Projektversionen {#project-packages-history}
 

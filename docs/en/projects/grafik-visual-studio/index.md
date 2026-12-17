@@ -5,10 +5,13 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
-**Studio 0.1.302 (prepared):** shared HA push session with readiness indicator and
+**Studio 0.1.302:** shared HA push session with readiness indicator and
 cross-project entity-usage search linking directly to widgets. Existing projects
 and settings preserved. [Usage and limits](./editor#ha-session-usage).
-Locally verified; live .193 verification and publication remain pending.
+Verified on .193 with HA 2026.12.2: live values, shared connection, search across
+two projects and nested tabs, DE/EN/FR and readiness after an app restart.
+Original projects/settings preserved; experimental package status removed.
+[ZIP and verification report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.302).
 
 **Studio 0.1.301:** Complete project packages (`.gvsp.zip`) with local media,
 widget packages, checksums and entity mapping, plus automatic project versions,
