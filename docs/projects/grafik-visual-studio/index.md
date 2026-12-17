@@ -5,6 +5,13 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.304:** Grafische Eigenschaftsbindungen und
+verschachtelte Mehrfachbedingungen mit Live-Vorschau in DE/EN/FR.
+Neue Regeln starten deaktiviert; bestehende Projekte bleiben erhalten.
+[Bedienung und Grenzen](./editor#property-bindings).
+435 Node- und 151 Python-Tests erfolgreich. Auf .193 mit HA 2026.12.2 getestet;
+Projekte und Einstellungen erhalten. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 **Studio 0.1.303:** Responsive Sektionen, Auflösungsprofile und
 Seiteneinstellungen mit DE/EN/FR-Dialog. Bestehende freie Layouts bleiben erhalten.
 [Bedienung, Grenzen und Prüfstand](./editor#responsive-layout). Auf .193 mit
@@ -42,7 +49,7 @@ Offen bleiben:
 3. **Vollständige französische Studio-Oberfläche:** Projekt-/Widgettexte und Dokumentation unterstützen DE/EN/FR; die allgemeine Studio-Oberfläche bleibt DE/EN.
 4. **Größere Folgevorhaben:** eigenständige Runtime, Koppel-App und Web Components. Diese sind noch keine verfügbaren Funktionen.
 
-**Empfohlener nächster Schritt:** Die zentrale HA-Verbindung mit Push-Aktualisierung und eine projektübergreifende Entitätsverwendungssuche ausbauen. Dies sind Vorschläge, keine bereits verfügbaren Funktionen.
+**Nächster Vorschlag nach den Eigenschaftsbindungen:** Seiten aus HA-Bereichen, Etagen, Labels oder Geräten erzeugen. Das ist noch keine verfügbare Funktion. Zentrale HA-Verbindung und Entitätsverwendungssuche sind seit 0.1.302 umgesetzt.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

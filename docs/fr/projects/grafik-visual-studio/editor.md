@@ -4,6 +4,54 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Liaisons de propriétés et conditions multiples {#property-bindings}
+
+**0.1.304 :** sélectionner un widget → **WIDGET → Lier les propriétés**.
+Dialogue DE/EN/FR. Activer explicitement et séparément les liaisons et les
+conditions multiples. Aucune migration des projets existants.
+
+Une liaison lit un état d’entité HA ou un attribut primitif : valeur directe,
+**nombre × facteur + décalage**, ou résultat conditionnel avec valeurs distinctes
+si vrai/faux. Cibles : X/Y, largeur/hauteur, opacité, taille du texte, épaisseur de
+bordure, rayon des coins, couleurs du texte/fond/bordure et infobulle. Texte brut
+uniquement pour Text. Boîtiers Industrial préservés : X/Y, opacité et infobulle
+seulement ; connexions : opacité/infobulle, lineboxes également X/Y.
+
+Les conditions multiples combinent les groupes imbriqués **Toutes (ET)**,
+**Au moins une (OU)** et **Aucune**. Comparer état/attribut avec ==, !=, >, >=, <,
+<=, Contient, Disponible ou Indisponible. Déplacer/retirer les éléments ou ajouter
+des sous-groupes. Masquer ou désactiver le widget si la condition n’est pas remplie.
+Les règles existantes de visibilité, groupes et filtres restent actives.
+La visibilité ne remplace pas un contrôle d’accès.
+
+**Aperçu en direct → Relire les valeurs actuelles** vérifie sans enregistrer.
+**Appliquer** modifie le brouillon ; ensuite **Enregistrer** ou utiliser
+l’enregistrement automatique. Annulation, export de projet/page et historique
+conservent les règles. Seul le runtime, y compris les onglets appartenant au projet,
+utilise les valeurs résolues ; l’éditeur garde la géométrie de base. Les connexions
+ancrées suivent les liaisons, aussi en disposition adaptative. Couleurs/texte/bordures
+concernent le conteneur du contenu ; les CSS globaux ou styles internes fixes des
+graphiques/SVG peuvent demander une vérification visuelle.
+
+`0` et `false` restent valides. Aucune conversion automatique de `on/off` en
+`true/false`. Une source absente, inconnue, indisponible ou invalide conserve la
+valeur de base. Une condition indéterminée est considérée non remplie ; une branche
+ET certainement fausse ou OU certainement vraie peut déjà déterminer le résultat.
+Disponible/Indisponible sont des vérifications explicites.
+
+Limites : 16 liaisons à cibles uniques, 16 éléments par groupe, quatre niveaux de
+groupes, racine comprise, et 64 nœuds par arbre. Validation des plages numériques
+et des couleurs CSS inertes. Aucune expression exécutable, commande HA, URL, HTML
+ni modification des cibles de commande. Valeurs de base, réglages et identifiants
+conservés.
+
+Vérification locale : 435 tests Node et 151 Python réussis, 46/1 ignorés selon
+l’environnement. Navigateur : DE/EN/FR, attribut 0, groupes imbriqués enregistrés/
+rechargés, mise à jour, état du commutateur local et géométrie ancrée. Sauvegarde
+complète .193 : 384,92 Mo, HA 2026.12.2, plus copie app/options/projet.
+Vérifié sur .193 avec HA 2026.12.2 : sélection d’entité, attribut 0, liaisons directes/numériques/conditionnelles, ET/OU/AUCUNE, masquage/désactivation, source indisponible, DE/EN/FR, annulation/rétablissement, enregistrement/rechargement, historique et paquet de projet. Test 50 → 75 : X 110 → 160 px, opacité 0,5 → 0,75 et début de ligne 310 → 360 px ; état du commutateur local conservé. Projets originaux identiques octet par octet, options et interrupteurs de l’app inchangés. Projet de test supprimé de façon récupérable et états temporaires retirés ; aucune commande d’appareil.
+[ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 ## Sections adaptatives et réglages de page {#responsive-layout}
 
 **0.1.303 :** **Disposition de la page**, près des onglets ou sous **VUE**,

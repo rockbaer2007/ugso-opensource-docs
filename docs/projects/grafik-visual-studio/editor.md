@@ -4,6 +4,55 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Eigenschaftsbindungen und Mehrfachbedingungen {#property-bindings}
+
+**0.1.304:** Widget auswählen → **WIDGET → Eigenschaften verbinden**.
+Der Dialog unterstützt DE/EN/FR. Bindungen und Mehrfachbedingungen jeweils
+ausdrücklich aktivieren. Vorhandene Projekte brauchen keine Migration.
+
+Eine Bindung übernimmt den Zustand einer HA-Entität oder ein primitives Attribut:
+direkt, als **Zahl × Faktor + Offset** oder als bedingtes Ergebnis mit getrennten
+Werten bei wahr/falsch. Ziele sind X/Y, Breite/Höhe, Deckkraft, Schriftgröße,
+Rahmenbreite, Eckenradius, Text-/Hintergrund-/Rahmenfarbe und Tooltip. Reiner
+Textinhalt ist nur beim Text-Widget möglich. Industrial-Gehäuse bleiben geschützt:
+dort nur X/Y, Deckkraft und Tooltip; Leitungen nur Deckkraft/Tooltip, Lineboxen
+zusätzlich X/Y.
+
+Mehrfachbedingungen kombinieren **Alle (UND)**, **Mindestens eine (ODER)** und
+**Keine** in verschachtelten Gruppen. Zustand oder Attribut mit ==, !=, >, >=, <,
+<=, Enthält, Verfügbar oder Nicht verfügbar vergleichen. Einträge verschieben,
+entfernen und Untergruppen hinzufügen. Bei nicht erfüllter Bedingung ausblenden
+oder deaktivieren. Bestehende Sichtbarkeits-, Gruppen- und Filterregeln gelten
+zusätzlich. Sichtbarkeit ersetzt keine Zugriffsrechte.
+
+**Live-Vorschau → Werte neu lesen** prüft ohne Speichern. **Übernehmen** ändert den
+Entwurf; danach **Speichern** oder Auto-Save nutzen. Rückgängig, Projekt-/Seitenexport
+und Versionsverlauf erhalten die Regeln. Nur die Runtime, einschließlich eigener
+Tab-Flächen, verwendet die aufgelösten Werte; der Editor behält die Grundgeometrie.
+Angedockte Leitungen folgen den Bindungen auch in responsiven Layouts.
+Farben/Schrift/Rahmen wirken auf den Inhaltscontainer; eigene globale CSS-Regeln
+oder feste innere Diagramm-/SVG-Stile benötigen gegebenenfalls eine Sichtprüfung.
+
+`0` und `false` bleiben gültig. `on/off` werden nicht automatisch zu
+`true/false`. Fehlende, unbekannte, nicht verfügbare oder ungültige Quellen
+behalten bei Bindungen den Grundwert. Unbestimmte Mehrfachbedingungen gelten als
+nicht erfüllt; ein sicher falscher UND-Zweig oder sicher wahrer ODER-Zweig kann
+das Ergebnis bereits bestimmen. Verfügbar/Nicht verfügbar sind ausdrückliche
+Prüfungen.
+
+Grenzen: 16 Bindungen mit eindeutigen Zielen, 16 Einträge pro Gruppe, vier
+Gruppenebenen einschließlich der Hauptgruppe und 64 Knoten pro Bedingungsbaum.
+Numerische Zielgrenzen und inerte CSS-Farben werden geprüft. Keine ausführbaren
+Ausdrücke, HA-Aktionen, URLs, HTML oder Änderungen an Schaltzielen. Grundwerte,
+Einstellungen und IDs bleiben erhalten.
+
+Lokal geprüft: 435 Node- und 151 Python-Tests erfolgreich, 46/1 umgebungsbedingt
+übersprungen. Browser: DE/EN/FR, Attributwert 0, verschachtelte Gruppen mit
+Speichern/Neuladen, Push-Aktualisierung, lokale Schalterstellung und angedockte
+Geometrie. Frische Vollsicherung auf .193: 384,92 MB, HA 2026.12.2, plus separate
+App-/Options-/Projektsicherung. Auf .193 mit HA 2026.12.2 geprüft: Entitätsauswahl, Attribut 0, direkte/numerische/bedingte Bindungen, UND/ODER/KEINE, Ausblenden/Deaktivieren, Quellenausfall, DE/EN/FR, Undo/Redo, Speichern/Neuladen, Versionsverlauf und Projektpaket. Push-Test 50 → 75: X 110 → 160 px, Deckkraft 0,5 → 0,75 und Linienanfang 310 → 360 px; lokale Schalterstellung erhalten. Originalprojekte bytegleich, Optionen und App-Schalter unverändert. Testprojekt wiederherstellbar gelöscht, eigene temporäre Zustände entfernt; keine Geräteaktionen.
+[ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 ## Responsive Sektionen und Seiteneinstellungen {#responsive-layout}
 
 **0.1.303:** **Seitenlayout** neben den Seitenreitern oder unter

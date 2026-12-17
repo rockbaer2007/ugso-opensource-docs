@@ -4,6 +4,50 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Property bindings and multiple conditions {#property-bindings}
+
+**0.1.304:** Select a widget → **WIDGET → Bind properties**. The dialog supports
+DE/EN/FR. Enable bindings and multiple conditions explicitly and separately.
+Existing projects need no migration.
+
+A binding reads an HA entity state or primitive attribute: direct value,
+**number × factor + offset**, or a conditional result with separate true/false
+outputs. Targets are X/Y, width/height, opacity, font size, border width, corner
+radius, text/background/border color and tooltip. Plain text content is available
+only for Text. Industrial housing is preserved: only X/Y, opacity and tooltip;
+connections allow opacity/tooltip, lineboxes also X/Y.
+
+Multiple conditions combine nested **All (AND)**, **At least one (OR)** and
+**None** groups. Compare state/attribute using ==, !=, >, >=, <, <=, Contains,
+Available or Unavailable. Move/remove entries or add subgroups. Hide or disable
+the widget when the condition is not met. Existing visibility, group and filter
+rules still apply. Visibility does not replace access control.
+
+**Live preview → Read current values** checks without saving. **Apply** changes
+the draft; then **Save** or use auto-save. Undo, project/page export and version
+history preserve the rules. Only runtime, including owned tab surfaces, uses
+resolved values; the editor keeps base geometry. Docked connections follow
+bindings in responsive layouts too. Colors/fonts/borders affect the content
+container; existing global CSS or fixed internal chart/SVG styles may require
+visual checking.
+
+`0` and `false` remain valid. `on/off` are not converted automatically to
+`true/false`. Missing, unknown, unavailable or invalid sources retain the base
+value for bindings. Indeterminate conditions count as not met; a definite false
+AND branch or true OR branch may already determine the result.
+Available/Unavailable are explicit checks.
+
+Limits: 16 bindings with unique targets, 16 entries per group, four group levels
+including the root group and 64 nodes per condition tree. Numeric target ranges
+and inert CSS colors are validated. No executable expressions, HA actions, URLs,
+HTML or changes to control targets. Base values, settings and IDs are preserved.
+
+Local verification: 435 Node and 151 Python tests passed, 46/1 environment-related
+skips. Browser: DE/EN/FR, attribute 0, nested groups with save/reload, push updates,
+local switch state and docked geometry. Fresh .193 full backup: 384.92 MB, HA
+2026.12.2, plus app/options/project snapshots. Verified on .193 with HA 2026.12.2: entity selection, attribute 0, direct/numeric/conditional bindings, AND/OR/NONE, hide/disable, source failure, DE/EN/FR, undo/redo, save/reload, history and project package. Push test 50 → 75: X 110 → 160 px, opacity 0.5 → 0.75 and line start 310 → 360 px; local switch state retained. Original projects byte-identical, options and app switches unchanged. Test project recoverably deleted, own temporary states removed; no device actions.
+[ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 ## Responsive sections and page settings {#responsive-layout}
 
 **0.1.303:** **Page layout**, beside the page tabs or under **VIEW**, opens

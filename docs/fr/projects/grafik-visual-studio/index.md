@@ -5,6 +5,12 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.304 :** liaisons de propriétés graphiques et
+conditions multiples imbriquées avec aperçu DE/EN/FR. Nouvelles règles désactivées
+par défaut ; projets existants conservés. [Utilisation et limites](./editor#property-bindings).
+435 tests Node et 151 Python réussis. Testé sur .193 avec HA 2026.12.2 ;
+projets et réglages conservés. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 **Studio 0.1.303 :** sections adaptatives, profils de résolution et
 réglages de page avec dialogue DE/EN/FR. Les dispositions libres sont préservées.
 [Utilisation, limites et vérification](./editor#responsive-layout). Testé sur .193
@@ -42,7 +48,7 @@ Travaux restants :
 3. **Interface Studio entièrement française :** les textes des projets/widgets et la documentation prennent en charge DE/EN/FR ; l’interface générale reste DE/EN.
 4. **Projets ultérieurs plus importants :** runtime autonome, application de connexion et Web Components. Ces fonctions ne sont pas encore disponibles.
 
-**Prochaine étape recommandée :** connexion HA centrale avec mises à jour poussées et recherche des utilisations d’entités entre projets. Ce sont des propositions, pas des fonctions disponibles.
+**Proposition suivante après les liaisons de propriétés :** générer des pages à partir des zones, étages, étiquettes ou appareils HA. Cette fonction n’est pas encore disponible. La connexion HA partagée et la recherche d’utilisation des entités sont réalisées depuis 0.1.302.
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

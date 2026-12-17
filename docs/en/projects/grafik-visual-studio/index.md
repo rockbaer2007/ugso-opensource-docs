@@ -5,6 +5,12 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.304:** Graphical property bindings and nested
+multiple conditions with DE/EN/FR live preview. New rules default to disabled;
+existing projects are preserved. [Usage and limits](./editor#property-bindings).
+435 Node and 151 Python tests passed. Tested on .193 with HA 2026.12.2;
+projects and settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.304).
+
 **Studio 0.1.303:** Responsive sections, resolution profiles and page
 settings with a DE/EN/FR dialog. Existing free layouts are preserved.
 [Usage, limits and verification](./editor#responsive-layout). Tested on .193 with
@@ -42,7 +48,7 @@ Remaining work:
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Recommended next step:** A central HA connection with push updates and project-wide entity usage search. These are proposals, not available features.
+**Next proposal after property bindings:** Generate pages from HA areas, floors, labels or devices. This is not yet available. The shared HA connection and entity-usage search have been implemented since 0.1.302.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

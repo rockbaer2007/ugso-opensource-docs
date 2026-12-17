@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
+      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
       "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "b595be92ff197e458dbe5be8b51f8fccf1b2a5df3c1c17134d1c348d8b3ff5a3",
-      "target_sha256": "5073c3887029fba0505dd34e594ed9d3af83b1300a91f2cfc574db82d923f785"
+      "source_sha256": "c2685b31880bde8cd11d3da12f19320b8d50c4e9a59752a5103e20c7eb685982",
+      "target_sha256": "93fca76d21778af987fdae445f4a75963bb39cf2b1222da1c3fe0d9e00f8b3b5"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
+      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
       "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "b595be92ff197e458dbe5be8b51f8fccf1b2a5df3c1c17134d1c348d8b3ff5a3",
-      "target_sha256": "3df099febbcc06ee71b5661983f80352f6d7d2907cfa96de17ef8f7eb8f18c40"
+      "source_sha256": "c2685b31880bde8cd11d3da12f19320b8d50c4e9a59752a5103e20c7eb685982",
+      "target_sha256": "4cb0aec69b91a17925439b304c7a388c02465007ae89ee751c692e716aa9bb6a"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
+      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
       "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "0c86d995c23c71bbfb1a2f33f1780b9d71b9d50ca8e2634420aa8b4369137a7a",
-      "target_sha256": "818472f6ea4bdcdc5d8d7c1f88546cd08be03db530e74b43bc0283d37a142404"
+      "source_sha256": "ae1506b99118ebf44f7696ba725448791be1f0e1f25ba34420cd82301d42255b",
+      "target_sha256": "62a08f73067c1f1857e527558eb71889e3ceeac824686b8a80c83b49dcaef37d"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-17",
-      "assessment": "Compared new 0.1.303 DE/EN/FR paragraphs against page-layout.js, page-layout-editor.js and app.js: opt-in sections, connected geometry, profile thresholds/dimensions/columns, fit, spacing, navigation/home page, persistence and limits. Verified .193 results on HA 2026.12.2: profile boundaries and custom values, connected endpoints, inline runtime, fit, navigation CSS correction, history/export and unchanged original project bytes/options. Existing 0.1.302 and earlier sections retained.",
+      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
       "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "0c86d995c23c71bbfb1a2f33f1780b9d71b9d50ca8e2634420aa8b4369137a7a",
-      "target_sha256": "2e71fd22c32495c5a32b4f524444f80925238d288ba156dc3517462d6c649265"
+      "source_sha256": "ae1506b99118ebf44f7696ba725448791be1f0e1f25ba34420cd82301d42255b",
+      "target_sha256": "8e479932263936c32e210e358c91ff0f5bf670e301e001c2fa5e1f58355803f7"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
