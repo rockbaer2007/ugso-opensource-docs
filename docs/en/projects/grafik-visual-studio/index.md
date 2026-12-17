@@ -9,8 +9,9 @@ description: A different kind of Home Assistant dashboard, with its current deve
 widget packages, checksums and entity mapping, plus automatic project versions,
 comparison, restore and save-conflict protection. Existing projects/settings are
 preserved. [Usage and limits](./editor#project-packages-history).
-Prepared checkpoint: 406 Node tests and 133 Python tests passed; live verification
-on .193 is pending. The new dialogs support DE/EN/FR.
+Verified on .193 with HA 2026.12.2: a two-page project/media archive round trip,
+version comparison and restore. 406 Node and 133 Python tests passed.
+New dialogs support DE/EN/FR. [ZIP and test report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 **Studio 0.1.300 (November 12, 2026).** Import and export pages beside the page tabs. Internal widget references on import and duplication were verified on the [ARM test system (Pi 5)](/en/collection/test-systems#testsystem-arm) and [PC (64) test system](/en/collection/test-systems#testsystem-pc) after full backups. [Editor guide](./editor) · [GitHub update](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.300).
 

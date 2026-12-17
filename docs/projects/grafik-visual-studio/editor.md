@@ -51,10 +51,16 @@ einem zweiten Editorfenster bleibt der eigene Entwurf erhalten. Als Projektpaket
 exportieren, danach das Projekt neu laden. Alte offene Editorfenster nach dem
 Update neu laden, da Speichern jetzt eine Revision erfordert.
 
-Vorbereiteter Prüfstand: **406 Node-Tests und 133 Python-Tests erfolgreich**;
+Prüfstand: **406 Node-Tests und 133 Python-Tests erfolgreich**;
 46 Browserprüfungen ohne eigene Testumgebung und ein optionaler Python-Test
 übersprungen. Zusätzliche Browserprüfung von Ressourcenimport, Versionsvergleich,
-Wiederherstellung und DE/EN/FR. Live-Test auf .193 steht noch aus.
+Wiederherstellung und DE/EN/FR. Auf **.193 mit HA 2026.12.2** nach Vollbackup:
+Archiv-Rundlauf über die App-API mit zwei Seiten, isolierter Medienkopie und
+erhaltenen Einstellungen, Speicherkonflikt, gelöschtes Testprojekt wiederhergestellt
+und eigene aktive Tests bereinigt. Versionsvergleich und Wiederherstellung auch
+im Editor geprüft; Originalprojekt per SHA-256 unverändert. Die automatisierte
+Dateiauswahl im Live-Browser wurde durch die Browsersteuerung zurückgesetzt und
+ist deshalb dort nicht vollständig bestätigt. [Prüfbericht und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 Ab **0.1.296** gibt es eine Projekt-/Widget-Sprache DE/EN/FR für die verbleibenden Pakete und Anzeigen sowie optionale [HA-Quellen, Einheiten und Climate-Bedienelemente](./ha-quellen-climate). Die allgemeine Studio-Oberfläche bleibt DE/EN; alte Einstellungen bleiben gültig.
 

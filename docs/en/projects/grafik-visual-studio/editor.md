@@ -46,10 +46,15 @@ Saves/restores check a content revision. A second editor's newer save preserves
 the local draft and raises a conflict. Export that draft, then reload the project.
 Reload old editor tabs after updating because saving now requires a revision.
 
-Prepared verification: **406 Node tests and 133 Python tests passed**; 46 browser
+Verification: **406 Node tests and 133 Python tests passed**; 46 browser
 tests without their dedicated environment and one optional Python test skipped.
 Additional browser checks covered resource import, version comparison/restore
-and DE/EN/FR dialogs. Live verification on .193 is pending.
+and DE/EN/FR dialogs. On **.193 with HA 2026.12.2**, after a full backup:
+app-API archive round trip with two pages, isolated media copy, preserved settings,
+save conflict and deleted-test-project recovery; own active tests cleaned up.
+Version comparison and restore also verified in the editor; SHA-256 confirms the
+original project is unchanged. The live browser automation reset the file chooser,
+so that interaction is not fully confirmed there. [Test report and ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 From **0.1.296**, the remaining packages/displays offer project/per-widget DE/EN/FR languages and optional [HA sources, units and Climate controls](./ha-quellen-climate). The overall Studio shell remains DE/EN; existing settings remain valid.
 

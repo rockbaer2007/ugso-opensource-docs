@@ -9,8 +9,9 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 Widget-Paketen, Prüfsummen und Entitätszuordnung sowie automatische Projektversionen
 mit Vergleich, Wiederherstellung und Speicherkonfliktschutz. Bestehende Projekte
 und Einstellungen bleiben erhalten. [Bedienung und Grenzen](./editor#project-packages-history).
-Vorbereiteter Stand: 406 Node-Tests und 133 Python-Tests erfolgreich; der Live-Test
-auf .193 steht noch aus. Die neuen Dialoge unterstützen DE/EN/FR.
+Geprüft auf .193 mit HA 2026.12.2: Projektpaket-Rundlauf mit zwei Seiten und Medien,
+Versionsvergleich und Wiederherstellung. 406 Node- und 133 Python-Tests erfolgreich.
+Die neuen Dialoge unterstützen DE/EN/FR. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 **Studio 0.1.300 (12. November 2026).** Seiten direkt an den Seitenreitern importieren und exportieren. Interne Widget-Verweise beim Import und Duplizieren auf dem [Testsystem ARM (Pi 5)](/sammlung/testsysteme#testsystem-arm) und [Testsystem PC (64)](/sammlung/testsysteme#testsystem-pc) nach Vollbackup geprüft. [Bedienung im Editor](./editor) · [GitHub-Update](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.300).
 

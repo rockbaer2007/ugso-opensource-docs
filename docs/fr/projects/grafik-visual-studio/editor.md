@@ -50,10 +50,16 @@ fenêtre a enregistré, le brouillon local est conservé et un conflit est signa
 Exportez-le puis rechargez le projet. Rechargez les anciens onglets après mise
 à jour car une révision est désormais nécessaire pour enregistrer.
 
-Vérifications préparatoires : **406 tests Node et 133 tests Python réussis** ;
+Vérifications : **406 tests Node et 133 tests Python réussis** ;
 46 tests navigateur sans leur environnement dédié et un test Python facultatif
 ignorés. Vérifications navigateur supplémentaires : import de ressources,
-comparaison/restauration et dialogues DE/EN/FR. Test réel sur .193 encore en attente.
+comparaison/restauration et dialogues DE/EN/FR. Sur **.193 avec HA 2026.12.2**, après
+sauvegarde complète : aller-retour d’archive par l’API de l’app avec deux pages,
+copie isolée des médias, paramètres conservés, conflit d’enregistrement et
+récupération d’un projet de test supprimé ; tests actifs nettoyés. Comparaison et
+restauration également vérifiées dans l’éditeur ; projet initial inchangé selon
+SHA-256. L’automatisation du navigateur réel a réinitialisé le sélecteur de fichier :
+cette interaction n’y est donc pas entièrement confirmée. [Rapport et ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 À partir de **0.1.296**, une langue (DE/EN/FR) peut être définie pour le projet ou le widget, s'appliquant aux paquets et affichages restants, ainsi qu'aux éléments optionnels tels que les [sources HA, les unités et les commandes de climatisation](/fr/projects/grafik-visual-studio/ha-quellen-climate). L'interface générale du Studio reste disponible en DE/EN ; les anciens paramètres demeurent valides.
 

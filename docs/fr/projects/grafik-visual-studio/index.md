@@ -9,8 +9,9 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 widgets, sommes de contrôle et correspondance des entités ; historique automatique,
 comparaison, restauration et protection contre les conflits d’enregistrement.
 Projets/paramètres existants conservés. [Utilisation et limites](./editor#project-packages-history).
-État préparatoire : 406 tests Node et 133 tests Python réussis ; test réel sur
-.193 encore en attente. Les nouveaux dialogues proposent DE/EN/FR.
+Vérifié sur .193 avec HA 2026.12.2 : aller-retour d’un paquet avec deux pages et
+médias, comparaison et restauration. 406 tests Node et 133 tests Python réussis.
+Nouveaux dialogues DE/EN/FR. [ZIP et rapport de test](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.301).
 
 **Studio 0.1.300 (12 novembre 2026).** Import et export de pages à côté des onglets. Références internes vérifiées à l’importation et à la duplication sur le [système de test ARM (Pi 5)](/fr/collection/test-systems#testsystem-arm) et [système de test PC (64)](/fr/collection/test-systems#testsystem-pc) après sauvegarde complète. [Guide de l’éditeur](./editor) · [Mise à jour GitHub](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.300).
 
