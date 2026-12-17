@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-16",
+  "reviewed_at": "2026-12-17",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 262,
@@ -9789,9 +9789,9 @@
         "de": {
           "path": "projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "b80b3a91ee98a4e8d3ee17f3cd3232983adfe4948f9101d395c9ac9600d3a182",
-          "words": 15700,
-          "headings": 41,
+          "sha256": "ba146ef1042c19e628c640e4b567d5c5038e7fb8699873e908bbb2c4d839e24e",
+          "words": 15921,
+          "headings": 42,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9854,6 +9854,7 @@
             "0.1.159",
             "0.1.160",
             "0.1.161",
+            "0.1.162",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -9917,9 +9918,9 @@
         "en": {
           "path": "en/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "80de5075a503a2f84b6d56a9c8be252a2d6aec288ae33da5ae42d91efa273710",
-          "words": 16519,
-          "headings": 41,
+          "sha256": "0adfcae7bd5a3f68d582ba19ecf79895d0dce84acf88465676190c2d90658802",
+          "words": 16750,
+          "headings": 42,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -9982,6 +9983,7 @@
             "0.1.159",
             "0.1.160",
             "0.1.161",
+            "0.1.162",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10050,17 +10052,17 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-16",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/index.md",
           "status": "content-present",
-          "sha256": "4a82fd7d79543176db69cf26e954569230f4e52585ebaab13f98e694ed76b807",
-          "words": 18641,
-          "headings": 41,
+          "sha256": "80be51f658e747468076747f5280fc820d01e5e8ba4541aaeb986889e8b274c8",
+          "words": 18906,
+          "headings": 42,
           "examples": 2,
           "versions": [
             "0.1.1",
@@ -10123,6 +10125,7 @@
             "0.1.159",
             "0.1.160",
             "0.1.161",
+            "0.1.162",
             "0.1.20",
             "0.1.21",
             "0.1.26",
@@ -10191,8 +10194,8 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-16",
-            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Compared the DE/EN/FR live-test addendum against the recorded 28 November 2026 HA 2026.11.3 test on .193: on/off writes followed by current debug values, 33.25 input without Enter and reload, previous-code warning, log clearing, numeric/text/fallback attribute branches, backup and restored values/permissions. Scope explicitly excludes a new Blocks A or physical device test. Also reviewed the matching 0.1.137 dotted-grid and wheel-navigation addendum in all three locales: 101 local tests, no HA live-test claim for 0.1.137. Reviewed 0.1.138 Blocks JS autostart addendum: opt-in and Save, headless regeneration after restart/update, existing permissions, other project types unchanged, 105 local tests and no HA live-test claim. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.149: reviewed persistent variable limits, Blocks A helper lifecycle, named function inputs/returns and locale-equivalent examples; existing sections retained. Logic Studio 0.1.150: reviewed import formats and limits, disabled blocks, source-ID tree scope, current versus initial values, explicit helper creation, retained helpers and unchanged runtime permissions in DE/EN/FR. Logic Studio 0.1.151: reviewed sensor output decimals/WRITE requirements, HA_READY/Core limitation, PROJECT_START/EN and native export limits, Blocks JS readiness timeout, and accurately scoped live .193 restart results with 81 preserved projects and 262/18 local tests in DE/EN/FR. Additional 2026-12-04 HA Core 2026.12.0 test reviewed: confirmed RUNNING, 33.25 W and retained attributes, consumed start pulse, app autostart initialization and preserved 81 projects/options; matching DE/EN/FR statements. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           }
         }
@@ -10204,24 +10207,28 @@
         "de": {
           "path": "projects/logic-studio/user-guide.md",
           "status": "content-present",
-          "sha256": "770a6db7df3700c613f6c889e52997731237e5c15f66be32cdf4b9084b18b0e8",
-          "words": 317,
-          "headings": 4,
+          "sha256": "8da38020c31b8580c4eb0d10887127274a6615b655934cb7c9dbfea266f8733a",
+          "words": 728,
+          "headings": 5,
           "examples": 0,
           "versions": [
-            "0.1.142"
+            "0.1.142",
+            "0.1.162",
+            "2026.12.2"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/logic-studio/user-guide.md",
           "status": "content-present",
-          "sha256": "6797feb01fc8bad266c4641e97adc032770add6b970ce68f5bbbdf14223ed755",
-          "words": 309,
-          "headings": 4,
+          "sha256": "8409618e8ccf5dfbd38a536bae7789392300de82d0114f5919e252daeabd970d",
+          "words": 742,
+          "headings": 5,
           "examples": 0,
           "versions": [
-            "0.1.142"
+            "0.1.142",
+            "0.1.162",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -10233,25 +10240,27 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained."
           }
         },
         "fr": {
           "path": "fr/projects/logic-studio/user-guide.md",
           "status": "content-present",
-          "sha256": "5d45799a321f571cdd2af72547f55288e0e451f522792df5a101fa8e78f713fd",
-          "words": 342,
-          "headings": 4,
+          "sha256": "6a86c861ad46c1b92812b699039e586bb3345a7f85ed16f87d05c3c3ee9d1b2b",
+          "words": 833,
+          "headings": 5,
           "examples": 0,
           "versions": [
-            "0.1.142"
+            "0.1.142",
+            "0.1.162",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -10263,14 +10272,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-17",
+            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-01",
-            "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed."
+            "reviewed_at": "2026-12-17",
+            "assessment": "Seven editors, own toggle helper, orange/gray save state, cancel restoration, simulated test versus live saved Play, stop, export, expert tools and project log agree in EN/FR. No new application execution claimed. 0.1.162: compared recipe mapping, four bundled recipes, local/base/new preview, explicit replacement, per-project history/30-version retention, restore safeguards, disabled autostart and backup limitations against implementation and local tests. Compared live verification on .193 / HA 2026.12.2: device filter, actual read-only startup value, three-way recipe comparison, explicit replacement, running/dirty safeguards, single-project and deleted-project restoration, ID reservation after reload, YAML validation only, all 86 original projects/five folders/files/options retained. Own active fixtures removed; recoverable history retained."
           }
         }
       }
