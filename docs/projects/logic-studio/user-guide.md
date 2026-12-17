@@ -19,6 +19,8 @@ In **Projektversionen** Projekt und gespeicherten Stand auswählen, vergleichen 
 
 Maximal **30 Stände je Benutzer und Projekt** im App-Datenspeicher; ältere Stände verfallen automatisch. Der Verlauf beginnt mit 0.1.162 und sichert bei der ersten Änderung zusätzlich den Ausgangsstand bestehender Projekte. Unveränderte Projekte oder reine Ordneränderungen erzeugen keine neue Version. Der Verlauf gehört zu den App-Daten im HA-Backup und ersetzt keine Vollsicherung. Er stellt keine HA-Dateien, Geräte, Helfer, Statistiken, Runtime-Daten oder ungespeicherten Änderungen wieder her. [Details DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/recipes-versions.md).
 
+**Praxistest 0.1.162:** Auf .193 unter HA 2026.12.2 wurden Gerätezuordnung, lesendes Startrezept, Vorlagenvergleich, Überschreibschutz und Einzelprojekt-Wiederherstellung einschließlich gelöschter Projekte bestätigt. Laufende oder ungespeicherte Projekte werden nicht ersetzt. Neue Projekt-IDs bleiben nach Löschen/Neuladen getrennt. YAML nur geprüft, nicht aktiviert. Alle 86 vorhandenen Projekte, fünf Ordner, Originaldateien und Freigaben unverändert; eigene Testprojekte entfernt, wiederherstellbare Historie erhalten. 316 Node- und 78 Python-Tests sowie Containerprüfung erfolgreich.
+
 ## Welchen Editor brauche ich?
 
 **Bausteinübersicht ab 0.1.142:** Der eigene Eintrag neben den Projekten zeigt alle 215 Blocks-JS- und 179 Blocks-A-Bausteine nach Kategorie, mit vergrößerbarem Bild, Funktionsbeschreibung und Suche. Der offene Editor und ungespeicherte Entwürfe bleiben erhalten. [Bedienung DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).

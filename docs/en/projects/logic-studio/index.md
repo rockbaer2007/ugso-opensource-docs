@@ -20,6 +20,8 @@ Install on a test system first and create a full backup beforehand. Native detai
 
 [Guide: recipes and versions](./user-guide#recipes-versions) · [ZIP 0.1.162](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.162). History starts with this release and does not replace an HA backup.
 
+**Verified on .193 / HA 2026.12.2:** Device filtering, actual reads after HA readiness, template comparison, explicitly approved replacement, version selection and restoration including deleted projects passed. Running and unsaved projects were protected; a second project remained unchanged. After deletion and reload, a new ID was assigned. YAML syntax/basic structure checked; no automation activated. 316 Node and 78 Python tests plus container CI passed. All 86 existing projects, five folders, original YAML files and app options retained; template write permission stays off. Own projects removed from the active tree; their recoverable history remains.
+
 ### Project stop, variable timers and JSON import · 0.1.161
 
 Under **Timeouts**, **Pause in ms** and **Duration** complement fixed fields. **Duration** converts numbers from ms/s/min. Import also recognizes declared Blockly variable names typed into original ioBroker time fields. Unknown names and arbitrary code expressions remain non-executable placeholders for manual review; time-field code is never evaluated. Dynamic pauses are also awaited inside custom functions.

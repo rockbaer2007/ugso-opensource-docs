@@ -19,6 +19,8 @@ In **Project versions**, select a project and saved version, compare them and co
 
 At most **30 versions per user/project** remain in app storage; older versions expire automatically. History starts with 0.1.162 and saves an existing project's baseline on its first edit. Unchanged projects and folder-only edits create no version. History is app data included in HA app backups, not a substitute for full backups. It does not restore HA files, devices, helpers, statistics, runtime data or unsaved edits. [DE/EN/FR details](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/recipes-versions.md).
 
+**0.1.162 live test:** Device mapping, read-only startup recipe, template comparison, overwrite guard and single-project restoration including deleted projects passed on .193 / HA 2026.12.2. Running or unsaved projects cannot be replaced. New IDs remain separate after deletion/reload. YAML checked, never activated. All 86 original projects, five folders, original files and permissions unchanged; own test projects removed, recoverable history retained. 316 Node and 78 Python tests plus container verification passed.
+
 ## Which editor should I use?
 
 **Block catalog since 0.1.142:** The dedicated entry beside projects lists all 215 Blocks JS and 179 Blocks A blocks by category, with enlargeable images, function descriptions and search. The open editor and unsaved drafts are preserved. [Usage DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).

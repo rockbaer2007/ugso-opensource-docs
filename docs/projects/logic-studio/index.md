@@ -20,6 +20,8 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 
 [Anleitung: Rezepte und Versionen](./user-guide#recipes-versions) · [ZIP 0.1.162](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/ha-logic-studio-pro-v0.1.162). Der Verlauf beginnt mit dieser Version und ersetzt kein HA-Backup.
 
+**Auf .193 / HA 2026.12.2 geprüft:** Gerätefilter, echtes Lesen nach HA-Bereitschaft, Vorlagenvergleich, ausdrücklich freigegebenes Ersetzen, Versionswahl und Wiederherstellung einschließlich gelöschter Projekte erfolgreich. Laufende und ungespeicherte Projekte geschützt; ein zweites Projekt blieb unverändert. Nach Löschen und Neuladen wurde eine neue ID vergeben. YAML-Syntax und Grundstruktur geprüft, keine Automation aktiviert. 316 Node- und 78 Python-Tests sowie Container-CI erfolgreich. Alle 86 vorhandenen Projekte, fünf Ordner, ursprünglichen YAML-Dateien und App-Optionen erhalten; Schreibfreigabe bleibt aus. Eigene Projekte aus der aktiven Liste entfernt; deren wiederherstellbare Historie bleibt erhalten.
+
 ### Skriptstopp, variable Timer und JSON-Import · 0.1.161
 
 Unter **Timeouts** ergänzen **Pause in ms** und **Dauer** die festen Zeitfelder. **Dauer** rechnet Zahlen aus ms/s/min um. Bekannte Blockly-Variablennamen direkt in ursprünglichen ioBroker-Zeitfeldern werden ebenfalls übernommen. Unbekannte Namen und freie Codeausdrücke bleiben nicht ausführbare Platzhalter zur manuellen Prüfung; Textfeld-Code wird nicht ausgeführt. Die dynamische Pause wartet auch innerhalb eigener Funktionen korrekt.

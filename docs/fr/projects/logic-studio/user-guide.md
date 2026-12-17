@@ -19,6 +19,8 @@ Dans **Versions du projet**, choisir un projet et une version, comparer puis con
 
 Au maximum **30 versions par utilisateur/projet** restent dans les données de l’app ; les versions plus anciennes expirent automatiquement. L’historique commence avec 0.1.162 et conserve la version initiale d’un projet existant lors de sa première modification. Les projets inchangés et les modifications de dossiers seules ne créent pas de version. L’historique est inclus dans la sauvegarde HA des données de l’app, sans remplacer une sauvegarde complète. Il ne restaure ni fichiers HA, appareils, assistants, statistiques, données du runtime, ni changements non enregistrés. [Détails DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_logic_studio_pro/docs/recipes-versions.md).
 
+**Test réel 0.1.162 :** Association des appareils, recette de lecture au démarrage, comparaison, protection contre l’écrasement et restauration individuelle de projets supprimés réussies sur .193 / HA 2026.12.2. Les projets actifs ou non enregistrés ne sont pas remplacés. Les nouveaux identifiants restent distincts après suppression/rechargement. YAML vérifié, jamais activé. Les 86 projets, cinq dossiers, fichiers et autorisations initiaux restent inchangés ; projets de test retirés, historique récupérable conservé. 316 tests Node et 78 tests Python ainsi que la vérification du conteneur réussis.
+
 ## Quel éditeur choisir ?
 
 **Catalogue des blocs depuis 0.1.142 :** l’entrée dédiée à côté des projets présente les 215 blocs Blocks JS et 179 blocs Blocks A par catégorie, avec images agrandissables, fonctions et recherche. L’éditeur ouvert et les brouillons non enregistrés sont conservés. [Utilisation DE/EN/FR](./user-guide/blocks-js#bausteinuebersicht).
