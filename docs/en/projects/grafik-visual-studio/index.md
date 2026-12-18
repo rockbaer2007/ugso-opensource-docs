@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.311:** [Runtime/tablet remote control from HA](./editor#runtime-remote) in DE/EN/FR, four short-lived commands and separate app/browser permission. 490 Node/216 Python tests and .193 / HA 2026.12.2 live checks passed. Projects/settings preserved; permissions disabled after testing. [ZIP, HA integration and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
+
 **Studio 0.1.310:** [Server-side project, page, editor and action permissions](./editor#access-rights) in DE/EN/FR, initially disabled. 482 Node/197 Python tests and .193 / HA 2026.12.2 live checks passed. Projects/settings retained; disabled protection restored and test rules removed. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).
 
 **Studio 0.1.309:** [Project style templates and local overrides](./editor#project-styles) in DE/EN/FR. Explicit assignment, stored widget values and Industrial housing preserved. 479 Node/173 Python tests and .193 / HA 2026.12.2 live verification passed. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.309).
@@ -64,7 +66,7 @@ Remaining work:
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Next proposal (point 13):** Runtime/tablet remote control from HA. Server-side access permissions are implemented since 0.1.310. [Usage and verification](./editor#access-rights).
+**Next proposal (point 14):** Widget error isolation and project-wide background services. Runtime/tablet remote control is implemented since 0.1.311. [Usage and verification](./editor#runtime-remote).
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

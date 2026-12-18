@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.311:** [Runtime-/Tablet-Fernsteuerung aus HA](./editor#runtime-remote) in DE/EN/FR, vier kurz gültige Befehle und getrennte App-/Browser-Freigaben. 490 Node-/216 Python-Tests sowie Live-Test .193 / HA 2026.12.2 erfolgreich. Projekte/Einstellungen erhalten; Freigaben nach Test wieder aus. [ZIP, HA-Integration und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
+
 **Studio 0.1.310:** [Serverseitige Projekt-, Seiten-, Editor- und Aktionsrechte](./editor#access-rights) in DE/EN/FR, zunächst ausgeschaltet. 482 Node-/197 Python-Tests und Live-Test auf .193 / HA 2026.12.2 erfolgreich. Projekte/Einstellungen erhalten; nach Test Rechte ausgeschaltet und Testregeln entfernt. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).
 
 **Studio 0.1.309:** [Projektweite Stilvorlagen und lokale Ausnahmen](./editor#project-styles) in DE/EN/FR. Explizite Zuweisung, gespeicherte Einzelwerte und Industrial-Gehäuse erhalten. 479 Node-/173 Python-Tests und Live-Test auf .193 / HA 2026.12.2 erfolgreich. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.309).
@@ -66,7 +68,7 @@ Offen bleiben:
 3. **Vollständige französische Studio-Oberfläche:** Projekt-/Widgettexte und Dokumentation unterstützen DE/EN/FR; die allgemeine Studio-Oberfläche bleibt DE/EN.
 4. **Größere Folgevorhaben:** eigenständige Runtime, Koppel-App und Web Components. Diese sind noch keine verfügbaren Funktionen.
 
-**Nächster Vorschlag (Punkt 13):** Runtime-/Tablet-Fernsteuerung aus HA. Serverseitige Zugriffsrechte sind seit 0.1.310 umgesetzt. [Bedienung und Prüfstand](./editor#access-rights).
+**Nächster Vorschlag (Punkt 14):** Widget-Fehlerisolierung und projektweite Hintergrunddienste. Runtime-/Tablet-Fernsteuerung ist seit 0.1.311 umgesetzt. [Bedienung und Prüfstand](./editor#runtime-remote).
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

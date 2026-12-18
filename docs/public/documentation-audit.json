@@ -6747,10 +6747,10 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "32386610644a76ecaefe6b32d5fa3b3504f93456c0755a03184d2a52998e500c",
-          "words": 6986,
-          "headings": 25,
-          "examples": 0,
+          "sha256": "570cc0cf9523090619f7bcdedad50b567718cc4ca419ad102a7a45cebef09abb",
+          "words": 7744,
+          "headings": 28,
+          "examples": 1,
           "versions": [
             "0.1.1",
             "0.1.115",
@@ -6779,6 +6779,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6790,10 +6791,10 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "8496ee879fce48295e4cd4bd982ee157989ae4134984cff20c5c61eef6457641",
-          "words": 7148,
-          "headings": 25,
-          "examples": 0,
+          "sha256": "aabe86faab973aa9742ae2a556a68ec39ff662bad5d63ca4441a661655da85a7",
+          "words": 7849,
+          "headings": 28,
+          "examples": 1,
           "versions": [
             "0.1.1",
             "0.1.115",
@@ -6822,6 +6823,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6839,22 +6841,22 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "e9c9f509a7cc1711900dbda28c8f5399d1ed8b825e04e0d2869b6821c17d5a0c",
-          "words": 8696,
-          "headings": 25,
-          "examples": 0,
+          "sha256": "3f98587dc07b4536f7c715ae93e207e02d36acd45a2f295a602112059529089d",
+          "words": 9454,
+          "headings": 28,
+          "examples": 1,
           "versions": [
             "0.1.1",
             "0.1.115",
@@ -6883,6 +6885,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6900,13 +6903,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
           }
         }
       }
@@ -7080,8 +7083,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "552c148c815da4135e7a25a0594548667b31009676d071c14bf540b88cded4c2",
-          "words": 3406,
+          "sha256": "22137119aa41657119b7c09b4cf3d53e09c0fed7d5a24774f53771f42fdc8254",
+          "words": 3475,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7121,6 +7124,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7132,8 +7136,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "8a24b5f75ababd2ddfa2589b731a983e74861a3e99816f2f672163332852836e",
-          "words": 3527,
+          "sha256": "cf2e11a52c85d4c28f34424167d47625d45a0325b541fe1a9794ab61e813e048",
+          "words": 3597,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7173,6 +7177,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7190,20 +7195,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "61c77bafabfd0a534d72dc2a97caa938a8c5265e442adb9f6ff862c004b45479",
-          "words": 4924,
+          "sha256": "d93cc5027dd8b440ac01fe65e1f3d8ee34686b5ac9dd4269657215f9dc5b5d94",
+          "words": 4998,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7243,6 +7248,7 @@
             "0.1.308",
             "0.1.309",
             "0.1.310",
+            "0.1.311",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7260,13 +7266,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
+            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
           }
         }
       }

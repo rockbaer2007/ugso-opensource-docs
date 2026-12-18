@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.311 :** [Télécommande du runtime/tablette depuis HA](./editor#runtime-remote) en DE/EN/FR, quatre commandes temporaires et autorisations app/navigateur distinctes. 490 tests Node/216 Python et test réel .193 / HA 2026.12.2 réussis. Projets/réglages conservés ; autorisations désactivées après les tests. [ZIP, intégration HA et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
+
 **Studio 0.1.310 :** [Droits de projet, page, édition et action côté serveur](./editor#access-rights) en DE/EN/FR, initialement désactivés. 482 tests Node/197 Python et vérification sur .193 / HA 2026.12.2 réussis. Projets/réglages conservés ; protection désactivée rétablie et règles de test retirées. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).
 
 **Studio 0.1.309 :** [Modèles de style et exceptions locales](./editor#project-styles) en DE/EN/FR. Affectation explicite, valeurs enregistrées et boîtiers Industrial conservés. 479 tests Node/173 Python et vérification sur .193 / HA 2026.12.2 réussis. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.309).
@@ -65,7 +67,7 @@ Travaux restants :
 3. **Interface Studio entièrement française :** les textes des projets/widgets et la documentation prennent en charge DE/EN/FR ; l’interface générale reste DE/EN.
 4. **Projets ultérieurs plus importants :** runtime autonome, application de connexion et Web Components. Ces fonctions ne sont pas encore disponibles.
 
-**Proposition suivante (point 13) :** télécommande de l’exécution/tablette depuis HA. Les droits côté serveur sont disponibles depuis 0.1.310. [Utilisation et vérification](./editor#access-rights).
+**Proposition suivante (point 14) :** isolation des erreurs des widgets et services d’arrière-plan du projet. La télécommande du runtime/tablette est disponible depuis 0.1.311. [Utilisation et vérification](./editor#runtime-remote).
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

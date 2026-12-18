@@ -4,6 +4,46 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Runtime and tablet remote control from HA {#runtime-remote}
+
+Studio **0.1.311** adds four HA commands for runtime browsers. App permission and browser-local consent default to off. Existing projects, options, IDs, statistics and Industrial housing are preserved; commands never save project files.
+
+```yaml
+actions:
+  - action: ha_grafik_visual_studio.runtime_command
+    data:
+      studio_id: "STUDIO_ID_AUS_DIALOG"
+      project_id: "main"
+      browser_id: "BROWSER_ID_AUS_DIALOG"
+      command: show_page
+      page_id: "SEITEN_ID_AUS_DIALOG"
+```
+
+### Setup
+
+1. Make a full HA backup including Studio, then update the app. Extract `grafik-runtime-ha-integration-0.1.311.zip` into `/config/custom_components/`, producing `/config/custom_components/ha_grafik_visual_studio/`. Back up existing integration files before replacing them. Check HA configuration and restart Core. This optional integration belongs to UGSo, not HA Core.
+2. Add **HA Grafik Visual Studio Panels** under **Settings → Devices & services → Add integration**. Existing YAML configuration `ha_grafik_visual_studio:` remains supported and needs no additional entry. The integration provides the previous administrator panels and `ha_grafik_visual_studio.runtime_command`.
+3. As an active HA administrator through trusted HA Ingress, open **Runtime remote control** in the editor and allow the app. The dialog follows the DE/EN/FR widget language. This permission is independent of 0.1.310 project permissions: remote control always requires an authentic Ingress user.
+4. Open or reload the standalone runtime in the target browser. Use its bottom-right **Runtime remote control** button, enter a name and save **Allow remote control of this browser**. Consent is local; each tab has its own target ID. Editors, inline runtimes and embedded tabs never register as recipients.
+5. Copy the generated HA YAML action from the browser dialog or active browser list. Use the exact studio, project, browser and page IDs. The installation-specific studio ID is excluded from project exports. `browser_id: all` targets all currently opted-in browsers of the selected project. The example above uses placeholders, which must be replaced.
+
+| `command` | Additional data | Effect |
+| --- | --- | --- |
+| `show_page` | `page_id` | Display a saved visible page in the same project, subject to current page permissions |
+| `refresh` | None | Refresh HA values through the shared connection |
+| `reload` | None | Acknowledge and reload the runtime, keeping its current page without saving a project |
+| `message` | `message`, optional `duration: 5` | Plain text, 1–500 characters, 3–30 seconds; no HTML |
+
+The native HA action is administrator-only and supports system-owned automations. It emits an event through the existing shared HA connection. A successful HA action confirms **dispatch, not tablet delivery**. Refresh the Studio results list: `applied` means executed, or accepted for `reload`; `busy`, `hidden`, `denied`, `expired` and `failed` indicate rejected/failed commands. Leave time between commands and inspect results. Pending commands are neither replaced nor retried automatically.
+
+### Limits and disabling
+
+Only visible, connected, opted-in runtime windows respond. Events expire ten seconds after creation. No persistent offline queue or replay after reconnect, server restart or permission revocation. Open dialogs and tracked write/drag interactions block execution. Permission changes apply to the next request. Up to 32 browsers; session secrets stay in memory and are excluded from administrator lists. Result history omits message text.
+
+Screen wake, tablet unlock and brightness are not provided. Sleeping browsers need OS/Companion/kiosk support outside this version. Standalone deployments gain no new login. Disable browser consent and app permission to stop control. Configuration is separate from project imports: `/data/runtime-control.json` with previous versions in `/data/runtime-control-history/`.
+
+**Verification:** 490 Node and 216 Python tests passed (46/1 skipped). Live 0.1.311 installed/started on .193 / HA 2026.12.2 after a full 728.26 MB backup and separate app/options backup. Optional integration configured through HA UI; native HA action, page navigation, data refresh, reload keeping the current page and plain-text message verified with four `applied` acknowledgements. An open dialog returned `busy`; the editor retained its page. App/browser permission subsequently disabled, no active browsers; DE/EN/FR checked. Native HA editor panel verified after fixing app-detail lookup, versioned module/element and duplicate registration. Six direct/spoofed requests rejected with 403. Original project bytes, options/start flags and package inventory preserved; own fixture recoverably removed, export/history checked and shared HA session ready after Core restarts. No devices switched or statistics changed. Non-admin, expiry, offline and permission-revocation cases locally simulated; no physical tablet sleep/wake test. Final runtime/panel checks had no JS console errors. Production container built on .193; local Docker Desktop was off.
+
 ## Server-side access rights {#access-rights}
 
 **Studio 0.1.310** adds initially disabled permission management in DE/EN/FR. Existing projects, settings and Industrial housing are retained. Permissions reside in the app’s `access-rights.json` under `/data`, separate from project files and ZIP imports. **Until explicitly enabled, existing access remains unchanged.**

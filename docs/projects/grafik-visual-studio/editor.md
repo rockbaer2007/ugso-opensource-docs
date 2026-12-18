@@ -4,6 +4,48 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Runtime-/Tablet-Fernsteuerung aus HA {#runtime-remote}
+
+Studio **0.1.311** ergänzt vier HA-Fernbefehle für die Runtime. App-Freigabe und browserlokale Zustimmung sind zunächst aus. Bestehende Projekte, Optionen, IDs, Statistiken und Industrial-Gehäuse bleiben erhalten. Die Befehle ändern keine Projektdateien.
+
+### Einrichten
+
+1. Vor dem Update eine vollständige HA-Sicherung einschließlich Studio erstellen. App aktualisieren. Die optionale Integration aus `grafik-runtime-ha-integration-0.1.311.zip` nach `/config/custom_components/` entpacken; der Ordner muss anschließend `/config/custom_components/ha_grafik_visual_studio/` heißen. Vorhandene Integrationsdateien zuvor sichern und mit der neuen Version ersetzen. HA-Konfiguration prüfen und Core neu starten. Die Integration gehört zur UGSo-App, sie ist kein Bestandteil von HA Core.
+2. Unter **Einstellungen → Geräte & Dienste → Integration hinzufügen → HA Grafik Visual Studio Panels** einmal einrichten. Ein vorhandener YAML-Eintrag `ha_grafik_visual_studio:` funktioniert weiter; in diesem Fall keine zusätzliche Einrichtung nötig. Die Integration ergänzt die bisherigen Admin-Seiten und die HA-Aktion `ha_grafik_visual_studio.runtime_command`.
+3. Im Studio-Editor über vertrauenswürdigen HA-Ingress als aktiver HA-Administrator **Runtime-Fernsteuerung** öffnen und die App-Freigabe speichern. Der Dialog folgt der Widget-Sprache DE/EN/FR. Diese Freigabe ist unabhängig von der optionalen Rechteverwaltung aus 0.1.310; auch bei ausgeschalteten Projektrechten benötigt Fernsteuerung eine echte Ingress-Identität.
+4. Die eigenständige Runtime im gewünschten Browser öffnen oder nach Aktivierung neu laden. Unten rechts **Runtime-Fernsteuerung** wählen, einen Namen vergeben und **Diesen Browser fernsteuern lassen** speichern. Zustimmung gilt browserlokal; jeder Tab hat eine eigene Ziel-ID. Ein Editor, Inline-Runtime oder eingebetteter Tab meldet sich nicht als Empfänger an.
+5. Den YAML-Vorschlag aus dem Browserdialog oder der aktiven Browserliste in eine HA-Automation übernehmen. Studio-ID, Projekt-ID, Browser-ID und Seiten-ID exakt aus dem Dialog kopieren. Eine Studio-ID gehört zur konkreten App-Installation und wird nicht mit Projektpaketen exportiert. `browser_id: all` adressiert alle aktuell freigegebenen Browser des angegebenen Projekts.
+
+```yaml
+actions:
+  - action: ha_grafik_visual_studio.runtime_command
+    data:
+      studio_id: "STUDIO_ID_AUS_DIALOG"
+      project_id: "main"
+      browser_id: "BROWSER_ID_AUS_DIALOG"
+      command: show_page
+      page_id: "SEITEN_ID_AUS_DIALOG"
+```
+
+Die Großbuchstaben sind Platzhalter und müssen vor Ausführung ersetzt werden.
+
+| `command` | Zusätzliche Angaben | Wirkung |
+| --- | --- | --- |
+| `show_page` | `page_id` | Gespeicherte sichtbare Seite innerhalb desselben Projekts anzeigen; aktuelle Seitenrechte gelten zusätzlich |
+| `refresh` | Keine | HA-Werte über die gemeinsame Verbindung neu lesen |
+| `reload` | Keine | Runtime nach Quittierung neu laden; die aktuell angezeigte Seite beibehalten, keine Projektdatei speichern |
+| `message` | `message`, optional `duration: 5` | Reinen Text einblenden, 1–500 Zeichen, 3–30 Sekunden; kein HTML |
+
+Die HA-Aktion ist HA-Administratoren und systemseitigen Automationen vorbehalten. Sie versendet ein natives HA-Ereignis über die vorhandene gemeinsame HA-Verbindung. Ein erfolgreicher HA-Aktionsaufruf bestätigt **den Versand, nicht die Ausführung auf dem Tablet**. Im Studio-Dialog die Ergebnisliste aktualisieren: `applied` bedeutet ausgeführt beziehungsweise bei `reload` zum Neuladen angenommen; `busy`, `hidden`, `denied`, `expired` und `failed` zeigen verworfene/fehlgeschlagene Befehle. Für mehrere Befehle genügend Abstand lassen und Quittungen prüfen; ein offener Befehl wird nicht ersetzt oder automatisch wiederholt.
+
+### Grenzen und Rücknahme
+
+Nur sichtbare, verbundene und freigegebene Runtime-Fenster reagieren. Ein HA-Ereignis verfällt spätestens zehn Sekunden nach Erzeugung. Keine dauerhafte Warteschlange: offline, nach Wiederverbindung, bei Server-Neustart oder entzogenen Rechten werden alte Befehle nicht nachgeholt. Offene Dialoge, laufende Schreibvorgänge und erfasste Drag-/Bedienvorgänge blockieren die Ausführung. Änderungen an Rechten gelten bei der nächsten Anfrage. Bis zu 32 aktive Browser, kurzlebige Sitzungstoken nur im Arbeitsspeicher; die Admin-Liste zeigt keine Token und keine Meldungstexte im Ergebnisverlauf.
+
+Dies schaltet keinen Bildschirm ein, entsperrt kein Tablet und setzt keine Helligkeit. Ein schlafender Browser muss durch Betriebssystem/Companion/Kiosk-Software aufgeweckt werden; deren Einbindung ist nicht Bestandteil dieser Version. Standalone ohne authentifizierten HA-Ingress erhält keine neue Anmeldung. Zum Abschalten die Zustimmung im Browser entfernen und die App-Freigabe ausschalten. Die Freigabe liegt getrennt von Projekten in `/data/runtime-control.json`, frühere Konfigurationen in `/data/runtime-control-history/`; Projektimporte aktivieren sie nicht.
+
+**Prüfstand:** 490 Node- und 216 Python-Tests erfolgreich (46/1 übersprungen). Live 0.1.311 auf .193 / HA 2026.12.2 nach Vollbackup (728,26 MB) und separater App-/Optionssicherung installiert und gestartet. Optionale Integration per UI eingerichtet, native HA-Aktion sowie Seitenwechsel, Datenaktualisierung, Neuladen auf aktueller Seite und Klartextmeldung mit vier `applied`-Quittungen geprüft. Offener Dialog ergab `busy`; Editor blieb auf seiner Seite. App- und Browser-Freigabe danach ausgeschaltet, keine aktiven Browser; DE/EN/FR geprüft. Native HA-Editor-Seite nach Korrektur des App-Detailabrufs, versioniertem Modul/Element und Schutz vor Doppelregistrierung fehlerfrei. Sechs direkte/gefälschte API-Anfragen mit 403 verweigert. Originalprojekt bytegleich, Optionen/Startschalter und Paketbestand unverändert; Testprojekt wiederherstellbar entfernt, Export und Historie geprüft, HA-Verbindung nach Core-Neustarts bereit. Keine Geräte geschaltet oder Statistiken geändert. Nicht-Admin-, Ablauf-, Offline- und Rechteentzugfälle lokal simuliert; keine physische Tablet-Schlaf-/Weckprüfung. Finaler Runtime-/Panel-Test ohne JS-Konsolenfehler. Produktionscontainer auf .193 erfolgreich gebaut; Docker Desktop lokal ausgeschaltet.
+
 ## Serverseitige Zugriffsrechte {#access-rights}
 
 **Studio 0.1.310** ergänzt eine zunächst ausgeschaltete Rechteverwaltung in DE/EN/FR. Bestehende Projekte, Einstellungen und Industrial-Gehäuse bleiben erhalten. Die Rechte liegen in der App-Datei `access-rights.json` unter `/data`, getrennt von Projektdateien und ZIP-Importen. **Ohne Aktivierung bleibt der bisherige Zugriff bestehen.**
