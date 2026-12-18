@@ -4,6 +4,10 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## 10.1.0-beta.1 · 18.12.2026
+
+Media sources from 10.1.0-beta.1: Changes `92154b2` and `188a8c0` were compared with [images](./using/images), [themes](./using/themes#media-sources) and [view backgrounds](./using/view-backgrounds) and incorporated in DE/EN/FR. Coverage includes URL/CSS variables, templates, refresh, failures and fallbacks, private media and background layers. The stable baseline remains **10.0.0**. Sources and examples were reviewed; no new HA runtime test.
+
 ## Release tag 10.0.0 rechecked · 16 December 2026
 
 All **69 Markdown pages** from immutable tag [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) are present. Compared with documented preview `a36e175`, **62 pages have identical content**; seven differ in availability notices, relative-time context or Alert links. The additional Alert page is preview-only. Source hashes were compared against Git with LF/CRLF normalization; assets are unchanged between these revisions.

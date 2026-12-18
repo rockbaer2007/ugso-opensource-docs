@@ -1,4 +1,4 @@
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.1**, revision [188a8c0](https://github.com/Lint-Free-Technology/uix/commit/188a8c002b5266f143f3cf2e19eb9a129c32ab86), reviewed 2026-12-18. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Themes
 
@@ -368,6 +368,44 @@ Fonts follow the **global Home Assistant theme**, including the selected `modes.
 UIX starts loading fonts without waiting to apply styles. Identical entries are registered once. Switching themes or reloading themes removes UIX font registrations that are no longer needed, including fonts still loading. Fonts registered by Home Assistant or other integrations are left alone. Invalid entries and failed downloads produce browser-console warnings without blocking other fonts or theme styles; reload themes to retry a failed download.
 
 `uix-fonts` accepts a static YAML mapping without templates. It does not insert CSS or `<style>` elements into the document head.
+
+## Media sources
+
+::: info
+Media sources available in 10.1.0-beta.1
+
+:::
+
+Use `uix-media-source` to resolve named Home Assistant media sources into CSS variables. The outer value is a YAML string containing a mapping. Each entry is either a media-source ID, a template returning one, or a mapping with `template` and an optional `refresh` interval.
+
+```yaml
+my-theme:
+  uix-theme: my-theme
+  uix-media-source: |
+    james_bond: >
+      {% set person = 'person.james_bond' %}
+      {% set id = states[person].object_id %}
+      {% set path = 'media-source://media_source/local/images/people/' %}
+      {% set ext = '_not_home.png' if states(person) == 'not_home' else '.jpg' %}
+      {{ path }}{{ id }}{{ ext }}
+    room:
+      template: "media-source://media_source/local/images/room.jpg"
+      refresh: 6h
+```
+
+Names may contain letters, numbers and underscores and are independent of entity IDs. UIX subscribes to each template, resolves its latest result using the current browser's Home Assistant connection, and sets two inherited variables on the document root. For `james_bond`, `--uix-media-source-james_bond` contains a quoted URL for UIX features that read a plain URL, while `--uix-media-source-james_bond-url` contains a CSS `url(...)` value for image properties.
+
+```css
+background-image: var(--uix-media-source-james_bond-url, url("/local/fallback.jpg"));
+```
+
+The variables are available to ordinary CSS in the same document, including inside shadow roots, subject to normal inheritance and local overrides. They cannot be used directly as HTML attributes or JavaScript configuration values. A separate iframe has its own document and registry.
+
+Templates receive the usual UIX `user`, `browser`, `panel` and `hash` variables. UIX clears both variables when a template returns an empty or invalid media-source ID or resolution fails, allowing CSS fallbacks to apply. It retries failed resolutions while the entry is active. When the source changes, the previous result is cleared until the new source resolves.
+
+`refresh` accepts a positive duration with an `s`, `m`, `h` or `d` suffix, between one second and 24 days. It defaults to `23h`; choose a shorter interval if a provider's URLs expire sooner. Providers do not generally report their URL expiry, so an interval cannot guarantee a URL remains valid. UIX also refreshes when the connection returns or the browser tab becomes visible. Resolved URLs can grant access to private media; do not share them.
+
+Media sources follow the global theme and mode in the same way as `uix-fonts`. A mode's `uix-media-source` replaces the base mapping. Entries are active for the selected theme even when no CSS currently uses them. Changing themes or removing entries clears their variables and subscriptions.
 
 ## Dialogs
 

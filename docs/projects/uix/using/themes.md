@@ -340,6 +340,43 @@ UIX lädt Schriften, ohne die Styles aufzuhalten, und registriert identische Ein
 
 `uix-fonts` akzeptiert eine statische YAML-Zuordnung ohne Templates. Es fügt weder CSS noch `<style>`-Elemente in den Dokumentkopf ein.
 
+## Medienquellen {#media-sources}
+
+::: info Vorschau ab 10.1.0-beta.1
+Medienquellen sind ab **10.1.0-beta.1** verfügbar, nicht in der stabilen Version 10.0.0.
+:::
+
+Mit `uix-media-source` werden benannte Home-Assistant-Medienquellen als CSS-Variablen bereitgestellt. Der äußere Wert ist eine YAML-Zeichenfolge mit einer Zuordnung. Jeder Eintrag enthält eine Medienquellen-ID, ein Template, das eine solche ID liefert, oder eine Zuordnung mit `template` und optionalem Aktualisierungsintervall `refresh`.
+
+```yaml
+my-theme:
+  uix-theme: my-theme
+  uix-media-source: |
+    james_bond: >
+      {% set person = 'person.james_bond' %}
+      {% set id = states[person].object_id %}
+      {% set path = 'media-source://media_source/local/images/people/' %}
+      {% set ext = '_not_home.png' if states(person) == 'not_home' else '.jpg' %}
+      {{ path }}{{ id }}{{ ext }}
+    room:
+      template: "media-source://media_source/local/images/room.jpg"
+      refresh: 6h
+```
+
+Namen dürfen Buchstaben, Ziffern und Unterstriche enthalten und sind unabhängig von Entitäts-IDs. UIX abonniert jedes Template, löst dessen aktuelles Ergebnis über die Home-Assistant-Verbindung des aktuellen Browsers auf und setzt zwei vererbte Variablen am Dokumentwurzelelement. Für `james_bond` enthält `--uix-media-source-james_bond` eine URL in Anführungszeichen für UIX-Funktionen, die eine einfache URL lesen; `--uix-media-source-james_bond-url` enthält einen CSS-Wert mit `url(...)` für Bildeigenschaften.
+
+```css
+background-image: var(--uix-media-source-james_bond-url, url("/local/fallback.jpg"));
+```
+
+Die Variablen stehen gewöhnlichem CSS im selben Dokument auch innerhalb von Shadow Roots zur Verfügung. Dabei gelten die normale Vererbung und lokale Überschreibungen. Sie können nicht direkt als HTML-Attribute oder JavaScript-Konfigurationswerte verwendet werden. Ein separates iframe besitzt ein eigenes Dokument und eine eigene Registrierung.
+
+Templates erhalten die üblichen UIX-Variablen `user`, `browser`, `panel` und `hash`. UIX entfernt beide Variablen, wenn ein Template eine leere oder ungültige Medienquellen-ID liefert oder die Auflösung fehlschlägt. Dadurch greifen CSS-Ersatzwerte. Fehlgeschlagene Auflösungen werden erneut versucht, solange der Eintrag aktiv ist. Bei einem Quellenwechsel wird das bisherige Ergebnis entfernt, bis die neue Quelle aufgelöst ist.
+
+`refresh` akzeptiert eine positive Zeitdauer mit `s`, `m`, `h` oder `d` zwischen einer Sekunde und 24 Tagen. Standard ist `23h`; bei früher ablaufenden Anbieter-URLs ein kürzeres Intervall wählen. Anbieter melden die Ablaufzeit üblicherweise nicht, deshalb garantiert das Intervall keine dauerhaft gültige URL. UIX aktualisiert außerdem bei wiederhergestellter Verbindung oder wenn der Browser-Tab wieder sichtbar wird. Aufgelöste URLs können Zugriff auf private Medien gewähren und dürfen nicht weitergegeben werden.
+
+Medienquellen folgen dem globalen Theme und Modus wie `uix-fonts`. Das `uix-media-source` eines Modus ersetzt die grundlegende Zuordnung. Einträge sind für das ausgewählte Theme aktiv, auch wenn gerade kein CSS sie verwendet. Beim Theme-Wechsel oder Entfernen eines Eintrags werden seine Variablen und Abonnements entfernt.
+
 ## Dialoge
 
 `uix-dialog` und `uix-dialog-yaml` gelten für Styles, die im Dialog-Element verwurzelt sind. Das kann `ha-dialog`, `ha-adaptive-dialog` oder `ha-drawer` sein. Dialoge erhalten außerdem eine Klasse `type-<dialog-type>`, wobei `<dialog-type>` der Elementname ohne `ha-`-Prefix ist.

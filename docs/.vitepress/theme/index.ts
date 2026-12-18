@@ -281,10 +281,10 @@ const UgsoLayout = defineComponent({
                   h(
                     'span',
                     isEnglish
-                      ? `Stable security release: UIX ${uixMetadata.stable_version}, Home Assistant 2026.12.0 minimum. All ${uixMetadata.stable_review_pages} release pages rechecked on ${uixMetadata.reviewed_at}; additional preview dev ${uixMetadata.documentation_revision.slice(0, 7)} remains labelled. Alert and relative-time context require preview ${uixMetadata.preview_version}. The English original remains authoritative.`
+                      ? `Stable security release: UIX ${uixMetadata.stable_version}, Home Assistant 2026.12.0 minimum. The ${uixMetadata.stable_review_pages} stable release pages were rechecked on 2026-12-16. Preview docs dev ${uixMetadata.documentation_revision.slice(0, 7)} reviewed ${uixMetadata.reviewed_at}: Alert and relative-time context are available from 10.1.0-beta.0; media sources from ${uixMetadata.preview_version}. The English original remains authoritative.`
                       : isFrench
-                      ? `Version de sécurité stable : UIX ${uixMetadata.stable_version}, HA 2026.12.0 minimum. Les ${uixMetadata.stable_review_pages} pages publiées sont revérifiées le ${uixMetadata.reviewed_at} ; l’aperçu dev ${uixMetadata.documentation_revision.slice(0, 7)} reste distinct. Alert et le temps relatif nécessitent l’aperçu ${uixMetadata.preview_version}. L’original anglais fait autorité.`
-                      : `Stabiles Sicherheitsrelease: UIX ${uixMetadata.stable_version}, HA ab 2026.12.0. Alle ${uixMetadata.stable_review_pages} Release-Seiten am ${uixMetadata.reviewed_at} erneut geprüft; zusätzliche Vorschau dev ${uixMetadata.documentation_revision.slice(0, 7)} bleibt gekennzeichnet. Alert und relative Zeit benötigen Vorschau ${uixMetadata.preview_version}. Maßgeblich bleibt die englische Originaldokumentation.`
+                      ? `Version de sécurité stable : UIX ${uixMetadata.stable_version}, HA 2026.12.0 minimum. Les ${uixMetadata.stable_review_pages} pages stables ont été revérifiées le 2026-12-16. Aperçu dev ${uixMetadata.documentation_revision.slice(0, 7)} vérifié le ${uixMetadata.reviewed_at} : Alert et le temps relatif sont disponibles depuis 10.1.0-beta.0 ; les sources multimédias depuis ${uixMetadata.preview_version}. L’original anglais fait autorité.`
+                      : `Stabiles Sicherheitsrelease: UIX ${uixMetadata.stable_version}, HA ab 2026.12.0. Die ${uixMetadata.stable_review_pages} stabilen Release-Seiten wurden am 2026-12-16 erneut geprüft. Vorschau-Doku dev ${uixMetadata.documentation_revision.slice(0, 7)} geprüft am ${uixMetadata.reviewed_at}: Alert und relative Zeit sind ab 10.1.0-beta.0 verfügbar, Medienquellen ab ${uixMetadata.preview_version}. Maßgeblich bleibt die englische Originaldokumentation.`
                   ),
                   h('span', [
                     h('a', { href: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical English documentation' : isFrench ? 'Documentation originale en anglais' : 'Englische Originaldoku'),
@@ -301,7 +301,7 @@ const UgsoLayout = defineComponent({
                     ' · ',
                     h('a', { href: `https://github.com/Lint-Free-Technology/uix/commit/${uixMetadata.source_revision}`, target: '_blank', rel: 'noopener' }, isEnglish ? 'Release revision 25e1f32' : isFrench ? 'Révision publiée 25e1f32' : 'Release-Revision 25e1f32'),
                     ' · ',
-                    h('a', { href: `https://github.com/Lint-Free-Technology/uix/commit/${uixMetadata.documentation_revision}`, target: '_blank', rel: 'noopener' }, isEnglish ? 'Canonical docs a36e175' : isFrench ? 'Sources documentaires a36e175' : 'Quellabgleich a36e175'),
+                    h('a', { href: `https://github.com/Lint-Free-Technology/uix/commit/${uixMetadata.documentation_revision}`, target: '_blank', rel: 'noopener' }, isEnglish ? `Canonical docs ${uixMetadata.documentation_revision.slice(0, 7)}` : isFrench ? `Sources documentaires ${uixMetadata.documentation_revision.slice(0, 7)}` : `Quellabgleich ${uixMetadata.documentation_revision.slice(0, 7)}`),
                     ' · ',
                     h('a', { href: isEnglish ? '/en/projects/uix/translation-status' : isFrench ? '/fr/projects/uix/translation-status' : '/projects/uix/translation-status' }, isEnglish ? 'Translation status' : isFrench ? 'État de la traduction' : 'Übersetzungsstatus')
                   ]),

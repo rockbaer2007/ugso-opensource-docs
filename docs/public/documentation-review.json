@@ -2227,13 +2227,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "565656fa92c67b6a230223de42b4d0f9f0a6f8e3e877bd07cc13c0da53ce52c1",
-      "target_sha256": "ef58da5a085642e399cc422aa969854aa83d3f3d0e30b568662edc9e79ee76c2",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "04fb38a084161b467d676cb86e2ea0c02a94d76ed825f845f7c610f3466e8452",
+      "target_sha256": "d568d7562e57225f17f4446b60d179fd3fe87ce203a27c294e30db00e0c9143f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim.",
-      "reviewed_at": "2026-12-16"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "projects/uix/translation-status.md",
@@ -2251,14 +2251,14 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "565656fa92c67b6a230223de42b4d0f9f0a6f8e3e877bd07cc13c0da53ce52c1",
-      "target_sha256": "b2930c9b71f22ccf3b2ee47990aa243c90d86d2cd67733340b3c89a53ecbf824",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "04fb38a084161b467d676cb86e2ea0c02a94d76ed825f845f7c610f3466e8452",
+      "target_sha256": "f9342d7d973a3a446ef20466a520d54d57ec3077b07bd6f78774f5d4ba2d18a2",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "earlier_assessment": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim.",
-      "reviewed_at": "2026-12-16"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "projects/uix/using/apps.md",
@@ -2401,12 +2401,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "4e52f829877d9d4de105d4ddae4b1251a784c85468c92cb04a1b39931f21e187",
-      "target_sha256": "0cdd52c2cb8e98c87740cee5f908f3524c5f0379e1b85e1af8a1c2494953b431",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
+      "target_sha256": "9d43b2159adaa499b43f0501159c10f2736cba4bfb46246c38072961272249be",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "projects/uix/using/index.md",
@@ -2531,13 +2531,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "191301115565f03130b64578036d6ca5e614ba21afafa0269dfeb1e9ecced9f1",
-      "target_sha256": "d60b3ff7e82ac450033c9f083de9b9cba9bf4d13e4f3a08f788b747b221dd590",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "72eb448d15e09ea3508aaf6049642473a4b3da1c57b42f3ba57ebc7a71c11585",
+      "target_sha256": "1faae372d82c7fb1820f24ce470e346f48f0c87e452eed9aecb7373a4cc63da4",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "projects/uix/using/themes.md",
@@ -2551,12 +2551,12 @@
         "fewer_headings": true
       },
       "disposition": "supplemented",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "191301115565f03130b64578036d6ca5e614ba21afafa0269dfeb1e9ecced9f1",
-      "target_sha256": "8889fef9a7606940eda9b80fab4b054c683026b49d077287be34fe5b0dd110bd",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "72eb448d15e09ea3508aaf6049642473a4b3da1c57b42f3ba57ebc7a71c11585",
+      "target_sha256": "d4639f03f796d9d636b6ca3220f86fb726430e2a1ed23da431064f5ae4364af1",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "projects/uix/using/view-backgrounds.md",
@@ -2573,13 +2573,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "79c0a141c7fc02129268350755121db2ae6e5a4bbd3bccc9df6c190271f89015",
-      "target_sha256": "c1f533eb436bd554a0b0cc4170450941970e43278ad42e2f7862fbf74dbba1b0",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved.",
+      "source_sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
+      "target_sha256": "be7e23523f69efdcb4991347fc72c86157c9c224490570eef505a1028635463b",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-18"
     },
     {
       "source": "sammlung/ha-apps.md",

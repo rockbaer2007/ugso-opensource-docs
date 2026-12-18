@@ -4,6 +4,10 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## 10.1.0-beta.1 · 18.12.2026
+
+Medienquellen ab 10.1.0-beta.1: Die Änderungen `92154b2` und `188a8c0` wurden mit den Seiten [Bilder](./using/images), [Themes](./using/themes#media-sources) und [Ansichtshintergründe](./using/view-backgrounds) abgeglichen und in DE/EN/FR ergänzt. Dokumentiert sind URL-/CSS-Variablen, Templates, Aktualisierung, Fehler- und Ersatzwerte, private Medien sowie Hintergrundebenen. Die stabile Basis bleibt **10.0.0**. Quellen und Beispiele wurden geprüft; keine neue HA-Laufzeitprüfung.
+
 ## Release-Tag 10.0.0 erneut geprüft · 16.12.2026
 
 Alle **69 Markdown-Seiten** des unveränderlichen Tags [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) sind vorhanden. Gegenüber dem bereits dokumentierten Vorschau-Stand `a36e175` sind **62 Seiten inhaltlich identisch**; sieben unterscheiden sich durch Verfügbarkeitshinweise, relative Zeit oder die Alert-Verlinkung. Die zusätzliche Alert-Seite gehört nur zur Vorschau. Die Quellprüfsummen wurden unter Berücksichtigung von LF/CRLF gegen Git verglichen; Assets sind zwischen diesen Ständen unverändert.

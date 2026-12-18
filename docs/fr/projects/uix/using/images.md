@@ -25,6 +25,15 @@ Définissez une variable CSS sous la forme `--uix-image-for-<entity_id>`, en rem
 
 Les modèles sont pris en charge.
 
+Pour utiliser une [source multimédia du thème](themes.md#media-sources), référencez sa variable d’URL simple (à partir de **10.1.0-beta.1**). UIX actualise les images d’entité prises en charge lorsque la source change ou est supprimée.
+
+```yaml
+uix-root: |
+  :host {
+    --uix-image-for-person_james_bond: var(--uix-media-source-james_bond);
+  }
+```
+
 ```yaml
 type: tile
 entity: person.jim

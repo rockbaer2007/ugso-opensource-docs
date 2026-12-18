@@ -6,6 +6,8 @@ description: Kamera, Video oder Bild als vollflächigen View-Hintergrund mit UIX
 
 UIX kann einen vollflächigen **Kamera-Stream**, ein **Video** oder ein **Bild** als Hintergrund hinter Home-Assistant-Dashboard-Views und Konfigurations-Panels anzeigen. Der Hintergrund wird vollständig über CSS-Variablen im Theme gesteuert und unterstützt Jinja2-Templates. So können Quellen pro View gewechselt werden, ohne eigenen Code zu schreiben.
 
+Solange ein UIX-Ansichtshintergrund aktiv ist, macht UIX die Panel- und Standard-Dashboard-Hintergrundebenen von Home Assistant transparent, damit sie ihn nicht verdecken. Beim Entfernen des UIX-Hintergrunds werden die vorherigen Panel-Stile wiederhergestellt. Ein ausdrücklich konfigurierter Dashboard-View-Hintergrund oder ein eigener Hintergrund des Panels kann den UIX-Hintergrund weiterhin verdecken.
+
 ::: info So funktioniert es
 Der Styling-Patch für `ha-drawer` steuert auch den View-Hintergrund. Dadurch funktioniert diese Funktion in Dashboard-Views und in Konfigurations-Panels. Die Variablen müssen auf `:host` innerhalb des Theme-Schlüssels `uix-drawer` gesetzt werden, damit sie über `getComputedStyle(ha-drawer)` gelesen werden können. Da `ha-drawer` bei Navigation bestehen bleibt, wird das Hintergrundelement bei Wechsel zwischen Views mit gleicher Kamera, gleichem Video oder gleichem Bild wiederverwendet.
 :::
@@ -25,6 +27,15 @@ Der Styling-Patch für `ha-drawer` steuert auch den View-Hintergrund. Dadurch fu
 | `--uix-camera-pan-x` | Horizontale Verschiebung als CSS-Länge oder Prozentwert. Positive Werte verschieben den Stream nach rechts. |
 | `--uix-camera-pan-y` | Vertikale Verschiebung als CSS-Länge oder Prozentwert. Positive Werte verschieben den Stream nach unten. |
 
+Eine benannte [Theme-Medienquelle](themes.md#media-sources) kann die URL liefern (ab **10.1.0-beta.1**). UIX aktualisiert den Hintergrund, wenn die Quelle geändert oder entfernt wird.
+
+```yaml
+uix-drawer: |
+  :host {
+    --uix-view-background-image: var(--uix-media-source-james_bond);
+  }
+```
+
 Die Kamera-Variablen für Zoom und Pan können entweder auf `:host` in `uix-drawer` oder innerhalb von `uix-view-background` gesetzt werden.
 
 **Priorität:** `camera-entity` -> `image-entity` -> `video` -> `image` -> `background`. Alle fünf Slots können gleichzeitig als unabhängige Ebenen aktiv sein.
@@ -41,6 +52,8 @@ Für Kamera-Entity, Image-Entity, Video oder Bild muss kein `url()` angegeben we
 | --- | --- |
 | `view` | Standard. Füllt nur den Inhaltsbereich, also unterhalb der Top-Bar und rechts neben der Sidebar. Die Offsets passen sich automatisch an. Bei Panels mit doppelter Kopfleiste wird nur `--header-height` ausgeglichen. |
 | `full` | Füllt den kompletten Viewport und liegt hinter Top-Bar und Sidebar. |
+
+Bei `full` liegt der Hintergrund hinter Kopf- und Seitenleiste. Deren Farben werden weiterhin vom Theme bestimmt. Transparente oder halbtransparente Farben lassen den Hintergrund durchscheinen.
 
 ## Grundbeispiele
 
@@ -94,6 +107,16 @@ my-theme:
   uix-drawer: |
     :host {
       --uix-view-background: url('/local/background.jpg') center / cover no-repeat;
+      --uix-view-background-cover: full;
+    }
+```
+
+Für eine [Theme-Medienquelle](themes.md#media-sources) wird in der Kurzschreibweise die `-url`-Variable als Bildwert verwendet:
+
+```yaml
+  uix-drawer: |
+    :host {
+      --uix-view-background: var(--uix-media-source-james_bond-url, url('/local/fallback.jpg')) center / cover no-repeat;
       --uix-view-background-cover: full;
     }
 ```
@@ -294,9 +317,9 @@ my-theme:
     }
 ```
 
-## Top App Bar und Sidebar transparent machen
+## Top App Bar und Sidebar gestalten
 
-Mit UIX Styling auf `uix-top-app-bar-fixed` können Top App Bar und Sidebar transparent gemacht werden. Weitere Konfigurations-Panels können eigene Toolbars besitzen, die zusätzlich über `uix-config` gestylt werden müssen.
+Mit UIX-Styling auf `uix-top-app-bar-fixed` lassen sich Top App Bar und Sidebar einschließlich ihrer Hintergrundfarben anpassen. Konfigurations-Panels können eigene Toolbars besitzen, die zusätzlich über `uix-config` gestaltet werden müssen.
 
 ```yaml
 uix-top-app-bar-fixed: |

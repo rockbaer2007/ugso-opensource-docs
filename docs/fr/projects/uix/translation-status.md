@@ -4,6 +4,10 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## 10.1.0-beta.1 · 18.12.2026
+
+Sources multimédias à partir de 10.1.0-beta.1 : les modifications `92154b2` et `188a8c0` ont été comparées aux pages [images](./using/images), [thèmes](./using/themes#media-sources) et [arrière-plans](./using/view-backgrounds), puis intégrées en DE/EN/FR. Variables URL/CSS, modèles, actualisation, erreurs et replis, médias privés et couches d’arrière-plan sont documentés. La base stable reste **10.0.0**. Sources et exemples vérifiés ; aucun nouveau test d’exécution HA.
+
 ## Tag 10.0.0 revérifié · 16/12/2026
 
 Les **69 pages Markdown** du tag immuable [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) sont présentes. Par rapport à l’aperçu documenté `a36e175`, **62 pages ont un contenu identique** ; sept diffèrent par les indications de disponibilité, le temps relatif ou les liens Alert. La page Alert supplémentaire reste un aperçu. Les empreintes sources ont été comparées à Git en tenant compte de LF/CRLF ; les médias sont inchangés entre ces révisions.

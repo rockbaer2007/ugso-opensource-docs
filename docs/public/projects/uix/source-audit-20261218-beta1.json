@@ -1,0 +1,22 @@
+{
+  "reviewed_at": "2026-12-18",
+  "branch": "dev",
+  "previous_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
+  "revision": "188a8c002b5266f143f3cf2e19eb9a129c32ab86",
+  "reviewed_changes": [
+    "92154b20c3d3f448de9e26deff404698f1fcb5ee",
+    "188a8c002b5266f143f3cf2e19eb9a129c32ab86"
+  ],
+  "stable_version": "10.0.0",
+  "feature_availability": "10.1.0-beta.1",
+  "canonical_pages": 70,
+  "changed_pages": [
+    "using/images.md",
+    "using/themes.md",
+    "using/view-backgrounds.md"
+  ],
+  "unchanged_pages": 67,
+  "locales": ["de", "en", "fr"],
+  "scope": "Compared the frozen canonical tree and both notified changes. The other 67 source pages retain their previous byte hashes after accounting for LF/CRLF. Reviewed media-source naming, plain URL versus CSS url() variables, template context, refresh bounds and lifecycle, private media URLs, background transparency and header/sidebar styling. All 15 localized media-source example blocks match canonical code.",
+  "limitations": "Documentation and source comparison only. No Home Assistant runtime test, independent linguistic certification, or claim that beta.1 features exist in stable 10.0.0. Existing security guidance is retained."
+}

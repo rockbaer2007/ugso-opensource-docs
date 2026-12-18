@@ -355,6 +355,43 @@ UIX lance les téléchargements sans retarder les styles et n'enregistre qu'une 
 
 `uix-fonts` accepte une définition YAML statique sans modèles. Il n'insère ni CSS ni éléments `<style>` dans l'en-tête du document.
 
+## Sources multimédias {#media-sources}
+
+::: info Aperçu à partir de 10.1.0-beta.1
+Les sources multimédias sont disponibles à partir de **10.1.0-beta.1**, pas dans la version stable 10.0.0.
+:::
+
+Utilisez `uix-media-source` pour résoudre des sources multimédias Home Assistant nommées en variables CSS. La valeur externe est une chaîne YAML contenant une table de correspondance. Chaque entrée est un identifiant de source, un modèle qui en renvoie un, ou une correspondance avec `template` et un intervalle `refresh` facultatif.
+
+```yaml
+my-theme:
+  uix-theme: my-theme
+  uix-media-source: |
+    james_bond: >
+      {% set person = 'person.james_bond' %}
+      {% set id = states[person].object_id %}
+      {% set path = 'media-source://media_source/local/images/people/' %}
+      {% set ext = '_not_home.png' if states(person) == 'not_home' else '.jpg' %}
+      {{ path }}{{ id }}{{ ext }}
+    room:
+      template: "media-source://media_source/local/images/room.jpg"
+      refresh: 6h
+```
+
+Les noms peuvent contenir des lettres, des chiffres et des traits de soulignement, indépendamment des identifiants d’entité. UIX s’abonne à chaque modèle, résout son dernier résultat via la connexion Home Assistant du navigateur actuel et définit deux variables héritées sur la racine du document. Pour `james_bond`, `--uix-media-source-james_bond` contient une URL entre guillemets pour les fonctions UIX qui lisent une URL simple ; `--uix-media-source-james_bond-url` contient une valeur CSS `url(...)` pour les propriétés d’image.
+
+```css
+background-image: var(--uix-media-source-james_bond-url, url("/local/fallback.jpg"));
+```
+
+Ces variables sont accessibles au CSS ordinaire du même document, y compris dans les racines shadow, selon les règles normales d’héritage et de surcharge locale. Elles ne s’utilisent pas directement comme attributs HTML ou valeurs de configuration JavaScript. Un iframe séparé possède son propre document et registre.
+
+Les modèles reçoivent les variables UIX habituelles `user`, `browser`, `panel` et `hash`. UIX supprime les deux variables si le modèle renvoie un identifiant vide ou invalide, ou si la résolution échoue, permettant les valeurs de repli CSS. Il réessaie les résolutions échouées tant que l’entrée est active. Lors d’un changement de source, l’ancien résultat est supprimé jusqu’à la résolution du nouveau.
+
+`refresh` accepte une durée positive avec le suffixe `s`, `m`, `h` ou `d`, entre une seconde et 24 jours. La valeur par défaut est `23h` ; choisissez un intervalle plus court si les URL du fournisseur expirent plus tôt. Les fournisseurs n’indiquent généralement pas leur expiration ; aucun intervalle ne garantit donc leur validité permanente. UIX actualise aussi lors du rétablissement de la connexion ou lorsque l’onglet redevient visible. Les URL résolues peuvent donner accès à des médias privés : ne les partagez pas.
+
+Les sources suivent le thème global et son mode comme `uix-fonts`. Le `uix-media-source` d’un mode remplace la correspondance de base. Les entrées sont actives pour le thème sélectionné même si aucun CSS ne les utilise. Changer de thème ou supprimer une entrée efface ses variables et abonnements.
+
 ## Boîtes de dialogue
 
 `uix-dialog` et `uix-dialog-yaml` s’appliquent aux styles dont la racine est l’élément du dialogue : `ha-dialog`, `ha-adaptive-dialog` ou `ha-drawer` (les notifications utilisent un dialogue contenant un élément de type drawer). Les dialogues reçoivent aussi la classe `type-<dialog-type>` ; `<dialog-type>` correspond au nom de l’élément sans le préfixe `ha-`. UIX ajoute par exemple `type-dialog-box` aux boîtes d’alerte et aux dialogues de ce type. Le gestionnaire de dialogues de Home Assistant les place dans la racine Shadow DOM de l’élément `<home-assistant>` principal. Le dialogue actif en est le dernier enfant : inspectez-le pour déterminer celui à cibler.

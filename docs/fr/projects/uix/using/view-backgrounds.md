@@ -5,6 +5,8 @@ description: Afficher un flux caméra, une vidéo ou une image en arrière-plan 
 
 UIX peut afficher un **flux de caméra**, une **vidéo** ou une **image** en plein écran derrière les vues de votre tableau de bord Home Assistant et les panneaux de configuration. L'arrière-plan est entièrement contrôlé par des variables CSS définies dans votre thème et prend en charge les modèles Jinja2 ; vous pouvez donc changer de source selon la vue sans code personnalisé.
 
+Lorsqu’un arrière-plan de vue UIX est actif, UIX rend transparentes les couches d’arrière-plan des panneaux et du tableau de bord par défaut de Home Assistant pour qu’elles ne le masquent pas. Les styles précédents des panneaux sont restaurés à sa suppression. Un arrière-plan de vue explicitement configuré ou appliqué par un panneau peut toujours recouvrir celui d’UIX.
+
 ::: info Fonctionnement
 Le correctif de style de `ha-drawer` contrôle également l'arrière-plan de la vue, ce qui permet à cette fonction de s'appliquer aux vues du tableau de bord *et* aux panneaux de configuration. Définissez les variables sur `:host` dans la clé de thème `uix-drawer` afin qu'elles soient accessibles via `getComputedStyle(ha-drawer)`. Comme `ha-drawer` persiste pendant la navigation, l'élément d'arrière-plan est **réutilisé** entre les vues lorsque la source (caméra, vidéo ou image) est identique ; il n'est pas détruit puis recréé.
 
@@ -24,6 +26,15 @@ Le correctif de style de `ha-drawer` contrôle également l'arrière-plan de la 
 | :camera:  `--uix-camera-pan-x` | Décalage horizontal, exprimé par une longueur CSS ou un pourcentage. Une valeur positive déplace le flux vers la droite et montre davantage son côté gauche. |
 | :camera:  `--uix-camera-pan-y` | Décalage vertical, exprimé par une longueur CSS ou un pourcentage. Une valeur positive déplace le flux vers le bas et montre davantage sa partie supérieure. |
 
+Une [source multimédia du thème](themes.md#media-sources) peut fournir l’URL (à partir de **10.1.0-beta.1**). UIX actualise l’arrière-plan quand la source change ou est supprimée.
+
+```yaml
+uix-drawer: |
+  :host {
+    --uix-view-background-image: var(--uix-media-source-james_bond);
+  }
+```
+
 :camera: Les variables CSS de zoom et de déplacement de la caméra peuvent être définies sur `:host` dans `uix-drawer` ou dans `uix-view-background`. Consultez le [positionnement](#camera-positioning) et le [zoom et déplacement de la caméra](#camera-zoom-and-pan).
 
 **Ordre de priorité** : `camera-entity` → `image-entity` → `video` → `image` → `background`. Les cinq emplacements peuvent être actifs simultanément en tant que couches indépendantes.
@@ -42,6 +53,8 @@ La variable `--uix-view-background-cover` contrôle la partie de la fenêtre occ
 |---|---|
 | `view` *(par défaut)* | L’arrière-plan remplit uniquement la **zone de contenu**, sous la barre supérieure (`--header-height`) et à droite de la barre latérale. Le décalage s’adapte automatiquement au redimensionnement ou au masquage de la barre latérale. Pour les panneaux à double en-tête, tels que les outils de développement, la compensation reste limitée à `--header-height`. |
 | `full` | L’arrière-plan remplit **toute la fenêtre**, derrière la barre supérieure et la barre latérale. |
+
+Avec `full`, l’arrière-plan se trouve derrière l’en-tête et la barre latérale. Leurs couleurs restent contrôlées par le thème ; utilisez des couleurs transparentes ou translucides pour laisser apparaître l’arrière-plan.
 
 ## Exemples de base
 
@@ -95,6 +108,16 @@ my-theme:
   uix-drawer: |
     :host {
       --uix-view-background: url('/local/background.jpg') center / cover no-repeat;
+      --uix-view-background-cover: full;
+    }
+```
+
+Pour une [source multimédia du thème](themes.md#media-sources), utilisez la variable `-url` comme valeur d’image dans le raccourci :
+
+```yaml
+  uix-drawer: |
+    :host {
+      --uix-view-background: var(--uix-media-source-james_bond-url, url('/local/fallback.jpg')) center / cover no-repeat;
       --uix-view-background-cover: full;
     }
 ```
@@ -313,9 +336,9 @@ my-theme:
     }
 ```
 
-## Rendre la barre d'application et la barre latérale transparentes
+## Styliser la barre d’application et la barre latérale
 
-Vous pouvez appliquer un style UIX à `uix-top-app-bar-fixed` pour rendre transparentes la barre supérieure de l'application et la barre latérale. Certains panneaux de configuration possèdent leur propre barre d'outils ; vous devrez peut-être également la styliser avec `uix-config`.
+Vous pouvez appliquer un style UIX à `uix-top-app-bar-fixed` pour personnaliser la barre supérieure de l’application et la barre latérale, y compris leurs couleurs d’arrière-plan. Certains panneaux de configuration possèdent leur propre barre d'outils ; vous devrez peut-être également la styliser avec `uix-config`.
 
 [Exemple](https://github.com/ngocjohn/hass-config/blob/40288532f57eacbbf9dd38b14f20b31ea615a9f5/config/themes/graphite-auto.yaml#L758-L768) partagé par `@ngocjohn` sur le forum de la communauté Home Assistant.
 

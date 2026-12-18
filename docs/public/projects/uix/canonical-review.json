@@ -1,6 +1,6 @@
 {
-  "revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
-  "reviewed_at": "2026-12-15",
+  "revision": "188a8c002b5266f143f3cf2e19eb9a129c32ab86",
+  "reviewed_at": "2026-12-18",
   "pages": [
     {
       "path": "broker/broker.md",
@@ -843,9 +843,10 @@
     },
     {
       "path": "using/images.md",
-      "sha256": "dfdb0477af38ad40621ab613107df3c85dbc9cdfe4d61ba8090ba5bea8c73e43",
-      "english_sha256": "0cdd52c2cb8e98c87740cee5f908f3524c5f0379e1b85e1af8a1c2494953b431",
+      "sha256": "c9066e27ace1ba4393c93cee7fcecbd6d144f55a4adc6c1f44103004456c14a9",
+      "english_sha256": "9d43b2159adaa499b43f0501159c10f2736cba4bfb46246c38072961272249be",
       "code_sha256": [
+        "14201b9b40b1daeda1f5d20bb234f16285f94e947a04aa1f918ae697fb39926e",
         "37656ab2cf04eea5d53fa1689c3a547794b453841c5120b612e6436fae8e600f"
       ]
     },
@@ -895,8 +896,8 @@
     },
     {
       "path": "using/themes.md",
-      "sha256": "46ba2b1b0f72aa5652cb5ae557d786075df724046bed6e6a732646a8b081f892",
-      "english_sha256": "d60b3ff7e82ac450033c9f083de9b9cba9bf4d13e4f3a08f788b747b221dd590",
+      "sha256": "fcf3ababb652a99cdc168a6baa79c9b478442e085ca6f1633376953ca363252f",
+      "english_sha256": "1faae372d82c7fb1820f24ce470e346f48f0c87e452eed9aecb7373a4cc63da4",
       "code_sha256": [
         "82e7686ce6106593782c69742bd8098325ae0cafbb7e0947e6daf6092caaa0d2",
         "2f6e81d56c716ab8d6c5fceb7e55f8f2572a42789b828d271b15152282b7bbc7",
@@ -914,6 +915,8 @@
         "59ac634f9c9863d8122be814ec65ed64da5a309797be2caaefff5b37e202f8f3",
         "d84c35b6c6e0dbbea767b560d3a33fd382eddaa0d28a3f148f931f6b6a8cdc0b",
         "fec6dacd864dc9c04a30c86b27568d80ec712bbb1a6141a70ba7bc7d2e06cfca",
+        "90cd346754e3f8cd9847e3f49059066e2df8bb7a958be2a4667881d2660dd766",
+        "f41625fa0fb5b6f27e1aad923328652d5ea7a28b3eec94c8e18a7669f1eea9ef",
         "d879df5e66f55007fcb89c8f4bd1abe2669955be18f1e2ead3f8caa8b4eb6722",
         "ad77a2bc30cd35bfcc4afe73b7db85760725772e50fb01f626893568d68c57e2",
         "94f69267054116df3d1a63120582321fadbc80ca4b051e0ddbf73c5ce54d2f9d"
@@ -921,13 +924,15 @@
     },
     {
       "path": "using/view-backgrounds.md",
-      "sha256": "f6efc116c0fc1aab90914e6de165cbff6ff3a211fed3f88fe80ccd330bf4525b",
-      "english_sha256": "c1f533eb436bd554a0b0cc4170450941970e43278ad42e2f7862fbf74dbba1b0",
+      "sha256": "308968c9a96deb1669f1da90d39ef71f899123dfb8b29c6232f71e2afddac12b",
+      "english_sha256": "be7e23523f69efdcb4991347fc72c86157c9c224490570eef505a1028635463b",
       "code_sha256": [
+        "b068a392a0cfa6643bf070c0d57c97492fb74845918c8b77e4ccbca5dece515d",
         "97a17b843c561c73302999244c2bc5f6827b4649dd1327903c379885ae30d871",
         "9481ebde0ea44b571cf17e228b873fd027b65f8edce3a8e4e8d7ba82ee54aa9d",
         "fb15b3fbd232930354b78998d967de4a929d6b405e9cea5dd4add5b8beb10ab7",
         "b60986c351e1ad88f35eee85858d4179fba462e659d137ad0a95bef0d7687017",
+        "04827183f7cf0766245a6b865ee75511d7793daa9216f147afd1771174b9ca20",
         "f5758f0395121f894316321119223df3ca2ebda5b0b63f1c76a7c47e4ca8234e",
         "c1444158e6cde6e9201f8d97d82507fffa368f73806b7e2f85c1d7ad109b0836",
         "a61feccf4cd00b0537da6e1a6fa3aa102c485f4d2a1aa9dada63abe829d62e2a",
@@ -963,5 +968,5 @@
   },
   "baseline_revision": "f63ebbdda5294fe0b9d31d89d4942496ebe55722",
   "source_branch": "dev",
-  "source_version": "10.1.0-beta.0"
+  "source_version": "10.1.0-beta.1"
 }

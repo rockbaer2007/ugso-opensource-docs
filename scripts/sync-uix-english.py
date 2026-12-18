@@ -16,9 +16,9 @@ import sys
 import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = 'a36e175ee1326afbc848e13cf061e0b82026da35'
-REVIEWED_AT = '2026-12-15'
-SOURCE_VERSION = '10.1.0-beta.0'
+REVISION = '188a8c002b5266f143f3cf2e19eb9a129c32ab86'
+REVIEWED_AT = '2026-12-18'
+SOURCE_VERSION = '10.1.0-beta.1'
 SOURCE_BRANCH = 'dev'
 
 

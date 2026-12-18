@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-16",
-  "source_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
+  "reviewed_at": "2026-12-18",
+  "source_revision": "188a8c002b5266f143f3cf2e19eb9a129c32ab86",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
   "pages": [
@@ -1150,12 +1150,12 @@
     },
     {
       "path": "using/images.md",
-      "source_sha256": "dfdb0477af38ad40621ab613107df3c85dbc9cdfe4d61ba8090ba5bea8c73e43",
+      "source_sha256": "c9066e27ace1ba4393c93cee7fcecbd6d144f55a4adc6c1f44103004456c14a9",
       "table_identifiers": [],
-      "de_sha256": "4e52f829877d9d4de105d4ddae4b1251a784c85468c92cb04a1b39931f21e187",
-      "de_example_blocks": 1,
-      "fr_sha256": "4752e1ea24db71534eccfa7452090bd2ee9f5ac2af05ada165c3de82d6c99223",
-      "fr_example_blocks": 1
+      "de_sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
+      "de_example_blocks": 2,
+      "fr_sha256": "924ed3edb6742c5c0e8c8ac4d1af1803885752b701ea991d90e42a91b4fc9019",
+      "fr_example_blocks": 2
     },
     {
       "path": "using/index.md",
@@ -1199,20 +1199,20 @@
     },
     {
       "path": "using/themes.md",
-      "source_sha256": "46ba2b1b0f72aa5652cb5ae557d786075df724046bed6e6a732646a8b081f892",
+      "source_sha256": "fcf3ababb652a99cdc168a6baa79c9b478442e085ca6f1633376953ca363252f",
       "table_identifiers": [
         "descriptors",
         "family",
         "source"
       ],
-      "de_sha256": "191301115565f03130b64578036d6ca5e614ba21afafa0269dfeb1e9ecced9f1",
-      "de_example_blocks": 19,
-      "fr_sha256": "8889fef9a7606940eda9b80fab4b054c683026b49d077287be34fe5b0dd110bd",
-      "fr_example_blocks": 32
+      "de_sha256": "72eb448d15e09ea3508aaf6049642473a4b3da1c57b42f3ba57ebc7a71c11585",
+      "de_example_blocks": 21,
+      "fr_sha256": "d4639f03f796d9d636b6ca3220f86fb726430e2a1ed23da431064f5ae4364af1",
+      "fr_example_blocks": 34
     },
     {
       "path": "using/view-backgrounds.md",
-      "source_sha256": "f6efc116c0fc1aab90914e6de165cbff6ff3a211fed3f88fe80ccd330bf4525b",
+      "source_sha256": "308968c9a96deb1669f1da90d39ef71f899123dfb8b29c6232f71e2afddac12b",
       "table_identifiers": [
         "--uix-camera-pan-x",
         "--uix-camera-pan-y",
@@ -1236,10 +1236,10 @@
         "top-right",
         "view"
       ],
-      "de_sha256": "79c0a141c7fc02129268350755121db2ae6e5a4bbd3bccc9df6c190271f89015",
-      "de_example_blocks": 17,
-      "fr_sha256": "b1b2cf50e71b8b840ca8ac61b9b9b9a5d66e817c24d4036d33148f064a43033c",
-      "fr_example_blocks": 17
+      "de_sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
+      "de_example_blocks": 19,
+      "fr_sha256": "d347415876c980c6e97b3a36bd7cffd80d5b7c11ad16b051ecf5ca36e3e0bc2b",
+      "fr_example_blocks": 19
     }
   ]
 }

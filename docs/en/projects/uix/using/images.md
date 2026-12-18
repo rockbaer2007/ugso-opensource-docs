@@ -2,7 +2,7 @@
 description: Learn all about styling entity images.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.1**, revision [188a8c0](https://github.com/Lint-Free-Technology/uix/commit/188a8c002b5266f143f3cf2e19eb9a129c32ab86), reviewed 2026-12-18. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Styling entity images
 
@@ -28,6 +28,15 @@ When styling entity image for an entity badge (`hui-entity-badge`), you must set
 Define a CSS variable of the form `--uix-image-for-<entity_id>`, where every `.` in the entity ID is replaced with `_`. When an element is rendered for the matching entity, the background image is replaced with the supplied URL.
 
 Templates are supported.
+
+To use a named [theme media source](themes.md#media-sources), reference its plain URL variable. UIX refreshes supported entity images when the media source changes or is cleared.
+
+```yaml
+uix-root: |
+  :host {
+    --uix-image-for-person_james_bond: var(--uix-media-source-james_bond);
+  }
+```
 
 ```yaml
 type: tile

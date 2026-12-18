@@ -26,6 +26,15 @@ Definiere eine CSS-Variable in der Form `--uix-image-for-<entity_id>`. Dabei wir
 
 Templates werden unterstützt.
 
+Eine benannte [Theme-Medienquelle](themes.md#media-sources) wird über ihre einfache URL-Variable eingebunden (ab **10.1.0-beta.1**). UIX aktualisiert unterstützte Entitätsbilder, wenn sich die Quelle ändert oder entfernt wird.
+
+```yaml
+uix-root: |
+  :host {
+    --uix-image-for-person_james_bond: var(--uix-media-source-james_bond);
+  }
+```
+
 ```yaml
 type: tile
 entity: person.jim
