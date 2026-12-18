@@ -4,6 +4,46 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Serverseitige Zugriffsrechte {#access-rights}
+
+**Studio 0.1.310** ergänzt eine zunächst ausgeschaltete Rechteverwaltung in DE/EN/FR. Bestehende Projekte, Einstellungen und Industrial-Gehäuse bleiben erhalten. Die Rechte liegen in der App-Datei `access-rights.json` unter `/data`, getrennt von Projektdateien und ZIP-Importen. **Ohne Aktivierung bleibt der bisherige Zugriff bestehen.**
+
+### Rechte einrichten
+
+1. Studio über Home-Assistant-Ingress als aktiver HA-Administrator öffnen. **Zugriffsrechte** in der oberen Menüleiste wählen. Der Dialog folgt der **Widget-Sprache** DE/EN/FR. Nur HA-Administratoren können Regeln sehen oder speichern; sie behalten immer ihren Verwaltungszugriff.
+2. **Regel hinzufügen**: Projekt, **Alle Seiten / Projektregel**, HA-Benutzer oder Gruppe und Berechtigung wählen. Ohne passende Projektregel gibt es bei eingeschaltetem Schutz keinen Zugriff.
+3. Optional für dieselbe Person oder Gruppe eine bestimmte Seite auswählen. Eine Seitenregel kann die Projektrechte nur weiter einschränken. Ohne Seitenregel werden die Projektrechte geerbt. Eigene Tab-Seiten gehören zur übergeordneten Projektseite.
+4. Bei Bedienrechten die **freigegebenen Bedienziele** als vollständige Entitäts-IDs, eine je Zeile, eintragen. Das Ziel muss zusätzlich auf der gespeicherten Seite vorkommen. Bei einer ausdrücklichen Seitenregel muss es sowohl in der Projektregel als auch in der Seitenregel freigegeben sein. Eine leere Zielliste erlaubt keine HA-Schaltaktion.
+5. Regeln zuerst prüfen, dann **Serverseitige Rechte aktivieren** und **Rechte speichern**. Rechte gelten unmittelbar für neue API-Anfragen; bereits laufende Anfragen werden nicht zurückgerufen. Bereits geöffnete Browser anschließend neu laden, damit auch die Oberfläche die neue Rolle zeigt.
+
+| Berechtigung | Wirkung |
+| --- | --- |
+| Kein Zugriff | Projekt oder Seite sperren |
+| Anzeigen | Freigegebene Seiten und ihre zugeordneten HA-Quellen lesen |
+| Anzeigen und Bedienen | Zusätzlich native Aktionen für ausdrücklich freigegebene Ziele |
+| Anzeigen, Bedienen und Bearbeiten | Zusätzlich erlaubte Seiten speichern; Bedienziele bleiben erforderlich |
+
+Persönliche Regeln ersetzen Gruppenregeln innerhalb desselben Geltungsbereichs. Bei mehreren passenden Gruppenregeln gewinnt eine ausdrückliche Sperre; sonst gilt die höchste Rolle mit den vereinigten Bedienzielen. Die Rechte und Ziellisten einer ausdrücklichen Seitenregel werden mit denen der Projektregel geschnitten. Bis zu 500 eindeutige Regeln und 200 Zielentitäten je Regel; keine Platzhalter. Die bisherige Projekteinstellung `public`, Sichtbarkeitsregeln und ausgeblendete Schaltflächen ersetzen diese Serverprüfung nicht.
+
+### Was der Server prüft
+
+- Benutzer-ID nur vom vertrauenswürdigen Supervisor-Ingress übernehmen und gegen aktive HA-Benutzer prüfen. Ein frei gesetzter `X-Remote-User-Id`-Header aus einem direkten Container-/Netzwerkaufruf reicht nicht aus.
+- Projektliste und Projektinhalt filtern. Verweigerte Seiten werden gar nicht an den Browser übertragen. Live-Zustände, Quellenattribute, Kalender, Wetter und historische Abfragen auf Quellen der erlaubten Seiten begrenzen; Entitäts-/Aktionsauswahl ebenfalls filtern.
+- Bei teilweise freigegebenen Projekten nur Änderungen an bearbeitbaren Seiten übernehmen. Andere Seiten und globale Metadaten unter Projektsperre erhalten. Neue Seiten, Umordnung und globale Projekteinstellungen verlangen Editorrechte auf allen Seiten. Speicherkonflikte über die bestehende Projektrevision erkennen.
+- Projektpakete und Versionen verlangen Editorrechte auf allen betroffenen Seiten. Historische Seitenrechte werden zusätzlich geprüft. Globale Entitätsverwendungssuche, Dateien, Pakete, Projektanlage/-umbenennung/-löschung, Import und Benachrichtigungsversand bleiben im geschützten Betrieb HA-Administratoren vorbehalten.
+- Alle nativen Bedien-APIs vor dem HA-Aufruf prüfen. Szenen-/Skript-/Tasteraktionen müssen unverändert in einer aktiven, nicht schreibgeschützten Widget-Aktion der erlaubten Seite gespeichert sein. Entfernte Bestätigungen oder geänderte Skriptvariablen werden abgelehnt. Die bisherigen Werte-, Fähigkeits- und Bestätigungsprüfungen bleiben wirksam; keine automatische Wiederholung.
+
+### Sicherung, Wiederherstellung und Grenzen
+
+Regeln werden revisionsgesichert und atomar gespeichert; vorherige Fassungen liegen in `/data/access-history`. Bei einer beschädigten Rechte-Datei oder nicht verfügbarer HA-Benutzerprüfung wird der geschützte Zugriff verweigert, statt auf offene Rechte zurückzufallen. Eine beschädigte Datei aus einer geprüften App-/Vollsicherung oder der letzten gültigen Fassung wiederherstellen. Nicht unbedacht entfernen: Eine fehlende Datei bedeutet den ursprünglichen, ausgeschalteten Modus. Projekte importieren keine Benutzerrechte; diese nach einem Umzug ausdrücklich neu einrichten.
+
+Der Schutz betrifft Studio-Projektinhalte und serverseitige Studio-APIs. Er schützt weder öffentliche HA-`/local`-Medien noch externe Webseiten, eingebettete URLs oder vom Browser direkt aufgerufene HTTP-Ziele. Er ersetzt keine HA-eigenen Benutzerrechte, Netzwerksicherung oder Gerätesicherheit. Freigegebene Studio-Daten werden über die gemeinsame Supervisor-Verbindung gelesen; die Studio-Regeln sind deshalb bewusst und unabhängig von rein optischen HA-Einschränkungen zu vergeben. Standalone/Docker hat hierdurch keine neue Benutzeranmeldung: Ohne vertrauenswürdigen HA-Ingress ist bei eingeschaltetem Schutz kein Benutzerzugriff möglich. HA-Tokens bleiben serverseitig.
+
+
+Ältere Einzeloberflächen-Projekte mit `schemaVersion: 1` zuerst als HA-Administrator öffnen und im aktuellen Seitenformat speichern, bevor sie für andere Benutzer unter aktivem Schutz freigegeben werden. Im ausgeschalteten Modus bleiben sie unverändert nutzbar.
+
+Prüfstand: **482 Node- und 197 Python-Tests erfolgreich** (46/1 übersprungen). Live 0.1.310 auf .193 / HA 2026.12.2 nach Voll- und App-/Optionssicherung installiert und gestartet. Reale HA-Ingress-Admin-Erkennung, zunächst ausgeschaltete Rechte, zwei Regeln für ein eigenes zweitseitiges Testprojekt, Ziel-ID, Speicherung/Neuladen und DE/EN/FR geprüft. Bei aktiviertem Schutz wurden sechs direkte Anfragen für Projekt, gefälschte Benutzer-ID, Rechteverwaltung, Speicherung, Schaltaktion und Export mit 403 verweigert; der echte HA-Administrator blieb zugriffsberechtigt. Anschließend ausgeschaltete Rechteverwaltung ohne Regeln wiederhergestellt und nach Neuladen geprüft. Originalprojekt bytegleich, Optionen/Startschalter und Paketbestand unverändert; Testprojekt wiederherstellbar entfernt, Export und Versionsverlauf geprüft, gemeinsame HA-Verbindung bereit, keine JS-Konsolenfehler. Positive Nicht-Admin-Rollen, Teilseiten-Speicherung, Vererbung und manipulierter Aktionsinhalt sind lokal mit simulierten Identitäten/HA-Antworten geprüft, nicht mit einem echten Nicht-Admin-Login auf .193. Keine realen Geräte geschaltet und keine Statistiken geändert. Der Supervisor hat den Produktionscontainer erfolgreich gebaut und gestartet; Docker Desktop auf dem PC war ausgeschaltet.
+
 ## Projektweite Stilvorlagen und lokale Ausnahmen {#project-styles}
 
 **Studio 0.1.309** ergänzt benannte Stilvorlagen in DE/EN/FR. Bestehende Widgets behalten ihr Aussehen, bis ihnen ausdrücklich eine Vorlage zugewiesen wird. Industrial-Gehäuse und unsichtbare Verbindungen/Konverter sind ausgeschlossen.

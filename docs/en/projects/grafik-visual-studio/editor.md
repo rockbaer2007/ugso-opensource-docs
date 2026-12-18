@@ -4,6 +4,46 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Server-side access rights {#access-rights}
+
+**Studio 0.1.310** adds initially disabled permission management in DE/EN/FR. Existing projects, settings and Industrial housing are retained. Permissions reside in the app’s `access-rights.json` under `/data`, separate from project files and ZIP imports. **Until explicitly enabled, existing access remains unchanged.**
+
+### Configure permissions
+
+1. Open Studio through Home Assistant Ingress as an active HA administrator. Choose **Access rights** in the top menu. The dialog follows the DE/EN/FR **Widget language**. Only HA administrators can inspect or save rules; they always retain administrative recovery access.
+2. **Add rule**: choose a project, **All pages / project rule**, an HA user or group and a permission. With protection enabled, no matching project rule means no access.
+3. Optionally select a specific page for the same user or group. A page rule can only restrict project permissions further. Without a page rule, project permissions are inherited. Owned tab surfaces belong to their parent project page.
+4. For operation rights, enter **permitted action targets** as complete entity IDs, one per line. Each target must also occur on the saved page. An explicit page rule requires permission in both the project and page target lists. An empty list permits no HA control action.
+5. Review the rules, then select **Enable server-side permissions** and **Save permissions**. Permissions immediately apply to new API requests; in-flight requests are not recalled. Reload already open browsers to update their role-dependent interface too.
+
+| Permission | Effect |
+| --- | --- |
+| No access | Deny a project or page |
+| View | Read permitted pages and their assigned HA sources |
+| View and operate | Also execute native actions for explicitly permitted targets |
+| View, operate and edit | Also save permitted pages; action targets remain mandatory |
+
+Personal rules override group rules within the same scope. An explicit deny wins among matching groups; otherwise the highest role and combined action targets apply. An explicit page rule intersects both role and target list with the project rule. Up to 500 unique rules and 200 target entities per rule; no wildcards. The legacy project `public` setting, visibility rules and hidden buttons do not replace server authorization.
+
+### Server enforcement
+
+- Accept user IDs only from trusted Supervisor Ingress, verified against active HA users. A forged `X-Remote-User-Id` header on a direct container/network request is insufficient.
+- Filter project lists and documents. Denied pages are never transferred to the browser. Restrict live states, source attributes, calendars, weather and history queries to sources assigned to accessible pages; filter entity/action selection too.
+- In partially accessible projects, merge only editable-page changes under the project lock, retaining other pages and global metadata. Adding/reordering pages or changing global project settings requires editor access to every page. Existing revision guards detect save conflicts.
+- Project packages and versions require editor access to every affected page. Historical page permissions are checked too. Global entity-usage search, files, packages, project creation/rename/deletion, import and notifications remain HA administrator-only while protected.
+- Authorize every native action API before calling HA. Scene/script/button requests must exactly match an enabled, writable saved widget action on the permitted page. Removed confirmations and changed script variables are rejected. Existing value, capability and confirmation checks remain effective; no automatic retries.
+
+### Backup, recovery and boundaries
+
+Rules use revision checks and atomic writes; previous versions reside in `/data/access-history`. Corrupt policies and unavailable HA identity verification deny protected access instead of reverting to open permissions. Restore a corrupt file from a verified app/full backup or the last valid policy. Do not remove it casually: a missing file means the original disabled mode. Project imports never import user permissions; explicitly configure them again after moving installations.
+
+Protection covers Studio project content and server-side Studio APIs. It does not protect public HA `/local` media, external sites, embedded URLs or HTTP destinations called directly by the browser. It replaces neither HA-native permissions nor network/device security. Permitted Studio data is read through the shared Supervisor connection; assign Studio grants deliberately, independently of purely visual HA restrictions. Standalone/Docker gains no new login system: enabled protection requires trusted HA Ingress for user access. HA tokens remain on the server.
+
+
+First open older single-surface projects using `schemaVersion: 1` as an HA administrator and save them in the current page format before sharing them with protected users. Disabled mode retains existing legacy support.
+
+Verification: **482 Node and 197 Python tests passed** (46/1 skipped). Live 0.1.310 installed and started on .193 / HA 2026.12.2 after full and separate app/options backups. Verified real HA Ingress administrator identity, initially disabled protection, two rules for an own two-page project, target ID, save/reload and DE/EN/FR. With protection enabled, six direct requests covering project access, forged user ID, policy management, saving, switching and export were denied with 403; the real HA administrator retained access. Restored disabled protection with no rules and verified after reload. Original project byte-identical, options/start flags and package inventory unchanged; own project recoverably removed, export/history verified, shared HA connection ready and no JS console errors. Positive non-admin roles, partial-page saving, inheritance and tampered action content were tested locally with simulated identities/HA responses, not through a real non-admin login on .193. No real devices switched or statistics modified. Supervisor successfully built and started the production container; Docker Desktop on the PC was off.
+
 ## Project style templates and local overrides {#project-styles}
 
 **Studio 0.1.309** adds named style templates in DE/EN/FR. Existing widgets keep their appearance until explicitly assigned a template. Industrial housing and invisible connections/converters are excluded.

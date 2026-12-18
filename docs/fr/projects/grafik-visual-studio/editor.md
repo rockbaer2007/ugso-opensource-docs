@@ -4,6 +4,46 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Droits d’accès côté serveur {#access-rights}
+
+**Studio 0.1.310** ajoute une gestion des droits initialement désactivée en DE/EN/FR. Projets, réglages et boîtiers Industrial sont conservés. Les droits résident dans le fichier de l’app `access-rights.json` sous `/data`, séparément des projets et imports ZIP. **Les accès existants restent inchangés avant activation explicite.**
+
+### Configurer les droits
+
+1. Ouvrez Studio via Home Assistant Ingress avec un administrateur HA actif. Choisissez **Droits d’accès** dans le menu supérieur. Le dialogue suit la **Langue des widgets** DE/EN/FR. Seuls les administrateurs HA peuvent consulter ou enregistrer les règles ; ils conservent toujours leur accès de récupération.
+2. **Ajouter une règle** : sélectionnez le projet, **Toutes les pages / règle du projet**, un utilisateur ou groupe HA et une autorisation. Protection activée, l’absence de règle de projet correspondante interdit l’accès.
+3. Sélectionnez éventuellement une page précise pour le même utilisateur ou groupe. Une règle de page peut seulement restreindre les droits du projet. Sans règle de page, les droits du projet sont hérités. Les surfaces d’onglets propres appartiennent à leur page parente.
+4. Pour commander, saisissez les **cibles autorisées** comme identifiants complets d’entité, un par ligne. La cible doit aussi figurer sur la page enregistrée. Une règle de page explicite exige l’autorisation dans les deux listes, projet et page. Une liste vide n’autorise aucune commande HA.
+5. Vérifiez les règles, puis cochez **Activer les droits côté serveur** et **Enregistrer les droits**. Les nouvelles requêtes API appliquent immédiatement les droits ; les requêtes en cours ne sont pas annulées. Rechargez les navigateurs déjà ouverts pour mettre aussi leur interface à jour.
+
+| Autorisation | Effet |
+| --- | --- |
+| Aucun accès | Interdire un projet ou une page |
+| Afficher | Lire les pages autorisées et leurs sources HA affectées |
+| Afficher et commander | Exécuter aussi les actions natives sur les cibles explicitement autorisées |
+| Afficher, commander et modifier | Enregistrer aussi les pages autorisées ; les cibles restent obligatoires |
+
+Les règles personnelles remplacent celles des groupes dans un même périmètre. Un refus explicite est prioritaire entre groupes correspondants ; sinon le rôle le plus élevé et l’union des cibles s’appliquent. Une règle de page explicite intersecte rôle et liste des cibles avec la règle du projet. Maximum 500 règles uniques et 200 cibles par règle, sans joker. Le réglage historique `public`, les règles de visibilité et les boutons masqués ne remplacent pas le contrôle serveur.
+
+### Contrôles du serveur
+
+- Accepter les identifiants d’utilisateur uniquement depuis Supervisor Ingress fiable, après vérification des utilisateurs HA actifs. Un en-tête `X-Remote-User-Id` falsifié dans une requête directe au conteneur/réseau ne suffit pas.
+- Filtrer listes et documents de projet. Les pages interdites ne sont jamais transmises au navigateur. Limiter états, attributs, calendriers, météo et historiques aux sources affectées aux pages accessibles ; filtrer aussi la sélection d’entités/actions.
+- Pour un projet partiellement accessible, fusionner uniquement les modifications des pages éditables sous verrou du projet, en conservant les autres pages et métadonnées globales. Ajouter/réordonner des pages ou changer les réglages globaux exige les droits d’édition sur toutes les pages. Les révisions existantes détectent les conflits.
+- Paquets et versions exigent les droits d’édition sur chaque page concernée ; les droits des pages historiques sont également vérifiés. Recherche globale d’utilisation, fichiers, paquets, création/renommage/suppression de projet, import et notifications restent réservés aux administrateurs HA lorsque la protection est active.
+- Vérifier chaque API de commande native avant d’appeler HA. Les actions scène/script/bouton doivent correspondre exactement à une action de widget enregistrée, activée et modifiable sur la page autorisée. Supprimer une confirmation ou modifier les variables de script entraîne un refus. Les contrôles existants de valeurs, capacités et confirmations restent actifs ; aucune répétition automatique.
+
+### Sauvegarde, récupération et limites
+
+Les règles sont enregistrées atomiquement avec contrôle de révision ; les anciennes versions résident dans `/data/access-history`. Un fichier corrompu ou une vérification d’identité HA indisponible bloque l’accès protégé au lieu de rétablir des droits ouverts. Restaurez le fichier depuis une sauvegarde vérifiée de l’app/complète ou la dernière version valide. Ne le retirez pas inconsidérément : un fichier absent signifie le mode initial désactivé. Les imports de projet n’importent jamais les droits ; reconfigurez-les explicitement après un déménagement.
+
+La protection concerne les projets Studio et les API Studio côté serveur. Elle ne protège ni médias HA `/local` publics, ni sites externes, URL intégrées ou destinations HTTP appelées directement par le navigateur. Elle ne remplace ni les droits natifs HA ni la sécurité du réseau/des appareils. Les données autorisées passent par la connexion Supervisor commune ; accordez donc les droits Studio délibérément, indépendamment des restrictions HA purement visuelles. Standalone/Docker n’obtient aucun nouveau système de connexion : la protection activée exige HA Ingress fiable. Les jetons HA restent sur le serveur.
+
+
+Ouvrez d’abord les anciens projets à surface unique avec `schemaVersion: 1` en administrateur HA et enregistrez-les au format de pages actuel avant de les partager sous protection. Le mode désactivé conserve la compatibilité historique.
+
+Vérification : **482 tests Node et 197 tests Python réussis** (46/1 ignorés). Version 0.1.310 installée et démarrée sur .193 / HA 2026.12.2 après sauvegardes complète et séparée app/options. Identité réelle d’administrateur HA Ingress, protection initialement désactivée, deux règles sur un projet propre de deux pages, cible, enregistrement/rechargement et DE/EN/FR vérifiés. Protection activée, six requêtes directes concernant projet, identité falsifiée, gestion des droits, enregistrement, commande et export ont été refusées avec 403 ; l’administrateur HA réel a conservé son accès. Protection désactivée sans règles rétablie et contrôlée après rechargement. Projet original identique octet par octet, options/démarrage et paquets inchangés ; projet propre retiré de manière récupérable, export/historique vérifiés, connexion HA commune prête, aucune erreur JS en console. Rôles non-administrateurs positifs, enregistrement partiel, héritage et contenu d’action modifié ont été testés localement avec des identités/réponses HA simulées, sans connexion réelle non-administrateur sur .193. Aucun appareil réel commandé ni statistique modifiée. Supervisor a construit et démarré le conteneur de production ; Docker Desktop du PC était arrêté.
+
 ## Modèles de style du projet et exceptions locales {#project-styles}
 
 **Studio 0.1.309** ajoute des modèles nommés en DE/EN/FR. Les widgets existants gardent leur apparence jusqu’à une affectation explicite. Les boîtiers Industrial et les connexions/convertisseurs invisibles sont exclus.

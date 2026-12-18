@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "0b25664c766c8ca14c8452d8070cdc451e1df06c4caa8eb70c2583eac1dc70ec",
-          "words": 6129,
-          "headings": 21,
+          "sha256": "32386610644a76ecaefe6b32d5fa3b3504f93456c0755a03184d2a52998e500c",
+          "words": 6986,
+          "headings": 25,
           "examples": 0,
           "versions": [
             "0.1.1",
@@ -6778,6 +6778,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6789,9 +6790,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "a824335fa6f16e4ccba69010133e8558bcc943add85c5f710e6691e1b408cf10",
-          "words": 6250,
-          "headings": 21,
+          "sha256": "8496ee879fce48295e4cd4bd982ee157989ae4134984cff20c5c61eef6457641",
+          "words": 7148,
+          "headings": 25,
           "examples": 0,
           "versions": [
             "0.1.1",
@@ -6820,6 +6821,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6837,21 +6839,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained."
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "e92be4b7c51416bffdb52cffa04595f440e9ec67cb44abfd85456db804ff10f1",
-          "words": 7690,
-          "headings": 21,
+          "sha256": "e9c9f509a7cc1711900dbda28c8f5399d1ed8b825e04e0d2869b6821c17d5a0c",
+          "words": 8696,
+          "headings": 25,
           "examples": 0,
           "versions": [
             "0.1.1",
@@ -6880,6 +6882,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6897,13 +6900,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained."
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
           }
         }
       }
@@ -7077,8 +7080,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "ebc4753f416babf12086304fc5ac32c22f45443dbb44df1120d0b7576f9ba8c6",
-          "words": 3351,
+          "sha256": "552c148c815da4135e7a25a0594548667b31009676d071c14bf540b88cded4c2",
+          "words": 3406,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7117,6 +7120,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7128,8 +7132,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "a8297da6c926758062657119f9a9b43eab307dba738a8adc668a17bf22945e3e",
-          "words": 3470,
+          "sha256": "8a24b5f75ababd2ddfa2589b731a983e74861a3e99816f2f672163332852836e",
+          "words": 3527,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7168,6 +7172,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7185,20 +7190,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained."
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "8464b06a467946f09e1a004feb401210c9a3939a3615f2b6852d31f959dc28c2",
-          "words": 4864,
+          "sha256": "61c77bafabfd0a534d72dc2a97caa938a8c5265e442adb9f6ff862c004b45479",
+          "words": 4924,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7237,6 +7242,7 @@
             "0.1.307",
             "0.1.308",
             "0.1.309",
+            "0.1.310",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7254,13 +7260,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained."
+            "assessment": "Compared complete DE/EN/FR server-side permission setup, inheritance/deny precedence, exact action targets, Ingress trust, filtered sources/pages, partial-save/history/revision guards, backups/recovery and legacy/public-media/external-HTTP/standalone boundaries. 482Node/197Python passed. Live .193 HA2026.12.2: genuine admin, temporary two-rule policy, persistence/locales, six direct/spoofed denials, restoration to disabled/no rules, unchanged original project bytes/options/packages and fixture cleanup verified. Positive non-admin roles simulated locally, no real non-admin login or device actions. Next roadmap13; older sections retained."
           }
         }
       }
