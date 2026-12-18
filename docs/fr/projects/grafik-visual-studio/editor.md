@@ -4,6 +4,53 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Pages depuis les zones, étages, étiquettes ou appareils HA {#page-generator}
+
+**0.1.305 :** **Pages → Générer depuis HA** ouvre un assistant DE/EN/FR.
+Choisir le type et les sources. Les nombres suivent les filtres de domaine,
+diagnostic/configuration et entités masquées. Entités/appareils désactivés et états
+absents exclus ; unknown/unavailable conservés.
+
+Vérifier les entités et désélectionner des lignes ou résultats. La recherche filtre
+uniquement la liste ; utiliser les cases ou **Désélectionner les résultats** pour
+exclure des entrées. Le filtre de domaine agit sur le contenu généré. Préfixe et
+une à six colonnes d’éditeur facultatifs. L’aperçu indique les vrais noms et nombres.
+**Ajouter les pages** complète le brouillon ; enregistrer ensuite ou utiliser
+l’enregistrement automatique. Annuler ne change rien. Annulation/rétablissement,
+export de page/projet et historique restent disponibles. Pages/identifiants
+existants conservés.
+
+La zone de l’entité prime sur celle de l’appareil ; l’étage suit la zone effective.
+Étiquettes de l’entité, de l’appareil et de la zone effective combinées. Une entité
+apparaît une fois par page ; des sources distinctes peuvent la répéter sur des pages
+différentes.
+
+Tuiles existantes pour interrupteurs/input_boolean, éclairages simples/variables/
+colorés selon les modes déclarés, thermostats, et affichage d’état/mesure pour les
+autres domaines. Toutes commencent en **lecture seule** ; activer volontairement
+les commandes par widget plus tard. Aucune commande HA exécutée ; affectations et
+entités HA inchangées.
+
+Maximum 20 sources et 20 nouvelles pages par opération, avec 20 tuiles par page.
+Les grandes sources sont divisées ; suffixes libres pour préserver les noms.
+Runtime avec sections adaptatives ; colonnes d’éditeur pour les positions de base
+uniquement. **Relire les sources** actualise les métadonnées ; les modifications HA
+ultérieures ne changent pas automatiquement les pages. Listes limitées à 200 sources/
+1 000 entités affichées ; préciser la recherche. Types supplémentaires au point 8
+de la feuille de route.
+
+Vérification locale : 444 tests Node et 155 Python réussis, 46/1 ignorés selon
+l’environnement. Navigateur : DE/EN/FR, quatre sources, priorité de zone, étiquettes,
+filtres/exclusion, division 20/4, noms, création/annulation/rétablissement/
+enregistrement/rechargement, runtime en lecture seule et dialogue 390 × 844.
+Sauvegarde complète .193 : 385,23 Mo, HA 2026.12.2, plus copie app/options/projet.
+Test réel 0.1.305 sur .193 réussi : pages par étiquette/appareil, filtres,
+41 entités réparties en 20/20/1, annulation/rétablissement, enregistrement/rechargement,
+runtime en lecture seule et export/historique. Les trois zones n’ont aucune entité
+admissible et aucun étage n’est configuré ; sélections vides correctement traitées.
+Les quatre sources sont couvertes localement. Projets originaux identiques octet
+par octet et options inchangées ; projet de test nettoyé ensuite.
+
 ## Liaisons de propriétés et conditions multiples {#property-bindings}
 
 **0.1.304 :** sélectionner un widget → **WIDGET → Lier les propriétés**.

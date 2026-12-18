@@ -5,6 +5,12 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.305:** Generate pages from HA areas, floors,
+labels or devices with a DE/EN/FR selection/preview assistant. Existing pages
+are preserved; new tiles start read-only. [Usage and limits](./editor#page-generator).
+444 Node and 155 Python tests passed; verified on .193 with HA 2026.12.2.
+Projects/settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.305).
+
 **Studio 0.1.304:** Graphical property bindings and nested
 multiple conditions with DE/EN/FR live preview. New rules default to disabled;
 existing projects are preserved. [Usage and limits](./editor#property-bindings).
@@ -48,7 +54,7 @@ Remaining work:
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Next proposal after property bindings:** Generate pages from HA areas, floors, labels or devices. This is not yet available. The shared HA connection and entity-usage search have been implemented since 0.1.302.
+**Next proposal (point 8):** Extend the unified device set to more HA domains. The page generator is available since 0.1.305; the shared HA connection and entity-usage search have been implemented since 0.1.302.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

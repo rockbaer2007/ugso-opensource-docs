@@ -1494,21 +1494,21 @@
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-12-17",
-      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "c2685b31880bde8cd11d3da12f19320b8d50c4e9a59752a5103e20c7eb685982",
-      "target_sha256": "93fca76d21778af987fdae445f4a75963bb39cf2b1222da1c3fe0d9e00f8b3b5"
+      "reviewed_at": "2026-12-18",
+      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
+      "source_sha256": "6659f7802d3f786b67687d62caa8a7ff2c537a8bdf49246fed96271980e5e5e3",
+      "target_sha256": "044dde4271a721c3b41cf9df4ad168def42475c3f00e128e58a9cb399965bae8"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
-      "reviewed_at": "2026-12-17",
-      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "c2685b31880bde8cd11d3da12f19320b8d50c4e9a59752a5103e20c7eb685982",
-      "target_sha256": "4cb0aec69b91a17925439b304c7a388c02465007ae89ee751c692e716aa9bb6a"
+      "reviewed_at": "2026-12-18",
+      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
+      "source_sha256": "6659f7802d3f786b67687d62caa8a7ff2c537a8bdf49246fed96271980e5e5e3",
+      "target_sha256": "64c4f492a62103677fcbce8573014833f4465754bb1208bdb3b88ccde47342c9"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1554,21 +1554,21 @@
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-12-17",
-      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "ae1506b99118ebf44f7696ba725448791be1f0e1f25ba34420cd82301d42255b",
-      "target_sha256": "62a08f73067c1f1857e527558eb71889e3ceeac824686b8a80c83b49dcaef37d"
+      "reviewed_at": "2026-12-18",
+      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
+      "source_sha256": "1cdd257651fb28aa1c006c84dea0e8af9cb0267738323f92e5db27a86a298e53",
+      "target_sha256": "63b7a59c8412214a98437f7d6df3a46038b9619450c081dac4a9097fe7b22663"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
-      "reviewed_at": "2026-12-17",
-      "assessment": "Compared added DE/EN/FR 0.1.304 sections against property-bindings.js, property-bindings-editor.js and app.js: allowed targets, direct/numeric/conditional modes, nested all/any/none, explicit preview, disabled defaults, unavailable fallback, bounds and preserved base values. 435 Node and 151 Python tests plus local browser passed. Live .193 on HA 2026.12.2 verified: source picker, attribute0, 50-to-75 push geometry/opacity/docked line, hide/disable, source fallback, local control state, nested rules save/reload, undo/redo, history/export. Original project bytes and options unchanged; own test project recoverably deleted and temporary states removed. Corrected obsolete next-step wording; 0.1.302 features are already implemented.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests, isolated browser and live .193 results. No new full linguistic certification.",
-      "source_sha256": "ae1506b99118ebf44f7696ba725448791be1f0e1f25ba34420cd82301d42255b",
-      "target_sha256": "8e479932263936c32e210e358c91ff0f5bf670e301e001c2fa5e1f58355803f7"
+      "reviewed_at": "2026-12-18",
+      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
+      "source_sha256": "1cdd257651fb28aa1c006c84dea0e8af9cb0267738323f92e5db27a86a298e53",
+      "target_sha256": "d433c4b22af2e8666767f1017237bd96213bf4c027ce97ec9eebc9d50760acb6"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

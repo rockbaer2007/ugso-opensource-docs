@@ -4,6 +4,46 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Pages from HA areas, floors, labels or devices {#page-generator}
+
+**0.1.305:** **Pages → Generate from HA** opens a DE/EN/FR assistant.
+Choose a source kind and select sources. Counts reflect domain, diagnostic/
+configuration and hidden filters. Disabled entities/devices and missing states
+are excluded; unknown/unavailable remain visible.
+
+Review entities and deselect rows or search results. Search filters only the
+list; use checkboxes or **Deselect search results** to exclude entries. The domain
+filter affects generated content. Optionally set a prefix and one to six editor
+columns. Preview shows actual page names and counts. **Add pages** appends to the
+draft; save or use auto-save afterwards. Cancel changes nothing. Undo/redo,
+page/project export and history remain available. Existing pages/IDs are preserved.
+
+Entity area overrides device area; the floor follows the effective area. Labels
+combine entity, device and effective area. Each entity appears once per page,
+but separate selected sources may repeat it on different pages.
+
+Existing device tiles represent switches/input_boolean, on/off/dimmable/color
+lights according to reported modes, thermostats, and read-only state/value displays
+for other domains. All tiles start **read-only**; deliberately enable controls
+per widget later. No HA action is executed; HA assignments and entities are unchanged.
+
+At most 20 sources and 20 new pages per operation, with 20 tiles per page.
+Larger sources split into pages and names receive free numeric suffixes.
+Runtime uses responsive sections; editor columns set base positions only.
+**Read sources again** refreshes metadata; later HA changes do not modify generated
+pages automatically. Lists show at most 200 sources/1,000 entity matches; refine
+search. More device types remain roadmap point 8.
+
+Local verification: 444 Node and 155 Python tests passed, 46/1 environment-related
+skips. Browser: DE/EN/FR, four source kinds, area override, labels, filters/exclusion,
+20/4 split, name collisions, generation/undo/redo/save/reload, read-only runtime and
+390 × 844 dialog. Fresh .193 full backup: 385.23 MB, HA 2026.12.2, plus app/options/
+project snapshots. Live 0.1.305 passed on .193: label/device pages, filtering,
+41 entities split 20/20/1, undo/redo, save/reload, read-only runtime and export/history.
+The three areas have no eligible entities and no floors are configured; empty
+selections behaved correctly. All four source kinds are covered by local fixtures.
+Original projects byte-identical and app options unchanged; own test project cleaned up.
+
 ## Property bindings and multiple conditions {#property-bindings}
 
 **0.1.304:** Select a widget → **WIDGET → Bind properties**. The dialog supports

@@ -4,6 +4,54 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Seiten aus HA-Bereichen, Etagen, Labels oder Geräten {#page-generator}
+
+**0.1.305:** **Seiten → Aus HA erzeugen** öffnet einen Assistenten in DE/EN/FR.
+Quellart wählen und gewünschte Quellen markieren. Die Zahlen hinter den Namen
+berücksichtigen Domäne sowie Diagnose-/Konfigurations- und Versteckt-Filter.
+Deaktivierte Entitäten/Geräte und fehlende Zustände bleiben ausgeschlossen;
+unknown/unavailable werden angezeigt.
+
+Die Entitätenliste prüfen und einzelne Einträge oder Suchtreffer abwählen.
+Die Suche filtert nur die Liste, nicht die Auswahl; zum Ausschließen Checkboxen
+oder **Suchtreffer abwählen** verwenden. Der Domänenfilter begrenzt den erzeugten
+Inhalt. Optional Namenspräfix und ein bis sechs Editor-Spalten festlegen.
+Die Vorschau zeigt tatsächliche Seitennamen und Entitätszahlen.
+**Seiten hinzufügen** ergänzt den Entwurf; danach speichern oder Auto-Save nutzen.
+Abbrechen verändert nichts. Undo/Redo, Seiten-/Projektexport und Versionsverlauf
+bleiben nutzbar. Bestehende Seiten und IDs werden nicht überschrieben.
+
+Entitätsbereich hat Vorrang vor Gerätebereich, die Etage folgt diesem wirksamen
+Bereich. Labels von Entität, Gerät und wirksamem Bereich zählen gemeinsam.
+Je Seite erscheint eine Entität höchstens einmal; mehrere gewählte Quellen
+dürfen dieselbe Entität auf unterschiedlichen Seiten zeigen.
+
+Vorhandene Geräte-Kacheln übernehmen Schalter/input_boolean, einfache, dimmbare
+oder farbige Lichter anhand der gemeldeten Farbmodi und Thermostate. Andere
+Domänen erscheinen als reine Messwert-/Zustandsanzeige. Alle Kacheln starten mit
+**Nur lesen**; Schaltfreigaben später bewusst pro Widget bearbeiten. Der Assistent
+führt keine HA-Aktion aus und verändert weder HA-Zuordnungen noch Entitäten.
+
+Höchstens 20 Quellen und 20 neue Seiten pro Vorgang, je Seite bis 20 Kacheln.
+Größere Quellen werden verteilt und Namen mit freien Nummern ergänzt. Die
+Runtime nutzt responsive Sektionen; Editor-Spalten bestimmen nur Grundpositionen.
+**Quellen neu lesen** aktualisiert Metadaten; spätere HA-Änderungen werden nicht
+automatisch in erzeugte Seiten übernommen. Listen zeigen höchstens 200 Quellen
+und 1.000 Entitätstreffer zugleich; mit Suche eingrenzen. Weitere Gerätetypen
+bleiben Roadmap-Punkt 8.
+
+Lokal geprüft: 444 Node- und 155 Python-Tests erfolgreich, 46/1 umgebungsbedingt
+übersprungen. Browser: DE/EN/FR, vier Quellarten, Bereichsüberschreibung, Labels,
+Filter/Ausschluss, 20/4-Aufteilung, Namenskonflikte, Erzeugen/Undo/Redo/Speichern/
+Neuladen, Read-only-Runtime und Dialog bei 390 × 844. Frische Vollsicherung auf
+.193: 385,23 MB, HA 2026.12.2, plus separate App-/Options-/Projektsicherung.
+Live-Test 0.1.305 auf .193 erfolgreich: Label-/Geräteseiten, Filter, 41 Entitäten
+aufgeteilt in 20/20/1, Undo/Redo, Speichern/Neuladen, Read-only-Runtime sowie
+Export/Versionsverlauf. Die drei Bereiche haben keine geeigneten Entitäten,
+Etagen sind nicht eingerichtet; diese leeren Auswahlen wurden korrekt behandelt.
+Alle vier Quellarten sind lokal mit Testdaten geprüft. Ursprüngliche Projekte
+bytegleich und App-Optionen unverändert; eigenes Testprojekt danach bereinigt.
+
 ## Eigenschaftsbindungen und Mehrfachbedingungen {#property-bindings}
 
 **0.1.304:** Widget auswählen → **WIDGET → Eigenschaften verbinden**.

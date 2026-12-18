@@ -5,6 +5,13 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.305 :** générer des pages à partir des zones,
+étages, étiquettes ou appareils HA avec sélection/aperçu DE/EN/FR.
+Pages existantes conservées ; nouvelles tuiles en lecture seule.
+[Utilisation et limites](./editor#page-generator).
+444 tests Node et 155 Python réussis ; vérifié sur .193 avec HA 2026.12.2.
+Projets/réglages conservés. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.305).
+
 **Studio 0.1.304 :** liaisons de propriétés graphiques et
 conditions multiples imbriquées avec aperçu DE/EN/FR. Nouvelles règles désactivées
 par défaut ; projets existants conservés. [Utilisation et limites](./editor#property-bindings).
@@ -48,7 +55,7 @@ Travaux restants :
 3. **Interface Studio entièrement française :** les textes des projets/widgets et la documentation prennent en charge DE/EN/FR ; l’interface générale reste DE/EN.
 4. **Projets ultérieurs plus importants :** runtime autonome, application de connexion et Web Components. Ces fonctions ne sont pas encore disponibles.
 
-**Proposition suivante après les liaisons de propriétés :** générer des pages à partir des zones, étages, étiquettes ou appareils HA. Cette fonction n’est pas encore disponible. La connexion HA partagée et la recherche d’utilisation des entités sont réalisées depuis 0.1.302.
+**Proposition suivante (point 8) :** étendre le jeu d’appareils unifié à d’autres domaines HA. Le générateur de pages est disponible depuis 0.1.305 ; connexion HA partagée et recherche d’utilisation des entités depuis 0.1.302.
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
