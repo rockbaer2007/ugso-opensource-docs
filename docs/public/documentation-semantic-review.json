@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
-      "source_sha256": "6659f7802d3f786b67687d62caa8a7ff2c537a8bdf49246fed96271980e5e5e3",
-      "target_sha256": "044dde4271a721c3b41cf9df4ad168def42475c3f00e128e58a9cb399965bae8"
+      "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
+      "source_sha256": "c813006a17ee8f46c4021d16cff88f9b221fd110a7dc25ad25d42b108806cec7",
+      "target_sha256": "bfaf4143b30035405bed241c8b3a3f92b59acf05aa56a08c9ba6c438e713a4ce"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
-      "source_sha256": "6659f7802d3f786b67687d62caa8a7ff2c537a8bdf49246fed96271980e5e5e3",
-      "target_sha256": "64c4f492a62103677fcbce8573014833f4465754bb1208bdb3b88ccde47342c9"
+      "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
+      "source_sha256": "c813006a17ee8f46c4021d16cff88f9b221fd110a7dc25ad25d42b108806cec7",
+      "target_sha256": "ccb9c9c04a911227caa7c18db1827913340f36fbd02e0615e4d2011830e4696a"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
-      "source_sha256": "1cdd257651fb28aa1c006c84dea0e8af9cb0267738323f92e5db27a86a298e53",
-      "target_sha256": "63b7a59c8412214a98437f7d6df3a46038b9619450c081dac4a9097fe7b22663"
+      "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
+      "source_sha256": "f2f3a9edcf23058387e967be427264bc89fb067f0d044b812fb0507deecf2887",
+      "target_sha256": "08a023bfb273afc217aeb6efa4b757944029e9c7d736cd859cd42c12b8aa5347"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared added DE/EN/FR0.1.305 paragraphs against page-generator.js, page-generator-editor.js, page_sources.py and app.js: effective area/floor/labels/device membership, filters, readonly types, splitting/naming, additive draft/undo/export and limits. 444Node/155Python passed; isolated browser covers all four source kinds and390x844dialog. Live .193 HA2026.12.2 passed label/device generation,41entities split20/20/1, DEENFR, filters, undo/redo, save/reload, readonly runtime, export/history, unchanged original projects/options and own test cleanup. Areas have no eligible entities and floors are absent, documented separately from local fixture coverage. Existing earlier sections retained.",
-      "method": "Manual technical comparison of added DE/EN/FR paragraphs against code, passing local tests and isolated/live .193 browser evidence. No new full linguistic certification.",
-      "source_sha256": "1cdd257651fb28aa1c006c84dea0e8af9cb0267738323f92e5db27a86a298e53",
-      "target_sha256": "d433c4b22af2e8666767f1017237bd96213bf4c027ce97ec9eebc9d50760acb6"
+      "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+      "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
+      "source_sha256": "f2f3a9edcf23058387e967be427264bc89fb067f0d044b812fb0507deecf2887",
+      "target_sha256": "43c142912eb4ca2a14f4d4f1ae3108fadf5d864f8edd961d078303a0cddea527"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

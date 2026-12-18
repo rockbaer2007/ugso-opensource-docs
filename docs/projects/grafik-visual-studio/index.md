@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.306:** Sechs weitere [Gerätedomänen](./editor#device-domains): Rollladen, Ventilator, Mediaplayer, Schloss, Saugroboter und Binärkontakt, jeweils als Kachel und Grundrisssymbol. DE/EN/FR, Fähigkeitsprüfung und bestätigtes Entriegeln. Bestehende Projekte bleiben erhalten. 451 Node- und 159 Python-Tests erfolgreich; auf .193 mit HA 2026.12.2 ohne Geräteschaltungen geprüft. Projekte und Einstellungen erhalten. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.306).
+
 **Studio 0.1.305:** Seiten aus HA-Bereichen, Etagen,
 Labels oder Geräten erzeugen, mit Auswahl und Vorschau in DE/EN/FR.
 Bestehende Seiten bleiben erhalten; neue Kacheln starten mit Nur lesen.
@@ -56,7 +58,7 @@ Offen bleiben:
 3. **Vollständige französische Studio-Oberfläche:** Projekt-/Widgettexte und Dokumentation unterstützen DE/EN/FR; die allgemeine Studio-Oberfläche bleibt DE/EN.
 4. **Größere Folgevorhaben:** eigenständige Runtime, Koppel-App und Web Components. Diese sind noch keine verfügbaren Funktionen.
 
-**Nächster Vorschlag (Punkt 8):** Das einheitliche Geräte-Set um weitere HA-Domänen ergänzen. Der Seitengenerator ist seit 0.1.305 verfügbar; zentrale HA-Verbindung und Entitätsverwendungssuche sind seit 0.1.302 umgesetzt.
+**Nächster Vorschlag (Punkt 9):** Gemeinsamer Aktionseditor für Szenen, Skripte und Taster. Das Geräte-Set ist seit 0.1.306 erweitert. Der Seitengenerator ist seit 0.1.305 verfügbar; zentrale HA-Verbindung und Entitätsverwendungssuche sind seit 0.1.302 umgesetzt.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

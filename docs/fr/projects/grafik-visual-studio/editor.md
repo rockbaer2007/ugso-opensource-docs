@@ -4,6 +4,50 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Domaines HA supplémentaires {#device-domains}
+
+**0.1.306 :** **Appareils** propose six types supplémentaires, en tuile et en
+marqueur de plan. Les cinq types précédents restent disponibles : onze types /
+22 entrées. Images et commandes suivent le thème ; groupes CSS complets conservés.
+
+| Type / domaine HA | Commandes prises en charge |
+| --- | --- |
+| Volet / `cover` | Ouvrir, arrêter, fermer et position 0–100 %, selon les capacités déclarées |
+| Ventilateur / `fan` | Marche, arrêt et vitesse 0–100 %, selon les fonctions disponibles |
+| Lecteur multimédia / `media_player` | Lecture, pause, arrêt, titre précédent/suivant et volume 0–100 % |
+| Serrure / `lock` | Verrouiller et déverrouiller après confirmation ; sans ouverture du pêne ni code PIN |
+| Aspirateur robot / `vacuum` | Démarrer, pause, arrêter et retour à la base, selon les fonctions |
+| Contact binaire / `binary_sensor` | Affichage seul : ouvert/fermé pour les contacts d’ouverture, mouvement/aucun mouvement pour mouvement/occupation/présence, sinon actif/inactif |
+
+Commandes désactivées dans l’éditeur. En exécution, choisir une entité adaptée
+et désactiver **Lecture seule** sur le widget. États inconnus/indisponibles bloqués ;
+actions non prises en charge masquées. Le serveur revérifie état et capacités
+avant chaque action. Requêtes concurrentes dédoublonnées ; aucune répétition
+automatique après erreur. Vérifier l’état avant un nouvel essai volontaire.
+
+Tout déverrouillage exige une confirmation. Serrures en mouvement/bloquées ou
+exigeant un PIN : utiliser les commandes HA natives. Aucun code enregistré.
+**Lecture seule** est un réglage de widget, pas un droit utilisateur côté serveur ;
+la gestion séparée des droits reste un chantier ouvert.
+
+**Pages → Générer depuis HA** associe ces domaines aux nouveaux types ; les
+tuiles générées commencent toujours en **lecture seule**. Pages/widgets existants
+non convertis. Les marqueurs ouvrent les mêmes commandes dans une fenêtre.
+Les changements actualisent états, curseurs et capacités. Agrandir les tuiles
+si de nombreuses actions sont disponibles.
+
+Limites : sans inclinaison/vitesse des volets, préréglages/oscillation des
+ventilateurs, sources/URL multimédias, PIN/ouverture du pêne ou cartes/commandes
+de pièces propres aux aspirateurs. Autres domaines : affichage de valeur.
+Interface générale DE/EN ; propriétés et exécution des appareils DE/EN/FR.
+Noms personnels et identifiants d’entité jamais traduits.
+
+Vérification : 451 tests Node et 159 Python réussis, 46/1 ignorés selon
+l’environnement. Simulation locale isolée : tuiles, fenêtres, DE/EN/FR,
+actions natives, curseurs, annulation/confirmation du déverrouillage et états
+en direct vérifiés. Sauvegarde complète .193 / HA 2026.12.2 : 385,34 Mo.
+Test réel 0.1.306 sur .193 / HA 2026.12.2 réussi : douze widgets tuile/plan avec six états de test, DE/EN/FR, fenêtres, lecture seule, indisponibilité/retour, enregistrement/rechargement, export et historique. Capacité de volet absente et confirmation de déverrouillage absente : commandes bloquées avant envoi. Aucun appareil actionné. Projets originaux identiques octet par octet, options/démarrage inchangés ; projet et états de test nettoyés. Logiciel testé avec des états artificiels, sans couverture matérielle complète.
+
 ## Pages depuis les zones, étages, étiquettes ou appareils HA {#page-generator}
 
 **0.1.305 :** **Pages → Générer depuis HA** ouvre un assistant DE/EN/FR.
@@ -36,8 +80,7 @@ Les grandes sources sont divisées ; suffixes libres pour préserver les noms.
 Runtime avec sections adaptatives ; colonnes d’éditeur pour les positions de base
 uniquement. **Relire les sources** actualise les métadonnées ; les modifications HA
 ultérieures ne changent pas automatiquement les pages. Listes limitées à 200 sources/
-1 000 entités affichées ; préciser la recherche. Types supplémentaires au point 8
-de la feuille de route.
+1 000 entités affichées ; préciser la recherche. Types supplémentaires dans le [jeu étendu](#device-domains) depuis 0.1.306.
 
 Vérification locale : 444 tests Node et 155 Python réussis, 46/1 ignorés selon
 l’environnement. Navigateur : DE/EN/FR, quatre sources, priorité de zone, étiquettes,

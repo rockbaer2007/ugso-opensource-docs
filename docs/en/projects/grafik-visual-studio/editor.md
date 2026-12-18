@@ -4,6 +4,46 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Additional HA device domains {#device-domains}
+
+**0.1.306:** **Devices** offers six more types as tiles and floor-plan markers.
+The original five remain available: eleven types / 22 entries in total.
+Artwork and controls follow the theme; full standard CSS groups remain available.
+
+| Type / HA domain | Supported controls |
+| --- | --- |
+| Cover / `cover` | Open, stop, close and position 0–100 %, with reported capabilities |
+| Fan / `fan` | On, off and speed 0–100 %, according to supported features |
+| Media player / `media_player` | Play, pause, stop, previous/next track and volume 0–100 % |
+| Lock / `lock` | Lock and confirmed unlock; no latch opening or PIN processing |
+| Vacuum / `vacuum` | Start, pause, stop and return to base, according to features |
+| Binary contact / `binary_sensor` | Display only: open/closed for opening contacts, motion/no motion for motion/occupancy/presence, otherwise active/inactive |
+
+Controls are disabled in the editor. Runtime requires a matching entity and
+**Read only** disabled on the widget. Unknown/unavailable states stay disabled;
+unsupported actions are hidden. The server rechecks state and capabilities before
+every action. Concurrent duplicates are suppressed. Errors never trigger an
+automatic retry; check state before trying again deliberately.
+
+Every unlock needs confirmation. Moving/jammed locks and locks requiring a PIN
+need native HA controls. No codes are stored. **Read only** is a widget setting,
+not a server-side user permission; the separate permission roadmap remains open.
+
+**Pages → Generate from HA** maps these six domains to their new types;
+generated tiles still start **read-only**. Existing pages/widgets are not converted.
+Floor-plan markers open the same controls in a popup. Live changes update states,
+sliders and capabilities. Larger tiles can help when many actions are available.
+
+Limits: no cover tilt/speed, fan presets/oscillation, media sources/streaming URLs,
+lock PINs/latch opening or vendor-specific vacuum maps/room commands. Other
+domains remain value displays. The overall shell remains DE/EN; device properties
+and runtime support DE/EN/FR. User names and entity IDs are never translated.
+
+Verification: 451 Node and 159 Python tests passed, with 46/1 environment-related
+skips. Isolated local simulation: tiles, popups, DE/EN/FR, native actions, sliders,
+unlock cancel/confirm and live states passed. Fresh .193 / HA 2026.12.2 full backup:
+385.34 MB. Live 0.1.306 passed on .193 / HA 2026.12.2: twelve tile/floor-plan widgets with six own test states, DE/EN/FR, popups, read-only guards, unavailable/recovery, save/reload, export and history. Missing cover capability and missing unlock confirmation blocked commands before dispatch. No device switching. Original projects byte-identical, app options/start switches unchanged; own project/test states cleaned up. Software tested with artificial states, not full physical device coverage.
+
 ## Pages from HA areas, floors, labels or devices {#page-generator}
 
 **0.1.305:** **Pages → Generate from HA** opens a DE/EN/FR assistant.
@@ -32,7 +72,7 @@ Larger sources split into pages and names receive free numeric suffixes.
 Runtime uses responsive sections; editor columns set base positions only.
 **Read sources again** refreshes metadata; later HA changes do not modify generated
 pages automatically. Lists show at most 200 sources/1,000 entity matches; refine
-search. More device types remain roadmap point 8.
+search. Additional device types are included in the [extended device set](#device-domains) since 0.1.306.
 
 Local verification: 444 Node and 155 Python tests passed, 46/1 environment-related
 skips. Browser: DE/EN/FR, four source kinds, area override, labels, filters/exclusion,

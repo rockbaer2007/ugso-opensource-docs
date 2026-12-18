@@ -4,6 +4,52 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Weitere HA-Gerätedomänen {#device-domains}
+
+**0.1.306:** Unter **Geräte** stehen sechs weitere Typen jeweils als Kachel
+und Grundrisssymbol bereit. Die fünf bisherigen Typen bleiben unverändert
+verfügbar: insgesamt elf Typen / 22 Einträge. Neue Bilder und Bedienelemente
+folgen dem Theme; die vollständigen CSS-Gruppen bleiben verfügbar.
+
+| Typ / HA-Domäne | Unterstützte Bedienung |
+| --- | --- |
+| Rollladen / `cover` | Öffnen, Stoppen, Schließen und Position 0–100 %, nur mit gemeldeter Fähigkeit |
+| Ventilator / `fan` | Ein, Aus und Drehzahl 0–100 %, nach unterstützten Funktionen |
+| Mediaplayer / `media_player` | Wiedergabe, Pause, Stopp, vorheriger/nächster Titel und Lautstärke 0–100 % |
+| Schloss / `lock` | Verriegeln und bestätigtes Entriegeln; keine Fallenöffnung und keine PIN-Verarbeitung |
+| Saugroboter / `vacuum` | Start, Pause, Stopp und Rückkehr zur Basis, nach unterstützten Funktionen |
+| Binärkontakt / `binary_sensor` | Nur Anzeige: Offen/Geschlossen bei Öffnungskontakten, Bewegung/Keine Bewegung bei Bewegung/Belegung/Anwesenheit, sonst Aktiv/Inaktiv |
+
+Im Editor sind Bedienungen gesperrt. In der Runtime benötigt das Widget eine
+passende Entität und eine ausgeschaltete Option **Nur lesen**. Unbekannte oder
+nicht verfügbare Zustände bleiben gesperrt; nicht unterstützte Aktionen werden
+ausgeblendet. Der Server prüft Zustand und Fähigkeiten unmittelbar vor jedem
+Aufruf erneut. Laufende Anfragen werden nicht doppelt gesendet. Ein Fehler
+erzeugt keine automatische Wiederholung; Zustand vor einem neuen Versuch prüfen.
+
+Bei Schlössern muss jedes Entriegeln bestätigt werden. Bewegte/blockierte
+Schlösser und Schlösser mit PIN-Anforderung benötigen die native HA-Bedienung.
+Es werden keine Codes gespeichert. **Nur lesen** ist eine Widget-Einstellung,
+keine serverseitige Benutzerberechtigung. Der spätere Rechteausbau bleibt offen.
+
+**Seiten → Aus HA erzeugen** ordnet die sechs Domänen automatisch ihren neuen
+Typen zu; erzeugte Kacheln bleiben zunächst **Nur lesen**. Bestehende Seiten
+und gespeicherte Widgets werden nicht automatisch umgewandelt. Grundrisssymbole
+öffnen dieselben Bedienungen im Popup. Zustandsänderungen aktualisieren Werte,
+Regler und Fähigkeiten; größere Kacheln können bei vielen Aktionen sinnvoll sein.
+
+Grenzen: keine Cover-Neigung/Geschwindigkeit, Fan-Presets/Oszillation,
+Medienquellen/Streaming-URLs, Schloss-PINs/Fallenöffnung oder herstellerspezifischen
+Saugroboter-Karten/Raumkommandos. Andere Domänen bleiben reine Wertanzeigen.
+Die allgemeine Studio-Oberfläche bleibt DE/EN; Geräte-Eigenschaften und Runtime
+unterstützen DE/EN/FR. Namen und Entitäts-IDs werden nicht übersetzt.
+
+Prüfstand: 451 Node- und 159 Python-Tests erfolgreich, 46/1 umgebungsbedingt
+übersprungen. Lokale Simulation ohne echte HA-Verbindung: Kacheln, Popups,
+DE/EN/FR, feste Aktionen, Regler, Abbrechen/Bestätigen beim Entriegeln und
+Live-Zustände geprüft. Frische Vollsicherung auf .193 / HA 2026.12.2: 385,34 MB.
+Live-Test 0.1.306 auf .193 / HA 2026.12.2 erfolgreich: zwölf Kachel-/Grundriss-Widgets mit sechs eigenen Testzuständen, DE/EN/FR, Popups, Nur-lesen-Sperren, Ausfall/Wiederkehr, Speichern/Neuladen, Export und Versionsverlauf. Fehlende Cover-Fähigkeit und fehlende Entriegelungsbestätigung wurden vor der Befehlsweitergabe blockiert. Keine Geräteschaltung. Ursprüngliche Projekte bytegleich, App-Optionen/Startschalter unverändert; Testprojekt und Testzustände anschließend bereinigt. Dies prüft die Software mit künstlichen Zuständen, keine vollständige reale Geräteabdeckung.
+
 ## Seiten aus HA-Bereichen, Etagen, Labels oder Geräten {#page-generator}
 
 **0.1.305:** **Seiten → Aus HA erzeugen** öffnet einen Assistenten in DE/EN/FR.
@@ -38,7 +84,7 @@ Runtime nutzt responsive Sektionen; Editor-Spalten bestimmen nur Grundpositionen
 **Quellen neu lesen** aktualisiert Metadaten; spätere HA-Änderungen werden nicht
 automatisch in erzeugte Seiten übernommen. Listen zeigen höchstens 200 Quellen
 und 1.000 Entitätstreffer zugleich; mit Suche eingrenzen. Weitere Gerätetypen
-bleiben Roadmap-Punkt 8.
+sind ab 0.1.306 im [erweiterten Geräte-Set](#device-domains) enthalten.
 
 Lokal geprüft: 444 Node- und 155 Python-Tests erfolgreich, 46/1 umgebungsbedingt
 übersprungen. Browser: DE/EN/FR, vier Quellarten, Bereichsüberschreibung, Labels,
