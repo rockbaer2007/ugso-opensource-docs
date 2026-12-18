@@ -244,12 +244,12 @@
       "source": "projects/grafik-visual-studio/editor.md",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "mode": "replace",
-      "source_sha256": "c813006a17ee8f46c4021d16cff88f9b221fd110a7dc25ad25d42b108806cec7",
-      "target_sha256": "ccb9c9c04a911227caa7c18db1827913340f36fbd02e0615e4d2011830e4696a",
+      "source_sha256": "2be42a61b155949f27020dba40153156a200c5637f1e98f587c328b92754a3a6",
+      "target_sha256": "dae3dc4a9d2ed8a1f16b991551048466c1b188f7c2c877b823826ced2e76dce7",
       "source_code_blocks": 0,
       "target_code_blocks": 0,
-      "source_table_rows": 23,
-      "target_table_rows": 23
+      "source_table_rows": 30,
+      "target_table_rows": 30
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -266,8 +266,8 @@
       "source": "projects/grafik-visual-studio/index.md",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "mode": "replace",
-      "source_sha256": "f2f3a9edcf23058387e967be427264bc89fb067f0d044b812fb0507deecf2887",
-      "target_sha256": "43c142912eb4ca2a14f4d4f1ae3108fadf5d864f8edd961d078303a0cddea527",
+      "source_sha256": "b1f84c4691c4bf9d4c88ac50ddb2f3d95458d4ead5312fa29e0502ce28d8c889",
+      "target_sha256": "90e1e4771f040336854e7f9fb7afbaf244fe8d7ebcafda4db3365cc144fe59ed",
       "source_code_blocks": 0,
       "target_code_blocks": 0,
       "source_table_rows": 0,

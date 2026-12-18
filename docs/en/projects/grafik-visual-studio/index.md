@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.307:** [Shared action editor](./editor#action-editor) for scenes, scripts and buttons in DE/EN/FR. Three gestures, optional confirmation, scene transitions and typed script variables. 460 Node/164 Python tests and .193 / HA 2026.12.2 verification with artificial states passed, without device switching. Projects/settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.307).
+
 **Studio 0.1.306:** Six additional [device domains](./editor#device-domains): cover, fan, media player, lock, vacuum and binary contact, each as tile/floor-plan marker. DE/EN/FR, capability checks and confirmed unlock. Existing projects preserved. 451 Node and 159 Python tests passed; verified on .193 with HA 2026.12.2 without device switching. Projects/settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.306).
 
 **Studio 0.1.305:** Generate pages from HA areas, floors,
@@ -56,7 +58,7 @@ Remaining work:
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Next proposal (point 9):** A shared action editor for scenes, scripts and buttons. The device set is extended since 0.1.306. The page generator is available since 0.1.305; the shared HA connection and entity-usage search have been implemented since 0.1.302.
+**Next proposal (point 10):** Native HA long-term statistics and separate energy tariffs. The shared action editor is implemented since 0.1.307 and verified on .193 without device switching.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

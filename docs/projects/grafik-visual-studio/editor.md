@@ -4,6 +4,28 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Gemeinsamer Aktionseditor {#action-editor}
+
+**0.1.307:** Bei **Icon Toggle Button** und **Universal Element** unter **WIDGET → HA-Aktionen bearbeiten** stehen dieselben nativen HA-Aktionen bereit. Den gemeinsamen Editor ausdrücklich aktivieren, dann für **Einzelklick / Enter**, **Doppelklick** und **langes Drücken (800 ms)** jeweils eine Belegung oder **Keine Aktion** wählen.
+
+| Aktion | HA-Aufruf | Optionale Daten |
+| --- | --- | --- |
+| Szene aktivieren | `scene.turn_on` | Übergang 0–300 Sekunden |
+| Skript starten | `script.turn_on` | JSON-Objekt mit maximal 32 Variablen / 8 KB |
+| Skript stoppen | `script.turn_off` | Keine |
+| HA-Taster drücken | `button.press` | Keine |
+| Helfer-Taster drücken | `input_button.press` | Keine |
+
+Die Zielauswahl zeigt vorhandene Entitäten der passenden Domäne und angebotene HA-Aktionen. Bestehende IDs bleiben bei einem Verbindungsfehler erhalten. Die Vorschau zeigt nur den nativen Aufruf; im Editor wird nichts ausgeführt. **Übernehmen** ändert den Entwurf, anschließend **Speichern** oder Auto-Save verwenden. Skriptvariablen behalten ihre JSON-Typen; keine JavaScript-Ausführung oder freien Dienstnamen. Für Abläufe, Bedingungen und Verzögerungen ein HA-Skript auswählen.
+
+Ohne Aktivierung bleibt die bisherige Bedienung erhalten. Bei Aktivierung ersetzen die Belegungen die bisherigen Klick-/Haltefunktionen dieses Widgets; **Keine Aktion** löst auch keinen alten Schaltbefehl aus. Universal-Elemente benötigen eine bedienbare Interaktion; **Nur lesen**, Durchklicken und gesperrte Sichtbarkeits-/Mehrfachbedingungen bleiben wirksam. Mit Doppelklick-Belegung wartet ein Einzelklick 300 ms; ein Doppelklick unterdrückt Einzelaktionen. Nach langem Drücken wird kein zusätzlicher Klick gesendet. Enter/Leertaste führen die Einzelaktion aus; Wiederholung bei gehaltener Taste ist gesperrt.
+
+Optional jede Aktion vor Ausführung bestätigen. Ziele und angebotene Dienste werden serverseitig unmittelbar vor dem einmaligen Aufruf geprüft. Nicht verfügbare Ziele bleiben gesperrt; `unknown` ist für zustandslose Szenen/Taster zulässig, Skripte benötigen `on` oder `off`. Laufende Anfragen werden nicht doppelt gesendet. Bei Fehlern gibt es keine automatische Wiederholung; Zustand vor einem neuen Versuch prüfen. Die Bestätigung ist eine Bedienhilfe und **keine serverseitige Benutzerberechtigung**; deren Ausbau bleibt offen. Aktionen können Geräte über die gewählte Szene oder das Skript verändern.
+
+Neue Einstellungen sind im Projekt gespeichert und werden mit Import/Export und Versionsverlauf übernommen. Projekte, Entitäts-IDs, bisherige Widget-Einstellungen und CSS-Gruppen werden nicht automatisch verändert. Aktionsdialog und Rückmeldungen folgen der Widget-Sprache DE/EN/FR; technische IDs bleiben unverändert.
+
+Prüfstand: 460 Node- und 164 Python-Tests erfolgreich, 46/1 umgebungsbedingt übersprungen. Lokale Simulation: native Szenen-, Skript- und Tasteraufrufe, Gestentrennung, Bestätigung und Fehlerfälle geprüft. Live-Test 0.1.307 auf .193 / HA 2026.12.2 erfolgreich: eigenes Projekt mit sieben Widgets und vier künstlichen HA-Zuständen, Zielauswahl, native Vorschau, DE/EN/FR, typisierte Variablen und Bestätigung nach Speichern/Neuladen, Lesesperren, Ausfall/Wiederkehr, abgebrochene Bestätigung, Export und Versionsverlauf. Drei ungültige Anfragen wurden vor der Befehlsweitergabe blockiert. Keine Geräteschaltung und keine positiven HA-Dienstaufrufe im Live-Test. Ursprüngliche Projekte bytegleich, Optionen/Startschalter unverändert; Testprojekt und Testzustände bereinigt. Positive Befehlsweitergabe ist lokal simuliert geprüft, keine vollständige reale Geräteabdeckung.
+
 ## Weitere HA-Gerätedomänen {#device-domains}
 
 **0.1.306:** Unter **Geräte** stehen sechs weitere Typen jeweils als Kachel

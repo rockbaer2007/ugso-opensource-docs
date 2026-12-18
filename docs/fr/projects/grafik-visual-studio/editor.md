@@ -4,6 +4,28 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Éditeur d’actions commun {#action-editor}
+
+**0.1.307 :** **Icon Toggle Button** et **Universal Element** partagent les actions HA natives dans **WIDGET → Modifier les actions HA**. Activez explicitement l’éditeur commun, puis choisissez une action ou **Aucune action** pour le **clic simple / Entrée**, le **double clic** et l’**appui long (800 ms)**.
+
+| Action | Appel HA | Données facultatives |
+| --- | --- | --- |
+| Activer une scène | `scene.turn_on` | Transition de 0 à 300 secondes |
+| Démarrer un script | `script.turn_on` | Objet JSON, maximum 32 variables / 8 Ko |
+| Arrêter un script | `script.turn_off` | Aucune |
+| Appuyer sur un bouton HA | `button.press` | Aucune |
+| Appuyer sur un bouton auxiliaire | `input_button.press` | Aucune |
+
+La sélection propose les entités existantes du domaine adapté et les actions disponibles. Les identifiants existants sont conservés en cas de problème de connexion. L’aperçu affiche uniquement l’appel natif ; rien n’est exécuté dans l’éditeur. **Appliquer** modifie le brouillon ; **Enregistrer** ou utiliser l’enregistrement automatique ensuite. Les variables conservent leurs types JSON ; aucun JavaScript ni service arbitraire. Utilisez un script HA pour les séquences, conditions et délais.
+
+Sans activation, le fonctionnement existant reste inchangé. Après activation, ces actions remplacent les clics/appuis précédents ; **Aucune action** ne déclenche jamais une ancienne commande. Les Universal Elements nécessitent un mode interactif ; **Lecture seule**, le passage des clics et les conditions bloquantes restent applicables. Si le double clic est configuré, le clic simple attend 300 ms ; le double clic supprime les actions simples. Un appui long n’ajoute pas de clic au relâchement. Entrée/Espace exécutent l’action simple ; les répétitions d’une touche maintenue sont bloquées.
+
+Chaque action peut demander confirmation. Le serveur revérifie la cible et les services disponibles juste avant l’appel natif unique. Les cibles indisponibles sont bloquées ; `unknown` est admis pour les scènes/boutons sans état, les scripts exigent `on` ou `off`. Les doublons simultanés sont bloqués. Aucune nouvelle tentative automatique après erreur ; vérifier l’état avant de réessayer. La confirmation est une aide d’interface, **pas une autorisation utilisateur côté serveur** ; cette évolution reste ouverte. Les scènes/scripts sélectionnés peuvent agir sur des appareils physiques.
+
+Ces réglages sont conservés dans le projet, l’import/export et l’historique des versions. Projets, identifiants d’entité, réglages existants et groupes CSS ne sont pas modifiés automatiquement. Le dialogue et ses messages suivent la langue des widgets DE/EN/FR ; les identifiants techniques restent inchangés.
+
+Vérification : 460 tests Node et 164 tests Python réussis, avec 46/1 tests ignorés selon l’environnement. Simulation locale : appels natifs scène/script/bouton, séparation des gestes, confirmation et erreurs vérifiés. Test 0.1.307 sur .193 / HA 2026.12.2 réussi : projet propre avec sept widgets et quatre états HA artificiels, sélection des cibles, aperçu natif, DE/EN/FR, variables typées et confirmation après enregistrement/rechargement, lecture seule, indisponibilité/rétablissement, confirmation annulée, export et historique. Trois requêtes invalides bloquées avant transmission. Aucun appareil actionné et aucun appel HA positif pendant le test réel. Projets originaux identiques octet par octet, options/démarrage inchangés ; projet/états de test nettoyés. Transmission positive vérifiée en simulation locale, sans couverture matérielle complète.
+
 ## Domaines HA supplémentaires {#device-domains}
 
 **0.1.306 :** **Appareils** propose six types supplémentaires, en tuile et en

@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "c813006a17ee8f46c4021d16cff88f9b221fd110a7dc25ad25d42b108806cec7",
-          "words": 4574,
-          "headings": 16,
+          "sha256": "2be42a61b155949f27020dba40153156a200c5637f1e98f587c328b92754a3a6",
+          "words": 5021,
+          "headings": 17,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6774,6 +6774,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6785,9 +6786,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "bfaf4143b30035405bed241c8b3a3f92b59acf05aa56a08c9ba6c438e713a4ce",
-          "words": 4608,
-          "headings": 16,
+          "sha256": "acab0e9f36815f0660d0615f041dd6757fce57373dacfe4d6d16c374aeec25da",
+          "words": 5069,
+          "headings": 17,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6812,6 +6813,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6829,21 +6831,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained."
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "ccb9c9c04a911227caa7c18db1827913340f36fbd02e0615e4d2011830e4696a",
-          "words": 5859,
-          "headings": 16,
+          "sha256": "dae3dc4a9d2ed8a1f16b991551048466c1b188f7c2c877b823826ced2e76dce7",
+          "words": 6366,
+          "headings": 17,
           "examples": 0,
           "versions": [
             "0.1.115",
@@ -6868,6 +6870,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6885,13 +6888,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained."
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved."
           }
         }
       }
@@ -7059,8 +7062,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "f2f3a9edcf23058387e967be427264bc89fb067f0d044b812fb0507deecf2887",
-          "words": 3163,
+          "sha256": "b1f84c4691c4bf9d4c88ac50ddb2f3d95458d4ead5312fa29e0502ce28d8c889",
+          "words": 3217,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7096,6 +7099,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7107,8 +7111,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "08a023bfb273afc217aeb6efa4b757944029e9c7d736cd859cd42c12b8aa5347",
-          "words": 3278,
+          "sha256": "ff47b7a67934904735d963b39b63f62b1112eb0b63a98e25a373374837fad2dc",
+          "words": 3332,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7144,6 +7148,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7161,20 +7166,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained."
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "43c142912eb4ca2a14f4d4f1ae3108fadf5d864f8edd961d078303a0cddea527",
-          "words": 4669,
+          "sha256": "90e1e4771f040336854e7f9fb7afbaf244fe8d7ebcafda4db3365cc144fe59ed",
+          "words": 4727,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7210,6 +7215,7 @@
             "0.1.304",
             "0.1.305",
             "0.1.306",
+            "0.1.307",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7227,13 +7233,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained.",
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-18",
-            "assessment": "Compared added DE/EN/FR306 device-domain paragraphs with device-domains.js, devices.js, widget definitions, page-generator.js and server device_actions.py. Six additive domains/twelve entries, feature-aware controls/backend bounds, unavailable/read-only guards, confirmed unlock/PIN/latch limits, native services, existing types/CSS preserved. 451Node159Python passed, isolated browser actions/sliders/unlock cancel-confirm passed. Live .193 HA2026.12.2 passed all six state-only domains/twelve widgets, DEENFR, readonly runtime/popups, unavailable-recovery, save-reload, export-history, negative capability/unlock guards, unchanged original projects/options and own fixture cleanup; no device switching. Hardware coverage limits explicitly recorded. Existing earlier sections retained."
+            "assessment": "Reviewed action-editor DE/EN/FR prose against implementation and local/live proof: native bounded scene/script/button vocabulary, gesture arbitration, typed variables/preview, explicit opt-in preserving legacy behavior, read-only/inert/availability guards and optional UI confirmation. 460 Node/164 Python passed. Live .193 HA2026.12.2 verified own seven-widget/four-state fixture, locales, persistence, readonly/unavailable/recovery, cancellation and three rejected requests, export/history, byte-identical original projects/options and cleanup. No device switching or positive live HA service call; positive dispatch only simulated locally. Roadmap next10. Earlier sections preserved."
           }
         }
       }

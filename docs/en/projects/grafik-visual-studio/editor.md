@@ -4,6 +4,28 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Shared action editor {#action-editor}
+
+**0.1.307:** **Icon Toggle Button** and **Universal Element** share native HA actions under **WIDGET → Edit HA actions**. Explicitly enable the shared editor, then configure one action or **No action** for **single click / Enter**, **double click** and **long press (800 ms)**.
+
+| Action | HA call | Optional data |
+| --- | --- | --- |
+| Activate scene | `scene.turn_on` | Transition 0–300 seconds |
+| Start script | `script.turn_on` | JSON object, maximum 32 variables / 8 KB |
+| Stop script | `script.turn_off` | None |
+| Press HA button | `button.press` | None |
+| Press helper button | `input_button.press` | None |
+
+Target selection lists existing entities in the matching domain with available HA actions. Existing IDs survive connection failures. The preview only shows the native call; nothing runs in the editor. **Apply** changes the draft; **Save** or use auto-save afterwards. Script variables retain their JSON types; no JavaScript execution or arbitrary services. Select an HA script for sequences, conditions and delays.
+
+Without activation existing behavior is retained. When enabled these bindings replace the widget’s previous click/hold behavior; **No action** never falls back to an old switch command. Universal Elements need an interactive mode; **Read only**, click-through and blocked visibility/multiple conditions remain effective. With a double-click binding, a single click waits 300 ms; a double click suppresses single actions. Long press does not send an extra release click. Enter/Space run the single action; held-key repeats are blocked.
+
+Each action can require confirmation. The server rechecks targets and available services immediately before the single native call. Unavailable targets are blocked; `unknown` is allowed for stateless scenes/buttons, while scripts require `on` or `off`. Concurrent duplicates are suppressed. Errors never trigger an automatic retry; check state before trying again. Confirmation is a UI aid, **not server-side user authorization**; that permission roadmap remains open. Selected scenes/scripts may change physical devices.
+
+New settings belong to the project and travel with import/export and version history. Projects, entity IDs, existing widget settings and CSS groups are not automatically changed. The action dialog and feedback follow widget language DE/EN/FR; technical IDs remain unchanged.
+
+Verification: 460 Node and 164 Python tests passed, with 46/1 environment-dependent skips. Local simulation verified native scene/script/button calls, gesture arbitration, confirmation and failures. Live 0.1.307 verification on .193 / HA 2026.12.2 passed: own project with seven widgets and four artificial HA states, target selection, native preview, DE/EN/FR, typed variables and confirmation after save/reload, read-only guards, unavailable/recovery, cancelled confirmation, export and version history. Three invalid requests were blocked before dispatch. No device switching or positive HA service calls in the live test. Original projects byte-identical, options/start flags unchanged; own project/states cleaned up. Positive dispatch was verified in local simulation, not full hardware coverage.
+
 ## Additional HA device domains {#device-domains}
 
 **0.1.306:** **Devices** offers six more types as tiles and floor-plan markers.
