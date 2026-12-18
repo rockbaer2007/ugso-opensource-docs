@@ -19,6 +19,8 @@ Automatic conversion is optional. For an Energy source it replaces the legacy fa
 
 Energy can read selected numeric Recorder attributes; missing attributes create gaps. Different history attributes of one entity require separate history widgets. Offset-based C/F conversion is not applied to Energy history. The separate thermostat history view retains its native HA sources; source options affect its live display. Recorder is not the complete native Energy dashboard or long-term statistics.
 
+Since Studio 0.1.308, Energy has a separate optional [native statistics mode and fixed tariffs](./editor#energy-statistics). It reads HA energy sums in kWh; Recorder attributes and additional source factors are not applied in that mode.
+
 ## Climate controls
 
 Enable **Climate controls** on **Technic Thermostat – Temperature**, then select the required options:

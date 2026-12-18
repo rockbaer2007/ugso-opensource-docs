@@ -19,6 +19,8 @@ Automatische Einheitenumrechnung ist freiwillig. Bei Energy ersetzt sie den bish
 
 Energy kann ausgewählte numerische Recorder-Attribute lesen. Fehlende Attribute erzeugen Lücken. Unterschiedliche Verlaufsattribute derselben Entität benötigen getrennte Verlaufwidgets. C/F-Umrechnung mit Offset wird auf Energy-Verläufe nicht angewendet. Die separate Thermostat-Verlaufansicht behält ihre nativen HA-Quellen; Quellenoptionen wirken dort auf die Live-Anzeige. Recorder ersetzt nicht die vollständige native Energieverwaltung oder deren Langzeitstatistiken.
 
+Ab Studio 0.1.308 gibt es für Energy einen getrennten, optionalen [nativen Statistikmodus und feste Tarife](./editor#energy-statistics). Dieser liest HA-Energiesummen in kWh; Recorder-Attribute und zusätzliche Quellenfaktoren werden dabei nicht angewendet.
+
 ## Climate-Steuerung
 
 Beim **Technic Thermostat – Temperature** zunächst **Climate-Steuerung** aktivieren und die benötigten Optionen einschalten:

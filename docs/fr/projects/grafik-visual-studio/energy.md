@@ -5,7 +5,9 @@ description: 'Flux d''énergie, consommation, stockage sur batterie et tarifs : 
 
 # Widgets Énergie {#energy-–-widgets}
 
-**Energy 0.1.0** est un ensemble externe dédié, conçu pour **Grafik Visual Studio 0.1.255 ou une version ultérieure**. Il ne fait pas partie du pack « Industrial ». La sélection des entités et les valeurs en temps réel fonctionnent aussi bien dans l'éditeur qu'en mode exécution (runtime) ; la sélection de la période temporelle est gérée localement lors de l'exécution, sans écrire d'états dans Home Assistant.
+**Depuis Studio 0.1.308 :** Le paquet Energy 0.1.1 existant reçoit facultativement les [statistiques HA natives et un à quatre tarifs fixes distincts](./editor#energy-statistics), y compris les sources archivées sans entité actuelle. Les deux groupes sont désactivés par défaut ; Recorder reste le mode initial. Respecter les limites des heures complètes, lacunes, prix fixes et tests locaux/réels.
+
+**Energy 0.1.1** est un ensemble externe dédié, conçu pour **Grafik Visual Studio 0.1.255 ou une version ultérieure**. Il ne fait pas partie du pack « Industrial ». La sélection des entités et les valeurs en temps réel fonctionnent aussi bien dans l'éditeur qu'en mode exécution (runtime) ; la sélection de la période temporelle est gérée localement lors de l'exécution, sans écrire d'états dans Home Assistant.
 
 ## Projet original et origine {#originalprojekt-und-herkunft}
 
@@ -59,7 +61,7 @@ Pour afficher l'historique et les coûts passés, Home Assistant doit enregistre
 
 **counter** calcule les différences entre les relevés de compteurs en se basant sur les états conservés par le « recorder ». Les états inconnus ou une réinitialisation du compteur créent une lacune ; les réinitialisations ne sont pas comptabilisées comme de la consommation. **sum** additionne les quantités consommées individuellement et ne convient pas aux compteurs cumulatifs. Les périodes en cours ne contiennent que les données déjà enregistrées ; les segments futurs restent inconnus. Un coût total ne s'affiche que si les données sont complètes et valides pour la partie déjà enregistrée.
 
-Limites : **366 jours**, **six entités**, **20.000 états par ligne**. Si la réponse est trop volumineuse, elle est interrompue et un message d'avertissement est affiché. Les limites temporelles suivent le fuseau horaire local du navigateur. Certaines périodes anciennes peuvent être absentes en raison de la politique de conservation des données du « recorder ». Cette version n'utilise **pas les statistiques à long terme de HA** (Home Assistant), ni l'historique ioBroker, et ne propose pas d'intégration automatique de la puissance. Les frais fixes s'appliquent à la période calendaire sélectionnée ; en mode « coûts en temps réel », les valeurs des compteurs doivent correspondre à cette période.
+Limites : **366 jours**, **six entités**, **20.000 états par ligne**. Si la réponse est trop volumineuse, elle est interrompue et un message d'avertissement est affiché. Les limites temporelles suivent le fuseau horaire local du navigateur. Certaines périodes anciennes peuvent être absentes en raison de la politique de conservation des données du « recorder ». Ces limites concernent le mode Recorder. Studio 0.1.308 ajoute facultativement les [statistiques HA natives](./editor#energy-statistics) (huit ID, variations horaires en kWh) ; aucun historique ioBroker ni intégration automatique de puissance. Les frais fixes s'appliquent à la période calendaire sélectionnée ; en mode « coûts en temps réel », les valeurs des compteurs doivent correspondre à cette période.
 
 ## Données tarifaires {#preisdaten}
 

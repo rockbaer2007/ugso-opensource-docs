@@ -5,7 +5,9 @@ description: Energy flow, consumption, battery and prices as a separate Home Ass
 
 # Energy – Widgets
 
-**Energy 0.1.0** is a separate external set for **Grafik Visual Studio 0.1.255 or newer**, independent of Industrial. Entity selection and live readings work in editor and runtime. Period selection changes the runtime dashboard locally without writing Home Assistant states.
+**Since Studio 0.1.308:** The existing Energy package 0.1.1 gains optional [native HA long-term statistics and one to four separate fixed energy tariffs](./editor#energy-statistics), including archived sources without live entities. Both groups start disabled; Recorder remains the default. Check complete-hour/data-gap limits, fixed-price assumptions and local/live verification.
+
+**Energy 0.1.1** is a separate external set for **Grafik Visual Studio 0.1.255 or newer**, independent of Industrial. Entity selection and live readings work in editor and runtime. Period selection changes the runtime dashboard locally without writing Home Assistant states.
 
 ## Original project and attribution
 
@@ -59,7 +61,7 @@ History and historical costs require numeric entities retained by the **Home Ass
 
 **counter** calculates differences from held Recorder states. Unknown states or counter resets create gaps; resets are not counted as consumption. **sum** adds individual consumption amounts and must not be used with cumulative counters. Current periods include only recorded data; future buckets stay unknown. Total costs require valid complete data in the already recorded part.
 
-Limits: **366 days**, **six entities**, **20,000 states per series**. Excessive responses are rejected with a notice rather than silently truncated. Calendar boundaries use the local browser time zone. Older periods may be unavailable due to Recorder retention. This version has **no HA long-term statistics**, ioBroker history instances or automatic power integration. Base fees cover the selected calendar period; live counters must match that period.
+Limits: **366 days**, **six entities**, **20,000 states per series**. Excessive responses are rejected with a notice rather than silently truncated. Calendar boundaries use the local browser time zone. Older periods may be unavailable due to Recorder retention. These limits apply to Recorder mode. Studio 0.1.308 adds optional [native HA long-term statistics](./editor#energy-statistics) (eight statistic IDs, hourly changes in kWh); no ioBroker history instances or automatic power integration. Base fees cover the selected calendar period; live counters must match that period.
 
 ## Price data
 

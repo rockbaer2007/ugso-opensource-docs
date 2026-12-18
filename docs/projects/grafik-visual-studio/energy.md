@@ -5,7 +5,9 @@ description: Energiefluss, Verbrauch, Batteriespeicher und Preise als externes W
 
 # Energy – Widgets
 
-**Energy 0.1.0** ist ein eigenes externes Set für **Grafik Visual Studio 0.1.255 oder neuer**. Es gehört nicht zum Industrial-Paket. Entitätenauswahl und Livewerte funktionieren im Editor und in der Runtime; die Zeitraumwahl bedient die Runtime lokal, ohne Zustände in Home Assistant zu schreiben.
+**Ab Studio 0.1.308:** Das vorhandene Energy-Paket 0.1.1 erhält optional [native HA-Langzeitstatistik und ein bis vier getrennte feste Energietarife](./editor#energy-statistics), einschließlich archivierter Quellen ohne Live-Entität. Beide Gruppen starten deaktiviert; der bisherige Recorder-Modus bleibt Standard. Vollständige Stunden, Datenlücken, Preisgrenzen und den lokalen/realen Prüfstand beachten.
+
+**Energy 0.1.1** ist ein eigenes externes Set für **Grafik Visual Studio 0.1.255 oder neuer**. Es gehört nicht zum Industrial-Paket. Entitätenauswahl und Livewerte funktionieren im Editor und in der Runtime; die Zeitraumwahl bedient die Runtime lokal, ohne Zustände in Home Assistant zu schreiben.
 
 ## Originalprojekt und Herkunft
 
@@ -59,7 +61,7 @@ Für Verlauf und historische Kosten muss Home Assistant die numerischen Entität
 
 **counter** berechnet Zählerdifferenzen mit gehaltenen Recorder-Zuständen. Unbekannte Zustände oder ein Zähler-Reset erzeugen eine Lücke; Rücksetzungen werden nicht als Verbrauch gerechnet. **sum** summiert einzelne Verbrauchsmengen und ist ungeeignet für kumulative Zähler. Laufende Zeiträume enthalten nur bereits erfasste Daten; zukünftige Abschnitte bleiben unbekannt. Eine Kosten-Gesamtsumme erscheint nur bei vollständigen gültigen Daten im bereits erfassten Teil.
 
-Grenzen: **366 Tage**, **sechs Entitäten**, **20.000 Zustände je Reihe**. Zu große Antworten werden mit Hinweis abgebrochen. Zeitraumgrenzen folgen der lokalen Browserzeitzone. Alte Zeiträume können wegen der Recorder-Aufbewahrung fehlen. Diese Version verwendet **keine HA-Langzeitstatistiken**, keine ioBroker-History und keine automatische Leistungsintegration. Grundgebühren gelten für den ausgewählten Kalenderzeitraum; im Live-Kostenmodus müssen die Zählerwerte dazu passen.
+Grenzen: **366 Tage**, **sechs Entitäten**, **20.000 Zustände je Reihe**. Zu große Antworten werden mit Hinweis abgebrochen. Zeitraumgrenzen folgen der lokalen Browserzeitzone. Alte Zeiträume können wegen der Recorder-Aufbewahrung fehlen. Diese Grenzen gelten für den Recorder-Modus. Ab Studio 0.1.308 ist [native HA-Langzeitstatistik](./editor#energy-statistics) zusätzlich verfügbar (acht Statistik-IDs, stündliche Änderungen in kWh); keine ioBroker-History und keine automatische Leistungsintegration. Grundgebühren gelten für den ausgewählten Kalenderzeitraum; im Live-Kostenmodus müssen die Zählerwerte dazu passen.
 
 ## Preisdaten
 

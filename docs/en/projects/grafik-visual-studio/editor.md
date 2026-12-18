@@ -4,6 +4,39 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Native long-term statistics and separate energy tariffs {#energy-statistics}
+
+**Studio 0.1.308** adds native HA long-term statistics to the existing Energy **Consumption** and **Energy costs** widgets. The installed Energy package 0.1.1 remains supported. Both new property groups start disabled; existing Recorder sources, prices, projects and CSS settings are preserved.
+
+### Select native statistics
+
+1. Select the widget and click **WIDGET → Load statistic IDs**. Suggestions in statistic fields include energy sums in `Wh`, `kWh` or `MWh`. External IDs such as `provider:energy` work without a live state entity.
+2. Enable **Native HA long-term statistics** and choose a **Statistic ID** for each consumption series. For costs, assign **consumption** to import and optionally **export** to export.
+3. Use day/week/month/year, a start date or an existing interval widget. Save and check runtime.
+
+Studio only reads `recorder/list_statistic_ids`, `recorder/get_statistics_metadata` and `recorder/statistics_during_period` through the shared HA connection. HA provides hourly `change` values with its own counter-reset handling directly in **kWh**. Saved Recorder factors and source attributes are not applied again in this mode. No direct database access, statistic import, modification or deletion.
+
+Only complete hours are used; **Data through** shows the query boundary, not the timestamp of the last received measurement. HA can publish new statistic hours with a delay. Missing/null hours stay unknown and prevent misleading partial totals; they never become zero consumption. No complete hour means the evaluation is unavailable. Requests are bounded to 366 days and eight statistic IDs. Calendar display follows the browser timezone, including DST. Partial intervals not aligned with full UTC hours are not estimated proportionally.
+
+### Bill tariffs separately
+
+Enable **Separate energy tariffs** in a costs widget. This group uses its own native statistics and takes precedence over previous single-cost/Recorder settings. **One to four tariffs** are available, for example House/meter 500 and Garden/meter 512:
+
+| Per tariff | Meaning |
+| --- | --- |
+| Name | Own display label |
+| Import · statistic ID | Own energy import sum, required |
+| Export · statistic ID | Optional energy export sum |
+| Import price / export credit per kWh | Own fixed prices; `0` is valid |
+| Base fee per day | Nonnegative fee per elapsed calendar day, current day proportional |
+| Currency | ISO code, for example `EUR` or `CHF` |
+
+Each tariff: **import × import price − export × export credit + base fee × elapsed days**. Matching currencies receive a total; different currencies remain separate. A statistic ID cannot be assigned to multiple tariff roles, preventing double counting. Without an export source the credit is zero; a selected but missing source leaves the calculation unknown. Set the existing decimal-places option to 2 for monetary amounts if needed.
+
+**Fixed prices apply to the entire selected period.** This does not reconstruct historical price changes or replace supplier billing. The existing dynamic hourly-price widget remains independent. HA statistics and Energy dashboard assignments are never changed. New project settings travel with import/export and project versions; existing widgets are not migrated automatically.
+
+Verification: **469 Node and 172 Python tests passed** (46/1 environment-dependent skips). Local browser verified native hours, independent prices/currencies, totals, editing/save/reload and DE/EN/FR. Live 0.1.308 on .193 / HA 2026.12.2 recognized two archived kWh statistics without current state entities; the native `statistics_unit_of_measurement` metadata field is supported and regression-tested. **0.019143 kWh** and **6 kWh** match an independent native HA query exactly. Five own test widgets covered chart, single costs, separate tariffs, duplicate assignment and a missing source. Editor/separate runtime DE/EN/FR, saved prices 0.31/0.29, export/history and four rejected requests were verified. Each archive contains only one hour on 16 December 2026: daily costs correctly stay unknown because hours are missing; positive complete tariff/currency totals were verified in local simulation. No statistics changed or devices switched. Original projects byte-identical, options/start flags preserved; own project recoverably deleted and the temporarily installed Energy package removed.
+
 ## Shared action editor {#action-editor}
 
 **0.1.307:** **Icon Toggle Button** and **Universal Element** share native HA actions under **WIDGET → Edit HA actions**. Explicitly enable the shared editor, then configure one action or **No action** for **single click / Enter**, **double click** and **long press (800 ms)**.

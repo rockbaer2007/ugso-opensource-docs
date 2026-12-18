@@ -4,6 +4,39 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Native Langzeitstatistik und getrennte Energietarife {#energy-statistics}
+
+**Studio 0.1.308** ergänzt die vorhandenen Energy-Widgets **Energieverbrauch** und **Energiekosten** um native HA-Langzeitstatistiken. Das installierte Energy-Paket 0.1.1 kann weiterverwendet werden. Beide neuen Eigenschaftsgruppen sind zunächst ausgeschaltet; bestehende Recorder-Quellen, Preise, Projekte und CSS-Einstellungen bleiben erhalten.
+
+### Native Statistik auswählen
+
+1. Widget auswählen, **WIDGET → Statistik-IDs laden** anklicken. Die Vorschläge in den Statistikfeldern enthalten Energie-Summen mit `Wh`, `kWh` oder `MWh`. Externe IDs wie `provider:energy` funktionieren auch ohne Live-Entität.
+2. **Native HA-Langzeitstatistik** aktivieren und für jede Verbrauchsreihe eine **Statistik-ID** auswählen. Beim Kostenwidget **consumption** für Bezug und optional **export** für Einspeisung zuordnen.
+3. Zeitraum Tag/Woche/Monat/Jahr, Startdatum oder ein vorhandenes Intervallwidget verwenden. Speichern und die Runtime prüfen.
+
+Studio liest ausschließlich `recorder/list_statistic_ids`, `recorder/get_statistics_metadata` und `recorder/statistics_during_period` über die gemeinsame HA-Verbindung. HA liefert stündliche `change`-Werte einschließlich seiner Zählerreset-Behandlung direkt in **kWh**. Gespeicherte Recorder-Faktoren und Quellattribute werden in diesem Modus nicht zusätzlich angewendet. Keine direkte Datenbankabfrage, kein Statistikimport, keine Statistikänderung oder Löschung.
+
+Es werden nur vollständige Stunden verwendet; **Daten bis** zeigt die Abfragegrenze, nicht den Zeitpunkt des letzten empfangenen Messwerts. HA kann neue Statistikstunden verzögert bereitstellen. Fehlende/null-Stunden bleiben unbekannt und verhindern irreführende Teil-Gesamtsummen; sie werden nicht zu null Verbrauch. Noch keine vollständige Stunde bedeutet eine nicht verfügbare Auswertung. Maximal 366 Tage und acht Statistik-IDs pro Anfrage. Die Kalenderanzeige folgt der Browser-Zeitzone, einschließlich Sommerzeit. Nicht auf ganze UTC-Stunden ausgerichtete Teilintervalle werden nicht anteilig geschätzt.
+
+### Tarife getrennt abrechnen
+
+Im Kostenwidget **Getrennte Energietarife** aktivieren. Diese Gruppe verwendet eigene native Statistiken und hat Vorrang vor den bisherigen Einzelkosten-/Recorder-Einstellungen. **Ein bis vier Tarife** sind möglich, beispielsweise Haus/Zähler 500 und Garten/Zähler 512:
+
+| Je Tarif | Bedeutung |
+| --- | --- |
+| Name | Eigene Beschriftung |
+| Bezug · Statistik-ID | Eigene Energie-Bezugssumme, erforderlich |
+| Einspeisung · Statistik-ID | Optionale Energie-Einspeisesumme |
+| Bezugspreis / Vergütung je kWh | Eigene feste Preise; `0` ist gültig |
+| Grundgebühr je Tag | Nicht negative Gebühr pro abgelaufenem Kalendertag, laufender Tag anteilig |
+| Währung | ISO-Code, beispielsweise `EUR` oder `CHF` |
+
+Berechnung je Tarif: **Bezug × Bezugspreis − Einspeisung × Vergütung + Grundgebühr × abgelaufene Tage**. Bei gleicher Währung wird eine Summe gebildet; verschiedene Währungen bleiben getrennt. Dieselbe Statistik-ID darf nicht mehreren Tarifrollen zugeordnet werden, damit keine Doppelzählung entsteht. Ohne Einspeisequelle beträgt die Gutschrift null; bei ausgewählter, aber fehlender Quelle bleibt die Berechnung unbekannt. Für Geldbeträge bei Bedarf die vorhandene Dezimalstellen-Einstellung auf 2 setzen.
+
+**Feste Preise gelten für den gesamten ausgewählten Zeitraum.** Dies ist keine Rekonstruktion historischer Preisänderungen und keine Anbieterabrechnung. Das vorhandene Widget für dynamische Stundenpreise bleibt unabhängig davon erhalten. HA-Statistiken und Energiedashboard-Zuordnungen werden nicht verändert. Neue Projekteinstellungen bleiben in Export/Import und Projektversionen enthalten; keine automatische Migration bestehender Widgets.
+
+Prüfstand: **469 Node- und 172 Python-Tests erfolgreich** (46/1 umgebungsbedingt übersprungen). Lokaler Browser: native Stunden, getrennte Preise/Währungen, Summen, Bearbeiten/Speichern/Neuladen und DE/EN/FR geprüft. Live 0.1.308 auf .193 / HA 2026.12.2: zwei archivierte kWh-Statistiken ohne aktuelle Entität erkannt; Metadatenfeld `statistics_unit_of_measurement` berücksichtigt und als Regression geprüft. Die Werte **0,019143 kWh** und **6 kWh** stimmen exakt mit einer unabhängigen nativen HA-Abfrage überein. Fünf eigene Testwidgets: Diagramm, Einzelkosten, getrennte Tarife, Doppelzuordnung und fehlende Quelle. DE/EN/FR in Editor und separater Runtime, gespeicherte Preise 0,31/0,29, Export und Versionsverlauf sowie vier abgewiesene Anfragen geprüft. Die Archive enthalten jeweils nur eine Stunde am 16.12.2026: Tageskosten bleiben wegen fehlender Stunden korrekt unbekannt; positive vollständige Tarif-/Währungssummen sind lokal simuliert geprüft. Keine Statistikänderung oder Geräteschaltung. Ursprüngliche Projekte bytegleich, Optionen/Startschalter erhalten; eigenes Testprojekt wiederherstellbar gelöscht und nur zum Test installiertes Energy-Paket wieder entfernt.
+
 ## Gemeinsamer Aktionseditor {#action-editor}
 
 **0.1.307:** Bei **Icon Toggle Button** und **Universal Element** unter **WIDGET → HA-Aktionen bearbeiten** stehen dieselben nativen HA-Aktionen bereit. Den gemeinsamen Editor ausdrücklich aktivieren, dann für **Einzelklick / Enter**, **Doppelklick** und **langes Drücken (800 ms)** jeweils eine Belegung oder **Keine Aktion** wählen.

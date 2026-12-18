@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.308 :** [Statistiques HA natives et tarifs d’énergie distincts](./editor#energy-statistics) : kWh horaires, prix propres à quatre tarifs au maximum et totaux par devise. 469 tests Node/172 Python et vérification sur .193 / HA 2026.12.2 réussis. Deux heures archivées comparées à HA ; coûts journaliers inconnus en cas de lacunes. Projets/réglages conservés. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.308).
+
 **Studio 0.1.307 :** [éditeur d’actions commun](./editor#action-editor) pour scènes, scripts et boutons en DE/EN/FR. Trois gestes, confirmation facultative, transitions et variables typées. 460 tests Node/164 Python et vérification sur .193 / HA 2026.12.2 avec états artificiels réussis, sans actionner les appareils. Projets/réglages conservés. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.307).
 
 **Studio 0.1.306 :** six [domaines supplémentaires](./editor#device-domains) : volet, ventilateur, lecteur multimédia, serrure, aspirateur robot et contact binaire, en tuile/marqueur. DE/EN/FR, capacités vérifiées et déverrouillage confirmé. Projets conservés. 451 tests Node et 159 Python réussis ; vérifié sur .193 avec HA 2026.12.2 sans actionner les appareils. Projets/réglages conservés. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.306).
@@ -59,7 +61,7 @@ Travaux restants :
 3. **Interface Studio entièrement française :** les textes des projets/widgets et la documentation prennent en charge DE/EN/FR ; l’interface générale reste DE/EN.
 4. **Projets ultérieurs plus importants :** runtime autonome, application de connexion et Web Components. Ces fonctions ne sont pas encore disponibles.
 
-**Proposition suivante (point 10) :** statistiques HA à long terme et tarifs d’énergie séparés. Éditeur d’actions commun disponible depuis 0.1.307 et vérifié sur .193 sans actionner les appareils.
+**Proposition suivante (point 11) :** modèles de style du projet avec exceptions locales ; conserver les boîtiers Industrial. Statistiques d’énergie natives et tarifs distincts disponibles depuis 0.1.308 ; voir les [limites de vérification](./editor#energy-statistics).
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

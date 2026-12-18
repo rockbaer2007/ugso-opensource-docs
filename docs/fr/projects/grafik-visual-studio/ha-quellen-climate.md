@@ -19,6 +19,8 @@ La conversion est facultative. Pour une source Energy, elle remplace l’ancien 
 
 Energy peut lire des attributs numériques Recorder ; un attribut manquant crée un espace dans l’historique. Des attributs historiques différents d’une même entité nécessitent des widgets de suivi séparés. La conversion C/F avec décalage ne s’applique pas à l’historique Energy. L’historique distinct du thermostat conserve ses sources HA natives ; les options de source concernent son affichage actuel. Recorder ne remplace pas entièrement le tableau de bord Énergie et les statistiques à long terme.
 
+Depuis Studio 0.1.308, Energy propose un [mode statistique natif et des tarifs fixes](./editor#energy-statistics) distincts et facultatifs. Il lit les sommes d’énergie HA en kWh ; les attributs Recorder et facteurs de source supplémentaires ne sont pas appliqués dans ce mode.
+
 ## Commandes climatiques
 
 Activez **Commandes climatiques** sur **Technic Thermostat – Temperature**, puis choisissez les options nécessaires :

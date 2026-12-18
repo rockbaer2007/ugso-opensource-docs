@@ -4,6 +4,39 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Statistiques à long terme et tarifs d’énergie distincts {#energy-statistics}
+
+**Studio 0.1.308** ajoute les statistiques HA natives à long terme aux widgets Energy **Consommation** et **Coûts énergétiques** existants. Le paquet Energy 0.1.1 installé reste compatible. Les deux nouveaux groupes sont désactivés par défaut ; sources Recorder, prix, projets et réglages CSS sont conservés.
+
+### Choisir les statistiques natives
+
+1. Sélectionnez le widget puis **WIDGET → Charger les ID de statistique**. Les suggestions proposent les sommes d’énergie en `Wh`, `kWh` ou `MWh`. Les ID externes comme `provider:energy` fonctionnent sans entité d’état en direct.
+2. Activez **Statistiques HA à long terme** et choisissez un **ID de statistique** par série de consommation. Pour les coûts, affectez **consumption** à l’importation et facultativement **export** à l’injection.
+3. Choisissez jour/semaine/mois/année, une date de début ou un widget d’intervalle existant. Enregistrez puis vérifiez l’exécution.
+
+Studio lit uniquement `recorder/list_statistic_ids`, `recorder/get_statistics_metadata` et `recorder/statistics_during_period` via la connexion HA commune. HA fournit des valeurs horaires `change`, avec sa gestion des remises à zéro, directement en **kWh**. Les facteurs Recorder et attributs de source conservés ne sont pas appliqués une seconde fois. Aucun accès direct à la base, import, modification ou suppression de statistiques.
+
+Seules les heures complètes sont utilisées ; **Données jusqu’au** indique la limite de requête, pas l’heure de la dernière mesure reçue. HA peut fournir les nouvelles heures avec un décalage. Les heures manquantes/nulles restent inconnues et empêchent les totaux partiels trompeurs ; elles ne deviennent jamais une consommation nulle. Sans heure complète, le calcul est indisponible. Requêtes limitées à 366 jours et huit ID. Le calendrier suit le fuseau du navigateur, y compris l’heure d’été. Les intervalles partiels non alignés sur des heures UTC complètes ne sont pas estimés au prorata.
+
+### Facturer séparément les tarifs
+
+Activez **Tarifs d’énergie distincts** dans le widget de coûts. Ce groupe utilise ses propres statistiques natives et remplace les réglages précédents de coût unique/Recorder. **Un à quatre tarifs** sont possibles, par exemple Maison/compteur 500 et Jardin/compteur 512 :
+
+| Par tarif | Signification |
+| --- | --- |
+| Nom | Libellé propre |
+| Importation · ID de statistique | Somme d’énergie importée propre, obligatoire |
+| Injection · ID de statistique | Somme d’énergie injectée facultative |
+| Prix d’achat / rémunération par kWh | Prix fixes propres ; `0` est valable |
+| Frais fixes par jour | Montant non négatif par jour civil écoulé, jour courant au prorata |
+| Devise | Code ISO, par exemple `EUR` ou `CHF` |
+
+Par tarif : **importation × prix d’achat − injection × rémunération + frais fixes × jours écoulés**. Un total est calculé par devise ; les devises différentes restent séparées. Un ID ne peut pas être affecté à plusieurs rôles de tarif, pour éviter le double comptage. Sans source d’injection, le crédit est nul ; une source sélectionnée mais manquante rend le calcul inconnu. Pour les montants, réglez si nécessaire l’option existante de décimales sur 2.
+
+**Les prix fixes s’appliquent à toute la période choisie.** Il ne s’agit pas d’une reconstitution des prix historiques ni d’une facture fournisseur. Le widget existant des prix horaires dynamiques reste indépendant. Les statistiques HA et affectations du tableau Énergie ne sont pas modifiées. Les nouveaux réglages sont conservés dans l’import/export et les versions du projet ; aucune migration automatique des widgets existants.
+
+Vérification : **469 tests Node et 172 tests Python réussis** (46/1 ignorés selon l’environnement). Navigateur local : heures natives, prix/devises distincts, totaux, modification/enregistrement/rechargement et DE/EN/FR vérifiés. Test réel 0.1.308 sur .193 / HA 2026.12.2 : deux statistiques kWh archivées sans entité actuelle reconnues ; champ natif `statistics_unit_of_measurement` pris en charge et testé en régression. **0,019143 kWh** et **6 kWh** correspondent exactement à une requête HA native indépendante. Cinq widgets propres : graphique, coût unique, tarifs distincts, double affectation et source absente. DE/EN/FR dans l’éditeur et l’exécution séparée, prix enregistrés 0,31/0,29, export/historique et quatre requêtes rejetées vérifiés. Chaque archive contient une seule heure du 16 décembre 2026 : les coûts journaliers restent correctement inconnus faute d’heures ; les totaux complets positifs par tarif/devise sont vérifiés en simulation locale. Aucune statistique modifiée ni appareil actionné. Projets originaux identiques octet par octet, options/démarrage conservés ; projet propre supprimé de manière récupérable et paquet Energy temporaire retiré.
+
 ## Éditeur d’actions commun {#action-editor}
 
 **0.1.307 :** **Icon Toggle Button** et **Universal Element** partagent les actions HA natives dans **WIDGET → Modifier les actions HA**. Activez explicitement l’éditeur commun, puis choisissez une action ou **Aucune action** pour le **clic simple / Entrée**, le **double clic** et l’**appui long (800 ms)**.
