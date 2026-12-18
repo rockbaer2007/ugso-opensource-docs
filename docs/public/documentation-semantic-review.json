@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained.",
+      "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
       "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
-      "source_sha256": "05bc72efea557bf15a34ad9fc170dde473cdd8a356508843926ba1fd0c946617",
-      "target_sha256": "0572bb0f09814f249a07b58e758c79e16459f4cebd2627eafd17bdaec29d2568"
+      "source_sha256": "0b25664c766c8ca14c8452d8070cdc451e1df06c4caa8eb70c2583eac1dc70ec",
+      "target_sha256": "a824335fa6f16e4ccba69010133e8558bcc943add85c5f710e6691e1b408cf10"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained.",
+      "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
       "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
-      "source_sha256": "05bc72efea557bf15a34ad9fc170dde473cdd8a356508843926ba1fd0c946617",
-      "target_sha256": "78dcaa9621ab0fdc07fc52cabd37ca94b8a72a74d6cf6057e579cc4dcfcdd858"
+      "source_sha256": "0b25664c766c8ca14c8452d8070cdc451e1df06c4caa8eb70c2583eac1dc70ec",
+      "target_sha256": "e92be4b7c51416bffdb52cffa04595f440e9ec67cb44abfd85456db804ff10f1"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained.",
+      "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
       "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
-      "source_sha256": "c04f87c440762c0e64cbeea3cd31a7d4a2ae0b1f1afab40f60b5cae9abdd5584",
-      "target_sha256": "72e18542f06a48f7eb7d1071b60813926b832ead6047cc6a215a83ae80f289dc"
+      "source_sha256": "ebc4753f416babf12086304fc5ac32c22f45443dbb44df1120d0b7576f9ba8c6",
+      "target_sha256": "a8297da6c926758062657119f9a9b43eab307dba738a8adc668a17bf22945e3e"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-18",
-      "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained.",
+      "assessment": "Compared DE/EN/FR style catalog/defaults, explicit bulk/selected assignment, local zero/original overrides and precedence, typed limits/common card frame scope, missing template fallback, Industrial exclusion and project package/history. 479Node/173Python passed. Live .193 HA2026.12.2 eight widgets: inheritance/default changes, original values/local zeros, disabled/missing fallback, assignments, undo/redo, persistence, locale dialogs/editor/runtime and export/history checked. Dynamic positive color binding precedence locally simulated; live fixture sources absent. Original project bytes/options/package inventory preserved, own fixture recoverably cleaned. Next roadmap12; prior sections retained.",
       "method": "Manual technical comparison of added locale paragraphs against implementation, HA2026.12.2 constants, local automated/browser evidence and live .193 state-only fixture results. No new full linguistic certification.",
-      "source_sha256": "c04f87c440762c0e64cbeea3cd31a7d4a2ae0b1f1afab40f60b5cae9abdd5584",
-      "target_sha256": "7d7d70339bab56c70339b31faf893bc39a9f5b8c2b3f36daf95ad56395c7e903"
+      "source_sha256": "ebc4753f416babf12086304fc5ac32c22f45443dbb44df1120d0b7576f9ba8c6",
+      "target_sha256": "8464b06a467946f09e1a004feb401210c9a3939a3615f2b6852d31f959dc28c2"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

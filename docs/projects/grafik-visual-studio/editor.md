@@ -4,6 +4,31 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Projektweite Stilvorlagen und lokale Ausnahmen {#project-styles}
+
+**Studio 0.1.309** ergänzt benannte Stilvorlagen in DE/EN/FR. Bestehende Widgets behalten ihr Aussehen, bis ihnen ausdrücklich eine Vorlage zugewiesen wird. Industrial-Gehäuse und unsichtbare Verbindungen/Konverter sind ausgeschlossen.
+
+1. Im Eigenschaftenbereich **CSS → Projektweite Stilvorlagen** öffnen; ein ausgewähltes Widget ist dafür nicht erforderlich.
+2. Vorlage neu anlegen, duplizieren oder benennen. Nur angekreuzte Felder werden vererbt. **Einzelwerte übernehmen** liest die gespeicherten gemeinsamen Darstellungswerte des ausgewählten geeigneten Widgets.
+3. Optional einen **Projektstandard** wählen. **Nur Vorlagen bearbeiten** verändert keine Zuweisungen. Alternativ ausdrücklich den Projektstandard den ausgewählten oder allen geeigneten Widgets auf allen Projektseiten zuweisen, einschließlich eigener Tab-Seiten. Vorhandene lokale Ausnahmen bleiben dabei erhalten.
+4. Unter **WIDGET → Stilvorlage und lokale Ausnahmen** entweder dem Projektstandard folgen oder eine eigene Vorlage wählen. Pro Feld stehen **Vorlage**, **Ursprünglicher Einzelwert** und **Lokaler Wert** zur Verfügung. Auch `0` bei Radius, Innenabstand und Rahmenbreite ist ein gültiger lokaler Wert.
+5. **Übernehmen** ändert zunächst den Projektentwurf; anschließend **Speichern**. Abbrechen verwirft den Dialogentwurf. Rückgängig/Wiederholen und Projektversionen erfassen die Änderungen.
+
+Die Reihenfolge lautet: gespeicherte Einzelwerte → zugewiesene Vorlage → lokale Ausnahmen → aktive dynamische Eigenschaftsbindungen in der Runtime. **Ursprünglicher Einzelwert** unterdrückt die Vorlage für dieses Feld und verwendet den weiterhin gespeicherten Widgetwert. Eine Änderung am Projektstandard betrifft nur Widgets, die ihm folgen; direkt gewählte Vorlagen bleiben unabhängig. Deaktivierte oder fehlende Vorlagen zeigen die ursprüngliche Darstellung. Das Entfernen einer Vorlage löscht keine Widgets; verwaiste Zuweisungen können im Widgetdialog korrigiert werden.
+
+| Unterstützte gemeinsame Felder | Grenzen |
+| --- | --- |
+| Text-, Hintergrund- und Rahmenfarbe | Typisierte Farben, keine URLs oder freien CSS-Anweisungen |
+| Schriftgröße, -stärke, -familie, -stil und Textausrichtung | 6–160 px; vorgegebene Auswahlwerte, beschränkte Schriftnamen |
+| Rahmenbreite/-stil, Eckenradius und Innenabstand | 0–32 px Rahmen; 0–200 px Radius/Abstand |
+| Schatten | Aus, klein, weich oder innen |
+
+Maximal 32 Vorlagen pro Projekt; Namen müssen eindeutig sein. Stilvorlagen wirken auf die gemeinsame Inhaltsfläche beziehungsweise den äußeren Kartenrahmen. Interne Diagramm-, Zustands-, Symbol- oder Segmentfarben und spezielle Typografie bleiben widgetspezifisch. Größe, Position, Quellen, Entitäts-IDs, Aktionen und Industrial-Gehäuse werden nicht übernommen. Bestehende CSS-Gruppen und Einzelwerte bleiben gespeichert; ausdrücklich gesetztes eigenes CSS mit `!important` unterliegt weiterhin der CSS-Kaskade.
+
+Vorlagen und lokale Ausnahmen sind im vollständigen Projektpaket und Versionsverlauf enthalten. Ein einzelner Widgetexport enthält nur die Vorlagenreferenz; fehlt die Vorlage im Zielprojekt, bleibt dessen ursprüngliche Darstellung. Für die vollständige Übertragung das Projektpaket verwenden.
+
+Prüfstand: **479 Node- und 173 Python-Tests erfolgreich** (46/1 übersprungen). Live 0.1.309 auf .193 / HA 2026.12.2 mit acht eigenen Widgets geprüft: Vererbung und Änderungen am Projektstandard, eigene Vorlage, lokale Farbe und Nullwerte, ursprünglicher Einzelwert, Deaktivierung und fehlende Vorlage, Zuweisung an ausgewählte/alle geeigneten Widgets, Undo/Redo, Speichern/Neuladen sowie Editor und Runtime. Dialoge DE/EN/FR geprüft; ursprünglicher Einzelwert auch nach Sprachwechsel gespeichert. Industrial-Gehäuse bleibt `#123456`, besitzt keinen Vorlagendialog und wird auch bei ausdrücklicher Sammelzuweisung ausgeschlossen. Energy-/Calendar-Rahmen übernehmen die Vorlage. Dynamische Bindungen mit gültiger Farbquelle haben lokal Vorrang; die Live-Testentitäten besitzen keine Messwerte und wurden nicht angelegt. Export und Versionsverlauf geprüft, keine JS-Konsolenfehler. Ursprüngliche Projekte bytegleich, Optionen/Startschalter und Paketbestand unverändert; Testprojekt wiederherstellbar gelöscht, nur temporäre Testpakete entfernt. Keine Geräte geschaltet und keine HA-Statistiken geändert.
+
 ## Native Langzeitstatistik und getrennte Energietarife {#energy-statistics}
 
 **Studio 0.1.308** ergänzt die vorhandenen Energy-Widgets **Energieverbrauch** und **Energiekosten** um native HA-Langzeitstatistiken. Das installierte Energy-Paket 0.1.1 kann weiterverwendet werden. Beide neuen Eigenschaftsgruppen sind zunächst ausgeschaltet; bestehende Recorder-Quellen, Preise, Projekte und CSS-Einstellungen bleiben erhalten.

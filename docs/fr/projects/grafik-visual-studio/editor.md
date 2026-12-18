@@ -4,6 +4,31 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Modèles de style du projet et exceptions locales {#project-styles}
+
+**Studio 0.1.309** ajoute des modèles nommés en DE/EN/FR. Les widgets existants gardent leur apparence jusqu’à une affectation explicite. Les boîtiers Industrial et les connexions/convertisseurs invisibles sont exclus.
+
+1. Ouvrez **CSS → Modèles de style du projet** dans les propriétés ; aucun widget sélectionné n’est nécessaire.
+2. Créez, dupliquez ou nommez un modèle. Seuls les champs cochés sont hérités. **Reprendre les valeurs du widget** lit les valeurs communes enregistrées du widget compatible sélectionné.
+3. Choisissez éventuellement un **Défaut du projet**. **Modifier seulement les modèles** conserve les affectations. Vous pouvez aussi affecter explicitement le défaut aux widgets sélectionnés ou à tous les widgets compatibles de toutes les pages, y compris les pages d’onglets propres. Les exceptions locales existantes sont conservées.
+4. Sous **WIDGET → Modèle de style et exceptions locales**, suivez le défaut ou choisissez un modèle. Chaque champ propose **Modèle**, **Valeur initiale du widget** ou **Valeur locale**. `0` est valable pour le rayon, la marge intérieure et l’épaisseur de bordure.
+5. **Appliquer** modifie d’abord le brouillon ; cliquez ensuite sur **Enregistrer**. Annuler abandonne les changements du dialogue. Annuler/rétablir et les versions du projet conservent ces modifications.
+
+Priorité : valeurs enregistrées → modèle affecté → exceptions locales → liaisons dynamiques actives pendant l’exécution. **Valeur initiale du widget** ignore le champ du modèle et utilise la valeur toujours enregistrée du widget. Un changement du défaut ne touche que les widgets qui le suivent ; les modèles choisis directement restent indépendants. Un modèle désactivé ou absent conserve l’apparence initiale. Retirer un modèle ne supprime aucun widget ; corrigez les références manquantes dans le dialogue du widget.
+
+| Champs communs compatibles | Limites |
+| --- | --- |
+| Couleurs du texte, du fond et de la bordure | Couleurs typées ; aucune URL ni déclaration CSS libre |
+| Taille, graisse, famille, style et alignement du texte | 6–160 px ; choix prédéfinis et noms de police limités |
+| Épaisseur/style de bordure, rayon et marge intérieure | Bordure 0–32 px ; rayon/marge 0–200 px |
+| Ombre | Aucune, petite, douce ou intérieure |
+
+32 modèles au maximum par projet, avec noms uniques. Les modèles affectent la surface commune du contenu ou le cadre extérieur des cartes. Les couleurs internes de graphique, d’état, d’icône ou de segment et la typographie spéciale restent propres au widget. Géométrie, sources, ID d’entité, actions et boîtiers Industrial sont exclus. Les groupes CSS et valeurs enregistrées restent conservés ; le CSS personnalisé explicite avec `!important` suit toujours la cascade CSS.
+
+Les paquets complets et l’historique des versions conservent modèles et exceptions. Un export de widget seul ne contient que la référence du modèle ; si celui-ci manque dans la destination, l’apparence initiale reste utilisée. Utilisez le paquet complet pour transférer toute la bibliothèque.
+
+Vérification : **479 tests Node et 173 tests Python réussis** (46/1 ignorés). Test réel 0.1.309 sur .193 / HA 2026.12.2 avec huit widgets propres : héritage/changement du défaut, modèle choisi, couleur locale et zéros, valeur initiale, modèles désactivés/absents, affectation sélectionnée/globale, annuler/rétablir, enregistrement/rechargement, éditeur et exécution. Dialogues DE/EN/FR vérifiés ; exception de valeur initiale conservée après changement de langue. Le boîtier Industrial reste `#123456`, sans dialogue de modèle et exclu même d’une affectation globale explicite. Les cadres Energy/Calendar héritent du modèle. La priorité des liaisons dynamiques avec une source couleur valide est vérifiée en simulation locale ; les entités de test réel n’ont pas de mesures et n’ont pas été créées. Export/historique vérifiés, aucune erreur JS en console. Projets originaux identiques octet par octet, options/démarrage et paquets conservés ; projet propre supprimé de manière récupérable et seuls les paquets temporaires retirés. Aucun appareil actionné ni statistique HA modifiée.
+
 ## Statistiques à long terme et tarifs d’énergie distincts {#energy-statistics}
 
 **Studio 0.1.308** ajoute les statistiques HA natives à long terme aux widgets Energy **Consommation** et **Coûts énergétiques** existants. Le paquet Energy 0.1.1 installé reste compatible. Les deux nouveaux groupes sont désactivés par défaut ; sources Recorder, prix, projets et réglages CSS sont conservés.

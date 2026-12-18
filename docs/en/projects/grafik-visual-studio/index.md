@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.309:** [Project style templates and local overrides](./editor#project-styles) in DE/EN/FR. Explicit assignment, stored widget values and Industrial housing preserved. 479 Node/173 Python tests and .193 / HA 2026.12.2 live verification passed. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.309).
+
 **Studio 0.1.308:** [Native HA long-term statistics and separate energy tariffs](./editor#energy-statistics): hourly kWh, individual prices for up to four tariffs and separate currency totals. 469 Node/172 Python tests and .193 / HA 2026.12.2 verification passed. Two archived hours matched native HA; daily costs stay unknown across gaps. Projects/settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.308).
 
 **Studio 0.1.307:** [Shared action editor](./editor#action-editor) for scenes, scripts and buttons in DE/EN/FR. Three gestures, optional confirmation, scene transitions and typed script variables. 460 Node/164 Python tests and .193 / HA 2026.12.2 verification with artificial states passed, without device switching. Projects/settings preserved. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.307).
@@ -60,7 +62,7 @@ Remaining work:
 3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
 4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
 
-**Next proposal (point 11):** Project-wide style templates with local overrides; preserve Industrial housing. Native energy long-term statistics and separate tariffs are implemented since 0.1.308; see [verification limits](./editor#energy-statistics).
+**Next proposal (point 12):** Server-side project, page, editor and action permissions. Project styles with local overrides are implemented since 0.1.309; Industrial housing is preserved. [Usage and verification](./editor#project-styles).
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

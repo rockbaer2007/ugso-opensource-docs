@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.309:** [Projektweite Stilvorlagen und lokale Ausnahmen](./editor#project-styles) in DE/EN/FR. Explizite Zuweisung, gespeicherte Einzelwerte und Industrial-Gehäuse erhalten. 479 Node-/173 Python-Tests und Live-Test auf .193 / HA 2026.12.2 erfolgreich. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.309).
+
 **Studio 0.1.308:** [Native HA-Langzeitstatistik und getrennte Energietarife](./editor#energy-statistics): Stunden in kWh, eigene Preise für bis zu vier Tarife und getrennte Währungssummen. 469 Node-/172 Python-Tests und Prüfung auf .193 / HA 2026.12.2 erfolgreich. Zwei Archivstunden nativ abgeglichen; Tageskosten bei Lücken unbekannt. Projekte/Einstellungen erhalten. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.308).
 
 **Studio 0.1.307:** [Gemeinsamer Aktionseditor](./editor#action-editor) für Szenen, Skripte und Taster in DE/EN/FR. Drei Gesten, optionale Bestätigung, Szenenübergang und typisierte Skriptvariablen. 460 Node-/164 Python-Tests und Prüfung auf .193 / HA 2026.12.2 mit künstlichen Zuständen erfolgreich, ohne Geräteschaltungen. Projekte und Einstellungen erhalten. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.307).
@@ -62,7 +64,7 @@ Offen bleiben:
 3. **Vollständige französische Studio-Oberfläche:** Projekt-/Widgettexte und Dokumentation unterstützen DE/EN/FR; die allgemeine Studio-Oberfläche bleibt DE/EN.
 4. **Größere Folgevorhaben:** eigenständige Runtime, Koppel-App und Web Components. Diese sind noch keine verfügbaren Funktionen.
 
-**Nächster Vorschlag (Punkt 11):** Projektweite Stilvorlagen mit lokalen Ausnahmen; Industrial-Gehäuse erhalten. Native Energie-Langzeitstatistik und getrennte Tarife sind seit 0.1.308 umgesetzt; Prüfgrenzen stehen im [Prüfbericht](./editor#energy-statistics).
+**Nächster Vorschlag (Punkt 12):** Serverseitige Projekt-, Seiten-, Editor- und Aktionsrechte. Projektweite Stilvorlagen mit lokalen Ausnahmen sind seit 0.1.309 umgesetzt; Industrial-Gehäuse bleiben erhalten. [Bedienung und Prüfstand](./editor#project-styles).
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

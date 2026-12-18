@@ -4,6 +4,31 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Project style templates and local overrides {#project-styles}
+
+**Studio 0.1.309** adds named style templates in DE/EN/FR. Existing widgets keep their appearance until explicitly assigned a template. Industrial housing and invisible connections/converters are excluded.
+
+1. Open **CSS → Project style templates** in properties; no selected widget is required.
+2. Create, duplicate or name a template. Only checked fields are inherited. **Capture stored widget values** reads the selected eligible widget’s stored common presentation values.
+3. Optionally select a **Project default**. **Edit templates only** leaves assignments unchanged. Alternatively, explicitly assign the default to selected widgets or all eligible widgets on every project page, including owned tab pages. Existing local overrides are retained.
+4. Under **WIDGET → Style template and local overrides**, follow the project default or choose a specific template. Each field offers **Template**, **Original widget value** and **Local value**. `0` is a valid local radius, padding or border width.
+5. **Apply** first changes the project draft; then **Save**. Cancel discards dialog changes. Undo/redo and project versions include these changes.
+
+Precedence: stored widget values → assigned template → local overrides → active dynamic property bindings in runtime. **Original widget value** suppresses the template field and uses the widget’s retained stored value. Changing the project default affects only widgets following it; explicitly selected templates remain independent. Disabled or missing templates use the original presentation. Removing a template never deletes widgets; broken assignments can be repaired in the widget dialog.
+
+| Supported common fields | Bounds |
+| --- | --- |
+| Text, background and border color | Typed colors; no URLs or arbitrary CSS declarations |
+| Font size, weight, family, style and text alignment | 6–160 px; enumerated choices and restricted font names |
+| Border width/style, radius and padding | 0–32 px border; 0–200 px radius/padding |
+| Shadow | None, small, soft or inset |
+
+Up to 32 templates per project; names must be unique. Templates affect the common content surface or outer card frame. Internal chart, state, icon or segment colors and special typography remain widget-specific. Geometry, sources, entity IDs, actions and Industrial housing are excluded. Existing CSS groups and stored widget values are retained; explicit custom CSS using `!important` still follows the CSS cascade.
+
+Full project packages and version history retain templates and overrides. A single-widget export contains only its template reference; a missing target template falls back to original presentation. Use the full project package to transfer the complete library.
+
+Verification: **479 Node and 173 Python tests passed** (46/1 skipped). Live 0.1.309 on .193 / HA 2026.12.2 used eight own widgets: inheritance/default changes, a selected template, local color and zeros, original widget value, disabled/missing templates, selected/all eligible assignments, undo/redo, save/reload, editor and runtime. DE/EN/FR dialogs verified; the original-value override remains saved across locale changes. Industrial housing stays `#123456`, has no template dialog and is excluded even from explicit bulk assignment. Energy/Calendar outer frames inherit the template. Dynamic bindings with a valid color source take precedence in local simulation; live test entities have no measurements and were not created. Export/history verified, no JS console errors. Original projects byte-identical, options/start flags and package inventory unchanged; own project recoverably deleted and only temporary test packages removed. No devices switched or HA statistics modified.
+
 ## Native long-term statistics and separate energy tariffs {#energy-statistics}
 
 **Studio 0.1.308** adds native HA long-term statistics to the existing Energy **Consumption** and **Energy costs** widgets. The installed Energy package 0.1.1 remains supported. Both new property groups start disabled; existing Recorder sources, prices, projects and CSS settings are preserved.
