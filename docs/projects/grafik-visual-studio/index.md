@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.314 — Interaktiv: Effekte, Themes, Digital-/Flip-Uhren und Rahmen.** [DE/EN/FR](./editor#interactive-design-314)
+
 **0.1.313 — Neu: Technic-Textzeilen, sichere Material-Texteingaben und Gauge-Details.** [DE/EN/FR](./editor#widget-details-313)
 
 **Studio 0.1.312:** [Widget-Fehlerisolierung und projektweite Browserdienste](./editor#runtime-health) in DE/EN/FR. 500 Node-/216 Python-Tests sowie Live-Test auf .193 / HA 2026.12.2 erfolgreich, einschließlich 192 Typen in 14 Sets, Fehlertrennung und automatischer Live-Werte. Projekte/Einstellungen erhalten; eigene Testobjekte bereinigt, keine Geräteschaltungen. [ZIP und Prüfberichte](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.312).

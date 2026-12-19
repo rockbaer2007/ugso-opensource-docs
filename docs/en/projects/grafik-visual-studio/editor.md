@@ -4,6 +4,23 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Interactive: effects, themes and clocks {#interactive-design-314}
+
+New in **0.1.314**: the Interactive palette now has 14 widgets, including **Effects**, **Digital Clock** and **Flip Clock**. Digital and flip clocks are also Universal Element content options. Configure seconds, 12-hour format, time zone (blank: browser), text and digit-panel colour. An invalid time zone displays a dash. Clocks use the existing shared one-second service and need no HA entity.
+
+**Effects:** snow, rain, confetti, bubbles, stars, matrix, aurora and gradient. Use the dedicated effect widget or explicitly enable an Interactive widget's **Effects** group. Particle count (maximum 48), colour and duration are bounded. An optional effect entity activates the display for `on`, `true` or `1`; off, unknown and unavailable remain inactive. The entity is read only.
+
+**Animated border:** this additional group starts disabled. Enable pulse, colour cycle or moving dashes and configure colour, width and duration. Effects and borders never capture clicks. Animations pause in the editor and hidden tabs and respect reduced motion. Flip clocks animate only changed digits.
+
+**Themes:** in project style templates choose **Add theme template**: Graphite, Light, Ocean, Forest or High contrast. Each selection adds a separate editable copy. Apply changes the project draft; save afterwards and optionally assign the project default. Local overrides, existing values and Industrial housings are retained. Project packages and version history include the templates.
+
+This is an original HA adaptation with eight bounded CSS effects and five style presets, not a complete port of Inventwo's effect/theme management or an import of its ioBroker data points. Inspiration: [Inventwo 3.4.2](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da). New optional groups remain disabled for existing widgets.
+
+**Verification:** 513 Node and 216 Python tests passed, plus two isolated Chrome tests including the full editor/runtime, shared clock updates, effect limits, midnight and theme drafts. General suites skipped 49/1 tests; the two new browser tests ran separately. Full .193 backup: 733.11 MB; separate app/project backup complete. See live verification below. No device switching.
+
+
+**Live .193 / HA 2026.12.2:** installed and started 0.1.314. Sixteen own test widgets covered eight effects, three border modes, digital/flip clocks and Universal content. Shared clock ticks, invalid time zone, automatic effect gating through an artificial entity (on → off → on), paused editor animations and click-through borders verified. Two separate Ocean copies were saved, assigned to all own widgets and checked after reload; DE/EN/FR properties were checked and widget-language selection corrected. Original project bytes and app options/package inventory retained. Own project exported with history and soft-deleted; artificial entity removed. One shared HA connection remains ready. No device switching or Core restart. ZIP and documentation cleared for publication.
+
 ## Technic text rows, Material text input and gauge details {#widget-details-313}
 
 New in **0.1.313**: Technic **1.6.2** adds `text` rows to room/status lists, with literal prefixes/suffixes. Leading zeros, whitespace and accents remain text; unknown/unavailable stay unknown. Boolean rows accept uppercase ON/OFF. Existing defaults, fields and their ordering are preserved; new fields are appended. Update an already installed Technic package separately through package management when needed.

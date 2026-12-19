@@ -4,6 +4,23 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Interaktiv: Effekte, Themes und Uhren {#interactive-design-314}
+
+Neu in **0.1.314**: Die Interaktiv-Palette enthält nun 14 Widgets, darunter **Effects**, **Digital Clock** und **Flip Clock**. Digital- und Flip-Uhr sind auch als Inhalt des Universal Elements verfügbar. Sekunden, 12-Stunden-Format, Zeitzone (leer: Browser), Text- und Ziffernfeldfarbe sind einstellbar. Eine ungültige Zeitzone zeigt einen Gedankenstrich. Die Uhren nutzen den vorhandenen gemeinsamen Sekundentakt und benötigen keine HA-Entität.
+
+**Effekte:** Schnee, Regen, Konfetti, Blasen, Sterne, Matrix, Polarlicht und Farbverlauf. Ein eigenes Effektwidget oder die ausdrücklich aktivierte Gruppe **Effekte** eines Interaktiv-Widgets verwenden. Anzahl (höchstens 48), Farbe und Dauer sind begrenzt. Eine optionale Effekt-Entität schaltet die Darstellung bei `on`, `true` oder `1` ein; aus, unbekannt und nicht verfügbar bleiben inaktiv. Die Entität wird ausschließlich gelesen.
+
+**Animierter Rahmen:** Die zusätzliche Gruppe ist zunächst aus. Nach Aktivierung zwischen Pulsieren, Farbzyklus und laufenden Strichen wählen; Farbe, Breite und Dauer einstellen. Effekte und Rahmen fangen keine Klicks ab. Animationen pausieren im Editor und in ausgeblendeten Tabs; reduzierte Bewegung wird berücksichtigt. Die Flip-Uhr animiert nur geänderte Ziffern.
+
+**Themes:** Unter den projektweiten Stilvorlagen **Theme-Vorlage hinzufügen** wählen: Graphit, Hell, Ozean, Wald oder Hoher Kontrast. Jede Auswahl erstellt eine eigene, bearbeitbare Kopie. Erst Übernehmen ändert den Projektentwurf; anschließend speichern und bei Bedarf als Projektstandard zuweisen. Lokale Ausnahmen, vorhandene Werte und Industrial-Gehäuse bleiben erhalten. Projektpakete und Versionsverlauf enthalten die Stilvorlagen.
+
+Dies ist eine eigene HA-Anpassung mit acht begrenzten CSS-Effekten und fünf Stilvorlagen, keine vollständige Portierung der Inventwo-Effekt-/Themeverwaltung oder ein Import ihrer ioBroker-Datenpunkte. Inspiration: [Inventwo 3.4.2](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da). Neue optionale Gruppen bleiben bei bestehenden Widgets deaktiviert.
+
+**Prüfstand:** 513 Node- und 216 Python-Tests erfolgreich, zusätzlich zwei isolierte Chrome-Tests einschließlich vollständigem Editor/Runtime, gemeinsamer Uhraktualisierung, Effektgrenzen, Mitternacht und Theme-Entwürfen. In den allgemeinen Läufen 49/1 Tests übersprungen; die zwei neuen Browsertests separat ausgeführt. Vollsicherung auf .193: 733,11 MB; separate App-/Projektsicherung vorhanden. Live-Test siehe unten. Keine Geräteschaltungen.
+
+
+**Live-Test .193 / HA 2026.12.2:** 0.1.314 installiert und gestartet. 16 eigene Testwidgets: acht Effekte, drei Rahmenarten, Digital-/Flip-Uhren und Universal-Inhalt. Gemeinsamer Uhrtakt, ungültige Zeitzone, automatische Effektsteuerung über eine künstliche Entität (an → aus → an), pausierte Editoranimationen und klickdurchlässige Rahmen bestätigt. Zwei getrennte Ozean-Kopien gespeichert, allen eigenen Widgets zugewiesen und nach Neuladen geprüft; Eigenschaften in DE/EN/FR geprüft und die Widget-Sprachzuordnung korrigiert. Originalprojekte bytegenau sowie App-Optionen/Paketbestand erhalten. Eigenes Projekt mit Versionsverlauf exportiert und wiederherstellbar gelöscht, künstliche Entität entfernt. Eine gemeinsame HA-Verbindung bleibt bereit. Keine Geräteschaltungen und kein Core-Neustart. ZIP und Dokumentation sind für die Veröffentlichung freigegeben.
+
 ## Technic-Textzeilen, Material-Texteingaben und Gauge-Details {#widget-details-313}
 
 Neu in **0.1.313**: Technic **1.6.2** ergänzt den Werttyp `text` in Raum und Statusliste. Text-Präfix und Text-Suffix werden unverändert angefügt; Zahlenfolgen wie `00123`, Leerzeichen und Sonderzeichen bleiben Text. `unknown`/`unavailable` bleiben unbekannt. Bool-Zeilen erkennen ON/OFF auch in Großschreibung. Bisherige Felder, Standardwerte und Reihenfolgen sind beim Paketupdate erhalten; neue Felder werden angehängt. Bereits installierte Technic-Pakete bei Bedarf zusätzlich über die Paketverwaltung aktualisieren.

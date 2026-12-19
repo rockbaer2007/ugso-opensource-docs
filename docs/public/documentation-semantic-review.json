@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
+      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "44976bf32094535b5d1638fafe5b0d1503a778805db6959a68ab04e336905f47",
-      "target_sha256": "b171b8d1dc47e4898296cef87edbbab7544f6efbc7dc6b2dbc49b027e54eec4f"
+      "source_sha256": "5c75ac74583c178523efba837b71ede3191b5a1509f456afa44e11a28c3afa2e",
+      "target_sha256": "622e106cd087f637bdb965a23898436ee4b65bd9c99088eebff641fb49fc1cff"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
+      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "44976bf32094535b5d1638fafe5b0d1503a778805db6959a68ab04e336905f47",
-      "target_sha256": "3b2cf9c33c1dd09711c4eb313b62676dbd978c5535748b977ad3173698adff1b"
+      "source_sha256": "5c75ac74583c178523efba837b71ede3191b5a1509f456afa44e11a28c3afa2e",
+      "target_sha256": "c19a07516dca270386ed13c0b668c1b9e90fe66782727633580e99b7a3030b5c"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
+      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "f79ee8f446856deec28287c5cd45d8d2a560d45f1ce44e6743cda54ac33770ef",
-      "target_sha256": "7d48690bf93296db8627ac04c9cbe43c8ec3a876eb017227298a7b4418ee8dd5"
+      "source_sha256": "43d29d6a3d57e5feb1270952d3040117802b670ec064ee988276e73366c0eb5a",
+      "target_sha256": "7e392e8ebcd928584ea8582c16700d0248a308fe75f5b999b57feb607b3f7a75"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
+      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "f79ee8f446856deec28287c5cd45d8d2a560d45f1ce44e6743cda54ac33770ef",
-      "target_sha256": "9111d4721abec66e6560aae1438e54aa4106812c15c3e45c8c71554107c93e4b"
+      "source_sha256": "43d29d6a3d57e5feb1270952d3040117802b670ec064ee988276e73366c0eb5a",
+      "target_sha256": "99af9a676ce8b779f6f95d2e90418ad501eb6b531cc091f718a806f786fbe398"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

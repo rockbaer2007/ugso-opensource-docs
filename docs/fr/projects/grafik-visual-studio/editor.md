@@ -4,6 +4,23 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Interactif : effets, thèmes et horloges {#interactive-design-314}
+
+Nouveau dans **0.1.314** : la palette Interactive comporte 14 widgets, dont **Effects**, **Digital Clock** et **Flip Clock**. Les horloges numérique et à volets sont également des contenus du Universal Element. Secondes, format 12 heures, fuseau horaire (vide : navigateur), couleurs du texte et du panneau sont réglables. Un fuseau invalide affiche un tiret. Les horloges utilisent le service commun d’une seconde, sans entité HA.
+
+**Effets :** neige, pluie, confettis, bulles, étoiles, matrice, aurore et dégradé. Utiliser le widget dédié ou activer explicitement le groupe **Effets** d’un widget interactif. Nombre (48 maximum), couleur et durée sont bornés. Une entité facultative active l’affichage pour `on`, `true` ou `1` ; arrêt, inconnu et indisponible restent inactifs. L’entité est uniquement lue.
+
+**Bordure animée :** ce groupe supplémentaire est désactivé au départ. Activer pulsation, cycle de couleurs ou tirets mobiles, puis régler couleur, largeur et durée. Effets et bordures n’interceptent aucun clic. Les animations sont suspendues dans l’éditeur et les onglets masqués et respectent la réduction des mouvements. L’horloge à volets anime seulement les chiffres modifiés.
+
+**Thèmes :** dans les modèles de style du projet, choisir **Ajouter un thème** : Graphite, Clair, Océan, Forêt ou Contraste élevé. Chaque choix ajoute une copie indépendante et modifiable. Appliquer modifie le brouillon ; enregistrer ensuite et éventuellement affecter le défaut du projet. Exceptions locales, valeurs existantes et boîtiers Industrial conservés. Les paquets de projet et l’historique contiennent les modèles.
+
+Il s’agit d’une adaptation HA originale avec huit effets CSS bornés et cinq styles, sans portage intégral de la gestion des effets/thèmes Inventwo ni import de ses points de données ioBroker. Inspiration : [Inventwo 3.4.2](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da). Les nouveaux groupes facultatifs restent désactivés pour les widgets existants.
+
+**Vérification :** 513 tests Node et 216 Python réussis, plus deux tests Chrome isolés : éditeur/runtime complet, mise à jour commune des horloges, limites des effets, minuit et brouillons des thèmes. 49/1 tests ignorés dans les suites générales ; les deux nouveaux tests navigateur exécutés séparément. Sauvegarde complète .193 : 733,11 Mo ; sauvegarde séparée application/projets effectuée. Test réel ci-dessous. Aucun appareil commandé.
+
+
+**Test réel .193 / HA 2026.12.2 :** 0.1.314 installé et démarré. Seize widgets propres : huit effets, trois bordures, horloges numériques/à volets et contenu Universal. Cadence commune, fuseau invalide, activation automatique par une entité artificielle (marche → arrêt → marche), animations suspendues dans l’éditeur et bordures laissant passer les clics vérifiés. Deux copies Océan indépendantes enregistrées, affectées à tous les widgets propres et contrôlées après rechargement ; propriétés DE/EN/FR vérifiées et choix de langue des widgets corrigé. Projets originaux conservés octet pour octet, options et paquets inchangés. Projet de test exporté avec historique puis supprimé de manière réversible ; entité artificielle retirée. Une connexion HA commune reste prête. Aucun appareil commandé ni redémarrage Core. ZIP et documentation validés pour publication.
+
 ## Lignes Technic, saisie Material et détails des jauges {#widget-details-313}
 
 Nouveau en **0.1.313** : Technic **1.6.2** ajoute les lignes `text` dans les pièces/listes, avec préfixe et suffixe littéraux. Zéros initiaux, espaces et accents sont conservés ; unknown/unavailable restent inconnus. Les booléens acceptent ON/OFF en majuscules. Valeurs par défaut, champs et ordre existants sont conservés ; les nouveaux champs sont ajoutés à la fin. Mettre à jour séparément un paquet Technic déjà installé si nécessaire.
