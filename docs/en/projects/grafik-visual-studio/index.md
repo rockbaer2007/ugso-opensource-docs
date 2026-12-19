@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.312:** [Widget isolation and project-wide browser services](./editor#runtime-health) in DE/EN/FR. 500 Node/216 Python tests and live .193 / HA 2026.12.2 checks passed, including 192 types in 14 sets, fault isolation and automatic live values. Projects/settings preserved; own fixtures cleaned up without device actions. [ZIP and verification reports](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.312).
+
 **Studio 0.1.311:** [Runtime/tablet remote control from HA](./editor#runtime-remote) in DE/EN/FR, four short-lived commands and separate app/browser permission. 490 Node/216 Python tests and .193 / HA 2026.12.2 live checks passed. Projects/settings preserved; permissions disabled after testing. [ZIP, HA integration and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
 
 **Studio 0.1.310:** [Server-side project, page, editor and action permissions](./editor#access-rights) in DE/EN/FR, initially disabled. 482 Node/197 Python tests and .193 / HA 2026.12.2 live checks passed. Projects/settings retained; disabled protection restored and test rules removed. [ZIP and verification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).

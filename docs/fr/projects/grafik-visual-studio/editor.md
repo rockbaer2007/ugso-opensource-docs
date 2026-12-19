@@ -4,6 +4,30 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Isolation des widgets et services du projet {#runtime-health}
+
+### Isolation des erreurs des widgets
+
+Les erreurs d’initialisation, de liaisons de présentation et de rendu sont isolées par widget. Une tuile compacte affiche son nom et **Réessayer** ; les autres widgets continuent. Les données enregistrées sont conservées. Un paquet absent ne bloque plus la sélection ni l’export du projet ; les champs inconnus sont préservés à l’enregistrement.
+
+Une configuration inchangée reste isolée jusqu’à une nouvelle tentative manuelle ou une modification. La liste garde au plus 100 entrées en mémoire, sans messages bruts, traces d’exception ni valeurs HA. Les horloges gérées par l’hôte sont aussi protégées individuellement.
+
+### Services du projet
+
+**Diagnostic de la runtime** affiche les erreurs ainsi que le flux HA partagé, la surveillance de reprise, les horloges et le cycle de vie tablette. Le bouton se trouve en bas à gauche de la runtime et dans la ligne d’état de l’éditeur. Un service arrêté après une erreur peut être relancé séparément.
+
+Les services de confiance démarrent une fois par projet et navigateur ouvert. Ils restent actifs lors des changements de page et des nouveaux rendus. Le changement de projet ou la fermeture libère requêtes, écouteurs et minuteries ; les erreurs asynchrones tardives n’affectent pas les nouvelles instances. Un service défaillant s’arrête sans interrompre les autres. La connexion HA partagée existante reste unique côté serveur.
+
+Il s’agit de **services du navigateur**, pas d’automatisations serveur permanentes : ils ne fonctionnent pas après sa fermeture, et une tablette en veille peut suspendre réseau et minuteries. Les paquets restent déclaratifs, sans services exécutables. Aucune nouvelle action matérielle, autorisation d’écriture ou répétition automatique de commande n’est activée. Projets, réglages, identifiants, statistiques et boîtiers Industrial sont conservés. L’intégration HA facultative reste en 0.1.311, sans mise à jour nécessaire ici.
+
+### Vérifications
+
+**Vérification :** 500 tests Node et 216 Python réussis, avec 46/1 ignorés. Conteneur 0.1.312 mis à jour/démarré sur .193 / HA 2026.12.2 après sauvegarde de tous les contenus (729,22 Mo) et sauvegarde distincte app/options. Les 192 types de 14 ensembles ont été chargés avec des valeurs sûres, sans commande matérielle. Deux défauts volontaires restent isolés du texte sain et d’un capteur ; nouvelle tentative, changement de page, actualisation automatique 21,5 → 42,7, sélection/enregistrement et diagnostics DE/EN/FR vérifiés. Après correction du projet de test et rechargement, aucune erreur isolée, services actifs et aucune erreur JS. Une seule connexion HA partagée. Projet original identique octet par octet, options/démarrage et inventaire initial vide des paquets conservés. Projet exporté avec huit dépendances puis supprimé de manière récupérable ; historique vérifié, huit paquets temporaires et entité de test retirés. Droits/télécommande non activés, Core non redémarré, .197 intact. Erreurs asynchrones/relance/libération simulées localement ; pas de test physique de veille ni de vérification exhaustive des appareils/options ou d’équivalence visuelle.
+
+### Comparaison actuelle des widgets
+
+La [revue du 19 décembre 2026](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/vis2-widget-review-2026-12-19.md) fixe les sources VIS-2, Material Design (typhosj), Technic, Energy et météo/chauffage. Pistes : textes Technic, clavier/modèles Material, lecteur et sélection de pièce. Développement et versions publiées sont distingués. Les 192 types de 14 ensembles ont été chargés localement avec des valeurs sûres, sans commande matérielle. Ce n’est pas une équivalence intégrale ni un test exhaustif des options.
+
 ## Télécommande du runtime et des tablettes depuis HA {#runtime-remote}
 
 Studio **0.1.311** ajoute quatre commandes HA pour les navigateurs runtime. L’autorisation dans l’app et le consentement local du navigateur sont désactivés par défaut. Projets, options, identifiants, statistiques et boîtiers Industrial sont conservés ; les commandes n’enregistrent aucun fichier de projet.

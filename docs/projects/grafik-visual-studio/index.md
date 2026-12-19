@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Studio 0.1.312:** [Widget-Fehlerisolierung und projektweite Browserdienste](./editor#runtime-health) in DE/EN/FR. 500 Node-/216 Python-Tests sowie Live-Test auf .193 / HA 2026.12.2 erfolgreich, einschließlich 192 Typen in 14 Sets, Fehlertrennung und automatischer Live-Werte. Projekte/Einstellungen erhalten; eigene Testobjekte bereinigt, keine Geräteschaltungen. [ZIP und Prüfberichte](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.312).
+
 **Studio 0.1.311:** [Runtime-/Tablet-Fernsteuerung aus HA](./editor#runtime-remote) in DE/EN/FR, vier kurz gültige Befehle und getrennte App-/Browser-Freigaben. 490 Node-/216 Python-Tests sowie Live-Test .193 / HA 2026.12.2 erfolgreich. Projekte/Einstellungen erhalten; Freigaben nach Test wieder aus. [ZIP, HA-Integration und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
 
 **Studio 0.1.310:** [Serverseitige Projekt-, Seiten-, Editor- und Aktionsrechte](./editor#access-rights) in DE/EN/FR, zunächst ausgeschaltet. 482 Node-/197 Python-Tests und Live-Test auf .193 / HA 2026.12.2 erfolgreich. Projekte/Einstellungen erhalten; nach Test Rechte ausgeschaltet und Testregeln entfernt. [ZIP und Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).

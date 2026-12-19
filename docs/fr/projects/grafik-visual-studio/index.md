@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Studio 0.1.312 :** [Isolation des widgets et services du navigateur par projet](./editor#runtime-health) en DE/EN/FR. 500 tests Node/216 Python et tests réels .193 / HA 2026.12.2 réussis : 192 types de 14 ensembles, isolation des erreurs et valeurs actualisées. Projets/réglages conservés ; tests nettoyés sans commande matérielle. [ZIP et rapports](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.312).
+
 **Studio 0.1.311 :** [Télécommande du runtime/tablette depuis HA](./editor#runtime-remote) en DE/EN/FR, quatre commandes temporaires et autorisations app/navigateur distinctes. 490 tests Node/216 Python et test réel .193 / HA 2026.12.2 réussis. Projets/réglages conservés ; autorisations désactivées après les tests. [ZIP, intégration HA et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.311).
 
 **Studio 0.1.310 :** [Droits de projet, page, édition et action côté serveur](./editor#access-rights) en DE/EN/FR, initialement désactivés. 482 tests Node/197 Python et vérification sur .193 / HA 2026.12.2 réussis. Projets/réglages conservés ; protection désactivée rétablie et règles de test retirées. [ZIP et vérification](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.310).

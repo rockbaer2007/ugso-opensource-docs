@@ -4,6 +4,30 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Widget-Fehlerisolierung und projektweite Dienste {#runtime-health}
+
+### Widget-Fehlerisolierung
+
+Ein Fehler bei Initialisierung, Eigenschaftsbindungen oder Darstellung eines Widgets unterbricht die übrigen Widgets nicht. Stattdessen erscheint eine kompakte Fehlerkachel mit Name und **Erneut versuchen**. Die gespeicherten Widget-Daten werden nicht gelöscht oder durch die Kachel ersetzt. Auch ein nicht installiertes Widget-Paket blockiert weder Auswahl noch Projektexport. Unbekannte Widget-Felder bleiben beim Speichern erhalten.
+
+Ein unverändert fehlerhaftes Widget wird bis zum manuellen Wiederholen oder einer Änderung seiner Konfiguration nicht immer wieder gerendert. Die Fehlerliste hält höchstens 100 Einträge im Arbeitsspeicher. Rohfehler, Stapelspuren und HA-Werte erscheinen dort nicht. Andere Widgets lassen sich weiterhin bedienen. Fehler in einzelnen hostgesteuerten Uhren werden ebenfalls getrennt behandelt.
+
+### Projektweite Hintergrunddienste
+
+**Runtime-Diagnose** zeigt isolierte Fehler und den Status der gemeinsamen HA-Live-Verbindung, des Wiederherstellungs-Takts, der Uhren und in der Runtime des Tablet-Lebenszyklus. Der Knopf steht in der Runtime unten links, im Editor bei der Statuszeile. Ein angehaltener Dienst lässt sich einzeln erneut starten.
+
+Die vertrauenswürdigen Host-Dienste starten je geöffnetem Projekt und Browser genau einmal. Ein Seitenwechsel oder Widget-Neuzeichnen startet sie nicht neu. Beim Projektwechsel oder Schließen werden ihre Listener, Anfragen und Timer beendet; verspätete Rückmeldungen alter Dienstinstanzen werden verworfen. Ein fehlerhafter Dienst wird angehalten, andere laufen weiter. Der HA-Server behält seine bereits vorhandene gemeinsame Verbindung; es entsteht keine neue HA-Verbindung pro Widget.
+
+Das sind **browsergebundene Dienste**, keine ständig laufenden serverseitigen Automationen: geschlossene Browser führen nichts aus, schlafende Tablets können Timer und Netzwerk pausieren. Widgets bleiben deklarativ; Pakete dürfen keine eigenen Skripte oder Dienste nachladen. Es werden keine neuen Geräteaktionen, Schreibrechte oder automatischen Wiederholungen von Schaltbefehlen aktiviert. Projekte, Optionen, IDs, Statistikdaten und Industrial-Gehäuse bleiben erhalten. Die optionale HA-Integration aus 0.1.311 benötigt für dieses Update keine Änderung.
+
+### Prüfstand
+
+**Prüfstand:** 500 Node- und 216 Python-Tests erfolgreich, 46/1 übersprungen. Produktionscontainer 0.1.312 auf .193 / HA 2026.12.2 nach Sicherung aller Inhalte (729,22 MB) und separater App-/Optionssicherung aktualisiert und gestartet. 192 Typen in 14 Sets mit sicheren Standardwerten geladen, ohne Geräteschaltung. Zwei absichtliche Fehler bleiben getrennt von gesundem Text und Live-Sensor; manuelle Wiederholung, Seitenwechsel, automatisch aktualisierter Wert 21,5 → 42,7, Editor-Auswahl/Speichern und DE/EN/FR-Diagnosen geprüft. Nach Korrektur des eigenen Projekts und Neuladen keine isolierten Fehler, alle Dienste aktiv und keine JS-Konsolenfehler. Gemeinsame HA-Verbindung blieb bei einer Verbindung. Originalprojekt bytegleich, Optionen/Startschalter und ursprünglicher leerer Paketbestand erhalten. Eigenes Projekt mit acht Paketabhängigkeiten exportiert und wiederherstellbar entfernt, Historie geprüft, acht temporäre Pakete und künstliche Testentität entfernt. Rechte und Fernsteuerungsfreigaben nicht aktiviert, Core nicht neu gestartet und .197 nicht berührt. Asynchrone Dienstfehler/Einzelneustart/Ressourcenfreigabe in lokalen Regressionen simuliert; keine physische Tablet-Schlafprüfung, keine vollständige Prüfung aller Optionen/Geräte oder Pixelgleichheit.
+
+### Aktueller Widget-Abgleich
+
+Der [Prüfbericht vom 19.12.2026](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/vis2-widget-review-2026-12-19.md) hält die Originalstände von VIS-2, Material Design (typhosj), Technic, Energy und Wetter/Heizung fest. Offen sind unter anderem Technic-Textzeilen, Material-Tastatur/Vorlagen, Player-Optionen und Raumauswahl. Entwicklungseinträge werden von Releases getrennt. 192 Typen in 14 Studio-Sets wurden lokal mit sicheren Standardwerten geladen, ohne Geräteschaltung. Keine Behauptung vollständiger Originalgleichheit oder Prüfung aller Optionen.
+
 ## Runtime-/Tablet-Fernsteuerung aus HA {#runtime-remote}
 
 Studio **0.1.311** ergänzt vier HA-Fernbefehle für die Runtime. App-Freigabe und browserlokale Zustimmung sind zunächst aus. Bestehende Projekte, Optionen, IDs, Statistiken und Industrial-Gehäuse bleiben erhalten. Die Befehle ändern keine Projektdateien.

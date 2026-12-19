@@ -4,6 +4,30 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Widget error isolation and project-wide services {#runtime-health}
+
+### Widget error isolation
+
+Initialization, presentation-binding and rendering errors are contained per widget. A compact error tile displays its name and **Try again**, while healthy peers continue. Stored widget data is retained. Missing widget packages no longer block selection or project export; unknown fields survive saving.
+
+An unchanged failing configuration stays quarantined until retry or editing. Diagnostics retain at most 100 in-memory entries without raw exception messages, stacks or HA values. Individual host-managed clocks are guarded too.
+
+### Project-wide background services
+
+**Runtime diagnostics** lists widget errors and the shared HA live feed, recovery watchdog, clocks and runtime tablet lifecycle. Open it at the runtime's bottom left or the editor status row; failed services can be restarted individually.
+
+Trusted host services run once per open project/browser, survive page changes and redraws, and dispose requests, listeners and timers on project change or closure. Late asynchronous failures cannot affect replacements. One failed service stops without stopping its peers. The existing shared server HA connection remains shared, without per-widget HA connections.
+
+These are **browser services**, not always-on server automations. Closed browsers do not execute them; sleeping tablets may suspend timers and networking. Packages remain declarative and cannot supply executable services. No additional device actions, write permissions or automatic action retries are enabled. Projects, settings, IDs, statistics and Industrial housings are retained. The optional HA integration remains at 0.1.311 and needs no update for this feature.
+
+### Verification
+
+**Verification:** 500 Node and 216 Python tests passed, with 46/1 skips. Production container 0.1.312 updated/started on .193 / HA 2026.12.2 after a full-content 729.22 MB backup and separate app/options backup. All 192 types in 14 sets loaded with safe defaults, without device actions. Two intentional faults remained separate from healthy text and a live sensor; manual retry, page changes, automatic 21.5 → 42.7 update, editor selection/saving and DE/EN/FR diagnostics verified. Repairing the own project and reloading cleared isolated errors; all services stayed active, without JS console errors. The shared HA connection remained one. Original project bytes, options/start flags and original empty package inventory preserved. Own project exported with eight package dependencies and recoverably deleted; history checked, eight temporary packages and artificial test entity removed. Permissions/remote control were not enabled, Core was not restarted and .197 was untouched. Asynchronous service failure/restart/disposal was locally simulated; no physical tablet sleep test, exhaustive device/option test or pixel-parity claim.
+
+### Current widget comparison
+
+The [19 December 2026 review](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/vis2-widget-review-2026-12-19.md) pins VIS-2, Material Design (typhosj), Technic, Energy and weather/heating sources. Findings include Technic text rows, Material keyboard/presets, player options and room selection. Development changes are distinguished from releases. All 192 types in 14 Studio sets loaded locally with safe defaults, without device actions. This does not claim complete upstream parity or exhaustive option testing.
+
 ## Runtime and tablet remote control from HA {#runtime-remote}
 
 Studio **0.1.311** adds four HA commands for runtime browsers. App permission and browser-local consent default to off. Existing projects, options, IDs, statistics and Industrial housing are preserved; commands never save project files.

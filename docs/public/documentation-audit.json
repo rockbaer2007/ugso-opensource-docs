@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-18",
+  "reviewed_at": "2026-12-19",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 262,
@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "570cc0cf9523090619f7bcdedad50b567718cc4ca419ad102a7a45cebef09abb",
-          "words": 7744,
-          "headings": 28,
+          "sha256": "94300ce2bf55fcc486b645911204b3ee7dd7b0b50ad4c32465af5826c7e19907",
+          "words": 8278,
+          "headings": 33,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6780,6 +6780,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6791,9 +6792,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "aabe86faab973aa9742ae2a556a68ec39ff662bad5d63ca4441a661655da85a7",
-          "words": 7849,
-          "headings": 28,
+          "sha256": "ef9a5072644e1d0c5632e1358d05e558e20f7568d797e7e3a5e12af0a4acf117",
+          "words": 8354,
+          "headings": 33,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6824,6 +6825,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6840,22 +6842,22 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "3f98587dc07b4536f7c715ae93e207e02d36acd45a2f295a602112059529089d",
-          "words": 9454,
-          "headings": 28,
+          "sha256": "9e2f210dafa5d9e69fb3ac59ab1c671004273821e08f7cd48e380c8fe0090dfd",
+          "words": 10026,
+          "headings": 33,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6886,6 +6888,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6902,14 +6905,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
           }
         }
       }
@@ -7083,8 +7086,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "22137119aa41657119b7c09b4cf3d53e09c0fed7d5a24774f53771f42fdc8254",
-          "words": 3475,
+          "sha256": "9f0658419d278fde6c68b0d2a2fa7a3f10d9906dd14f6f43774d9b58a1ebec8c",
+          "words": 3544,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7125,6 +7128,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7136,8 +7140,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "cf2e11a52c85d4c28f34424167d47625d45a0325b541fe1a9794ab61e813e048",
-          "words": 3597,
+          "sha256": "2a9c10498b506c739014f3b91646259ecd5415c98171fb7e429fae555cc6f741",
+          "words": 3671,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7178,6 +7182,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7194,21 +7199,21 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "d93cc5027dd8b440ac01fe65e1f3d8ee34686b5ac9dd4269657215f9dc5b5d94",
-          "words": 4998,
+          "sha256": "590092434acdd0eb9ae061aca7a11a757f30781c786446ac5dc9cfa472bf9d7b",
+          "words": 5070,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7249,6 +7254,7 @@
             "0.1.309",
             "0.1.310",
             "0.1.311",
+            "0.1.312",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7265,14 +7271,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved.",
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-18",
-            "assessment": "Compared DE/EN/FR native HA runtime action and optional integration setup, administrator/Ingress identity, app/browser opt-in, installation/project/tab scope, commands/expiry/no replay, busy/permission guards, acknowledgements, backup/disable behavior and screen-wake limits. Live .193/HA2026.12.2 evidence separated from local non-admin/offline/expiry/revocation simulation; original data and disabled final permissions retained. Panel-detail lookup, versioned module/element and duplicate-import regression covered. Next proposal14; existing sections preserved."
+            "reviewed_at": "2026-12-19",
+            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
           }
         }
       }
