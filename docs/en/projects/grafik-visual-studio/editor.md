@@ -4,6 +4,21 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Gauges and Energy: sizes, sources and export {#gauge-energy-variants-315}
+
+New in **0.1.315**: focused checks of all ten Gauges and eight Energy kinds at four sizes (96 × 72, 160 × 100, 240 × 240 and 480 × 320), totalling 72 local browser cases. Additional full-editor checks cover attributes, automatic unit conversion and original HA history IDs. No device switching.
+
+**Export:** without a separate export source the grid source remains signed: positive import, negative export. With a separate positive export source selected, only the positive import part of the grid source is used and export is subtracted once. Example: grid −200 W plus separate export 200 W produces −200 W, not −400 W. An unknown selected export source leaves the grid balance unknown; real zero stays zero. Distribution and self-sufficiency share the calculation.
+
+**Sources and units:** Energy resolves attributes and conversions itself. Display and Recorder requests retain original entity IDs instead of browser-internal helper IDs. With conversion enabled, 2000 W becomes 2 kW once. Secondary distribution-node values also respect source options. Incompatible units remain unknown. No entities or statistics are renamed or migrated; the existing Energy package remains compatible.
+
+**Small cards:** Energy value rows wrap inside the card and controls remain bounded by its width. Very small cards may require vertical scrolling. Gauges preserve SVG proportions and saved values, labels, colours and precision. Tiny displays do not replace adequately sized, readable views. Industrial housings remain unchanged.
+
+**Verification:** 517 Node and 216 Python tests plus two additional Chrome tests passed. General suites skip 51/1 tests; the new browser tests run separately. Full .193 backup: 733.23 MB plus separate app/project backup. The 0.1.314 baseline used 39 own widgets to reproduce Energy issues and check valid geometry of ten small Gauges. See final live verification below.
+
+
+**Live .193 / HA 2026.12.2:** installed and started 0.1.315. All 39 own widgets on three pages checked: ten small and ten normal Gauges plus 19 Energy variants. Separate export produced −200 W instead of −400 W; missing sources showed no false zero/shares; a 2000-W attribute became 2 kW. Battery: 60 %, 2 kW, 6 kWh, two hours; price chart with 24 own test prices including a negative price. Automatic update to 110 kWh produced 33 instead of 30 EUR without a manual refresh. Gauges handled zero, 500, unknown and 37.5 again with valid geometry; narrow cards had no horizontal overflow. Own Recorder attribute request retained the original entity ID; absent historical baselines remain unknown. Original project bytes, options and package inventory retained. Own project exported with package/history and soft-deleted; own Energy test package and ten artificial sensor states removed. One shared HA connection remains ready. No device switching, statistics migration or Core restart.
+
 ## Interactive: effects, themes and clocks {#interactive-design-314}
 
 New in **0.1.314**: the Interactive palette now has 14 widgets, including **Effects**, **Digital Clock** and **Flip Clock**. Digital and flip clocks are also Universal Element content options. Configure seconds, 12-hour format, time zone (blank: browser), text and digit-panel colour. An invalid time zone displays a dash. Clocks use the existing shared one-second service and need no HA entity.

@@ -4,6 +4,21 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Gauges et Energy : tailles, sources et injection {#gauge-energy-variants-315}
+
+Nouveau en **0.1.315** : vérification ciblée des dix Gauges et huit types Energy en quatre tailles (96 × 72, 160 × 100, 240 × 240 et 480 × 320), soit 72 cas locaux dans le navigateur. Les tests de l’éditeur complet couvrent aussi attributs, conversion automatique et identifiants HA originaux de l’historique. Aucun appareil commandé.
+
+**Injection :** sans source séparée, la valeur réseau reste signée : importation positive, injection négative. Avec une source d’injection positive séparée, seule la partie positive de l’importation réseau est utilisée et l’injection est soustraite une fois. Exemple : réseau −200 W et injection séparée 200 W donnent −200 W, pas −400 W. Une source d’injection sélectionnée mais inconnue laisse le bilan inconnu ; un vrai zéro reste zéro. Distribution et autonomie partagent le même calcul.
+
+**Sources et unités :** Energy traite lui-même attributs et conversions. Affichage et requêtes Recorder conservent les identifiants originaux des entités, sans identifiants auxiliaires internes au navigateur. Avec conversion activée, 2000 W deviennent 2 kW une seule fois. Les valeurs secondaires des nœuds respectent aussi les options de source. Les unités incompatibles restent inconnues. Aucun renommage ni migration d’entités/statistiques ; paquet Energy existant compatible.
+
+**Petites cartes :** les lignes Energy reviennent à la ligne dans la carte et les commandes restent limitées à sa largeur. Un défilement vertical peut être nécessaire. Les Gauges conservent proportions SVG, valeurs, libellés, couleurs et précision enregistrés. Une petite taille ne remplace pas une vue suffisamment grande et lisible. Boîtiers Industrial inchangés.
+
+**Vérification :** 517 tests Node et 216 Python, plus deux tests Chrome supplémentaires réussis. 51/1 tests ignorés dans les suites générales ; nouveaux tests navigateur exécutés séparément. Sauvegarde complète .193 : 733,23 Mo, plus sauvegarde séparée application/projets. La vérification initiale en 0.1.314 utilisait 39 widgets propres pour reproduire les erreurs Energy et contrôler la géométrie de dix petites Gauges. Test final ci-dessous.
+
+
+**Test réel .193 / HA 2026.12.2 :** 0.1.315 installé et démarré. Les 39 widgets propres de trois pages vérifiés : dix petites Gauges, dix normales et 19 variantes Energy. Injection séparée −200 W au lieu de −400 W, source absente sans faux zéro/parts et attribut 2000 W converti en 2 kW confirmés. Batterie : 60 %, 2 kW, 6 kWh, deux heures ; diagramme de 24 prix de test dont un négatif. Mise à jour automatique à 110 kWh donnant 33 au lieu de 30 EUR, sans actualisation manuelle. Gauges testées avec zéro, 500, inconnu puis 37,5 ; géométrie valide et aucune carte étroite ne déborde horizontalement. Requête Recorder d’attribut avec identifiant original vérifiée ; absence de référence historique laissée inconnue. Projets originaux conservés octet pour octet, options et paquets inchangés. Projet propre exporté avec paquet/historique puis supprimé de manière réversible ; paquet Energy de test et dix états artificiels retirés. Une connexion HA commune reste prête. Aucun appareil commandé, aucune migration de statistiques ni redémarrage Core.
+
 ## Interactif : effets, thèmes et horloges {#interactive-design-314}
 
 Nouveau dans **0.1.314** : la palette Interactive comporte 14 widgets, dont **Effects**, **Digital Clock** et **Flip Clock**. Les horloges numérique et à volets sont également des contenus du Universal Element. Secondes, format 12 heures, fuseau horaire (vide : navigateur), couleurs du texte et du panneau sont réglables. Un fuseau invalide affiche un tiret. Les horloges utilisent le service commun d’une seconde, sans entité HA.

@@ -4,6 +4,21 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Gauges und Energy: Größen, Quellen und Einspeisung {#gauge-energy-variants-315}
+
+Neu in **0.1.315**: gezielte Variantenprüfung aller zehn Gauges und acht Energy-Typen in vier Größen (96 × 72, 160 × 100, 240 × 240 und 480 × 320), insgesamt 72 lokale Browserfälle. Zusätzlich werden Quellen mit Attributen, automatische Einheitenumrechnung und originale HA-Verlaufs-IDs im vollständigen Editor geprüft. Keine Geräteschaltungen.
+
+**Einspeisung:** Ohne separate Einspeisequelle bleibt die Netzquelle vorzeichenbehaftet: positiver Bezug, negative Einspeisung. Bei gewählter separater positiver Einspeisequelle wird nur der positive Bezugsanteil der Netzquelle verwendet und die Einspeisung einmal abgezogen. Beispiel: Netz −200 W plus separate Einspeisung 200 W ergeben −200 W, nicht −400 W. Ist die gewählte Einspeisequelle unbekannt, bleibt die Netzbilanz unbekannt; echte Null bleibt Null. Verteilung und Autarkie nutzen dieselbe Berechnung.
+
+**Quellen und Einheiten:** Energy wertet Attribute und Umrechnungen selbst aus. Anzeige und Recorder-Anfragen behalten originale Entitäts-IDs statt browserinterner Hilfs-IDs. 2000 W werden bei aktivierter Umrechnung nach kW einmal zu 2 kW. Auch Zweitwerte an Verteilungsknoten berücksichtigen die Quellenoptionen. Unvereinbare Einheiten bleiben unbekannt. Keine Entitäten oder Statistiken werden umbenannt oder migriert; das vorhandene Energy-Paket bleibt verwendbar.
+
+**Kleine Karten:** Energy-Wertzeilen umbrechen innerhalb ihrer Karte; Bedienelemente bleiben auf die Kartenbreite begrenzt. Bei sehr kleinen Karten kann vertikales Scrollen nötig sein. Gauges behalten ihre SVG-Proportionen und gespeicherten Werte, Beschriftungen, Farben und Präzision. Kleine Anzeigen sind kein Ersatz für ausreichend große, gut lesbare Ansichten. Industrial-Gehäuse bleiben unverändert.
+
+**Prüfstand:** 517 Node- und 216 Python-Tests sowie zwei zusätzliche Chrome-Tests erfolgreich. Die allgemeinen Läufe überspringen 51/1 Tests; die neuen Browsertests werden separat ausgeführt. Vollsicherung auf .193: 733,23 MB plus separate App-/Projektsicherung. Die Energy-Fehler wurden zunächst in 0.1.314 mit 39 eigenen Widgets reproduziert; zehn kleine Gauges zeigten dabei keine ungültige Geometrie. Abschlusstest siehe unten.
+
+
+**Live-Test .193 / HA 2026.12.2:** 0.1.315 installiert und gestartet. Alle 39 eigenen Widgets auf drei Seiten geprüft: zehn kleine und zehn normale Gauges sowie 19 Energy-Varianten. Separate Einspeisung −200 W statt −400 W, unbekannte Quelle ohne falsche Null/Anteile und 2000-W-Attribut als 2 kW bestätigt. Batterie: 60 %, 2 kW, 6 kWh, zwei Stunden; Preisdiagramm mit 24 eigenen Testpreisen einschließlich negativem Preis. Automatische Änderung auf 110 kWh ergab 33 statt 30 EUR; kein manueller Neuabruf. Gauges mit Null, 500, unbekannt und wieder 37,5 ohne ungültige Geometrie; schmale Karten ohne horizontalen Überlauf. Eigene Recorder-Attributabfrage mit originaler Entitäts-ID bestätigt; fehlende historische Ausgangswerte bleiben unbekannt. Originalprojekte bytegenau, Optionen und Paketbestand erhalten. Eigenes Projekt samt Paket/Verlauf exportiert und wiederherstellbar gelöscht, eigenes Energy-Testpaket sowie zehn künstliche Sensorzustände entfernt. Eine gemeinsame HA-Verbindung bleibt bereit. Keine Geräteschaltungen, keine Statistikmigration und kein Core-Neustart.
+
 ## Interaktiv: Effekte, Themes und Uhren {#interactive-design-314}
 
 Neu in **0.1.314**: Die Interaktiv-Palette enthält nun 14 Widgets, darunter **Effects**, **Digital Clock** und **Flip Clock**. Digital- und Flip-Uhr sind auch als Inhalt des Universal Elements verfügbar. Sekunden, 12-Stunden-Format, Zeitzone (leer: Browser), Text- und Ziffernfeldfarbe sind einstellbar. Eine ungültige Zeitzone zeigt einen Gedankenstrich. Die Uhren nutzen den vorhandenen gemeinsamen Sekundentakt und benötigen keine HA-Entität.

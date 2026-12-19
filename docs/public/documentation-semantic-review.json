@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
+      "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "5c75ac74583c178523efba837b71ede3191b5a1509f456afa44e11a28c3afa2e",
-      "target_sha256": "622e106cd087f637bdb965a23898436ee4b65bd9c99088eebff641fb49fc1cff"
+      "source_sha256": "cf1da18c3cf22335ee84ab7d9252da62d1665a8a257e4d31f1264413e5929ae0",
+      "target_sha256": "337337640f2fadaa8d73a03a1425cc4a424d6dd93f3950b5f331e29334495bc3"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
+      "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "5c75ac74583c178523efba837b71ede3191b5a1509f456afa44e11a28c3afa2e",
-      "target_sha256": "c19a07516dca270386ed13c0b668c1b9e90fe66782727633580e99b7a3030b5c"
+      "source_sha256": "cf1da18c3cf22335ee84ab7d9252da62d1665a8a257e4d31f1264413e5929ae0",
+      "target_sha256": "b53be16fabd3c1f48b0aef1db13608530f894fcc85d5b2930e9ef9f66990aed2"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
+      "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "43d29d6a3d57e5feb1270952d3040117802b670ec064ee988276e73366c0eb5a",
-      "target_sha256": "7e392e8ebcd928584ea8582c16700d0248a308fe75f5b999b57feb607b3f7a75"
+      "source_sha256": "7f014573fb8d1c41973e1e303a287f7de44e2c10b1b0218c6769d59fbab1d5a0",
+      "target_sha256": "77846b23ea9655e70b1194387670c812fb88cf8f8e52a6a14d687d292f87af7b"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-19",
-      "assessment": "Compared DE/EN/FR original bounded CSS effects, optional frames, digital/flip clocks and five copied project style themes. 513 Node/216 Python and three isolated Chrome tests passed, including full editor/runtime, 14 palette previews and widget-locale regression. Live .193 HA2026.12.2 backup 733.11 MB, install/start, 16 own widgets, shared ticking, synthetic entity gate on/off/on, saved/reloaded theme copies, DE/EN/FR and original bytes/options/package inventory preserved. Own project exported with history and soft-deleted; artificial entity removed. No device switching/Core restart.",
+      "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "43d29d6a3d57e5feb1270952d3040117802b670ec064ee988276e73366c0eb5a",
-      "target_sha256": "99af9a676ce8b779f6f95d2e90418ad501eb6b531cc091f718a806f786fbe398"
+      "source_sha256": "7f014573fb8d1c41973e1e303a287f7de44e2c10b1b0218c6769d59fbab1d5a0",
+      "target_sha256": "6621bb439582d6d2c51fb70a9b48683c08554c6ade69613ea5a8a2bd972e02de"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
