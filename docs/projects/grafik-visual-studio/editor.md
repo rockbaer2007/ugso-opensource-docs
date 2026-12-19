@@ -4,6 +4,19 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Technic-Textzeilen, Material-Texteingaben und Gauge-Details {#widget-details-313}
+
+Neu in **0.1.313**: Technic **1.6.2** ergänzt den Werttyp `text` in Raum und Statusliste. Text-Präfix und Text-Suffix werden unverändert angefügt; Zahlenfolgen wie `00123`, Leerzeichen und Sonderzeichen bleiben Text. `unknown`/`unavailable` bleiben unbekannt. Bool-Zeilen erkennen ON/OFF auch in Großschreibung. Bisherige Felder, Standardwerte und Reihenfolgen sind beim Paketupdate erhalten; neue Felder werden angehängt. Bereits installierte Technic-Pakete bei Bedarf zusätzlich über die Paketverwaltung aktualisieren.
+
+Bei Material bestimmt die Zielentität den Datentyp. `input_text`/`text` behalten Zeichenfolgen auch bei gewählter Zahlentastatur; es wird kein `00123` zu `123` oder `1e3` zu `1000`. Zahlenziele akzeptieren weiterhin Dezimalzahlen und echte Null, leere Eingaben werden nicht zu Null. Browservalidierung und serverseitige Textlängenprüfung bleiben wirksam. Schreibschutz und Berechtigungen bleiben erhalten. Das externe Material-Paket benötigt dafür keine neue Version.
+
+Gauges erhalten die zunächst deaktivierte Gruppe **Beschriftungsdetails**. Nach Aktivierung sind Bezeichnungsfarbe, mehrzeilige Bezeichnung, bei Instrumenten mit Haupteinheit eine eigene Einheitsfarbe und bei numerischen Skalen separate Skalen-Nachkommastellen verfügbar. Unpassende Optionen erscheinen nicht. Wert-Nachkommastellen bleiben getrennt. Ring-Bezeichnungen unterstützen bis zu fünf SVG-Textzeilen. Ohne Aktivierung bleibt die bisherige Darstellung unverändert; Industrial-Gehäuse bleiben unverändert.
+
+**Prüfstand:** 508 Node-Tests und 216 Python-Tests erfolgreich, zusätzlich ein isolierter Test im echten Chrome-Browser. 47/1 Tests in den allgemeinen Läufen übersprungen; der neue Browsertest wurde separat ausgeführt. Live-Test siehe unten. Keine Geräteschaltung in lokalen Tests.
+
+
+**Live-Test:** 0.1.313 nach Vollsicherung (732,94 MB) auf .193 / HA 2026.12.2 aktualisiert und gestartet. Eigenes Projekt mit Raum, Statusliste, Material-Eingabe und zwei Vergleichs-Gauges geprüft: `00123` und `1e3` über die echte HA-Texthelfer-Aktion unverändert geschrieben und automatisch in beiden Technic-Anzeigen aktualisiert; ON erkannt. Eigene Einheitsfarbe, mehrzeiliger Text und separate Skalenpräzision bestätigt, deaktivierte Gruppe unverändert. Editor-Optionen und Speicherung geprüft, keine JS-Konsolenfehler. Originalprojekt bytegleich, Optionen/Startschalter erhalten, zwei Testpakete entfernt und Projekt exportiert/wiederherstellbar entfernt. Eine gemeinsame HA-Verbindung; keine Geräteschaltung, kein Core-Neustart. Leere/ungültige Zahlen, Textlängen und weitere Eingabevarianten lokal geprüft; keine vollständige Prüfung aller Widgetoptionen.
+
 ## Widget-Fehlerisolierung und projektweite Dienste {#runtime-health}
 
 ### Widget-Fehlerisolierung

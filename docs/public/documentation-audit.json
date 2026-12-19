@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "94300ce2bf55fcc486b645911204b3ee7dd7b0b50ad4c32465af5826c7e19907",
-          "words": 8278,
-          "headings": 33,
+          "sha256": "44976bf32094535b5d1638fafe5b0d1503a778805db6959a68ab04e336905f47",
+          "words": 8616,
+          "headings": 34,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6781,10 +6781,12 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.10.0",
+            "1.6.2",
             "2026.12.2"
           ],
           "unresolved_local_references": []
@@ -6792,9 +6794,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "ef9a5072644e1d0c5632e1358d05e558e20f7568d797e7e3a5e12af0a4acf117",
-          "words": 8354,
-          "headings": 33,
+          "sha256": "b171b8d1dc47e4898296cef87edbbab7544f6efbc7dc6b2dbc49b027e54eec4f",
+          "words": 8725,
+          "headings": 34,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6826,10 +6828,12 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.10.0",
+            "1.6.2",
             "2026.12.2"
           ],
           "unresolved_local_references": [],
@@ -6843,21 +6847,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "9e2f210dafa5d9e69fb3ac59ab1c671004273821e08f7cd48e380c8fe0090dfd",
-          "words": 10026,
-          "headings": 33,
+          "sha256": "3b2cf9c33c1dd09711c4eb313b62676dbd978c5535748b977ad3173698adff1b",
+          "words": 10397,
+          "headings": 34,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6889,10 +6893,12 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.10.0",
+            "1.6.2",
             "2026.12.2"
           ],
           "unresolved_local_references": [],
@@ -6906,13 +6912,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated."
           }
         }
       }
@@ -7086,8 +7092,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "9f0658419d278fde6c68b0d2a2fa7a3f10d9906dd14f6f43774d9b58a1ebec8c",
-          "words": 3544,
+          "sha256": "f79ee8f446856deec28287c5cd45d8d2a560d45f1ce44e6743cda54ac33770ef",
+          "words": 3563,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7129,6 +7135,7 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7140,8 +7147,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "2a9c10498b506c739014f3b91646259ecd5415c98171fb7e429fae555cc6f741",
-          "words": 3671,
+          "sha256": "7d48690bf93296db8627ac04c9cbe43c8ec3a876eb017227298a7b4418ee8dd5",
+          "words": 3692,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7183,6 +7190,7 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7200,20 +7208,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "590092434acdd0eb9ae061aca7a11a757f30781c786446ac5dc9cfa472bf9d7b",
-          "words": 5070,
+          "sha256": "9111d4721abec66e6560aae1438e54aa4106812c15c3e45c8c71554107c93e4b",
+          "words": 5090,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7255,6 +7263,7 @@
             "0.1.310",
             "0.1.311",
             "0.1.312",
+            "0.1.313",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7272,13 +7281,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved.",
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR per-widget initialization/source/presentation/render/clock boundaries, manual retry and non-destructive unknown-package saving, bounded diagnostics, trusted project/browser-tab services, disposal/late failures and page persistence. Live .193 HA2026.12.2 evidence: 192 types/14sets, two fault cases, automatic21.5→42.7, save/locales/repaired reload, one shared HA connection, original bytes/options/packages preserved and recoverable fixture cleanup. Async service failures locally simulated; physical tablet sleep and exhaustive hardware/options excluded. Pinned upstream review separates releases/development and actual Material Design reference. Next point15; existing sections preserved."
+            "assessment": "Compared DE/EN/FR additive Technic 1.6.2 literal rows/prefix/suffix and ON/OFF handling; Material text typing, leading zeros, blank numbers and lengths; optional gauge labels/unit colours/scale precision and preserved Industrial. 508 Node/216 Python tests and isolated Chrome passed. Live .193 HA2026.12.2 full backup/update/start, true helper writes 00123/1e3, automatic rows, gauge enabled/disabled controls, editor save and original bytes/options/package inventory preserved. No hardware actions; additional validation variants locally simulated."
           }
         }
       }

@@ -4,6 +4,22 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Technic text rows, Material text input and gauge details {#widget-details-313}
+
+New in **0.1.313**: Technic **1.6.2** adds `text` rows to room/status lists, with literal prefixes/suffixes. Leading zeros, whitespace and accents remain text; unknown/unavailable stay unknown. Boolean rows accept uppercase ON/OFF. Existing defaults, fields and their ordering are preserved; new fields are appended. Update an already installed Technic package separately through package management when needed.
+
+Material uses the target entity domain to determine the write type. `input_text`/`text` retain strings even with a numeric keyboard: `00123` and `1e3` are not coerced. Numeric targets still accept decimals and zero; blank input never becomes zero. Browser validation, server-side text-length limits, read-only settings and permissions remain enforced. The external Material package needs no version change.
+
+The optional **Label details** gauge group defaults to disabled. Enable it for label colour/multiline labels, a separate main-unit colour where applicable and independent numeric scale precision. Irrelevant options are hidden; value precision stays separate. Ring captions support up to five SVG text lines. Existing rendering and Industrial housings remain unchanged when disabled.
+
+**Verification:** 508 Node and 216 Python tests passed, plus one isolated real-Chrome test. General suites skipped 47/1 tests; the new browser test ran separately. See live verification below. No device actions in local tests.
+
+
+**Live verification:** Production 0.1.313 updated/started on .193 / HA 2026.12.2 after a full 732.94 MB backup. Own room/status-list, Material input and two gauge controls verified. Literal values 00123 and 1e3 were sent through the real HA text-helper service and appeared automatically in both Technic displays; uppercase ON, separate unit colour, multiline caption, independent scale precision and disabled-group legacy rendering passed. Editor options/save passed without JS console errors. Original project bytes/options/start flags preserved; two test packages removed, own project exported/recoverably deleted. One shared HA connection; no device switching or Core restart. Blank/invalid numeric writes, text limits and further input variants were tested locally; no exhaustive option claim.
+
+Literal technical examples: `00123`, `00123`, `unknown`, `unavailable`, `123`, `1e3`, `1000`, `Strg+Z`, `Strg+Y`, `Strg+Umschalt+Z`, `⌘+Umschalt+Z`, `Strg+Umschalt`, `Umschalt`, `Strg`, `Strg`, `Strg+X/C/V`.
+
+
 ## Widget error isolation and project-wide services {#runtime-health}
 
 ### Widget error isolation

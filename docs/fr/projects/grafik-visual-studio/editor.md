@@ -4,6 +4,24 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Lignes Technic, saisie Material et détails des jauges {#widget-details-313}
+
+Nouveau en **0.1.313** : Technic **1.6.2** ajoute les lignes `text` dans les pièces/listes, avec préfixe et suffixe littéraux. Zéros initiaux, espaces et accents sont conservés ; unknown/unavailable restent inconnus. Les booléens acceptent ON/OFF en majuscules. Valeurs par défaut, champs et ordre existants sont conservés ; les nouveaux champs sont ajoutés à la fin. Mettre à jour séparément un paquet Technic déjà installé si nécessaire.
+
+Le domaine de l’entité cible détermine le type envoyé par Material. `input_text`/`text` gardent les chaînes même avec un clavier numérique : `00123` et `1e3` ne sont pas convertis. Les cibles numériques acceptent décimales/zéro ; une saisie vide ne devient pas zéro. Validation du navigateur, limites de longueur côté serveur, lecture seule et droits sont conservés. Le paquet Material externe ne nécessite pas de nouvelle version.
+
+Le groupe facultatif **Détails des libellés** est désactivé par défaut. Il propose couleur/libellé multiligne, couleur de l’unité principale et décimales de l’échelle selon l’instrument. Les options sans effet sont masquées ; la précision de la valeur reste distincte. Les anneaux acceptent cinq lignes SVG. Présentation existante et boîtiers Industrial conservés.
+
+**Vérification :** 508 tests Node et 216 Python réussis, plus un test isolé dans Chrome réel. 47/1 ignorés dans les suites générales ; nouveau test navigateur exécuté séparément. Test réel ci-dessous. Aucun appareil commandé localement.
+
+
+Exemples : `unknown`, `unavailable`, `00123` reste du texte, sans conversion en `123` ; pas de conversion en `1000`.
+
+**Test réel :** 0.1.313 mis à jour/démarré sur .193 / HA 2026.12.2 après sauvegarde complète (732,94 Mo). Projet de test : pièce/liste, saisie Material et deux jauges. Les valeurs 00123 et 1e3 sont écrites sans conversion via le service HA du champ texte puis actualisées automatiquement dans les deux affichages Technic. ON majuscule, couleur de l’unité, libellé multiligne, précision de l’échelle et groupe désactivé vérifiés. Options/enregistrement contrôlés sans erreur JS. Projet original identique octet par octet, options/démarrage conservés ; deux paquets retirés, projet exporté/supprimé de façon récupérable. Une connexion HA ; aucun appareil commandé ni Core redémarré. Nombres invalides/vides, longueurs et autres variantes testés localement ; pas de test exhaustif.
+
+Exemples techniques littéraux : `00123`, `1e3`.
+
+
 ## Isolation des widgets et services du projet {#runtime-health}
 
 ### Isolation des erreurs des widgets
