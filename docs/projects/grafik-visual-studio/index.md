@@ -5,6 +5,9 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.320 — Tabellen-Zellbedingungen.** [DE/EN/FR](./editor#table-cells-320)
+
+
 **0.1.319 — HA Input / Segment Clock.** [DE/EN/FR](./editor#input-segment-319)
 
 

@@ -6661,15 +6661,16 @@
         "de": {
           "path": "projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "d2ad11bd2d585ff6d090e099046697ed712aea5dd701fa0cf61117d21e8dd2cd",
-          "words": 1875,
-          "headings": 9,
+          "sha256": "57db56075db6779097593c66942cc2101ba9881501ad34b69d23c86bb549add2",
+          "words": 2287,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6682,15 +6683,16 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "b1c5c5254b2f183f5242f066fcf955d91effffb52699f6c1835412fab7723552",
-          "words": 1956,
-          "headings": 9,
+          "sha256": "599e4b22bb2ff2170d71ff6b48c633580e205a95180bacbc722ee87e3efb8edc",
+          "words": 2389,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6709,27 +6711,28 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "6e34f4b78adff391d34b5adaf202a8f6b6160dd6cb984a85a57bd2c3ed42aca2",
-          "words": 2087,
-          "headings": 9,
+          "sha256": "2fb4f7c51c323dc45cf9c5ed38da59092abe6447fd8e116f8734ec892b6dfab1",
+          "words": 2524,
+          "headings": 10,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6748,13 +6751,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         }
       }
@@ -6765,9 +6768,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "fb593feae96021eeaa506583c19ffe49b36ed9d34e8790706b189c906cdaee07",
-          "words": 11040,
-          "headings": 40,
+          "sha256": "f91f35c23f0443466da7ec33fa57b96d888d2aa54c218f8c3f970e38912a7913",
+          "words": 11452,
+          "headings": 41,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6806,6 +6809,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6821,9 +6825,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "dbfd101496b20e28bb1ed1e118d4ec25b743669b03f94815262a92ce208c95e9",
-          "words": 11268,
-          "headings": 40,
+          "sha256": "3057e56a6b401bc7f24386f9ac8cb4d2cb91859ce5e9018c0dea92c2221d7f06",
+          "words": 11701,
+          "headings": 41,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6862,6 +6866,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6883,21 +6888,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "b5f1b92fcb97c56d11ca643d21261cce0f967d93c6c20091969189409d5777cd",
-          "words": 13103,
-          "headings": 40,
+          "sha256": "09cb35aa2822bb6c378c26ab8db07ec8d6c8e7a9d679af96ec95eff69f0a9ff0",
+          "words": 13540,
+          "headings": 41,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6936,6 +6941,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6957,13 +6963,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         }
       }
@@ -7137,8 +7143,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "43c0d6b846e4a94cb7ae485dd750e68adb5fc74c23dc2eeb38126c42e5b3b4c0",
-          "words": 3665,
+          "sha256": "ca1d9a2cbe1020f650243d538daf3e1cb664e94f7764c8c4e025fe74cffebea6",
+          "words": 3677,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7187,6 +7193,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7198,8 +7205,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "b91739b8d0bfb6d21078f4fb23cdc6d20974115581a4b0369fdedf952b90a9d3",
-          "words": 3798,
+          "sha256": "cf7730a67f9fd7b02daf9bb6406fb9742844a4533ed44bf167ef2a0d2483d7e2",
+          "words": 3811,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7248,6 +7255,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7265,20 +7273,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "baf6c1e51356c3e96b8c367ef95293f7e2f638629f9d8604388dddd11bb9d919",
-          "words": 5192,
+          "sha256": "b457569c90476d6b5e00998ec0d399ca66dd1509c1750ae5f2ece865822cbf1d",
+          "words": 5207,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7327,6 +7335,7 @@
             "0.1.317",
             "0.1.318",
             "0.1.319",
+            "0.1.320",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7344,13 +7353,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
+            "assessment": "Compared DE/EN/FR cell condition enablement, source/target resolution, numeric versus scalar comparisons, later-property and cell-over-row precedence, HA updates, limits and preserved legacy behaviour. Local and native test evidence, backup and cleanup aligned."
           }
         }
       }

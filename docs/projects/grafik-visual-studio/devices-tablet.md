@@ -5,6 +5,21 @@ description: Geräte-Kacheln, Grundriss-Marker, Tablet-Rückkehr und Paketfähig
 
 # Geräte und Tablet
 
+## Tabellen-Zellbedingungen {#table-cells-320}
+
+Neu in **0.1.320**: In der **Tabelle** des Interaktiv-Sets die Gruppe **Zellbedingungen** aktivieren und **Anzahl Zellbedingungen** einstellen (0–20). Neue und vorhandene Tabellen bleiben zunächst ohne Zellbedingungen. Pro Regel Prüfspalte, Vergleichsoperator, Vergleichswert, optionale Zielspalte, Textfarbe und Hintergrundfarbe/Verlauf festlegen. Leere Zielspalte bedeutet die Prüfspalte selbst. Leere Farben überschreiben nichts. Keine Änderung an der bisherigen Basis-Tabelle.
+
+Spalten über ihren Schlüssel oder einen Index ab 0 ansprechen. Der Index folgt der konfigurierten Spaltenreihenfolge einschließlich ausgeblendeter Spalten; bei automatischen Spalten ihrer ermittelten Reihenfolge. Ein vorhandener Spaltenschlüssel hat Vorrang vor einem gleichlautenden Index. Ausgeblendete Spalten und nicht angezeigte JSON-Felder können Prüfwerte liefern; ein explizites Ziel muss eine konfigurierte Spalte sein. Formeln werden vor der Anzeigeformatierung ausgewertet. Fehlende Prüf-/Zielspalten werden übersprungen.
+
+**Gleich/Ungleich** vergleichen numerische Werte numerisch, sonst skalaren Text bzw. Boolean als Text (`true`/`false`). **Größer/Kleiner/Größer gleich/Kleiner gleich** benötigen auf beiden Seiten endliche Zahlen; leere Werte, fehlende Werte und `unknown`/`unavailable` erfüllen keine numerische Schwelle. Diese Texte lassen sich ausdrücklich auf Gleichheit prüfen. Keine Skriptausführung und kein HTML aus Tabellenwerten. Farben dürfen keine externen Ressourcen laden.
+
+**Alle passenden Zellregeln gelten.** Eine spätere Regel überschreibt nur ihre ausgefüllte Farbeigenschaft. Zelltext und Zellhintergrund haben Vorrang vor Zeilenfarben; die bisherige erste passende Zeilenregel bleibt unverändert. Die Farbe folgt dem Datensatz bei Sortierung, Filtern und Seitenwechsel. Beispiel: `power >= 80` färbt nur die Leistungszelle; `status = error` kann die Leistungszelle zusätzlich hinterlegen. Bei neuen HA-Attributdaten werden die Regeln automatisch neu ausgewertet, über die vorhandene gemeinsame HA-Verbindung.
+
+**Originalvergleich:** [Inventwo v3.4.2 / Quellstand 7b3ae20f](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da), `docs/en/widgets/table-widget.md` und `src-widgets/src/InventwoWidgetTable.tsx`. Aktueller Entwicklungsstand, eigenständige HA-Anpassung; keine Zusage vollständiger vis-1-Migration. Zusätzliche HA-Regel: nicht verfügbare Zustände lösen keine numerische Schwelle aus. Keine neuen Timer, Schreibrechte oder Geräteschaltungen. Standard-CSS-Gruppen, Stilvorlagen, Industrial und Projekte bleiben erhalten.
+
+**Prüfstand:** 546 Node-/225 Python-Tests erfolgreich (56/1 übersprungen). Separater Chrome-Test DE/EN/FR: Editor, Aktivieren/Deaktivieren, Speichern/Neuladen, versteckte Prüfspalte, Regelvorrang, automatische HA-Attributänderung, Sortierung, Filter, Seitenwechsel und 390 × 844. Native .193 / HA 2026.12.2 mit fünf eigenen Tabellen: HA-Testattribut 150 → 20 automatisch übernommen, Schwellenfarbe entfernt und Status-Hintergrund erhalten; Formelspalte, automatische Spalten, deaktivierte Zellregeln und ungültiges JSON geprüft. Vollsicherung 734,50 MB plus App-/Projektsicherung. Originalprojekt bytegenau, Optionen, Paketbestand und Core erhalten; eigene Projekte exportiert/bereinigt, temporärer HA-Testzustand entfernt und 404 bestätigt. Keine Geräte geschaltet; .197 unverändert.
+
+
 ## HA Input und Segment-Uhr {#input-segment-319}
 
 Neu in **0.1.319** im Set **Interaktiv**: **HA Input** für Text, Zahl, Uhrzeit, Datum sowie Datum und Uhrzeit. Entität auswählen und Schreibschutz bewusst aufheben: Text verwendet `input_text`, Zahlen `input_number`, Kalenderwerte `input_datetime` mit passenden `has_date`/`has_time`-Fähigkeiten. Neue Widgets sind zunächst schreibgeschützt. Ohne Entität bleiben Eingaben lokale Runtime-Testwerte.

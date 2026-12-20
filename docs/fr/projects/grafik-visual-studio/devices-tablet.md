@@ -5,6 +5,21 @@ description: Tuiles, marqueurs sur plan, retour de tablette et capacités des pa
 
 # Appareils et tablette
 
+## Conditions des cellules de tableau {#table-cells-320}
+
+Nouveau dans **0.1.320** : activer **Conditions des cellules** dans le **Tableau** interactif, puis définir **Nombre de conditions de cellule** (0–20). Tableaux nouveaux et existants sans conditions par défaut. Chaque règle définit colonne vérifiée, opérateur/valeur de comparaison, colonne cible facultative, couleur du texte et fond/dégradé. Cible vide : colonne vérifiée. Une couleur vide ne remplace rien. Tableau de base existant inchangé.
+
+Colonnes par clé ou indice à partir de 0. Indices selon l’ordre configuré, colonnes masquées comprises, ou ordre détecté en mode automatique. Une clé existante prime sur un indice identique. Colonnes masquées et champs JSON non affichés peuvent fournir la valeur vérifiée ; une cible explicite doit correspondre à une colonne configurée. Formules évaluées avant formatage. Colonnes vérifiées/cibles absentes ignorées.
+
+**Égal/Différent** comparent les nombres numériquement, sinon le texte scalaire ou booléen comme texte (`true`/`false`). **Supérieur/Inférieur/Supérieur ou égal/Inférieur ou égal** exigent des nombres finis des deux côtés ; valeurs vides, absentes et `unknown`/`unavailable` ne satisfont aucun seuil numérique. Ces textes peuvent être vérifiés explicitement par égalité. Aucun script exécuté ni HTML provenant des valeurs. Les couleurs ne chargent aucune ressource externe.
+
+**Toutes les règles de cellule correspondantes s’appliquent.** Une règle ultérieure remplace seulement sa propriété de couleur non vide. Texte/fond de cellule prioritaires sur couleurs de ligne ; première règle de ligne correspondante inchangée. Couleurs liées aux données après tri, filtrage et pagination. Exemple : `power >= 80` colore la cellule de puissance ; `status = error` peut ajouter son fond. Nouvelles données d’attribut HA : réévaluation automatique via la connexion HA partagée existante.
+
+**Comparaison originale :** [Inventwo v3.4.2 / source 7b3ae20f](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da), `docs/en/widgets/table-widget.md` et `src-widgets/src/InventwoWidgetTable.tsx`. Source de développement actuelle, adaptation HA indépendante ; migration vis-1 complète non promise. Règle HA supplémentaire : états indisponibles exclus des seuils numériques. Aucun nouveau minuteur, droit d’écriture ou commande d’appareil. Groupes CSS, styles, Industrial et projets conservés.
+
+**Vérification :** 546 tests Node/225 Python réussis (56/1 ignorés). Test Chrome DE/EN/FR : éditeur, activation/désactivation, enregistrement/rechargement, colonne masquée, priorité, actualisation automatique d’attribut HA, tri, filtres, pagination et 390 × 844. Test natif .193 / HA 2026.12.2 avec cinq tableaux propres : attribut HA 150 → 20 actualisé automatiquement, couleur de seuil retirée et fond de statut conservé ; formules, colonnes automatiques, règles désactivées et JSON invalide vérifiés. Sauvegarde complète 734,50 Mo plus application/projets. Projet initial identique, options, paquets et Core conservés ; essais exportés/nettoyés, état HA temporaire supprimé avec 404 confirmé. Aucun appareil commandé ; .197 inchangé.
+
+
 ## HA Input et horloge à segments {#input-segment-319}
 
 Nouveau dans **0.1.319**, ensemble **Interactif** : **HA Input** accepte texte, nombre, heure, date et date/heure. Choisir une entité puis désactiver volontairement la lecture seule : `input_text` pour le texte, `input_number` pour les nombres et `input_datetime` avec capacités `has_date`/`has_time` adaptées. Les nouveaux widgets sont en lecture seule par défaut. Sans entité, les valeurs restent des essais locaux du runtime.

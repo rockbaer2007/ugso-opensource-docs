@@ -5,6 +5,9 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**0.1.320 — Conditions des cellules de tableau.** [DE/EN/FR](./editor#table-cells-320)
+
+
 **0.1.319 — HA Input / Segment Clock.** [DE/EN/FR](./editor#input-segment-319)
 
 

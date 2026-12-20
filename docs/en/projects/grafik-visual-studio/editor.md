@@ -4,6 +4,21 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Table cell conditions {#table-cells-320}
+
+New in **0.1.320**: Enable **Cell conditions** in the Interactive **Table** and set **Number of cell conditions** (0–20). New and existing tables default to no cell conditions. Each rule has a checked column, comparison operator/value, optional target column, text colour and background colour/gradient. Empty target means the checked column. Empty colours do not override anything. The existing Basic table is unchanged.
+
+Address columns by key or index from 0. Indices follow configured column order including hidden columns, or inferred order for automatic columns. An existing column key takes precedence over an identical index. Hidden columns and undisplayed JSON fields can supply checked values; an explicit target must resolve to a configured column. Formula values are evaluated before display formatting. Missing checked/target columns are skipped.
+
+**Equal/Not equal** compare numeric values numerically, otherwise scalar text or Boolean as text (`true`/`false`). **Greater/Less/Greater equal/Less equal** require finite numbers on both sides; empty, missing and `unknown`/`unavailable` values never satisfy numeric thresholds. These texts can be checked explicitly for equality. No script execution or HTML from table values. Colours cannot load external resources.
+
+**All matching cell rules apply.** Later rules replace only their nonempty colour property. Cell text/background override row colours; existing first-match row rules stay unchanged. Colours follow records through sorting, filtering and pagination. Example: `power >= 80` colours the power cell; `status = error` can additionally give that cell a background. New HA attribute data automatically reevaluates rules through the existing shared HA connection.
+
+**Original comparison:** [Inventwo v3.4.2 / source 7b3ae20f](https://github.com/inventwo/ioBroker.vis-2-widgets-inventwo/tree/7b3ae20f9deb210c69d15854d3d4a57ceb5b42da), `docs/en/widgets/table-widget.md` and `src-widgets/src/InventwoWidgetTable.tsx`. Current development source, independent HA adaptation; no promise of complete vis-1 migration. Additional HA rule: unavailable states never satisfy numeric thresholds. No new timers, write permissions or device commands. Standard CSS groups, style templates, Industrial and projects preserved.
+
+**Verification:** 546 Node/225 Python tests passed (56/1 skipped). Separate Chrome test DE/EN/FR: editor, enable/disable, save/reload, hidden checked column, precedence, automatic HA attribute update, sorting, filters, pagination and 390 × 844. Native .193 / HA 2026.12.2 with five own tables: HA test attribute 150 → 20 updated automatically, threshold colour removed while status background persisted; formula/automatic columns, disabled cell rules and invalid JSON checked. Full backup 734.50 MB plus app/project backup. Original project byte-for-byte, options, packages and Core preserved; own projects exported/cleaned up, temporary HA test state removed and 404 confirmed. No device switching; .197 unchanged.
+
+
 ## HA Input and segment clock {#input-segment-319}
 
 New in **0.1.319**, **Interactive** set: **HA Input** supports text, number, time, date and date/time. Select an entity and deliberately disable read-only: text uses `input_text`, numbers `input_number`, calendar values `input_datetime` with matching `has_date`/`has_time` capabilities. New widgets default to read-only. Without an entity, values remain local runtime test values.
