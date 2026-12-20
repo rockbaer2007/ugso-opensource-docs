@@ -4,6 +4,26 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Lecteur multimédia : lecture aléatoire, répétition et album {#media-player-317}
+
+Nouveau dans **0.1.317**, pour les types intégrés `device-media-tile` et `device-media-floorplan`. Les widgets existants conservent leur présentation ; aucune migration automatique de projet ni paquet supplémentaire. Les boîtiers Industrial restent inchangés.
+
+Deux groupes supplémentaires de l’onglet WIDGET sont initialement désactivés :
+
+- **Extensions du lecteur multimédia** (`mediaExtrasEnabled`) : masquer Arrêter si nécessaire, ajouter Lecture aléatoire et Répétition, afficher séparément titre du média, interprète et album. Sans ce groupe, Arrêter reste visible comme auparavant si l’appareil le permet.
+- **Tailles du lecteur multimédia** (`mediaSizesEnabled`) : polices titre/interprète/album de 8 à 64 px, hauteur des commandes de 24 à 80 px et texte des commandes de 10 à 32 px. Les valeurs vides héritent du style précédent. Les valeurs importées sont bornées pour l’affichage ; positions et dimensions des widgets restent inchangées.
+
+**Commandes HA :** Lecture aléatoire utilise `media_player.shuffle_set` avec un vrai booléen ; Répétition utilise `media_player.repeat_set` avec `off`, `one` ou `all`. Les libellés sont traduits, les valeurs techniques restent stables. Interface et serveur revérifient domaine de l’entité, disponibilité et capacités HA (`SHUFFLE_SET` 32768, `REPEAT_SET` 262144). Les commandes non prises en charge sont masquées. Un état aléatoire inconnu désactive le basculement ; Répétition indique d’abord un état inconnu et n’envoie qu’après un choix valide explicite.
+
+L’éditeur et Lecture seule n’envoient aucune commande. Les entrées restent désactivées pendant une requête ; aucune relance automatique ni modification optimiste de l’état HA. Une erreur est signalée ; un nouvel essai volontaire reste possible. Les droits existants côté serveur restent effectifs.
+
+**Informations :** `media_title`, `media_artist` avec repli sur `media_album_artist`, et `media_album_name` sont affichés comme texte. Les seuls changements d’attributs actualisent l’affichage même si l’état de lecture reste identique. Les informations vides ou indisponibles sont masquées. Les marqueurs du plan présentent ces informations dans la fenêtre. Les textes longs reviennent à la ligne et les petites tuiles peuvent défiler verticalement. Les nouvelles commandes suivent le thème de l’application ; entités, couleurs, actions et tailles enregistrées sont conservées.
+
+**Comparaison originale :** [VIS-2 README](https://github.com/ioBroker/ioBroker.vis-2/blob/06b5e8d1e83aa182386fe8eae8011b7a1efe90c0/README.md#L438) et `packages/iobroker.vis-2/src-vis/src/Vis/Widgets/Standard/devices/mediaDevice.tsx`, vérifiés le 20 décembre 2026. Master actuel 06b5e8d1e83aa182386fe8eae8011b7a1efe90c0, dernière version v2.20.19. Les changements du lecteur issus de #757 restent WORK IN PROGRESS. Réalisation HA originale sans code VIS-2 copié ; aucune équivalence complète ou pixel par pixel annoncée.
+
+**Vérification :** 531 tests Node/220 Python réussis, 53/1 ignorés dans les suites générales ; test Chrome séparé DE/EN/FR : éditeur/runtime, anciens widgets, changements d’attributs, commandes typées avec réponses locales de test, perte de capacités, valeurs inconnues, erreur/nouvel essai, fenêtre du plan, 96 × 72 et 390 × 844, thèmes clair/sombre. Aucun appareil commandé. Sauvegarde complète récente sur .193 : 733,96 Mo et copie séparée projets/options. Testé sur .193 / HA 2026.12.2 avec dix widgets propres et quatre états multimédias temporaires : enregistrement/rechargement, tailles facultatives, ancienne présentation inchangée, fenêtre du plan, actualisation automatique des attributs et perte/reprise réussis. Widgets de test en lecture seule ; commandes invalides refusées par le serveur. Projet initial conservé octet par octet, options et paquets inchangés ; projet/historique exportés et tests nettoyés. Aucun appareil commandé ni redémarrage de Core ; .197 inchangé.
+
+
 ## Préréglages de présentation Material {#material-presets-316}
 
 Nouveau dans **0.1.316** : dans l’onglet WIDGET d’un widget Material compatible, **Préréglages de présentation Material** ouvre trois préréglages UGSo originaux : Compact, Équilibré et Grand. Le paquet Material 1.1.0 existant reste inchangé. Aucune migration automatique du projet.

@@ -6661,30 +6661,36 @@
         "de": {
           "path": "projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "d1f9b522f28ee410c416337507c1074a2c881c5eb48d0538439803128b23b165",
-          "words": 708,
-          "headings": 6,
+          "sha256": "32a7644ea5ce2e48cb78225c826a155c747982a296334ee3713c2747a5a5b7d9",
+          "words": 1200,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.297",
+            "0.1.317",
             "1.1.0",
+            "2.20.19",
             "2026.10.4",
-            "2026.11.0"
+            "2026.11.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "841c4a1c37719e1a7df6817c490b63f8b425d5b64648578d92a9bc8546085f67",
-          "words": 749,
-          "headings": 6,
+          "sha256": "fba4246fc0c30319772e451489610d02591785602a651f1b3d1cf96e0bbbe445",
+          "words": 1266,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.297",
+            "0.1.317",
             "1.1.0",
+            "2.20.19",
             "2026.10.4",
-            "2026.11.0"
+            "2026.11.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -6696,28 +6702,31 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "All ten entries and five tile-marker types, client/server capability boundary, simulation versus actual helpers, no responsive-grid guarantee, inactive tablet return without reload, lazy 30-second lifecycle and optional capabilities agree. Full DE head reread after initial output truncation."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "4867e7425a4ad33d53393fffe4fec75621fccc37d9a8bd9c08d1b4484ea65881",
-          "words": 827,
-          "headings": 6,
+          "sha256": "2764668971a4ef0454e3c04241ed6bdb724a32f7833af0fdab10948f1e3be08a",
+          "words": 1377,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.297",
+            "0.1.317",
             "1.1.0",
+            "2.20.19",
             "2026.10.4",
-            "2026.11.0"
+            "2026.11.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -6729,14 +6738,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "All ten entries and five tile-marker types, client/server capability boundary, simulation versus actual helpers, no responsive-grid guarantee, inactive tablet return without reload, lazy 30-second lifecycle and optional capabilities agree. Full DE head reread after initial output truncation."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         }
       }
@@ -6747,9 +6756,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "901261d868251ef12ecf0c055026b47967e5bc4b2fc8d0b3a29906e6ad84a7ed",
-          "words": 9873,
-          "headings": 37,
+          "sha256": "ea07aa8cb806a8be3906cf009790aa8a0c29b737a6377b8cafff17590dc30794",
+          "words": 10365,
+          "headings": 38,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6785,12 +6794,14 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.1.0",
             "1.10.0",
             "1.6.2",
+            "2.20.19",
             "2026.12.2",
             "3.4.2"
           ],
@@ -6799,9 +6810,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "526064fcb0db86c65b8d6923f08cf3fe9ba142c30264542dbca1a323d7713cbe",
-          "words": 10061,
-          "headings": 37,
+          "sha256": "050eb7a41830901b2d506e58dd867c91e9940762b79b33bb834de0d16e40a98a",
+          "words": 10578,
+          "headings": 38,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6837,12 +6848,14 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.1.0",
             "1.10.0",
             "1.6.2",
+            "2.20.19",
             "2026.12.2",
             "3.4.2"
           ],
@@ -6857,21 +6870,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "096e99c34523f709786f32d8fc42d8df4319d4ae3882c7d15d89ab11ab6471e3",
-          "words": 11843,
-          "headings": 37,
+          "sha256": "0e03074e579a57e347b5f071aac51f58f1a883ff1fe74bbde9d96fa4d8e52b11",
+          "words": 12393,
+          "headings": 38,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6907,12 +6920,14 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.80",
             "0.1.82",
             "0.1.83",
             "1.1.0",
             "1.10.0",
             "1.6.2",
+            "2.20.19",
             "2026.12.2",
             "3.4.2"
           ],
@@ -6927,13 +6942,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         }
       }
@@ -7107,8 +7122,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "354d3edca5b01397d59a19d7f88d806f5272acbdceed6f442a0cfbc2b841408b",
-          "words": 3616,
+          "sha256": "177872d8ed552d4fd4fe092f484b01d67e7a396648d46287ab1e5ccb9c3d700b",
+          "words": 3634,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7154,6 +7169,7 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7165,8 +7181,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "d9636377a0856c6e8829c5da59c50b4c33c3895c212546f37bf40af57ba1c860",
-          "words": 3748,
+          "sha256": "7d5f5249c557f930a6a7348b3e4164107adb144f374b726f0348d0f7949d9183",
+          "words": 3768,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7212,6 +7228,7 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7229,20 +7246,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "152ca3cabcda02f26e5541427d45f5607eb2032c9e16241108f98659ac9215d6",
-          "words": 5142,
+          "sha256": "303e85dcf4a44c37105ecc8f0d5bcd3eecf782454e2113d1359972a43e9092cc",
+          "words": 5162,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7288,6 +7305,7 @@
             "0.1.314",
             "0.1.315",
             "0.1.316",
+            "0.1.317",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7305,13 +7323,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
+            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
           }
         }
       }

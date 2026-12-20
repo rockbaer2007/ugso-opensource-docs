@@ -4,6 +4,26 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Media player: shuffle, repeat and album {#media-player-317}
+
+New in **0.1.317** for the built-in `device-media-tile` and `device-media-floorplan` types. Existing widgets retain their previous appearance; no project is migrated automatically and no additional widget package is needed. Industrial housings remain unchanged.
+
+Two additional groups in the WIDGET tab are initially disabled:
+
+- **Media player extensions** (`mediaExtrasEnabled`): optionally hide Stop, add Shuffle and Repeat, and show media title, artist and album independently. Without this group, Stop remains visible as before when supported by the device.
+- **Media player sizes** (`mediaSizesEnabled`): title/artist/album fonts from 8 to 64 px, control height from 24 to 80 px and control font from 10 to 32 px. Empty values inherit the previous text/control styling. Imported values are bounded for rendering; positions and widget dimensions are not changed.
+
+**HA controls:** Shuffle uses `media_player.shuffle_set` with a real Boolean; Repeat uses `media_player.repeat_set` with `off`, `one` or `all`. Labels are translated; technical values remain stable. Frontend and server recheck entity domain, availability and HA features (`SHUFFLE_SET` 32768, `REPEAT_SET` 262144). Unsupported controls are hidden. Unknown shuffle state disables toggling; Repeat initially shows an unknown state and sends only after an explicit valid selection.
+
+Editor and Read only send no commands. Inputs stay disabled during a request; no automatic retries or optimistic HA state changes. A failure is reported and a later deliberate retry is possible. Existing server-side access rights remain effective.
+
+**Information:** `media_title`, `media_artist` with `media_album_artist` as fallback, and `media_album_name` are rendered as text. Attribute-only changes update the display even when playback state stays the same. Empty or unavailable information is hidden. Floor-plan markers show this information in the popup. Long text wraps and small tiles can scroll vertically. New controls follow the app theme; stored entities, colours, actions and sizes are retained.
+
+**Original comparison:** [VIS-2 README](https://github.com/ioBroker/ioBroker.vis-2/blob/06b5e8d1e83aa182386fe8eae8011b7a1efe90c0/README.md#L438) and `packages/iobroker.vis-2/src-vis/src/Vis/Widgets/Standard/devices/mediaDevice.tsx`, checked on 20 December 2026. Current master 06b5e8d1e83aa182386fe8eae8011b7a1efe90c0, latest release v2.20.19. Player changes from #757 remain WORK IN PROGRESS. This is an original HA implementation with no copied VIS-2 code, not a claim of full upstream/pixel parity.
+
+**Verification:** 531 Node/220 Python tests passed, with 53/1 skipped in general suites; a separate Chrome test covers DE/EN/FR editor/runtime, legacy widgets, attribute-only updates, typed commands against local test responses, capability loss, unknown values, failure/retry, floor-plan popup, 96 × 72 and 390 × 844, and light/dark themes. No device switching. Fresh full .193 backup: 733.96 MB plus separate project/options backup. Tested live on .193 / HA 2026.12.2 with ten own widgets and four temporary media-player states: save/reload, optional sizes, unchanged legacy appearance, floor-plan popup, automatic attribute updates and loss/recovery passed. All test widgets read-only; invalid commands rejected by the server. Original project bytes, options and package inventory retained; own project/version history exported and test objects cleaned up. No device switching or Core restart; .197 unchanged.
+
+
 ## Material appearance presets {#material-presets-316}
 
 New in **0.1.316**: In a compatible Material widget's WIDGET properties tab, **Material appearance presets** opens three original UGSo presets: Compact, Balanced and Large. The existing Material package 1.1.0 is unchanged. No automatic project migration.

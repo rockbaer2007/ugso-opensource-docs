@@ -7,6 +7,26 @@ description: Geräte-Kacheln, Grundriss-Marker, Tablet-Rückkehr und Paketfähig
 
 Ab **Studio 0.1.297** enthält die Palette das integrierte Set **Geräte**. Keine zusätzliche Paketinstallation erforderlich. [GitHub-Update](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
+## Mediaplayer: Shuffle, Repeat und Album {#media-player-317}
+
+Neu in **0.1.317** für die integrierten Typen `device-media-tile` und `device-media-floorplan`. Vorhandene Widgets behalten ihre bisherige Darstellung; es wird kein Projekt automatisch umgestellt und kein neues Widget-Paket benötigt. Industrial-Gehäuse bleiben unverändert.
+
+Im WIDGET-Reiter sind zwei zusätzliche Gruppen zunächst ausgeschaltet:
+
+- **Mediaplayer-Erweiterungen** (`mediaExtrasEnabled`): Stopp bei Bedarf ausblenden, Zufallswiedergabe und Wiederholung hinzufügen sowie Medientitel, Interpret und Album einzeln anzeigen. Stopp bleibt ohne diese Gruppe wie bisher sichtbar, sofern das Gerät ihn unterstützt.
+- **Mediaplayer-Größen** (`mediaSizesEnabled`): Titel-, Interpret- und Albumschrift von 8 bis 64 px, Bedienhöhe von 24 bis 80 px und Bedienschrift von 10 bis 32 px. Leere Werte übernehmen die bisherige Schrift/Bedienung. Importierte Werte werden für die Darstellung begrenzt; Position und Widget-Abmessungen werden nicht verändert.
+
+**HA-Bedienung:** Shuffle verwendet `media_player.shuffle_set` mit einem echten Boolean; Repeat verwendet `media_player.repeat_set` mit `off`, `one` oder `all`. Die Auswahl wird übersetzt, die technischen Werte bleiben gleich. Frontend und Server prüfen Entitätsdomäne, Verfügbarkeit und HA-Fähigkeiten erneut (`SHUFFLE_SET` 32768, `REPEAT_SET` 262144). Ohne Unterstützung fehlen die neuen Bedienelemente. Bei unbekanntem Shuffle-Zustand bleibt die Umschaltung gesperrt; Repeat zeigt zunächst einen unbekannten Zustand und sendet nur nach einer ausdrücklichen gültigen Auswahl.
+
+Editor und „Nur lesen“ senden keine Befehle. Während eines Auftrags bleiben Eingaben gesperrt; keine automatischen Wiederholungen und keine optimistische Änderung der HA-Werte. Bei einem Fehler erscheint eine Rückmeldung; ein späterer bewusster Versuch ist möglich. Bestehende serverseitige Zugriffsrechte bleiben wirksam.
+
+**Informationen:** `media_title`, `media_artist` beziehungsweise ersatzweise `media_album_artist` sowie `media_album_name` werden als Text dargestellt. Auch reine Attributänderungen bei unverändertem Wiedergabestatus aktualisieren die Anzeige. Leere oder nicht verfügbare Angaben werden ausgeblendet. In Grundriss-Markern stehen diese Informationen im Popup. Lange Texte umbrechen, kleine Kacheln können vertikal scrollen. Neue Bedienelemente folgen dem App-Theme; gespeicherte Entitäten, Farben, Aktionen und Größen bleiben erhalten.
+
+**Originalvergleich:** [VIS-2 README](https://github.com/ioBroker/ioBroker.vis-2/blob/06b5e8d1e83aa182386fe8eae8011b7a1efe90c0/README.md#L438) und `packages/iobroker.vis-2/src-vis/src/Vis/Widgets/Standard/devices/mediaDevice.tsx`, geprüft am 20.12.2026. Aktuelles master 06b5e8d1e83aa182386fe8eae8011b7a1efe90c0, letztes Release v2.20.19. Die Player-Änderungen aus #757 stehen weiterhin unter WORK IN PROGRESS. Dies ist eine eigene HA-Umsetzung ohne übernommenen VIS-2-Code, keine Behauptung vollständiger Original-/Pixelgleichheit.
+
+**Prüfstand:** 531 Node-/220 Python-Tests erfolgreich, 53/1 im allgemeinen Lauf übersprungen; separater Chrome-Test in DE/EN/FR mit Editor/Runtime, alten Widgets, Aktualisierung reiner Attribute, typisierten Befehlen gegen lokale Testantworten, Gerätefähigkeitsverlust, unbekannten Werten, Fehler/Wiederholung, Grundriss-Popup, 96 × 72 und 390 × 844 sowie Hell-/Dunkel-Theme. Keine Geräteschaltungen. Frische Vollsicherung auf .193: 733,96 MB plus separate Projekt-/Optionssicherung. Live auf .193 / HA 2026.12.2 mit zehn eigenen Widgets und vier temporären Mediaplayer-Zuständen geprüft: Speichern/Neuladen, optionale Größen, unveränderte Altansicht, Grundriss-Popup sowie automatische Attributaktualisierung und Ausfall/Wiederverbindung erfolgreich. Alle Testwidgets nur lesend; ungültige Befehle serverseitig abgewiesen. Originalprojekt bytegenau, Optionen und Paketbestand erhalten; eigener Projekt-/Versionsverlauf exportiert und Testobjekte bereinigt. Keine Geräteschaltungen, kein Core-Neustart; .197 unverändert.
+
+
 ## Geräte hinzufügen
 
 Das Set aufklappen, ein Widget auf die Editorfläche ziehen und in den Eigenschaften die HA-Entität auswählen. **Schalter, Dimmer, farbiges Licht, Thermostat und Messwert** stehen jeweils als **Kachel** und **Grundriss-Marker mit Popup** bereit: insgesamt zehn Einträge. Position und Größe sind frei einstellbar; dies ist kein automatisches responsives Raster. Die fünf Standard-CSS-Gruppen stehen zur Verfügung, neue optionale Gruppen bleiben deaktiviert. Widget-Sprache: DE/EN/FR, allgemeine Studio-Oberfläche: DE/EN.

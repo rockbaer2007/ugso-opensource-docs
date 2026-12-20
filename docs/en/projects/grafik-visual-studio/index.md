@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**0.1.317 — media player with shuffle/repeat, album information and optional sizes.** [DE/EN/FR](./editor#media-player-317)
+
 **0.1.316 — Material appearance presets with confirmation and schematic preview.** [DE/EN/FR](./editor#material-presets-316)
 
 **0.1.315 — Gauge/Energy variants and corrected grid-export/source handling.** [DE/EN/FR](./editor#gauge-energy-variants-315)
