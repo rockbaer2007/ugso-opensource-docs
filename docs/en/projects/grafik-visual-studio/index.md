@@ -5,6 +5,9 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**0.1.318 — Weather/heating selection by HA area.** [DE/EN/FR](./editor#ha-areas-318)
+
+
 **0.1.317 — media player with shuffle/repeat, album information and optional sizes.** [DE/EN/FR](./editor#media-player-317)
 
 **0.1.316 — Material appearance presets with confirmation and schematic preview.** [DE/EN/FR](./editor#material-presets-316)

@@ -4,6 +4,19 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Wetter und Heizung nach HA-Bereich auswählen {#ha-areas-318}
+
+Neu in **0.1.318**: An den Entitätsfeldern von Wetterdiagrammen, Heizraumübersicht, Heizparametern, Technic-Temperatur, Industrial-Wetter/-Heizung und Geräte-Thermostaten gibt es zusätzlich **HA-Bereich auswählen** (Haussymbol). Der bisherige Entitätswähler und direkte Eingaben bleiben verfügbar. Sichtbarkeits- und Überschriftsfelder behalten ihre bisherige Auswahl.
+
+Im Dialog einen Bereich wählen, Entitäten suchen, einen Treffer markieren und **Übernehmen** drücken. **Alle Bereiche** und **Ohne Bereich** sind explizite Möglichkeiten, etwa für eine Wetterentität ohne Raum. Entitätsbereich hat Vorrang vor Gerätebereich. Deaktivierte Geräte/Entitäten, versteckte Entitäten sowie Diagnose-/Konfigurationseinträge und fehlende Zustände werden ausgelassen. `unknown`/`unavailable` bleiben sichtbar; eine vorhandene Zuordnung darf vorbereitet werden, ohne Geräte zu schalten. Thermostatfelder zeigen nur `climate`, das Technic-Sollwertfeld zusätzlich `input_number`. Die übrigen Felder behalten ihre bisherige domänenübergreifende Auswahl; HA-Fähigkeiten werden weiterhin beim Bedienen geprüft.
+
+Nur das gewählte Feld wird nach ausdrücklicher Übernahme geändert. Die gespeicherte `haAreaId` merkt den Auswahlfilter für den nächsten Dialog. **Kein automatischer Raumwechsel im Runtime:** Die konkrete Entitäts-ID bleibt gebunden, auch wenn HA-Bereiche später umbenannt oder Zuordnungen geändert werden. Fehlende Bereiche zeigen keine automatische Ersatzentität. Abbrechen/Escape und Ladefehler ändern keine Bindung; **Neu lesen** verwirft veraltete Treffer. Maximal 200 Treffer, bei Bedarf Suche verfeinern.
+
+Verwendet die vorhandene, nur lesende Bereichskatalog-API. Keine neue HA-Verbindung, kein Timer, keine Änderungen an HA-Bereichen, Helfern, IDs oder Statistiken. Rechte bleiben wirksam. Widgets, CSS-Gruppen, Stilvorlagen und Industrial-Gehäuse bleiben erhalten. Keine Projektmigration und kein neues Pflichtpaket.
+
+**Prüfstand:** 535 Node-/220 Python-Tests erfolgreich (54/1 im allgemeinen Lauf übersprungen). Separater Chrome-Test in DE/EN/FR: Gerätebereich/Entitätsvorrang, Domänen, Suche, Abbrechen, Speichern/Neuladen, unbekannte Bereiche, Fehler/erneutes Laden, wörtliche Texte und 390 × 844. Native Prüfung auf .193 / HA 2026.12.2 mit vier eigenen Widgets und vorhandenen, nur gelesenen HA-Bereichen; keine Geräteschaltungen. Vollsicherung 734,11 MB plus separate App-/Projektsicherung. Originalprojekt und Optionen erhalten, eigene Tests exportiert/bereinigt. .197 unverändert.
+
+
 ## Mediaplayer: Shuffle, Repeat und Album {#media-player-317}
 
 Neu in **0.1.317** für die integrierten Typen `device-media-tile` und `device-media-floorplan`. Vorhandene Widgets behalten ihre bisherige Darstellung; es wird kein Projekt automatisch umgestellt und kein neues Widget-Paket benötigt. Industrial-Gehäuse bleiben unverändert.

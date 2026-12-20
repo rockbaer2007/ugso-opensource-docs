@@ -6661,13 +6661,14 @@
         "de": {
           "path": "projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "32a7644ea5ce2e48cb78225c826a155c747982a296334ee3713c2747a5a5b7d9",
-          "words": 1200,
-          "headings": 7,
+          "sha256": "822c505ae2224022ae9f65c8d198b6c010b91613716f3620595c17fc10adde15",
+          "words": 1515,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
+            "0.1.318",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6679,13 +6680,14 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "fba4246fc0c30319772e451489610d02591785602a651f1b3d1cf96e0bbbe445",
-          "words": 1266,
-          "headings": 7,
+          "sha256": "35397c1e045a9ed0ed742df656fb5f5dc6687da9bcc8a69ae25d54a659083c36",
+          "words": 1594,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
+            "0.1.318",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6703,25 +6705,26 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "2764668971a4ef0454e3c04241ed6bdb724a32f7833af0fdab10948f1e3be08a",
-          "words": 1377,
-          "headings": 7,
+          "sha256": "de05ff563c95a8a3846b28133c768a17d920164e167687ffa9a2f1d4d0445e58",
+          "words": 1710,
+          "headings": 8,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
+            "0.1.318",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
@@ -6739,13 +6742,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         }
       }
@@ -6756,9 +6759,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "ea07aa8cb806a8be3906cf009790aa8a0c29b737a6377b8cafff17590dc30794",
-          "words": 10365,
-          "headings": 38,
+          "sha256": "178ff540e4a30f42943521eb1477dcc494538dc2b01ab2d4c5ad44b17bced646",
+          "words": 10680,
+          "headings": 39,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6795,6 +6798,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6810,9 +6814,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "050eb7a41830901b2d506e58dd867c91e9940762b79b33bb834de0d16e40a98a",
-          "words": 10578,
-          "headings": 38,
+          "sha256": "9c079ed1dd06102edc334b5537cea297e71c45afb7287296915d8255d8febbe2",
+          "words": 10906,
+          "headings": 39,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6849,6 +6853,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6870,21 +6875,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "0e03074e579a57e347b5f071aac51f58f1a883ff1fe74bbde9d96fa4d8e52b11",
-          "words": 12393,
-          "headings": 38,
+          "sha256": "b5f978d8f4a303be0a4a68b095fa41a05a7a1bce5519dd3c7b4415485e5b84d2",
+          "words": 12726,
+          "headings": 39,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6921,6 +6926,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6942,13 +6948,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         }
       }
@@ -7122,8 +7128,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "177872d8ed552d4fd4fe092f484b01d67e7a396648d46287ab1e5ccb9c3d700b",
-          "words": 3634,
+          "sha256": "2310f37121f3879e5c10fdc461ff8b6db49853a9567d8559fbbf3768c0afbc38",
+          "words": 3651,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7170,6 +7176,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7181,8 +7188,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "7d5f5249c557f930a6a7348b3e4164107adb144f374b726f0348d0f7949d9183",
-          "words": 3768,
+          "sha256": "c1f138855b9202c8030ca0085234d02b45e8e1bbd5d9e55f961b907824a04a16",
+          "words": 3784,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7229,6 +7236,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7246,20 +7254,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "303e85dcf4a44c37105ecc8f0d5bcd3eecf782454e2113d1359972a43e9092cc",
-          "words": 5162,
+          "sha256": "6f69d15196636ea3559e02fa025efd6116603692405f89d1ccf286eedfed85db",
+          "words": 5178,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7306,6 +7314,7 @@
             "0.1.315",
             "0.1.316",
             "0.1.317",
+            "0.1.318",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7323,13 +7332,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests.",
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR media controls, opt-in groups, bounds, HA capabilities, legacy behavior and upstream WIP distinction. Verified 531 Node/220 Python tests, separate Chrome test and live .193/HA 2026.12.2 test with ten read-only widgets/four temporary states, preserved original project/options/packages and exported/cleaned own tests."
+            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
           }
         }
       }

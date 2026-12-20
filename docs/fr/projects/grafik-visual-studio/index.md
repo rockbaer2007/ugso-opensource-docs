@@ -5,6 +5,9 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**0.1.318 — Sélection météo/chauffage par zone HA.** [DE/EN/FR](./editor#ha-areas-318)
+
+
 **0.1.317 — lecteur multimédia avec lecture aléatoire/répétition, album et tailles facultatives.** [DE/EN/FR](./editor#media-player-317)
 
 **0.1.316 — préréglages Material avec confirmation et aperçu schématique.** [DE/EN/FR](./editor#material-presets-316)

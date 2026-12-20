@@ -4,6 +4,19 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Choisir météo et chauffage par zone HA {#ha-areas-318}
+
+Nouveau dans **0.1.318** : les champs d’entité des graphiques météo, aperçu des pièces chauffées, paramètres de chauffage, température Technic, météo/chauffage Industrial et thermostats proposent **Choisir la zone HA** (symbole maison). Sélecteur habituel et saisie directe restent disponibles. Les champs de visibilité et d’en-tête gardent leur sélection habituelle.
+
+Choisir une zone, rechercher les entités, sélectionner un résultat puis **Appliquer**. **Toutes les zones** et **Sans zone** sont des choix explicites, par exemple pour une entité météo sans pièce. La zone de l’entité prime sur celle de l’appareil. Appareils/entités désactivés, entités masquées, entrées de diagnostic/configuration et états absents sont exclus. `unknown`/`unavailable` restent visibles ; préparer une association ne commande aucun appareil. Les thermostats affichent uniquement `climate` ; la consigne Technic accepte aussi `input_number`. Les autres champs conservent leur sélection multidomaine ; capacités HA toujours vérifiées lors des commandes.
+
+Seul le champ choisi change après Appliquer. `haAreaId` mémorise le filtre du prochain dialogue. **Aucun changement automatique de pièce dans le runtime :** l’identifiant d’entité reste associé même si les zones HA sont renommées ou réaffectées. Une zone disparue ne sélectionne aucun remplacement. Annuler/Échap et erreur de lecture préservent les associations ; **Relire** abandonne les résultats périmés. 200 résultats au maximum ; préciser la recherche.
+
+Utilise l’API de catalogue existante en lecture seule. Aucune nouvelle connexion HA, minuterie ou modification des zones, assistants, identifiants et statistiques. Droits existants conservés. Widgets, groupes CSS, styles et boîtiers Industrial inchangés. Aucune migration ni nouveau paquet obligatoire.
+
+**Vérification :** 535 tests Node/220 Python réussis (54/1 ignorés dans les suites générales). Test Chrome séparé DE/EN/FR : priorité de zone, domaines, recherche, annulation, enregistrement/rechargement, zone disparue, erreur/relecture, texte littéral et 390 × 844. Test .193 / HA 2026.12.2 avec quatre widgets propres et zones HA existantes en lecture seule ; aucun appareil commandé. Sauvegarde complète de 734,11 Mo plus copie application/projets. Projet initial et options conservés ; tests exportés/nettoyés. .197 inchangé.
+
+
 ## Lecteur multimédia : lecture aléatoire, répétition et album {#media-player-317}
 
 Nouveau dans **0.1.317**, pour les types intégrés `device-media-tile` et `device-media-floorplan`. Les widgets existants conservent leur présentation ; aucune migration automatique de projet ni paquet supplémentaire. Les boîtiers Industrial restent inchangés.
