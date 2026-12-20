@@ -4,6 +4,10 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## dev · 20.12.2026 · 9153bd7 / dcf90fc
+
+Changes [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) and [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) are incorporated in [templates](./using/templates) and [themes](./using/themes#media-sources) in DE/EN/FR: theme macros and debug comments for media sources, immediate unsubscribe after the last consumer, and failed shared-subscription retries after five seconds with backoff up to one minute. The other 68 canonical pages are unchanged from the previous snapshot. Development snapshot, package manifest 10.1.0-beta.1; not a guarantee of inclusion in an already published beta tag. Stable baseline remains **10.0.0**. Sources and unchanged code examples reviewed; no new HA runtime test.
+
 ## 10.1.0-beta.1 · 18.12.2026
 
 Media sources from 10.1.0-beta.1: Changes `92154b2` and `188a8c0` were compared with [images](./using/images), [themes](./using/themes#media-sources) and [view backgrounds](./using/view-backgrounds) and incorporated in DE/EN/FR. Coverage includes URL/CSS variables, templates, refresh, failures and fallbacks, private media and background layers. The stable baseline remains **10.0.0**. Sources and examples were reviewed; no new HA runtime test.

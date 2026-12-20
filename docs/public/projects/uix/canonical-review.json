@@ -1,6 +1,6 @@
 {
-  "revision": "188a8c002b5266f143f3cf2e19eb9a129c32ab86",
-  "reviewed_at": "2026-12-18",
+  "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+  "reviewed_at": "2026-12-20",
   "pages": [
     {
       "path": "broker/broker.md",
@@ -875,8 +875,8 @@
     },
     {
       "path": "using/templates.md",
-      "sha256": "1afe13bc294648f93275a696ab30bbb771e811aec67936bab75bfc2ffdf0230f",
-      "english_sha256": "d2533a676d760290ea4c1c7b0850457e9dcdfb06da13098543b9b46c9dc34b2f",
+      "sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c",
+      "english_sha256": "77774a016321e55e496221512461503aa48cdc17058d745ed377a5e6a3c18e66",
       "code_sha256": [
         "b63b6d17ae3974ec391b24def573db10fd2fcdc55ca950bf5fa5a56b7cef95fe",
         "a0f8e6a270e5ef1803d83eb4326730ed642b64fdd9f9fbcaed7cecaf3246055a",
@@ -896,8 +896,8 @@
     },
     {
       "path": "using/themes.md",
-      "sha256": "fcf3ababb652a99cdc168a6baa79c9b478442e085ca6f1633376953ca363252f",
-      "english_sha256": "1faae372d82c7fb1820f24ce470e346f48f0c87e452eed9aecb7373a4cc63da4",
+      "sha256": "326c287f55451b0ad6b85ac3d36563702f6fec5128f74b1f1f419164767b9ac0",
+      "english_sha256": "34642b918f5b44cd5816a8b02df02b925820e28676cb586894def3eece085e45",
       "code_sha256": [
         "82e7686ce6106593782c69742bd8098325ae0cafbb7e0947e6daf6092caaa0d2",
         "2f6e81d56c716ab8d6c5fceb7e55f8f2572a42789b828d271b15152282b7bbc7",

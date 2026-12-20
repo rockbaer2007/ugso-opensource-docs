@@ -388,6 +388,8 @@ Ces variables sont accessibles au CSS ordinaire du même document, y compris dan
 
 Les modèles reçoivent les variables UIX habituelles `user`, `browser`, `panel` et `hash`. UIX supprime les deux variables si le modèle renvoie un identifiant vide ou invalide, ou si la résolution échoue, permettant les valeurs de repli CSS. Il réessaie les résolutions échouées tant que l’entrée est active. Lors d’un changement de source, l’ancien résultat est supprimé jusqu’à la résolution du nouveau.
 
+Les modèles de sources multimédias peuvent appeler les macros de `uix-macros-yaml` du thème global sélectionné. Le commentaire <code v-pre>{# uix.debug #}</code> journalise leur liaison et leurs mises à jour ; voir [Modèles](./templates). Cet ajout décrit les commits de développement `9153bd7`/`dcf90fc` (manifeste 10.1.0-beta.1), pas la version stable 10.0.0.
+
 `refresh` accepte une durée positive avec le suffixe `s`, `m`, `h` ou `d`, entre une seconde et 24 jours. La valeur par défaut est `23h` ; choisissez un intervalle plus court si les URL du fournisseur expirent plus tôt. Les fournisseurs n’indiquent généralement pas leur expiration ; aucun intervalle ne garantit donc leur validité permanente. UIX actualise aussi lors du rétablissement de la connexion ou lorsque l’onglet redevient visible. Les URL résolues peuvent donner accès à des médias privés : ne les partagez pas.
 
 Les sources suivent le thème global et son mode comme `uix-fonts`. Le `uix-media-source` d’un mode remplace la correspondance de base. Les entrées sont actives pour le thème sélectionné même si aucun CSS ne les utilise. Changer de thème ou supprimer une entrée efface ses variables et abonnements.

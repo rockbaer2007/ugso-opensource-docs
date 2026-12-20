@@ -16,8 +16,8 @@ import sys
 import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = '188a8c002b5266f143f3cf2e19eb9a129c32ab86'
-REVIEWED_AT = '2026-12-18'
+REVISION = 'dcf90fc342632ac19f14e44d6acc6f8450f13af4'
+REVIEWED_AT = '2026-12-20'
 SOURCE_VERSION = '10.1.0-beta.1'
 SOURCE_BRANCH = 'dev'
 
@@ -66,7 +66,7 @@ def reviewed_corrections(text, raw, relative):
         'forge/sparks/more-info.md': '6e157b4563e761900f14f0d013f483fbeb0d2b040008c050a1eb806622ad738c',
         'extras/frontend-states-throttling.md': 'bd12e71948743dd03086bd30dddebb223b34ea619548d3ed87d52a85b3d4a00b',
         'forge/sparks/button.md': '3e7eff524e19c14bed60b7c7ab8dfaad080faa638b2e15f1d760be1535d3268b',
-        'using/templates.md': 'dee9217159c670a08c804081bd48229e3765dad17d56b815ccad97d8a2dd9979',
+        'using/templates.md': '56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c',
     }
     if path not in expected_sources:
         return text

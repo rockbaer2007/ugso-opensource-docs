@@ -4,6 +4,10 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## dev · 20.12.2026 · 9153bd7 / dcf90fc
+
+Les changements [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) et [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) sont intégrés aux [modèles](./using/templates) et [thèmes](./using/themes#media-sources) en DE/EN/FR : macros et débogage des sources multimédias, désabonnement immédiat après le dernier consommateur et nouvelles tentatives des abonnements partagés après cinq secondes, avec délai croissant jusqu’à une minute. Les 68 autres pages canoniques restent inchangées. Instantané de développement, manifeste 10.1.0-beta.1, sans garantie de présence dans un tag bêta déjà publié. Base stable **10.0.0** conservée. Sources et exemples inchangés vérifiés ; aucun nouveau test d’exécution HA.
+
 ## 10.1.0-beta.1 · 18.12.2026
 
 Sources multimédias à partir de 10.1.0-beta.1 : les modifications `92154b2` et `188a8c0` ont été comparées aux pages [images](./using/images), [thèmes](./using/themes#media-sources) et [arrière-plans](./using/view-backgrounds), puis intégrées en DE/EN/FR. Variables URL/CSS, modèles, actualisation, erreurs et replis, médias privés et couches d’arrière-plan sont documentés. La base stable reste **10.0.0**. Sources et exemples vérifiés ; aucun nouveau test d’exécution HA.

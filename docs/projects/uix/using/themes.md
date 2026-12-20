@@ -373,6 +373,8 @@ Die Variablen stehen gewöhnlichem CSS im selben Dokument auch innerhalb von Sha
 
 Templates erhalten die üblichen UIX-Variablen `user`, `browser`, `panel` und `hash`. UIX entfernt beide Variablen, wenn ein Template eine leere oder ungültige Medienquellen-ID liefert oder die Auflösung fehlschlägt. Dadurch greifen CSS-Ersatzwerte. Fehlgeschlagene Auflösungen werden erneut versucht, solange der Eintrag aktiv ist. Bei einem Quellenwechsel wird das bisherige Ergebnis entfernt, bis die neue Quelle aufgelöst ist.
 
+Medienquellen-Templates können Makros aus `uix-macros-yaml` des ausgewählten globalen Themes aufrufen. Der Kommentar <code v-pre>{# uix.debug #}</code> protokolliert ihre Bindung und Aktualisierungen; siehe [Templates](./templates). Diese Ergänzung gehört zum Entwicklungsstand `9153bd7`/`dcf90fc` (Paketmanifest 10.1.0-beta.1), nicht zur stabilen Version 10.0.0.
+
 `refresh` akzeptiert eine positive Zeitdauer mit `s`, `m`, `h` oder `d` zwischen einer Sekunde und 24 Tagen. Standard ist `23h`; bei früher ablaufenden Anbieter-URLs ein kürzeres Intervall wählen. Anbieter melden die Ablaufzeit üblicherweise nicht, deshalb garantiert das Intervall keine dauerhaft gültige URL. UIX aktualisiert außerdem bei wiederhergestellter Verbindung oder wenn der Browser-Tab wieder sichtbar wird. Aufgelöste URLs können Zugriff auf private Medien gewähren und dürfen nicht weitergegeben werden.
 
 Medienquellen folgen dem globalen Theme und Modus wie `uix-fonts`. Das `uix-media-source` eines Modus ersetzt die grundlegende Zuordnung. Einträge sind für das ausgewählte Theme aktiv, auch wenn gerade kein CSS sie verwendet. Beim Theme-Wechsel oder Entfernen eines Eintrags werden seine Variablen und Abonnements entfernt.

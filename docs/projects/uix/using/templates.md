@@ -40,7 +40,15 @@ Beispielwerte in `panel`:
 `panel.theme` ist gesetzt, wenn die Dashboard-Ansicht direkt ein Theme nutzt, sonst ist es `None`. `panel.globalTheme` ist das global angewendete Home-Assistant-Theme. Das effektiv genutzte UIX-Theme ist nicht Teil des `panel`-Dictionary.
 :::
 
-Templates können mit dem Kommentar <code v-pre>{# uix.debug #}</code> debuggt werden. UIX zeigt dann Meldungen beim Binden, Aktualisieren, Wiederverwenden, Lösen und endgültigen Abmelden des Templates. Templates bleiben für eine kurze Cooldown-Zeit im Cache, was beim Wechsel zwischen Views oder bei mehrfach verwendeten Templates etwas Geschwindigkeit bringen kann.
+Templates können mit dem Kommentar <code v-pre>{# uix.debug #}</code> debuggt werden. UIX zeigt dann Meldungen beim Binden, Aktualisieren, Wiederverwenden, Lösen und endgültigen Abmelden des Templates. Templates bleiben normalerweise für eine Cooldown-Zeit von 20 Sekunden abonniert im Cache, was beim Wechsel zwischen Views oder bei mehrfach verwendeten Templates etwas Geschwindigkeit bringen kann. Medienquellen-Templates werden dagegen sofort abgemeldet, sobald ihr letzter Nutzer entfernt wird.
+
+Theme-Medienquellen-Templates unterstützen auch Theme-Makros und den Kommentar <code v-pre>{# uix.debug #}</code>. Siehe [Medienquellen](./themes#media-sources).
+
+Schlägt ein gemeinsam genutztes Template-Abonnement fehl, versucht UIX es erneut, solange aktive Nutzer vorhanden sind. Der erste Wiederholungsversuch folgt nach fünf Sekunden; bei weiteren Fehlern wächst die Wartezeit bis auf eine Minute. Nach Wiederherstellung erhalten die bereits angebundenen Nutzer wieder Aktualisierungen.
+
+::: info Entwicklungsstand
+Diese Ergänzungen beschreiben `dev` bis `dcf90fc` (Paketmanifest: 10.1.0-beta.1), keine zugesicherte Verfügbarkeit im bereits veröffentlichten Beta-Tag. Die stabile Basis dieser Doku bleibt 10.0.0.
+:::
 
 ## Makros
 

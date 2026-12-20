@@ -32,7 +32,15 @@ UI eXtension met également les variables suivantes à disposition des modèles 
 `panel.theme` est défini si la vue du tableau de bord possède directement un thème ; sinon, sa valeur est `None`. `panel.globalTheme` désigne le thème Home Assistant global actuellement appliqué. Le thème UIX effectif ne fait pas partie du dictionnaire `panel`.
 
 :::
-Vous pouvez déboguer les modèles UIX Jinja2 en plaçant le commentaire <code v-pre>{# uix.debug #}</code> n'importe où dans votre modèle. Vous verrez les messages de débogage lors de la liaison du modèle, de la mise à jour de valeur, de la réutilisation, de la déliaison et du désabonnement final. Chaque modèle reste abonné dans le cache pendant 20 secondes afin de faciliter l'application des modèles et d'améliorer légèrement la vitesse lorsque vous passez d'une vue à l'autre ou utilisez le même modèle sur des cartes de vues différentes.
+Vous pouvez déboguer les modèles UIX Jinja2 en plaçant le commentaire <code v-pre>{# uix.debug #}</code> n'importe où dans votre modèle. Vous verrez les messages de débogage lors de la liaison du modèle, de la mise à jour de valeur, de la réutilisation, de la déliaison et du désabonnement final. Les modèles restent normalement abonnés dans le cache pendant un délai de 20 secondes afin d’améliorer légèrement la vitesse lors des changements de vue ou de la réutilisation. Les modèles de sources multimédias se désabonnent immédiatement lorsque leur dernier consommateur est supprimé.
+
+Les modèles de sources multimédias du thème prennent aussi en charge les macros du thème et le commentaire <code v-pre>{# uix.debug #}</code>. Voir [Sources multimédias](./themes#media-sources).
+
+Si un abonnement partagé échoue, UIX réessaie tant que des consommateurs sont actifs. La première tentative suit après cinq secondes ; les échecs répétés augmentent le délai jusqu’à une minute. Les consommateurs existants reçoivent à nouveau les mises à jour après le rétablissement de l’abonnement.
+
+::: info Version de développement
+Ces ajouts décrivent `dev` jusqu’à `dcf90fc` (manifeste : 10.1.0-beta.1), sans garantir leur présence dans le tag bêta déjà publié. La base stable reste 10.0.0.
+:::
 
 ## Macros
 

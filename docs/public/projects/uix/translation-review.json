@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-18",
-  "source_revision": "188a8c002b5266f143f3cf2e19eb9a129c32ab86",
+  "reviewed_at": "2026-12-20",
+  "source_revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
   "pages": [
@@ -1186,28 +1186,28 @@
     },
     {
       "path": "using/templates.md",
-      "source_sha256": "1afe13bc294648f93275a696ab30bbb771e811aec67936bab75bfc2ffdf0230f",
+      "source_sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c",
       "table_identifiers": [
         "params",
         "returns",
         "template"
       ],
-      "de_sha256": "0a9e2f22c783fb0417da764c947ff1429e948066b2f9ed0082a6b36153586502",
+      "de_sha256": "04023aef2031457b9254b4af2d0fcedfa8a8bdd44c7eef4a5c36a4567c2e1e3a",
       "de_example_blocks": 13,
-      "fr_sha256": "302cf5ff7253cf225c9a026183a01ab2038e3dfcdd2b0ab15c9a51644c43b6b2",
+      "fr_sha256": "d3a59c2cc1f441496f996844fd8d8541379cdcdbc076049e89fc15d13369b6e4",
       "fr_example_blocks": 14
     },
     {
       "path": "using/themes.md",
-      "source_sha256": "fcf3ababb652a99cdc168a6baa79c9b478442e085ca6f1633376953ca363252f",
+      "source_sha256": "326c287f55451b0ad6b85ac3d36563702f6fec5128f74b1f1f419164767b9ac0",
       "table_identifiers": [
         "descriptors",
         "family",
         "source"
       ],
-      "de_sha256": "72eb448d15e09ea3508aaf6049642473a4b3da1c57b42f3ba57ebc7a71c11585",
+      "de_sha256": "07d1cf6ecfe0a5583bdb4208ec0d888488e9046e136a9d023ac2fc77f17f8cf3",
       "de_example_blocks": 21,
-      "fr_sha256": "d4639f03f796d9d636b6ca3220f86fb726430e2a1ed23da431064f5ae4364af1",
+      "fr_sha256": "8568f565585c12eeb7a89049f3e345eb3b8d1d44693c8cd871249c47639deee3",
       "fr_example_blocks": 34
     },
     {

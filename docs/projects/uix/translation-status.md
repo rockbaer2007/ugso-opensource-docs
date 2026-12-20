@@ -4,6 +4,10 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## dev · 20.12.2026 · 9153bd7 / dcf90fc
+
+Die Änderungen [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) und [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) sind in [Templates](./using/templates) und [Themes](./using/themes#media-sources) in DE/EN/FR übernommen: Theme-Makros und Debug-Kommentar für Medienquellen, sofortiges Abmelden nach dem letzten Nutzer sowie Wiederholung fehlgeschlagener gemeinsamer Abonnements nach fünf Sekunden mit Wartezeit bis zu einer Minute. Alle übrigen 68 kanonischen Seiten sind gegenüber dem bisherigen Snapshot unverändert. Entwicklungsstand mit Paketmanifest 10.1.0-beta.1; keine Zusage für einen bereits veröffentlichten Beta-Tag. Stabile Basis weiterhin **10.0.0**. Quellen und unveränderte Codebeispiele geprüft; keine neue HA-Laufzeitprüfung.
+
 ## 10.1.0-beta.1 · 18.12.2026
 
 Medienquellen ab 10.1.0-beta.1: Die Änderungen `92154b2` und `188a8c0` wurden mit den Seiten [Bilder](./using/images), [Themes](./using/themes#media-sources) und [Ansichtshintergründe](./using/view-backgrounds) abgeglichen und in DE/EN/FR ergänzt. Dokumentiert sind URL-/CSS-Variablen, Templates, Aktualisierung, Fehler- und Ersatzwerte, private Medien sowie Hintergrundebenen. Die stabile Basis bleibt **10.0.0**. Quellen und Beispiele wurden geprüft; keine neue HA-Laufzeitprüfung.
