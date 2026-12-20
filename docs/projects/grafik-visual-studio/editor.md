@@ -4,6 +4,19 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Französische Oberfläche und bereinigte Texte {#french-ui-321}
+
+Neu in **0.1.321**: Die eigene Studio-Oberfläche unterstützt vollständig **Deutsch, English und Français**: Menüs, Dialoge, Werkzeugleisten, Palette, Eigenschaften und Hilfetexte. Unter **Einstellungen → Sprache → App-Sprache** wählen. **Automatisch (Home Assistant)** erkennt auch regionale Angaben wie `fr-FR`, `fr-CH` und `de-DE`; andere Sprachen verwenden Englisch. Die App-Auswahl gilt nur für diesen Browser und bleibt beim Neuladen erhalten.
+
+**Widget-Sprache** ist eine getrennte Projekteinstellung. **Automatisch (App-Sprache)** folgt der gewählten App-Sprache; eine ausdrücklich gewählte Widget-Sprache bleibt erhalten. Bereits vorhandene Sprachoptionen einzelner Widgets oder Dialoge gelten weiterhin. Datumsanzeigen verwenden die aufgelöste Widget-Sprache. Ein Sprachwechsel übersetzt die Oberfläche, ohne Projekte zu migrieren oder neue HA-Verbindungen anzulegen.
+
+**Eigene Texte bleiben wörtlich erhalten:** Projekt-, Seiten- und Widgetnamen, Eingabewerte, Tabellenüberschriften/-daten, Entitäts-IDs, Dateipfade und gespeicherte Auswahlwerte. Auch eigene Namen wie „Speichern“ oder „Einstellungen“ werden nicht übersetzt. Technische Kennungen, CSS-Werte, Marken und externe Anbieterdiagnosen bleiben im Original. Fremde Widget-Pakete benötigen weiterhin eigene Übersetzungen; es erfolgt keine automatische Übersetzung fremder Inhalte.
+
+Alte Hinweise wurden präzisiert: **Editor bereit** ersetzt den Grundgerüst-Text, **Home-Assistant-Entität** ersetzt die alte Object-ID-Beschriftung und **Seitenüberlauf** benennt die bisherige Body-overflow-Auswahl. Schlüssel und Funktionen bleiben kompatibel. Französische Werkzeugleisten zeigen **Modifier** und **Aligner**. Implizite HTML-Auswahlwerte werden vor Übersetzung gesichert, damit übersetzte Beschriftungen keine gespeicherten Werte verändern.
+
+**Prüfstand:** 551 Node-/225 Python-Tests erfolgreich (57/1 übersprungen). Separater Chrome-Test mit automatischem Französisch, DE/EN/FR-Wechsel, Speichern/Neuladen, übersetzten Eigenschaften/Palette, wörtlichen eigenen Inhalten und 390 × 844. Native .193 / HA **2026.12.2** mit vier eigenen Widgets, Editor-/Entitäts-/Datei-/Projektdialogen, Datum und Runtime geprüft; bisherige automatische Browser-Sprache wiederhergestellt. Frische Vollsicherung **734,66 MB** plus App-/Projektsicherung. Originalprojekte bytegenau, Optionen, Paketbestand und Core erhalten; eigene Tests exportiert und bereinigt. Keine Geräte geschaltet und keine Schreib-/Fernsteuerungsrechte erweitert; .197 unverändert.
+
+
 ## Tabellen-Zellbedingungen {#table-cells-320}
 
 Neu in **0.1.320**: In der **Tabelle** des Interaktiv-Sets die Gruppe **Zellbedingungen** aktivieren und **Anzahl Zellbedingungen** einstellen (0–20). Neue und vorhandene Tabellen bleiben zunächst ohne Zellbedingungen. Pro Regel Prüfspalte, Vergleichsoperator, Vergleichswert, optionale Zielspalte, Textfarbe und Hintergrundfarbe/Verlauf festlegen. Leere Zielspalte bedeutet die Prüfspalte selbst. Leere Farben überschreiben nichts. Keine Änderung an der bisherigen Basis-Tabelle.

@@ -4,6 +4,19 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## French interface and clearer legacy labels {#french-ui-321}
+
+New in **0.1.321**: The first-party Studio interface fully supports **Deutsch, English and Français**: menus, dialogs, toolbars, palette, properties and help. Choose **Settings → Language → App language**. **Automatic (Home Assistant)** also recognises regional locales such as `fr-FR`, `fr-CH` and `de-DE`; other languages fall back to English. This app preference applies only to this browser and survives reloads.
+
+**Widget language** is a separate project setting. **Automatic (app language)** follows the selected app language; an explicit widget language remains intact. Existing language options of individual widgets or dialogs still apply. Dates use the resolved widget language. Changing language translates the interface without migrating projects or creating additional HA connections.
+
+**User content stays literal:** project, page and widget names, input values, table headings/data, entity IDs, file paths and stored select values. Even user names such as “Speichern” or “Einstellungen” are never translated. Technical identifiers, CSS values, brands and external provider diagnostics stay original. Third-party widget packages still need their own translations; external content is not automatically translated.
+
+Legacy labels are clearer: **Editor ready** replaces the scaffold message, **Home Assistant entity** replaces the old Object ID label, and **Page overflow** names the previous Body overflow selector. Storage keys and behaviour remain compatible. French toolbars show **Modifier** and **Aligner**. Implicit HTML option values are frozen before translation so translated labels cannot alter stored values.
+
+**Verification:** 551 Node/225 Python tests passed (57/1 skipped). Separate Chrome test with automatic French, DE/EN/FR switching, save/reload, translated properties/palette, literal user content and 390 × 844. Native .193 / HA **2026.12.2** with four own widgets, editor/entity/file/project dialogs, date and runtime checked; original automatic browser preference restored. Fresh full backup **734.66 MB** plus app/project backup. Original projects byte-for-byte, options, packages and Core preserved; own tests exported and cleaned up. No device commands or expanded write/remote-control permissions; .197 unchanged.
+
+
 ## Table cell conditions {#table-cells-320}
 
 New in **0.1.320**: Enable **Cell conditions** in the Interactive **Table** and set **Number of cell conditions** (0–20). New and existing tables default to no cell conditions. Each rule has a checked column, comparison operator/value, optional target column, text colour and background colour/gradient. Empty target means the checked column. Empty colours do not override anything. The existing Basic table is unchanged.

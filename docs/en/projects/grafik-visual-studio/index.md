@@ -5,6 +5,9 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**0.1.321 — French interface.** [DE/EN/FR](./editor#french-ui-321)
+
+
 **0.1.320 — Table cell conditions.** [DE/EN/FR](./editor#table-cells-320)
 
 

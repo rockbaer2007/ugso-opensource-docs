@@ -5,6 +5,9 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**0.1.321 — Interface française.** [DE/EN/FR](./editor#french-ui-321)
+
+
 **0.1.320 — Conditions des cellules de tableau.** [DE/EN/FR](./editor#table-cells-320)
 
 

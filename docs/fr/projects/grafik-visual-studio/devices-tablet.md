@@ -5,6 +5,19 @@ description: Tuiles, marqueurs sur plan, retour de tablette et capacités des pa
 
 # Appareils et tablette
 
+## Interface française et libellés historiques clarifiés {#french-ui-321}
+
+Nouveau dans **0.1.321** : l’interface propre au Studio prend entièrement en charge **Deutsch, English et Français** : menus, dialogues, barres d’outils, palette, propriétés et aides. Choisir **Paramètres → Langue → Langue de l’application**. **Automatique (Home Assistant)** reconnaît aussi les variantes `fr-FR`, `fr-CH` et `de-DE` ; les autres langues utilisent l’anglais. Ce choix ne concerne que ce navigateur et reste mémorisé après rechargement.
+
+**Langue des widgets** est un réglage distinct du projet. **Automatique (langue de l’application)** suit la langue choisie ; une langue explicitement définie reste conservée. Les options de langue existantes des widgets ou dialogues restent applicables. Les dates suivent la langue résolue des widgets. Le changement de langue traduit l’interface sans migration des projets ni connexion HA supplémentaire.
+
+**Les contenus personnels restent littéraux :** noms des projets, pages et widgets, valeurs saisies, en-têtes/données de tableau, ID d’entité, chemins et valeurs enregistrées des sélections. Même les noms « Speichern » ou « Einstellungen » ne sont pas traduits. Identifiants techniques, valeurs CSS, marques et diagnostics des fournisseurs externes restent d’origine. Les paquets de widgets tiers nécessitent leurs propres traductions ; aucun contenu externe n’est traduit automatiquement.
+
+Les anciens libellés sont clarifiés : **Éditeur prêt** remplace le message de structure initiale, **Entité Home Assistant** remplace l’ancien Object ID et **Débordement de page** désigne l’ancien sélecteur Body overflow. Clés enregistrées et comportement compatibles. Les barres d’outils affichent **Modifier** et **Aligner**. Les valeurs implicites des options HTML sont fixées avant traduction afin de préserver les valeurs enregistrées.
+
+**Vérification :** 551 tests Node/225 Python réussis (57/1 ignorés). Test Chrome séparé : français automatique, changement DE/EN/FR, enregistrement/rechargement, propriétés/palette traduites, contenus personnels littéraux et 390 × 844. Test natif .193 / HA **2026.12.2** avec quatre widgets propres, dialogues éditeur/entités/fichiers/projets, date et runtime ; préférence automatique initiale du navigateur restaurée. Sauvegarde complète récente **734,66 Mo** plus application/projets. Projets initiaux identiques, options, paquets et Core conservés ; essais exportés et nettoyés. Aucun appareil commandé ni droit d’écriture/télécommande élargi ; .197 inchangé.
+
+
 ## Conditions des cellules de tableau {#table-cells-320}
 
 Nouveau dans **0.1.320** : activer **Conditions des cellules** dans le **Tableau** interactif, puis définir **Nombre de conditions de cellule** (0–20). Tableaux nouveaux et existants sans conditions par défaut. Chaque règle définit colonne vérifiée, opérateur/valeur de comparaison, colonne cible facultative, couleur du texte et fond/dégradé. Cible vide : colonne vérifiée. Une couleur vide ne remplace rien. Tableau de base existant inchangé.

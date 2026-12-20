@@ -5,6 +5,9 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.321 — Französische Oberfläche.** [DE/EN/FR](./editor#french-ui-321)
+
+
 **0.1.320 — Tabellen-Zellbedingungen.** [DE/EN/FR](./editor#table-cells-320)
 
 
