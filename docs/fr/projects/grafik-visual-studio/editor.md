@@ -4,6 +4,24 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Sept mises à jour de paquets testées sur le Pi {#package-catalog-sync}
+
+Le [catalogue de widgets](https://visualstudio.ugso-software.de/?kind=widget&lang=fr) a été comparé aux paquets originaux plus récents déjà disponibles :
+
+| Paquet | Version précédente | Version testée |
+| --- | --- | --- |
+| Calendar + | 0.1.1 | 0.1.2 |
+| Printer | 0.1.1 | 0.1.2 |
+| Energy | 0.1.0 | 0.1.1 |
+| Solar | 0.1.3 | 0.1.4 |
+| Industrie | 0.11.6 | 0.11.7 |
+| Technic | 1.6.0 | 1.6.2 |
+| Material Design | 1.0.1 | 1.1.0 |
+
+Les cinq premiers paquets adoptent les noms sans préfixe UGSo. Technic ajoute des préfixes et suffixes aux lignes de texte ; Material Design ajoute notamment des options de saisie, de navigation et de langue. Les types, moteurs de rendu, valeurs par défaut et champs existants restent compatibles. Météo et chauffage reste en 1.7.1. Par prudence, les entrées du catalogue nécessitent Studio 0.1.322 ; l’application reste inchangée.
+
+**Test pratique :** Les sept mises à jour ont été installées sur Pi .179 / HA 2026.12.3 après une sauvegarde complète récente (233,69 Mo). Un ancien projet de test dédié comprenant 94 widgets de huit paquets et 15 pages a été ouvert, contrôlé dans chaque panneau de propriétés, enregistré, rechargé et affiché en runtime. Aucune erreur de widget isolée ni valeur SVG invalide ; services HA actifs. Les affichages sans entité associée ne présentent volontairement aucune mesure réelle. Aucun appareil commandé ; ce test ne couvre pas toutes les options ni toutes les associations réelles. Le projet de test a été supprimé de façon récupérable ; projet original et paramètres conservés.
+
 ## Version réelle dans le catalogue de paquets {#package-version-322}
 
 Depuis **0.1.322**, les catalogues de widgets et d’outils comparent la version minimale requise avec celle de l’application en cours. L’ancienne valeur fixe 0.1.260 est supprimée. Calendrier, Imprimante et Solar sont traités correctement lorsque Studio est assez récent ; les paquets installés conservent leur état. Ceux nécessitant une version plus récente restent désactivés.

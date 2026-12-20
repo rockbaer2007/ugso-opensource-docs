@@ -4,6 +4,24 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Sieben Paketupdates auf dem Pi geprüft {#package-catalog-sync}
+
+Der [Widget-Katalog](https://visualstudio.ugso-software.de/?kind=widget&lang=de) wurde mit den vorhandenen neueren Originalpaketen abgeglichen:
+
+| Paket | Vorher | Geprüfter Stand |
+| --- | --- | --- |
+| Calendar + | 0.1.1 | 0.1.2 |
+| Printer | 0.1.1 | 0.1.2 |
+| Energy | 0.1.0 | 0.1.1 |
+| Solar | 0.1.3 | 0.1.4 |
+| Industrie | 0.11.6 | 0.11.7 |
+| Technic | 1.6.0 | 1.6.2 |
+| Material Design | 1.0.1 | 1.1.0 |
+
+Die ersten fünf Pakete übernehmen die Namen ohne UGSo-Präfix. Technic ergänzt Präfixe und Suffixe für Textzeilen; Material Design ergänzt unter anderem Eingabe-, Navigations- und Sprachoptionen. Bestehende Typen, Renderer, Standardwerte und Eigenschaftsfelder bleiben kompatibel. Wetter und Heizung bleibt bei 1.7.1. Die Katalogstände setzen konservativ Studio 0.1.322 voraus; die App selbst bleibt unverändert.
+
+**Praxistest:** Auf Pi .179 / HA 2026.12.3 nach frischer Vollsicherung (233,69 MB) alle sieben Updates installiert. Ein eigenes älteres Testprojekt mit 94 Widgets aus acht Paketen und 15 Seiten wurde geöffnet, in allen Eigenschaftsbereichen geprüft, gespeichert, neu geladen und in der Runtime angezeigt. Keine isolierten Widgetfehler oder ungültigen SVG-Zahlen; HA-Dienste aktiv. Ungebundene Anzeigen zeigen bewusst keine echten Messdaten. Keine Geräte geschaltet; keine vollständige Prüfung aller Optionen und realen Gerätebindungen. Das Testprojekt wurde wiederherstellbar bereinigt, Originalprojekt und Einstellungen erhalten.
+
 ## Tatsächliche App-Version im Paketkatalog {#package-version-322}
 
 Seit **0.1.322** vergleichen Widget- und Tool-Katalog die benötigte Studio-Version mit der tatsächlich laufenden App. Der alte feste Wert 0.1.260 entfällt. Kalender, Drucker und Solar werden bei ausreichend neuer Version korrekt behandelt; bereits installierte Pakete behalten ihren Status. Pakete für eine neuere Studio-Version bleiben gesperrt.

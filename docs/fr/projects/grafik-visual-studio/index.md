@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Sept mises à jour de paquets vérifiées sur Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
+
 **0.1.322 — Catalogue utilisant la version réelle de l’application.** [DE/EN/FR](./editor#package-version-322)
 
 **0.1.321 — Interface française.** [DE/EN/FR](./editor#french-ui-321)

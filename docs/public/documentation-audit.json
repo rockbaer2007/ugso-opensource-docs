@@ -6771,16 +6771,18 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "8ee385a81c8d79735f293fc9bf73576a708d3e498b252cd74cc36e3d83c9f684",
-          "words": 11950,
-          "headings": 43,
+          "sha256": "0a2c96243cbe8c2e619ff2f93de0141e24fe4ff3e29215b4563e49d5abdb451a",
+          "words": 12170,
+          "headings": 44,
           "examples": 1,
           "versions": [
+            "0.1.0",
             "0.1.1",
             "0.1.115",
             "0.1.184",
             "0.1.185",
             "0.1.196",
+            "0.1.2",
             "0.1.256",
             "0.1.257",
             "0.1.260",
@@ -6793,6 +6795,7 @@
             "0.1.295",
             "0.1.296",
             "0.1.299",
+            "0.1.3",
             "0.1.300",
             "0.1.301",
             "0.1.302",
@@ -6816,12 +6819,18 @@
             "0.1.320",
             "0.1.321",
             "0.1.322",
+            "0.1.4",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "0.11.6",
+            "0.11.7",
+            "1.0.1",
             "1.1.0",
             "1.10.0",
+            "1.6.0",
             "1.6.2",
+            "1.7.1",
             "2.20.19",
             "2026.12.2",
             "2026.12.3",
@@ -6832,16 +6841,18 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "bed054f5f5f9fd3bd070967b3179c5cfa332efdf3f72bdd7e086900e4a925290",
-          "words": 12224,
-          "headings": 43,
+          "sha256": "86c3f6dc740921b6eff71c2c46c889ab82b210c9f80704f1a32c41dad627bb3b",
+          "words": 12460,
+          "headings": 44,
           "examples": 1,
           "versions": [
+            "0.1.0",
             "0.1.1",
             "0.1.115",
             "0.1.184",
             "0.1.185",
             "0.1.196",
+            "0.1.2",
             "0.1.256",
             "0.1.257",
             "0.1.260",
@@ -6854,6 +6865,7 @@
             "0.1.295",
             "0.1.296",
             "0.1.299",
+            "0.1.3",
             "0.1.300",
             "0.1.301",
             "0.1.302",
@@ -6877,12 +6889,18 @@
             "0.1.320",
             "0.1.321",
             "0.1.322",
+            "0.1.4",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "0.11.6",
+            "0.11.7",
+            "1.0.1",
             "1.1.0",
             "1.10.0",
+            "1.6.0",
             "1.6.2",
+            "1.7.1",
             "2.20.19",
             "2026.12.2",
             "2026.12.3",
@@ -6899,28 +6917,30 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match."
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "3ca44e54418b8a01ace06448302e64e1e486491ba01d990c03678d348e4646c3",
-          "words": 14101,
-          "headings": 43,
+          "sha256": "1cec64be59e712847fe8af7d42c7b030e54c8e78566e088311764ca9d887a136",
+          "words": 14370,
+          "headings": 44,
           "examples": 1,
           "versions": [
+            "0.1.0",
             "0.1.1",
             "0.1.115",
             "0.1.184",
             "0.1.185",
             "0.1.196",
+            "0.1.2",
             "0.1.256",
             "0.1.257",
             "0.1.260",
@@ -6933,6 +6953,7 @@
             "0.1.295",
             "0.1.296",
             "0.1.299",
+            "0.1.3",
             "0.1.300",
             "0.1.301",
             "0.1.302",
@@ -6956,12 +6977,18 @@
             "0.1.320",
             "0.1.321",
             "0.1.322",
+            "0.1.4",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "0.11.6",
+            "0.11.7",
+            "1.0.1",
             "1.1.0",
             "1.10.0",
+            "1.6.0",
             "1.6.2",
+            "1.7.1",
             "2.20.19",
             "2026.12.2",
             "2026.12.3",
@@ -6978,13 +7005,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match."
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match."
           }
         }
       }
@@ -7158,8 +7185,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "7031afa767daeccb344295210e3a0fa9dd4d3e6feb44f292c751ee43d4f9b2bb",
-          "words": 3704,
+          "sha256": "9a054cc630d21e9d0df4efd1fc2943ba602b51d4dbc72e0045aca128a0aa6f89",
+          "words": 3718,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7222,8 +7249,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "e4b8e1a6c37f6389638856418fa4e59e3f5b06d5628ec238828ab248f26cec59",
-          "words": 3840,
+          "sha256": "7cc985d4f676ea5747f7b3c2f7096e68979509fafee34aa69b8be90d36390283",
+          "words": 3855,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7292,20 +7319,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match."
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "ebd140dc547ad95478727882b8285c51dc6a4421f4c441be7c216b1291c46556",
-          "words": 5237,
+          "sha256": "99f47f82482e51412f3fcf8ad8e126de5ba2f66fd58d104d8da1e2be3800e97f",
+          "words": 5254,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7374,13 +7401,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match."
+            "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match."
           }
         }
       }

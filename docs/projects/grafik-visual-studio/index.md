@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Sieben geprüfte Widgetpaket-Updates auf Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
+
 **0.1.322 — Paketkatalog mit tatsächlicher App-Version.** [DE/EN/FR](./editor#package-version-322)
 
 **0.1.321 — Französische Oberfläche.** [DE/EN/FR](./editor#french-ui-321)

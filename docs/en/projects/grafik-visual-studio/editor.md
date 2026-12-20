@@ -4,6 +4,24 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Seven package updates tested on the Pi {#package-catalog-sync}
+
+The [widget catalog](https://visualstudio.ugso-software.de/?kind=widget&lang=en) was compared with the existing newer original packages:
+
+| Package | Previous | Tested version |
+| --- | --- | --- |
+| Calendar + | 0.1.1 | 0.1.2 |
+| Printer | 0.1.1 | 0.1.2 |
+| Energy | 0.1.0 | 0.1.1 |
+| Solar | 0.1.3 | 0.1.4 |
+| Industrie | 0.11.6 | 0.11.7 |
+| Technic | 1.6.0 | 1.6.2 |
+| Material Design | 1.0.1 | 1.1.0 |
+
+The first five packages adopt names without the UGSo prefix. Technic adds prefixes and suffixes for text rows; Material Design adds input, navigation and language options, among others. Existing types, renderers, defaults and property fields remain compatible. Weather and heating stays at 1.7.1. The catalog entries conservatively require Studio 0.1.322; the app itself is unchanged.
+
+**Practical test:** All seven updates installed on Pi .179 / HA 2026.12.3 after a fresh full backup (233.69 MB). An older dedicated test project with 94 widgets from eight packages and 15 pages was opened, checked in every property panel, saved, reloaded and displayed in the runtime. No isolated widget failures or invalid SVG numbers; HA services active. Unbound displays intentionally show no real measurements. No devices switched; this does not cover every option and real device binding. The test project was removed recoverably; the original project and settings were preserved.
+
 ## Running app version in the package catalog {#package-version-322}
 
 Since **0.1.322**, the widget and tool catalogs compare the required Studio version with the running app version. The obsolete fixed value 0.1.260 is removed. Calendar, Printer and Solar are handled correctly on sufficiently recent versions; installed packages retain their status. Packages requiring a newer Studio remain disabled.
