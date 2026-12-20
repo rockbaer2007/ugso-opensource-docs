@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-19",
+  "reviewed_at": "2026-12-20",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 262,
@@ -6747,9 +6747,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "cf1da18c3cf22335ee84ab7d9252da62d1665a8a257e4d31f1264413e5929ae0",
-          "words": 9493,
-          "headings": 36,
+          "sha256": "901261d868251ef12ecf0c055026b47967e5bc4b2fc8d0b3a29906e6ad84a7ed",
+          "words": 9873,
+          "headings": 37,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6784,9 +6784,11 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "1.1.0",
             "1.10.0",
             "1.6.2",
             "2026.12.2",
@@ -6797,9 +6799,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "337337640f2fadaa8d73a03a1425cc4a424d6dd93f3950b5f331e29334495bc3",
-          "words": 9641,
-          "headings": 36,
+          "sha256": "526064fcb0db86c65b8d6923f08cf3fe9ba142c30264542dbca1a323d7713cbe",
+          "words": 10061,
+          "headings": 37,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6834,9 +6836,11 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "1.1.0",
             "1.10.0",
             "1.6.2",
             "2026.12.2",
@@ -6852,22 +6856,22 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "b53be16fabd3c1f48b0aef1db13608530f894fcc85d5b2930e9ef9f66990aed2",
-          "words": 11369,
-          "headings": 36,
+          "sha256": "096e99c34523f709786f32d8fc42d8df4319d4ae3882c7d15d89ab11ab6471e3",
+          "words": 11843,
+          "headings": 37,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6902,9 +6906,11 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.80",
             "0.1.82",
             "0.1.83",
+            "1.1.0",
             "1.10.0",
             "1.6.2",
             "2026.12.2",
@@ -6920,14 +6926,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         }
       }
@@ -7101,8 +7107,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "7f014573fb8d1c41973e1e303a287f7de44e2c10b1b0218c6769d59fbab1d5a0",
-          "words": 3599,
+          "sha256": "354d3edca5b01397d59a19d7f88d806f5272acbdceed6f442a0cfbc2b841408b",
+          "words": 3616,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7147,6 +7153,7 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7158,8 +7165,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "77846b23ea9655e70b1194387670c812fb88cf8f8e52a6a14d687d292f87af7b",
-          "words": 3730,
+          "sha256": "d9636377a0856c6e8829c5da59c50b4c33c3895c212546f37bf40af57ba1c860",
+          "words": 3748,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7204,6 +7211,7 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7220,21 +7228,21 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "6621bb439582d6d2c51fb70a9b48683c08554c6ade69613ea5a8a2bd972e02de",
-          "words": 5125,
+          "sha256": "152ca3cabcda02f26e5541427d45f5607eb2032c9e16241108f98659ac9215d6",
+          "words": 5142,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7279,6 +7287,7 @@
             "0.1.313",
             "0.1.314",
             "0.1.315",
+            "0.1.316",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7295,14 +7304,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-12-19",
-            "assessment": "Compared DE/EN/FR Gauge/Energy signed/separate export, unknown sources, original entity/history IDs, one-time attribute/unit conversion and narrow layouts. 517 Node/216 Python and two separate Chrome tests passed with 72 size cases and full app ID/attribute requests. Native .193 HA2026.12.2 733.23 MB full backup; 39 own widgets across three pages, zero/high/unknown gauge states, -200 W export, 2000 W to 2 kW, 24 prices, automatic 100-to-110 kWh and 30-to-33 EUR, original Recorder attribute ID confirmed. Original bytes/options/packages preserved; own archive/history exported, project soft-deleted, own package and ten synthetic states removed. No device switching, statistics migration or Core restart."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         }
       }
@@ -7565,28 +7574,32 @@
         "de": {
           "path": "projects/grafik-visual-studio/materialdesign.md",
           "status": "content-present",
-          "sha256": "f48206e33a49aedfff1fdb9bc89036d42e74729b976ab0c7da9c34dcca3ad288",
-          "words": 902,
-          "headings": 6,
+          "sha256": "3c4da0b681443794e6282fa4743c6483b82631882722a9de994ffb7d2c3b810f",
+          "words": 1282,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.292",
             "0.1.295",
-            "1.1.0"
+            "0.1.316",
+            "1.1.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/grafik-visual-studio/materialdesign.md",
           "status": "content-present",
-          "sha256": "4bedf5fde073a962889e7ffd37d03395bfcb449b214c924f590c0bc611838ac0",
-          "words": 929,
-          "headings": 6,
+          "sha256": "a320f7d77b3c3d65e444e48929ea7ca800e75295e24a92b961432aabc4d9c397",
+          "words": 1349,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.292",
             "0.1.295",
-            "1.1.0"
+            "0.1.316",
+            "1.1.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -7598,27 +7611,29 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "49widgets/26palettes, additive update protection, legacyStateMulti/AdvancedViews modes, explicit Material DEENFR versus Studio DEEN, supported entity actions/sequential stop/no rollback, cleaned HTML/sandbox, four chart axes and ten-entity1-168h Recorder boundaries agree. Attribution and no pixel-identity or auto-ioBroker import guarantee retained."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/materialdesign.md",
           "status": "content-present",
-          "sha256": "75ac75a4fcf8b95c75f7377ca7a98e6a96e68d8090ea8fc54c382770ecacd2dd",
-          "words": 999,
-          "headings": 6,
+          "sha256": "faede6c58aab0df61473b5b0b9e7783f7f2bc82ce4a3819ad3b2bc331a6fa542",
+          "words": 1473,
+          "headings": 7,
           "examples": 0,
           "versions": [
             "0.1.292",
             "0.1.295",
-            "1.1.0"
+            "0.1.316",
+            "1.1.0",
+            "2026.12.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -7630,14 +7645,14 @@
           },
           "content_review": {
             "status": "technically-compared",
-            "reviewed_at": "2026-11-20",
-            "assessment": "Full-file technical/reference comparison and manual triage of detected differences completed. No unresolved issue in the recorded technical checks.",
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
-            "reviewed_at": "2026-11-20",
-            "assessment": "49widgets/26palettes, additive update protection, legacyStateMulti/AdvancedViews modes, explicit Material DEENFR versus Studio DEEN, supported entity actions/sequential stop/no rollback, cleaned HTML/sandbox, four chart axes and ten-entity1-168h Recorder boundaries agree. Attribution and no pixel-identity or auto-ioBroker import guarantee retained."
+            "reviewed_at": "2026-12-20",
+            "assessment": "Compared DE/EN/FR instructions, active-group restrictions, conflict confirmation, schematic preview limits and upstream WIP distinction. Verified local test counts and successful .193/HA 2026.12.2 test with 58 own widgets, backup, exact Undo, preserved original project/options/packages and own test cleanup."
           }
         }
       }

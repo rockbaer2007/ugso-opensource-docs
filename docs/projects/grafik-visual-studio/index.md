@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.316 — Material-Darstellungsvorlagen mit Bestätigung und schematischer Vorschau.** [DE/EN/FR](./editor#material-presets-316)
+
 **0.1.315 — Gauges-/Energy-Varianten und korrigierte Einspeise-/Quellenberechnung.** [DE/EN/FR](./editor#gauge-energy-variants-315)
 
 **0.1.314 — Interaktiv: Effekte, Themes, Digital-/Flip-Uhren und Rahmen.** [DE/EN/FR](./editor#interactive-design-314)

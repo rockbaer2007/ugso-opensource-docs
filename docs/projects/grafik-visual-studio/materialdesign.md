@@ -11,6 +11,23 @@ Ab **Studio 0.1.295** füllen die Paket-Icons samt Symbolbereich ihren Rahmen in
 
 [English](/en/projects/grafik-visual-studio/materialdesign) · [Français](/fr/projects/grafik-visual-studio/materialdesign) · [Quellcode](https://github.com/rockbaer2007/ha-grafik-visual-studio-materialdesign)
 
+## Material-Darstellungsvorlagen {#material-presets-316}
+
+Neu in **0.1.316**: Im Eigenschaftenreiter WIDGET eines kompatiblen Material-Widgets öffnet **Material-Darstellungsvorlagen** drei eigene UGSo-Vorlagen: Kompakt, Ausgewogen und Groß. Das vorhandene Material-Paket 1.1.0 bleibt unverändert. Keine automatische Projektmigration.
+
+1. Ein oder mehrere Widgets der aktuellen Seite auswählen (Mehrfachauswahl mit Strg + Umschalt + Klick).
+2. Vorlage wählen. Die schematische Vorschau zeigt das erste kompatible Widget mit lokalen Beispieldaten, aktuellen Material-/Classic-Farben und Seitenthema. Sie ist keine pixelgenaue Runtime-Vorschau; Stilvorlagen, CSS und dynamische Bindungen können das Ergebnis überlagern.
+3. Die Tabelle zeigt für jedes betroffene Widget Eigenschaft, bisherigen und vorgeschlagenen Wert. Nur vorhandene numerische Optionen des installierten Pakets und bereits aktive Eigenschafts-/CSS-Gruppen werden berücksichtigt. Bei ausgeschalteter CSS-Schriftgruppe wird etwa fontSize nicht verändert.
+4. Zum Ersetzen vorhandener Darstellungswerte die angezeigte Bestätigung aktivieren. Eine andere Vorlagenauswahl setzt die Bestätigung zurück. Ohne Bestätigung bleibt Übernehmen gesperrt.
+5. Übernehmen ändert nur den Projektentwurf; anschließend normal speichern. Der gesamte Vorgang lässt sich mit einem Rückgängig-Schritt zurücknehmen. Abbrechen oder Escape ändert nichts. Zwischenzeitlich veränderte Widgets/Paketschemata werden zurückgewiesen.
+
+**Erhalten:** Entitäts-IDs und Attribute, Aktionen, Inhalte, URLs, Farben, Design-/Theme-Auswahl, Einheiten, Wertebereiche, Positionen, Abmessungen, Stilzuweisungen und CSS-Gruppen bleiben unverändert. Je Familie werden nur Schrift-/Symbolgrößen, Eckenradien, Zeilenhöhen/-abstände oder Linienbreiten angeboten. Nicht unterstützte Typen, Dialoge, Versionsanzeige, Farbpaletten und Industrial-Gehäuse bleiben unberührt. Die Vorschau führt keine Aktionen, Bilder-/HTML-/Iframe-Ladevorgänge, HA-Abfragen oder Hintergrunddienste aus.
+
+**Originalvergleich:** Erneut mit typhosj/Scrounger, Commit b40dd70bc47b17c65d5bc3b9b4139e4513a01ec7, abgeglichen. Der dortige Abschnitt zu Presets ist weiterhin WORK IN PROGRESS; dies ist eine eigene begrenzte HA-Umsetzung, kein behauptetes neues Originalrelease oder vollständiger Port.
+
+**Prüfstand:** 523 Node-/216 Python-Tests erfolgreich, 52/1 im allgemeinen Lauf übersprungen; ein separater Chrome-Test prüft den vollständigen Editor in DE/EN/FR, mobile Breite, Abbrechen, Bestätigung, Rückgängig, Speichern/Neuladen und die 49 Paketdefinitionen mit drei Vorlagen. Keine Geräteschaltungen. Live auf .193 / HA 2026.12.2 mit 58 eigenen Testwidgets geprüft, darunter alle 49 Material-Pakettypen. Abbrechen, zurückgesetzte Bestätigung, Einzel-/Mehrfachänderung, ein exakter Undo-Schritt, Speichern/Neuladen, Idempotenz, DE/EN/FR und ausgeschaltete CSS-Schriftgruppe bestätigt. Vollsicherung 733,52 MB plus separate App-/Projektsicherung. Originalprojekt bytegenau, Optionen und Paketbestand erhalten; eigener Projekt-/Paket-/Versionsverlauf exportiert und eigene Testobjekte bereinigt. Keine Geräteschaltungen, keine HA-Helfer-/Statistikänderung, kein Core-Neustart. .197 unverändert.
+
+
 ## Installation und erhaltene Einstellungen
 
 1. Das vorhandene Studio-Projekt als JSON sichern.

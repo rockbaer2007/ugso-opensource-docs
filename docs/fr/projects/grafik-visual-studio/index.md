@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**0.1.316 — préréglages Material avec confirmation et aperçu schématique.** [DE/EN/FR](./editor#material-presets-316)
+
 **0.1.315 — Variantes Gauges/Energy et correction des sources/injections.** [DE/EN/FR](./editor#gauge-energy-variants-315)
 
 **0.1.314 — Effets interactifs, thèmes, horloges et bordures.** [DE/EN/FR](./editor#interactive-design-314)

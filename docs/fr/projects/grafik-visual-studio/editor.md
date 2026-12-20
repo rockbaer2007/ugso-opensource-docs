@@ -4,6 +4,23 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Préréglages de présentation Material {#material-presets-316}
+
+Nouveau dans **0.1.316** : dans l’onglet WIDGET d’un widget Material compatible, **Préréglages de présentation Material** ouvre trois préréglages UGSo originaux : Compact, Équilibré et Grand. Le paquet Material 1.1.0 existant reste inchangé. Aucune migration automatique du projet.
+
+1. Sélectionner un ou plusieurs widgets de la page actuelle (Ctrl + Maj + clic pour la sélection multiple).
+2. Choisir un préréglage. L’aperçu schématique montre le premier widget compatible avec des exemples locaux, ses couleurs Material/Classic et le thème de la page. Ce n’est pas une prévisualisation exacte de la runtime ; modèles de style, CSS et liaisons dynamiques peuvent modifier le résultat.
+3. Le tableau indique chaque widget concerné, propriété, valeur précédente et valeur proposée. Seules les options numériques existantes du paquet installé et les groupes de propriétés/CSS déjà actifs sont pris en compte. Par exemple, fontSize reste inchangé si le groupe CSS des polices est désactivé.
+4. Confirmer explicitement le remplacement des valeurs de présentation existantes. Choisir un autre préréglage réinitialise cette confirmation. Appliquer reste désactivé sans la confirmation requise.
+5. Appliquer modifie seulement le brouillon du projet ; enregistrer ensuite normalement. Un seul retour arrière annule toute l’opération. Annuler ou Échap ne modifie rien. Les changements simultanés du widget ou du schéma du paquet sont refusés.
+
+**Conservés :** identifiants et attributs d’entités, actions, contenu, URL, couleurs, choix du design/thème, unités, plages de valeurs, positions, dimensions, affectations de style et groupes CSS. Selon la famille, seules tailles de police/icône, rayons des coins, hauteurs/espacements des lignes ou épaisseurs des traits sont proposés. Types non compatibles, dialogues, affichage de version, palettes et boîtiers Industrial restent inchangés. L’aperçu n’exécute aucune action, aucun chargement d’image/HTML/iframe, requête HA ou service en arrière-plan.
+
+**Comparaison originale :** nouvelle vérification du commit typhosj/Scrounger b40dd70bc47b17c65d5bc3b9b4139e4513a01ec7. La section des préréglages reste WORK IN PROGRESS ; il s’agit d’une réalisation HA originale et limitée, pas d’une nouvelle version amont annoncée ni d’un portage complet.
+
+**Vérification :** 523 tests Node/216 Python réussis, 52/1 ignorés dans les suites générales ; un test Chrome séparé couvre l’éditeur complet DE/EN/FR, largeur mobile, annulation, confirmation, retour arrière, enregistrement/rechargement et les 49 définitions du paquet avec trois préréglages. Aucun appareil commandé. Testé sur .193 / HA 2026.12.2 avec 58 widgets de test propres, dont les 49 types du paquet Material. Annulation, confirmation réinitialisée, modifications simples/multiples, un retour arrière exact, enregistrement/rechargement, idempotence, DE/EN/FR et groupe CSS des polices désactivé vérifiés. Sauvegarde complète de 733,52 Mo plus copie séparée application/projets. Projet initial conservé octet par octet, options et inventaire des paquets inchangés ; projet/paquet/historique de test exportés et objets de test nettoyés. Aucun appareil commandé, aucune modification des assistants/statistiques HA ni redémarrage de Core. .197 inchangé.
+
+
 ## Gauges et Energy : tailles, sources et injection {#gauge-energy-variants-315}
 
 Nouveau en **0.1.315** : vérification ciblée des dix Gauges et huit types Energy en quatre tailles (96 × 72, 160 × 100, 240 × 240 et 480 × 320), soit 72 cas locaux dans le navigateur. Les tests de l’éditeur complet couvrent aussi attributs, conversion automatique et identifiants HA originaux de l’historique. Aucun appareil commandé.

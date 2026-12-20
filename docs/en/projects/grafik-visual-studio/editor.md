@@ -4,6 +4,23 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Material appearance presets {#material-presets-316}
+
+New in **0.1.316**: In a compatible Material widget's WIDGET properties tab, **Material appearance presets** opens three original UGSo presets: Compact, Balanced and Large. The existing Material package 1.1.0 is unchanged. No automatic project migration.
+
+1. Select one or more widgets on the current page (Ctrl + Shift + click for multiple selection).
+2. Choose a preset. The schematic preview shows the first compatible widget with local sample data, current Material/Classic colours and page theme. It is not a pixel-exact runtime preview; style templates, CSS and dynamic bindings may override the result.
+3. The table shows each affected widget, property, previous and proposed value. Only existing numeric options from the installed package and already active property/CSS groups are considered. For example, fontSize is not changed when the CSS font group is disabled.
+4. Explicitly confirm replacement of existing presentation values. Choosing another preset resets confirmation. Apply remains disabled without the required confirmation.
+5. Apply changes the project draft only; save normally afterwards. One Undo step reverses the whole operation. Cancel or Escape changes nothing. Concurrent widget/package-schema changes are rejected.
+
+**Retained:** entity IDs and attributes, actions, content, URLs, colours, design/theme selection, units, value ranges, positions, dimensions, style assignments and CSS groups. Depending on the family, only font/icon sizes, corner radii, row heights/gaps or line widths are offered. Unsupported types, dialogs, version display, colour palettes and Industrial housings remain untouched. Preview runs no actions, image/HTML/iframe loads, HA requests or background services.
+
+**Original comparison:** rechecked against typhosj/Scrounger commit b40dd70bc47b17c65d5bc3b9b4139e4513a01ec7. Its presets section is still WORK IN PROGRESS; this is an original bounded HA implementation, not a claimed new upstream release or complete port.
+
+**Verification:** 523 Node/216 Python tests passed, with 52/1 skipped in general suites; one separate Chrome test covers the full editor in DE/EN/FR, mobile width, cancellation, confirmation, Undo, save/reload and the 49 package definitions with three presets. No device switching. Tested live on .193 / HA 2026.12.2 with 58 own test widgets, including all 49 Material package types. Cancellation, reset confirmation, single/multiple changes, one exact Undo step, save/reload, idempotency, DE/EN/FR and the disabled CSS font group were verified. Full backup: 733.52 MB plus separate app/project backup. Original project byte-for-byte, options and package inventory retained; own project/package/version history exported and own test objects cleaned up. No device switching, HA helper/statistics changes or Core restart. .197 unchanged.
+
+
 ## Gauges and Energy: sizes, sources and export {#gauge-energy-variants-315}
 
 New in **0.1.315**: focused checks of all ten Gauges and eight Energy kinds at four sizes (96 × 72, 160 × 100, 240 × 240 and 480 × 320), totalling 72 local browser cases. Additional full-editor checks cover attributes, automatic unit conversion and original HA history IDs. No device switching.
