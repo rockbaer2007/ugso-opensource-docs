@@ -4,6 +4,16 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Running app version in the package catalog {#package-version-322}
+
+Since **0.1.322**, the widget and tool catalogs compare the required Studio version with the running app version. The obsolete fixed value 0.1.260 is removed. Calendar, Printer and Solar are handled correctly on sufficiently recent versions; installed packages retain their status. Packages requiring a newer Studio remain disabled.
+
+The version is read afresh from the existing `health` endpoint whenever the catalog opens or **Refresh catalog** is used. Missing, invalid or unavailable version responses show an error in DE/EN/FR without offering unchecked installations. Refresh again after resolving the connection issue. No new HA connection, automatic installation or project migration. Projects, settings, package definitions and Industrial housings remain intact.
+
+[Update and ZIP 0.1.322](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.322).
+
+**Verified:** 551 Node/226 Python tests plus a separate Chrome test in DE/EN/FR for both catalogs, future versions, errors and retry. Updated on Pi .179 / HA 2026.12.3 after a full backup (233.69 MB); catalogs and refresh succeeded, original project, settings and eight installed packages preserved. No device commands.
+
 ## French interface and clearer legacy labels {#french-ui-321}
 
 New in **0.1.321**: The first-party Studio interface fully supports **Deutsch, English and Français**: menus, dialogs, toolbars, palette, properties and help. Choose **Settings → Language → App language**. **Automatic (Home Assistant)** also recognises regional locales such as `fr-FR`, `fr-CH` and `de-DE`; other languages fall back to English. This app preference applies only to this browser and survives reloads.

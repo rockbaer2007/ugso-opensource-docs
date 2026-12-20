@@ -4,6 +4,16 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+## Tatsächliche App-Version im Paketkatalog {#package-version-322}
+
+Seit **0.1.322** vergleichen Widget- und Tool-Katalog die benötigte Studio-Version mit der tatsächlich laufenden App. Der alte feste Wert 0.1.260 entfällt. Kalender, Drucker und Solar werden bei ausreichend neuer Version korrekt behandelt; bereits installierte Pakete behalten ihren Status. Pakete für eine neuere Studio-Version bleiben gesperrt.
+
+Die Version wird bei jedem Öffnen und über **Katalog aktualisieren** frisch aus dem vorhandenen `health`-Endpunkt gelesen. Bei fehlender, ungültiger oder nicht erreichbarer Versionsantwort zeigt der Katalog einen Hinweis in DE/EN/FR und bietet keine ungeprüfte Installation an. Nach Beheben der Verbindung erneut aktualisieren. Keine neue HA-Verbindung, keine automatische Installation oder Projektmigration. Projekte, Einstellungen, Paketdefinitionen und Industrial-Gehäuse bleiben erhalten.
+
+[Update und ZIP 0.1.322](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.322).
+
+**Geprüft:** 551 Node-/226 Python-Tests plus gesonderter Chrome-Test DE/EN/FR für beide Kataloge, zukünftige Versionen, Fehler und Wiederholung. Update auf Pi .179 / HA 2026.12.3 nach Vollsicherung (233,69 MB); Kataloge und Aktualisieren erfolgreich, Originalprojekt, Optionen und acht installierte Pakete erhalten. Keine Geräte geschaltet.
+
 ## Französische Oberfläche und bereinigte Texte {#french-ui-321}
 
 Neu in **0.1.321**: Die eigene Studio-Oberfläche unterstützt vollständig **Deutsch, English und Français**: Menüs, Dialoge, Werkzeugleisten, Palette, Eigenschaften und Hilfetexte. Unter **Einstellungen → Sprache → App-Sprache** wählen. **Automatisch (Home Assistant)** erkennt auch regionale Angaben wie `fr-FR`, `fr-CH` und `de-DE`; andere Sprachen verwenden Englisch. Die App-Auswahl gilt nur für diesen Browser und bleibt beim Neuladen erhalten.

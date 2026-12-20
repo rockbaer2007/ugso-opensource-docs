@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.322 — Paketkatalog mit tatsächlicher App-Version.** [DE/EN/FR](./editor#package-version-322)
+
 **0.1.321 — Französische Oberfläche.** [DE/EN/FR](./editor#french-ui-321)
 
 

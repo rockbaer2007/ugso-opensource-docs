@@ -4,6 +4,16 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Version réelle dans le catalogue de paquets {#package-version-322}
+
+Depuis **0.1.322**, les catalogues de widgets et d’outils comparent la version minimale requise avec celle de l’application en cours. L’ancienne valeur fixe 0.1.260 est supprimée. Calendrier, Imprimante et Solar sont traités correctement lorsque Studio est assez récent ; les paquets installés conservent leur état. Ceux nécessitant une version plus récente restent désactivés.
+
+La version est relue depuis le point d’accès `health` existant à chaque ouverture et avec **Actualiser le catalogue**. Une réponse absente, invalide ou indisponible affiche une erreur en DE/EN/FR sans proposer d’installation non vérifiée. Actualiser après résolution du problème de connexion. Aucune nouvelle connexion HA, installation automatique ou migration de projet. Projets, réglages, définitions de paquets et boîtiers Industrial sont conservés.
+
+[Mise à jour et ZIP 0.1.322](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.322).
+
+**Vérifié :** 551 tests Node/226 Python et un test Chrome séparé en DE/EN/FR pour les deux catalogues, les versions futures, les erreurs et la relance. Mise à jour sur Pi .179 / HA 2026.12.3 après sauvegarde complète (233,69 Mo) ; catalogues et actualisation réussis, projet initial, réglages et huit paquets installés conservés. Aucun appareil commandé.
+
 ## Interface française et libellés historiques clarifiés {#french-ui-321}
 
 Nouveau dans **0.1.321** : l’interface propre au Studio prend entièrement en charge **Deutsch, English et Français** : menus, dialogues, barres d’outils, palette, propriétés et aides. Choisir **Paramètres → Langue → Langue de l’application**. **Automatique (Home Assistant)** reconnaît aussi les variantes `fr-FR`, `fr-CH` et `de-DE` ; les autres langues utilisent l’anglais. Ce choix ne concerne que ce navigateur et reste mémorisé après rechargement.

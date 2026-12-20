@@ -1495,20 +1495,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-20",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence.",
+      "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "2403e0db11615a7cbe6a905f157b3dba033b56f9be3cdf8351cd8966097cbd68",
-      "target_sha256": "90f036bc444a50f95a82ad1ca55b3f861545fe0473636d2af18f298b573639cc"
+      "source_sha256": "8ee385a81c8d79735f293fc9bf73576a708d3e498b252cd74cc36e3d83c9f684",
+      "target_sha256": "bed054f5f5f9fd3bd070967b3179c5cfa332efdf3f72bdd7e086900e4a925290"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-20",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence.",
+      "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "2403e0db11615a7cbe6a905f157b3dba033b56f9be3cdf8351cd8966097cbd68",
-      "target_sha256": "10fa81432ec298976c9216231d15bd877dc1394ac5ad9ccdd47bbf0d30501bf7"
+      "source_sha256": "8ee385a81c8d79735f293fc9bf73576a708d3e498b252cd74cc36e3d83c9f684",
+      "target_sha256": "3ca44e54418b8a01ace06448302e64e1e486491ba01d990c03678d348e4646c3"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-20",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence.",
+      "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "e47a83cc36bbb32b755b4adfc722d819e8a76c1b8e7ebdeaef7fb91efbb6e36e",
-      "target_sha256": "4e186fbf2315a7fdd72157e5ad2ffb9369ac7da1fea0c6b350e0ee067474d0b1"
+      "source_sha256": "7031afa767daeccb344295210e3a0fa9dd4d3e6feb44f292c751ee43d4f9b2bb",
+      "target_sha256": "e4b8e1a6c37f6389638856418fa4e59e3f5b06d5628ec238828ab248f26cec59"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-20",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence.",
+      "assessment": "Compared the DE/EN/FR 0.1.322 catalog section: running app version from health on every load, obsolete 0.1.260 removed, existing installations and future-version gates retained, localized version errors with retry, no automatic installs or project changes. All release links and anchors match.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "e47a83cc36bbb32b755b4adfc722d819e8a76c1b8e7ebdeaef7fb91efbb6e36e",
-      "target_sha256": "3f20c4e6b672463d18d10cdec70ce602991ec6a474522dcde8cacc1d2f9d2ffc"
+      "source_sha256": "7031afa767daeccb344295210e3a0fa9dd4d3e6feb44f292c751ee43d4f9b2bb",
+      "target_sha256": "ebd140dc547ad95478727882b8285c51dc6a4421f4c441be7c216b1291c46556"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",
