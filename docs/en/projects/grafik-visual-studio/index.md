@@ -5,6 +5,9 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**0.1.319 — HA Input / Segment Clock.** [DE/EN/FR](./editor#input-segment-319)
+
+
 **0.1.318 — Weather/heating selection by HA area.** [DE/EN/FR](./editor#ha-areas-318)
 
 

@@ -5,6 +5,9 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.319 — HA Input / Segment Clock.** [DE/EN/FR](./editor#input-segment-319)
+
+
 **0.1.318 — Wetter-/Heizungs-Raumauswahl anhand von HA-Bereichen.** [DE/EN/FR](./editor#ha-areas-318)
 
 

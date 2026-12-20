@@ -5,6 +5,19 @@ description: Geräte-Kacheln, Grundriss-Marker, Tablet-Rückkehr und Paketfähig
 
 # Geräte und Tablet
 
+## HA Input und Segment-Uhr {#input-segment-319}
+
+Neu in **0.1.319** im Set **Interaktiv**: **HA Input** für Text, Zahl, Uhrzeit, Datum sowie Datum und Uhrzeit. Entität auswählen und Schreibschutz bewusst aufheben: Text verwendet `input_text`, Zahlen `input_number`, Kalenderwerte `input_datetime` mit passenden `has_date`/`has_time`-Fähigkeiten. Neue Widgets sind zunächst schreibgeschützt. Ohne Entität bleiben Eingaben lokale Runtime-Testwerte.
+
+**Übernehmen** oder Enter sendet einmal; Escape/**Verwerfen** stellt den letzten Wert wieder her. Optionales Übernehmen beim Verlassen ist standardmäßig aus. Ausstehende Eingaben bleiben beim Hintergrundaktualisieren erhalten; während des Sendens werden doppelte Aufträge blockiert. Fehler erhalten den Entwurf zur ausdrücklichen Wiederholung. Zahlen akzeptieren Dezimalkomma oder Punkt, Grenzen und Helfer-Schrittweite; Plus/Minus kann getrennt, links oder rechts angeordnet werden. Beschriftung, Platzhalter, Präfix/Suffix und maximale Textlänge sind einstellbar. Texte werden wörtlich angezeigt. Fehlende oder nicht verfügbare Helfer sind gesperrt. Der Server prüft Domäne, Fähigkeiten, Werte, Grenzen und Schritt erneut; bestehende Projekt-/Seiten-/Aktionsrechte gelten auch für die neue Eingabe-API. Kalenderwerte sind lokale ISO-Werte, keine Unix-Zeitstempel und keine automatische UTC-Umrechnung.
+
+**Segment Clock** ist eine zusätzliche Uhr mit 12/24 Stunden, Zeitzone, führender Null, optionalen kleineren Sekunden, blinkenden Doppelpunkten, Datum sowie spitzen/rechteckigen Segmenten. Segmentdicke, Abstand, Rundung, Neigung, Größe und aktive/inaktive Farbe sind einstellbar. Ungültige Zeitzonen ergeben Striche. Die Uhr nutzt den vorhandenen gemeinsamen Takt; vorhandene Digital-/Flip-Uhren und Industrial-Gehäuse bleiben erhalten. Die fünf CSS-Gruppen bleiben verfügbar; zusätzliche Effekte sind zunächst aus.
+
+**Originalvergleich:** Inventwo v3.4.2, Quellstand `7b3ae20f9deb210c69d15854d3d4a57ceb5b42da`; Input und Segment-Anzeige werden upstream als WORK IN PROGRESS geführt. Eigenständige HA-Anpassung statt Zusage vollständiger Originalgleichheit: native Helfer und Browser-Kalender statt beliebiger ioBroker-Zeitstempelformate oder eigener Drehregler.
+
+**Geprüft:** 540 Node- und 225 Python-Tests erfolgreich (55/1 übersprungen). Separater Chrome-Test in DE/EN/FR mit Fehler/Wiederholung, Dezimalkomma, Schrittweite, Escape, Kalenderwerten, Schreibschutz, Uhrdarstellung, hellem/dunklem Theme und 390 × 844. Native Prüfung auf .193 / HA 2026.12.2 mit zwölf eigenen Widgets: ungebundene lokale Eingaben, vorhandener Helfer nur lesend, drei ungültige API-Aufträge abgelehnt. Erfolgreiche HA-Schreibaufrufe wurden lokal mit Mocks geprüft, nicht an realen Geräten. Vollsicherung 734,36 MB plus App-/Projektsicherung; Originalprojekt, Optionen und Helferwert erhalten. Eigene Tests exportiert/bereinigt; keine Geräteschaltung. .197 unverändert.
+
+
 ## Wetter und Heizung nach HA-Bereich auswählen {#ha-areas-318}
 
 Neu in **0.1.318**: An den Entitätsfeldern von Wetterdiagrammen, Heizraumübersicht, Heizparametern, Technic-Temperatur, Industrial-Wetter/-Heizung und Geräte-Thermostaten gibt es zusätzlich **HA-Bereich auswählen** (Haussymbol). Der bisherige Entitätswähler und direkte Eingaben bleiben verfügbar. Sichtbarkeits- und Überschriftsfelder behalten ihre bisherige Auswahl.

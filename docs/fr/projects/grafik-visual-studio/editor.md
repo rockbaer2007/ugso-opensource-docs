@@ -4,6 +4,19 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## HA Input et horloge à segments {#input-segment-319}
+
+Nouveau dans **0.1.319**, ensemble **Interactif** : **HA Input** accepte texte, nombre, heure, date et date/heure. Choisir une entité puis désactiver volontairement la lecture seule : `input_text` pour le texte, `input_number` pour les nombres et `input_datetime` avec capacités `has_date`/`has_time` adaptées. Les nouveaux widgets sont en lecture seule par défaut. Sans entité, les valeurs restent des essais locaux du runtime.
+
+**Appliquer** ou Entrée envoie une fois ; Échap/**Abandonner** restaure la dernière valeur. La validation à la perte de focus est désactivée par défaut. Le rafraîchissement préserve les brouillons ; un envoi en cours bloque les doublons. Une erreur conserve le brouillon pour un nouvel essai explicite. Nombres avec virgule ou point, limites et pas de l’assistant ; boutons plus/moins séparés, à gauche ou à droite. Libellé, espace réservé, préfixe/suffixe et longueur maximale sont configurables. Texte affiché littéralement. Assistants absents ou indisponibles bloqués. Le serveur vérifie de nouveau domaine, capacités, valeurs, limites et pas ; droits projet/page/action existants applicables. Dates/heures ISO locales, sans horodatage Unix ni conversion UTC automatique.
+
+**Segment Clock** ajoute une horloge 12/24 heures, fuseau, zéro initial, petites secondes optionnelles, deux-points clignotants, date et segments pointus/rectangulaires. Épaisseur, espacement, arrondi, inclinaison, taille et couleurs active/inactive réglables. Fuseau invalide : tirets. Utilise le rythme partagé existant ; horloges numériques/Flip et boîtiers Industrial conservés. Cinq groupes CSS disponibles ; effets supplémentaires désactivés au départ.
+
+**Comparaison originale :** Inventwo v3.4.2, source `7b3ae20f9deb210c69d15854d3d4a57ceb5b42da` ; Input et affichage à segments sont en WORK IN PROGRESS upstream. Adaptation HA indépendante sans prétendre à une équivalence complète : assistants natifs et calendriers du navigateur, sans formats d’horodatage ioBroker arbitraires ni cadrans personnalisés.
+
+**Vérifié :** 540 tests Node et 225 Python réussis (55/1 ignorés). Test Chrome séparé DE/EN/FR : erreur/nouvel essai, virgule, pas, Échap, dates/heures, lecture seule, affichage des horloges, thèmes clair/sombre et 390 × 844. Test natif .193 / HA 2026.12.2 avec douze widgets propres : saisies locales sans entité, assistant existant en lecture seule et trois requêtes API invalides rejetées. Écritures HA réussies testées localement avec des mocks, sans appareils réels. Sauvegarde complète 734,36 Mo plus application/projets ; projet initial, options et valeur de l’assistant conservés. Essais exportés/nettoyés ; aucun appareil commandé. .197 inchangé.
+
+
 ## Choisir météo et chauffage par zone HA {#ha-areas-318}
 
 Nouveau dans **0.1.318** : les champs d’entité des graphiques météo, aperçu des pièces chauffées, paramètres de chauffage, température Technic, météo/chauffage Industrial et thermostats proposent **Choisir la zone HA** (symbole maison). Sélecteur habituel et saisie directe restent disponibles. Les champs de visibilité et d’en-tête gardent leur sélection habituelle.

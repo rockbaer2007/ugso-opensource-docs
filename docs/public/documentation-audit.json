@@ -6661,38 +6661,42 @@
         "de": {
           "path": "projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "822c505ae2224022ae9f65c8d198b6c010b91613716f3620595c17fc10adde15",
-          "words": 1515,
-          "headings": 8,
+          "sha256": "d2ad11bd2d585ff6d090e099046697ed712aea5dd701fa0cf61117d21e8dd2cd",
+          "words": 1875,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
             "2026.11.0",
-            "2026.12.2"
+            "2026.12.2",
+            "3.4.2"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "35397c1e045a9ed0ed742df656fb5f5dc6687da9bcc8a69ae25d54a659083c36",
-          "words": 1594,
-          "headings": 8,
+          "sha256": "b1c5c5254b2f183f5242f066fcf955d91effffb52699f6c1835412fab7723552",
+          "words": 1956,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
             "2026.11.0",
-            "2026.12.2"
+            "2026.12.2",
+            "3.4.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -6705,31 +6709,33 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/devices-tablet.md",
           "status": "content-present",
-          "sha256": "de05ff563c95a8a3846b28133c768a17d920164e167687ffa9a2f1d4d0445e58",
-          "words": 1710,
-          "headings": 8,
+          "sha256": "6e34f4b78adff391d34b5adaf202a8f6b6160dd6cb984a85a57bd2c3ed42aca2",
+          "words": 2087,
+          "headings": 9,
           "examples": 0,
           "versions": [
             "0.1.297",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "1.1.0",
             "2.20.19",
             "2026.10.4",
             "2026.11.0",
-            "2026.12.2"
+            "2026.12.2",
+            "3.4.2"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -6742,13 +6748,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         }
       }
@@ -6759,9 +6765,9 @@
         "de": {
           "path": "projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "178ff540e4a30f42943521eb1477dcc494538dc2b01ab2d4c5ad44b17bced646",
-          "words": 10680,
-          "headings": 39,
+          "sha256": "fb593feae96021eeaa506583c19ffe49b36ed9d34e8790706b189c906cdaee07",
+          "words": 11040,
+          "headings": 40,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6799,6 +6805,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6814,9 +6821,9 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "9c079ed1dd06102edc334b5537cea297e71c45afb7287296915d8255d8febbe2",
-          "words": 10906,
-          "headings": 39,
+          "sha256": "dbfd101496b20e28bb1ed1e118d4ec25b743669b03f94815262a92ce208c95e9",
+          "words": 11268,
+          "headings": 40,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6854,6 +6861,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6875,21 +6883,21 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/editor.md",
           "status": "content-present",
-          "sha256": "b5f978d8f4a303be0a4a68b095fa41a05a7a1bce5519dd3c7b4415485e5b84d2",
-          "words": 12726,
-          "headings": 39,
+          "sha256": "b5f1b92fcb97c56d11ca643d21261cce0f967d93c6c20091969189409d5777cd",
+          "words": 13103,
+          "headings": 40,
           "examples": 1,
           "versions": [
             "0.1.1",
@@ -6927,6 +6935,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.80",
             "0.1.82",
             "0.1.83",
@@ -6948,13 +6957,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         }
       }
@@ -7128,8 +7137,8 @@
         "de": {
           "path": "projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "2310f37121f3879e5c10fdc461ff8b6db49853a9567d8559fbbf3768c0afbc38",
-          "words": 3651,
+          "sha256": "43c0d6b846e4a94cb7ae485dd750e68adb5fc74c23dc2eeb38126c42e5b3b4c0",
+          "words": 3665,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7177,6 +7186,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7188,8 +7198,8 @@
         "en": {
           "path": "en/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "c1f138855b9202c8030ca0085234d02b45e8e1bbd5d9e55f961b907824a04a16",
-          "words": 3784,
+          "sha256": "b91739b8d0bfb6d21078f4fb23cdc6d20974115581a4b0369fdedf952b90a9d3",
+          "words": 3798,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7237,6 +7247,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7254,20 +7265,20 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         },
         "fr": {
           "path": "fr/projects/grafik-visual-studio/index.md",
           "status": "content-present",
-          "sha256": "6f69d15196636ea3559e02fa025efd6116603692405f89d1ccf286eedfed85db",
-          "words": 5178,
+          "sha256": "baf6c1e51356c3e96b8c367ef95293f7e2f638629f9d8604388dddd11bb9d919",
+          "words": 5192,
           "headings": 9,
           "examples": 0,
           "versions": [
@@ -7315,6 +7326,7 @@
             "0.1.316",
             "0.1.317",
             "0.1.318",
+            "0.1.319",
             "0.1.9",
             "0.3.0",
             "1.0.0",
@@ -7332,13 +7344,13 @@
           "content_review": {
             "status": "technically-compared",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options.",
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals.",
             "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review."
           },
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-20",
-            "assessment": "Compared DE/EN/FR area picker instructions, area precedence, filtering, explicit apply, persisted filter versus runtime binding, error/retry and limits; local and native verification, backup and preserved project/options."
+            "assessment": "Compared DE/EN/FR input types, HA helper constraints, explicit commit, errors, permissions, local ISO values, segment clock options and upstream WIP distinction. Verified local mock writes versus native read-only/local test scope, backup and preserved originals."
           }
         }
       }

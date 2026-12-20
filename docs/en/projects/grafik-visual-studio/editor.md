@@ -4,6 +4,19 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## HA Input and segment clock {#input-segment-319}
+
+New in **0.1.319**, **Interactive** set: **HA Input** supports text, number, time, date and date/time. Select an entity and deliberately disable read-only: text uses `input_text`, numbers `input_number`, calendar values `input_datetime` with matching `has_date`/`has_time` capabilities. New widgets default to read-only. Without an entity, values remain local runtime test values.
+
+**Apply** or Enter sends once; Escape/**Discard** restores the latest value. Optional commit on blur defaults off. Background refresh preserves drafts; pending writes block duplicate submissions. Failures retain the draft for explicit retry. Numbers accept decimal comma or point, bounds and helper step; plus/minus buttons can be split, left or right. Label, placeholder, prefix/suffix and maximum text length are configurable. Text is rendered literally. Missing or unavailable helpers are locked. The server rechecks domain, capabilities, values, bounds and step; existing project/page/action permissions cover the new input API. Calendar values use local ISO, without Unix timestamps or automatic UTC conversion.
+
+**Segment Clock** adds a clock with 12/24 hours, time zone, leading zero, optional smaller seconds, blinking colons, date and pointed/rectangular segments. Thickness, gap, rounding, slant, scale and active/inactive colours are configurable. Invalid zones show dashes. Uses the existing shared ticker; existing digital/flip clocks and Industrial housings remain unchanged. Five CSS groups remain available; additional effects default off.
+
+**Original comparison:** Inventwo v3.4.2, source `7b3ae20f9deb210c69d15854d3d4a57ceb5b42da`; Input and segment display are upstream WORK IN PROGRESS. Independent HA adaptation, without claiming full original parity: native helpers/browser calendars instead of arbitrary ioBroker timestamp formats or custom dials.
+
+**Verified:** 540 Node and 225 Python tests passed (55/1 skipped). Separate Chrome test in DE/EN/FR covers failure/retry, decimal comma, step, Escape, calendar values, read-only, clock rendering, light/dark theme and 390 × 844. Native .193 / HA 2026.12.2 test used twelve own widgets: unbound local inputs, an existing helper read-only and three rejected invalid API requests. Successful HA writes were tested locally with mocks, not real devices. Full backup 734.36 MB plus app/project backup; original project, options and helper value preserved. Own tests exported/cleaned up; no device switching. .197 unchanged.
+
+
 ## Select weather and heating entities by HA area {#ha-areas-318}
 
 New in **0.1.318**: Entity fields of weather charts, heating-room overview, heating parameters, Technic temperature, Industrial weather/heating and device thermostats provide **Select HA area** (house symbol). Existing entity pickers and direct entry remain available. Visibility and heading fields retain their existing selection.
