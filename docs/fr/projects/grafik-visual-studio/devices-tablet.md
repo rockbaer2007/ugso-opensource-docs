@@ -5,11 +5,25 @@ description: Tuiles, marqueurs sur plan, retour de tablette et capacités des pa
 
 # Appareils et tablette
 
+## Test réussi sur une vraie tablette Android {#android-tablet-323}
+
+Vérifié le **21 décembre 2026**, Studio **0.1.323**, HA **2026.12.3**, Pi .179, après sauvegarde HA complète récente de 233,96 Mo. L’utilisateur a manipulé une vraie tablette Android dans un navigateur. Dix widgets propres en lecture seule sur deux pages : état/élévation/azimut solaires, sauvegarde et horloge. Les résultats suivants viennent de la tablette selon l’utilisateur ; les contrôles du serveur sont des preuves distinctes.
+
+| Phase physique | Résultat confirmé par l’utilisateur |
+| --- | --- |
+| Écran éteint puis réveil | « Tablet Details » conservée, horloge actuelle, valeurs solaires visibles |
+| Wi-Fi de la tablette désactivé/réactivé | Page conservée, valeurs réapparues automatiquement |
+| Économie d’énergie avec écran éteint | Page conservée, heure/valeurs actuelles ; réglage d’énergie précédent rétabli |
+
+Pour **les trois phases**, l’utilisateur a signalé **aucune erreur ni nécessité de rechargement manuel**. Aucun accès direct au DOM/à la console de la tablette ; modèle, version Android, navigateur exact et exceptions de batterie non documentés. Intervalles demandés : 5 minutes, 30 secondes et 10 minutes, sans chronométrage indépendant. Environ huit minutes entre le relevé initial d’économie d’énergie et le retour : un test d’exactement dix minutes n’est pas établi. Durées précises de reconnexion et valeurs numériques de la tablette absentes. Résultat limité à un appareil Android avec navigateur ; iPadOS, autres appareils, Doze prolongé, itinérance Wi-Fi et connexions expirées non vérifiés.
+
+**Serveur vérifié séparément :** HA prêt, valeurs actuelles, échantillons de l’application **CPU 0–0,2 % / RAM 29,07–29,34 Mo**, fin **0 % / 29,19 Mo**. Ce ne sont pas des mesures de RAM de la tablette ou du Pi entier. Diagnostic de l’éditeur PC sans erreur isolée. Test supprimé de façon récupérable ; projet initial/paramètres conservés. Aucune commande d’appareil, écriture d’état/statistique HA ni redémarrage. Aucun défaut reproductible ni nouvelle mise à jour applicative nécessaire. [Rapport public DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/android-tablet-pi179-20261221.md).
+
 ## Vérification actuelle du retour – 0.1.323 {#tablet-return-323}
 
 Vérifié sur Pi .179 / HA 2026.12.3 après sauvegarde complète, avec dix widgets propres en lecture seule sur deux pages : **1280 × 800, 800 × 1280, 1024 × 768 et 768 × 1024**, navigation et actualisation automatique de l’horloge/attributs solaires au retour. Arrêter temporairement Studio rend les valeurs HA inconnues ; le redémarrer les rétablit sur la même page de détails sans rechargement manuel de la runtime. Projets, paramètres et paquets conservés, test supprimé de façon récupérable, aucun appareil commandé.
 
-Les tests distincts de **deux heures et d’une heure** réalisés ensuite confirment les valeurs automatiques et l’absence de croissance durable de mémoire dans ce périmètre. Ce sont des vérifications navigateur/serveur : veille physique, itinérance Wi-Fi, économie d’énergie et connexion expirée restent à vérifier sur tablette réelle. [Test tablette et limites](./editor#tablet-return-323) · [Mesures des deux tests de stabilité](./editor#stability-pi179-323).
+Les tests distincts de **deux heures et d’une heure** réalisés ensuite confirment les valeurs automatiques et l’absence de croissance durable de mémoire dans ce périmètre. Ces vérifications antérieures du navigateur/serveur n’incluaient pas de tablette physique ; le [test Android ultérieur](#android-tablet-323) et ses limites sont documentés plus haut. [Test du navigateur](./editor#tablet-return-323) · [Mesures des deux tests de stabilité](./editor#stability-pi179-323).
 
 ## Interface française et libellés historiques clarifiés {#french-ui-321}
 

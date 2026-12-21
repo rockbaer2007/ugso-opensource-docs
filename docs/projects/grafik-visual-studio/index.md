@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Echter Android-Tablet-Test am 21.12.2026 erfolgreich:** Schlafen/Aufwecken, WLAN-Rückkehr und Energiesparen laut Nutzer ohne Fehler oder manuelles Neuladen. [Prüfbericht und Grenzen](./devices-tablet#android-tablet-323).
+
 **0.1.323 — Material-Attribute und aktuelle Praxisberichte.** [Fix und Update-ZIP](./editor#material-attributes-323) · [Tablet-Rückkehr](./editor#tablet-return-323) · [Zwei Stunden Stabilität plus einstündiger Nachtest auf Pi .179](./editor#stability-pi179-323).
 
 **Sieben geprüfte Widgetpaket-Updates auf Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
@@ -94,11 +96,11 @@ Die neuen Dialoge unterstützen DE/EN/FR. [ZIP und Prüfbericht](https://github.
 
 Offen bleiben:
 
-1. **Echte Tablet-Hardware:** physisches Schlafen/Aufwecken, WLAN-Rückkehr und Betriebssystem-Energiesparen unter Android/iPadOS prüfen. Browser-Simulation und Studio-Stopp ersetzen diese Prüfung nicht.
+1. **Weitere Tablet-Abdeckung:** Der einzelne Android-Browser-Praxistest ist erfolgreich dokumentiert. Genaue Gerätedaten können nachgereicht werden; iPadOS, andere Geräte und längere Standby-/Roaming-/Anmeldungsfälle bleiben ungeprüft.
 2. **Echte Recorder-/Energiequellen auf .179:** positive Diagrammkurve, native Energiestatistik und getrennte Tarife prüfen. Bisher fehlen geeignete Messquellen; dieser Teil bleibt ausdrücklich zurückgestellt.
 3. **Weitere Geräteabdeckung:** Climate-Sonderfunktionen und Companion auf realer Hardware ergänzend prüfen. Die bisherigen Ergebnisse belegen keine vollständige Abdeckung aller Widgetoptionen oder Geräte.
 
-**Nächster Praxisschritt:** echter Tablet-Test an .179; Energie-/Tarifprüfung erst mit geeigneten Quellen. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
+**Nächster Praxisschritt:** geeignete echte Recorder-/Energiequellen für .179 bereitstellen und danach Diagramme, Langzeitstatistik und getrennte Tarife prüfen. Zusätzliche Tablet-/Gerätefälle nach Bedarf. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

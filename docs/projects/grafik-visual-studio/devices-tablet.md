@@ -5,11 +5,25 @@ description: Geräte-Kacheln, Grundriss-Marker, Tablet-Rückkehr und Paketfähig
 
 # Geräte und Tablet
 
+## Echter Android-Tablet-Test erfolgreich {#android-tablet-323}
+
+Am **21.12.2026** mit Studio **0.1.323** und HA **2026.12.3** auf Pi .179 nach frischer vollständiger HA-Sicherung (233,96 MB) geprüft. Der Nutzer bediente sein tatsächliches Android-Tablet im Browser. Zehn eigene, ausschließlich lesende Widgets auf zwei Seiten zeigten Sonnenzustand/-höhe/Azimut, Backupstatus und Uhr. Die folgenden Ergebnisse sind Rückmeldungen vom Tablet; Serverkontrollen sind separat ausgewiesen.
+
+| Physische Phase | Vom Nutzer bestätigtes Ergebnis |
+| --- | --- |
+| Bildschirm ausschalten und aufwecken | „Tablet Details“ erhalten, Uhr aktuell, Sonnenwerte sichtbar |
+| Tablet-WLAN aus-/einschalten | Seite erhalten, Werte automatisch wieder angezeigt |
+| Energiesparen mit ausgeschaltetem Bildschirm | Seite erhalten, Uhr und Werte aktuell; Energiesparmodus danach wieder wie zuvor |
+
+Bei **allen drei Phasen** meldete der Nutzer **keine Fehlermeldung und kein nötiges manuelles Neuladen**. Kein direkter Tablet-DOM-/Konsolenzugriff; Modell, Android-Version, genauer Browser und mögliche Akku-Ausnahmen wurden nicht dokumentiert. Angegebene Testintervalle waren 5 Minuten, 30 Sekunden und 10 Minuten, ohne unabhängige Zeitmessung. Zwischen protokolliertem Energiespar-Ausgang und Rückmeldung lagen ungefähr acht Minuten; ein exakt zehnminütiger Lauf wird nicht behauptet. Genaue Wiederverbindungszeiten und numerische Tablet-Messwerte fehlen. Das Ergebnis gilt für dieses eine Android-Browsergerät; iPadOS, andere Geräte, längeres Doze, WLAN-Roaming und abgelaufene Anmeldungen bleiben ungetestet.
+
+**Server separat:** HA bereit, aktuelle Live-Werte, App-Stichproben **0–0,2 % CPU / 29,07–29,34 MB RAM**, Abschluss **0 % / 29,19 MB**. Das sind weder Tablet-RAM noch Gesamt-Pi-RAM. PC-Editor-Diagnose ohne isolierte Fehler. Eigene Testkopie wiederherstellbar bereinigt, Originalprojekt und Einstellungen erhalten. Keine Geräteschaltung, HA-Zustands-/Statistikänderung oder Neustarts. Kein reproduzierbarer Programmfehler und kein neues App-Update erforderlich. [Öffentlicher Prüfbericht DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/android-tablet-pi179-20261221.md).
+
 ## Aktueller Rückkehr-Prüfstand – 0.1.323 {#tablet-return-323}
 
 Auf Pi .179 / HA 2026.12.3 mit zehn eigenen lesenden Widgets auf zwei Seiten nach Vollsicherung geprüft: **1280 × 800, 800 × 1280, 1024 × 768 und 768 × 1024**, Seitenwechsel sowie automatische Aktualisierung von Uhr und Sonnenattributen bei Rückkehr. Bei einem vorübergehenden Studio-App-Stopp werden HA-Werte unbekannt; nach dem Start kamen sie ohne manuelles Runtime-Neuladen auf derselben Detailseite zurück. Projekte, Einstellungen und Pakete erhalten, Testkopie wiederherstellbar bereinigt, nichts geschaltet.
 
-Die anschließenden getrennten **Zwei-Stunden- und Ein-Stunden-Stabilitätsläufe** zeigten automatische Live-Werte und keine anhaltende Speicherzunahme im geprüften Umfang. Das sind Browser-/Serverprüfungen: echter Tablet-Schlaf, WLAN-Roaming, Betriebssystem-Energiesparen und abgelaufene Anmeldung bleiben an physischer Hardware offen. [Tablet-Prüfung mit Grenzen](./editor#tablet-return-323) · [Messwerte beider Stabilitätsläufe](./editor#stability-pi179-323).
+Die anschließenden getrennten **Zwei-Stunden- und Ein-Stunden-Stabilitätsläufe** zeigten automatische Live-Werte und keine anhaltende Speicherzunahme im geprüften Umfang. Diese früheren Browser-/Serverprüfungen enthielten keinen physischen Tablet-Test; der spätere [Android-Praxistest](#android-tablet-323) ist oben mit seinen Grenzen dokumentiert. [Browser-Prüfung](./editor#tablet-return-323) · [Messwerte beider Stabilitätsläufe](./editor#stability-pi179-323).
 
 ## Französische Oberfläche und bereinigte Texte {#french-ui-321}
 

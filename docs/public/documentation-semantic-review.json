@@ -1475,40 +1475,40 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/devices-tablet.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "c83711b02f4aadaef56e336d8a24ea80caba12a439ceb92a74e6afbc5e1998df",
-      "target_sha256": "e9df36bf59241f17d4c4bf4940ee60c7d260e615667df1d287da417e7ef201aa"
+      "source_sha256": "64f89468e96fecd37873e5d99c85e18d9868144bd265711b93ca851686f4f238",
+      "target_sha256": "169f2e344efd066a8f31c5e7fb55f887fa66d79c4c3a9de498dfea4f566dcb6e"
     },
     {
       "source": "projects/grafik-visual-studio/devices-tablet.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/devices-tablet.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR first-party French UI, regional automatic language and English fallback, browser versus project preference, literal user data and stable option values, legacy labels, external translation limits and matching local/native preservation evidence. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "c83711b02f4aadaef56e336d8a24ea80caba12a439ceb92a74e6afbc5e1998df",
-      "target_sha256": "e9a4287f7e4b03c5ba8e6612c9cb6f0e762c91501e6e8a8bb5a389c47991ca36"
+      "source_sha256": "64f89468e96fecd37873e5d99c85e18d9868144bd265711b93ca851686f4f238",
+      "target_sha256": "eab62f8c9e56e08cd5557bb599c70b9a46ef4fdaddfdea6aec7b82711c15e5cf"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "9e024264a245fdcf95c83401580beccade002a363b2815b1cffb46a4477acc9c",
-      "target_sha256": "15e7ef5e841cfc235512524c787e60d11201ee49f153dede3b1c4c02afa219e4"
+      "source_sha256": "147daa0e81eee72b4b42b91ac1f04cf272d8f9cb0b7686eb06d9969049db974e",
+      "target_sha256": "ee9ac5b6886366b9392e7b96c98174b7f27ea35459b0f35963e93f38de831e6a"
     },
     {
       "source": "projects/grafik-visual-studio/editor.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/editor.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "9e024264a245fdcf95c83401580beccade002a363b2815b1cffb46a4477acc9c",
-      "target_sha256": "1d19ab339adc6ee432fde649096b672ac0f55e5b6ecaed5c564204785bf79ca9"
+      "source_sha256": "147daa0e81eee72b4b42b91ac1f04cf272d8f9cb0b7686eb06d9969049db974e",
+      "target_sha256": "fcec9fee28b145605af50a0b724f39e5c19fd5b1dbe1930dc6330adb48c0d376"
     },
     {
       "source": "projects/grafik-visual-studio/energy.md",
@@ -1555,20 +1555,20 @@
       "locale": "en",
       "target": "en/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "d2bda557122d1318fe8f0e73f145e93fc61a8011c344ea60edf45aecbf9fa31a",
-      "target_sha256": "f28262e4e8216c1f972de767b7cb9da9ad4ed572c7aea255f53d773c4ba4244c"
+      "source_sha256": "1c42e8068af1a8e6a3f9fb06718cb573c249b2ce1a34236af244aa5b7bbc9eae",
+      "target_sha256": "507f721424c0845615923252c8c3d4fd47b53c73f439617800b980db0c4292f9"
     },
     {
       "source": "projects/grafik-visual-studio/index.md",
       "locale": "fr",
       "target": "fr/projects/grafik-visual-studio/index.md",
       "reviewed_at": "2026-12-21",
-      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record.",
+      "assessment": "Compared DE/EN/FR package catalog sync: same seven previous/tested versions, conservative Studio 0.1.322 minimum, five renamed packages, additive Technic/Material options, unchanged Weather 1.7.1, Pi .179 backup and 94-widget/15-page save/reload/runtime test. Same limitations, no device actions, original preserved and own test recoverably removed. Links and anchors match. Rechecked the 0.1.323 selected-attribute fix, read-only Pi verification and preservation claims, browser/server recovery versus physical tablet limits, and separate two-hour/one-hour reports with app-versus-host sampling limits; completed backlog items no longer presented as pending. Measurements checked against the source reports and the private 2026-12-21 follow-up record. Added and compared the physical Android browser test: three user-confirmed outcomes separated from PC/server measurements, unspecified device/browser versions, no exact ten-minute or reconnection-time claim, retained settings and recoverable fixture cleanup. Earlier simulated checks remain dated separately; new report and remaining hardware/energy scope match DE/EN/FR.",
       "method": "Technical comparison against implementation, automated/local-browser and live .193 fixture evidence. No new full linguistic certification.",
-      "source_sha256": "d2bda557122d1318fe8f0e73f145e93fc61a8011c344ea60edf45aecbf9fa31a",
-      "target_sha256": "239da878ae75d1902984f3c15ac47f319f272b396512109a140f763dd91bcc19"
+      "source_sha256": "1c42e8068af1a8e6a3f9fb06718cb573c249b2ce1a34236af244aa5b7bbc9eae",
+      "target_sha256": "f5297f696c02f03b404f1538c9d6c32b91a2436e55d0af6bddcd51462a5809b2"
     },
     {
       "source": "projects/grafik-visual-studio/industrial.md",

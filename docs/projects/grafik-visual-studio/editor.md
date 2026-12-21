@@ -14,6 +14,8 @@ Nur das gewählte Attribut wird angefordert, keine pauschale Attributübertragun
 
 ## Tablet-Rückkehr und Wiederverbindung geprüft {#tablet-return-323}
 
+**Nachtrag 21.12.2026:** Auch am tatsächlichen Android-Tablet meldet der Nutzer Bildschirm aus/an, WLAN-Rückkehr und Energiesparen erfolgreich: Seite und aktuelle Werte erhalten, keine Fehlermeldung und kein manuelles Neuladen. [Vollständiger Prüfbericht mit Messgrenzen](./devices-tablet#android-tablet-323). Der folgende Abschnitt beschreibt die vorherige Browser-/Serverprüfung vom 20.12.2026.
+
 Am **20.12.2026** auf Pi .179 / HA 2026.12.3 / Studio 0.1.323 nach Vollsicherung mit zehn eigenen lesenden Widgets auf zwei Seiten geprüft. Bei **1280 × 800, 800 × 1280, 1024 × 768 und 768 × 1024** passten nach abgeschlossener Layoutberechnung alle fünf sichtbaren Widgets ins Fenster; Seitenwechsel funktionierten.
 
 Bei der Rückkehr zur offenen Runtime aktualisierten sich Uhr und Sonnenattribute, während die Detailseite erhalten blieb. Nur die Studio-App wurde kurz gestoppt: HA-Werte wurden unbekannt; nach dem App-Start kamen sie in derselben offenen Runtime ohne manuelles Neuladen zurück. Alle fünf projektweiten Dienste waren aktiv, keine isolierten Widgetfehler. 34 gezielte lokale Tests decken unter anderem gleichzeitige Rückkehrereignisse, Wiederholung nach Fehlern und simulierte Timerpausen ab.
@@ -40,7 +42,7 @@ Im Nachtest wurden zusätzlich **40 Pi-Systemproben ab Minute 41,46** gelesen: C
 
 Nach den Läufen blieben beide gespeicherten Testseiten und Bindungen beim Editor-Neuladen erhalten. Originalprojekt und Einstellungen erhalten, eigene Testkopien wiederherstellbar bereinigt. Keine Geräte geschaltet, HA-Zustände oder Statistiken geschrieben und keine App-/Core-/Netzwerkneustarts während der Dauerläufe. Kein App-Code-Fix oder neues ZIP für diese Prüfberichte nötig.
 
-**Noch offen:** echte Tablet-Hardware sowie eine positive Recorder-Diagrammkurve, native Energiestatistik und getrennte Tarife mit geeigneten echten Quellen auf .179. Die zehn Testwidgets belegen nicht alle Widgetoptionen oder viele parallele Clients. [Zweistündiger Quellbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Tablet-Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Noch offen:** weitere Tablet-Geräte/Browser, iPadOS und längere Standby-/Roamingfälle sowie eine positive Recorder-Diagrammkurve, native Energiestatistik und getrennte Tarife mit geeigneten echten Quellen auf .179. Der [einzelne Android-Praxistest](./devices-tablet#android-tablet-323) ist separat dokumentiert. Die zehn Testwidgets belegen nicht alle Widgetoptionen oder viele parallele Clients. [Zweistündiger Quellbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Früherer Browser-Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Sieben Paketupdates auf dem Pi geprüft {#package-catalog-sync}
 

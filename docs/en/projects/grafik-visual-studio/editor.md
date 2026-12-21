@@ -14,6 +14,8 @@ Only the selected attribute is requested, without unrestricted attribute transfe
 
 ## Tablet return and reconnection verified {#tablet-return-323}
 
+**21 December 2026 follow-up:** The user also reports successful screen off/on, Wi-Fi recovery and power saving on a physical Android tablet: page/current values retained, no error or manual reload. [Full report and measurement limits](./devices-tablet#android-tablet-323). The section below describes the earlier browser/server checks on 20 December 2026.
+
 Verified on **20 December 2026**, Pi .179 / HA 2026.12.3 / Studio 0.1.323, after a full backup, with ten own read-only widgets on two pages. At **1280 × 800, 800 × 1280, 1024 × 768 and 768 × 1024**, all five visible widgets fit after layout settled; page changes worked.
 
 Returning to the open runtime updated the clock and sun attributes while retaining the details page. Only Studio was temporarily stopped: HA values became unknown; restarting the app restored them in the same open runtime without a manual reload. All five project services were active, with no isolated widget failures. 34 focused local tests cover concurrent return events, retry after failure and simulated timer suspension, among other cases.
@@ -40,7 +42,7 @@ The follow-up additionally recorded **40 Pi-system samples from minute 41.46**: 
 
 Both saved test pages and bindings survived an editor reload after the runs. Original project/settings retained, own fixtures removed recoverably. No device commands, HA state/statistic writes or app/Core/network restart during the duration tests. These reports required no app-code fix or new ZIP.
 
-**Still open:** physical tablet hardware, a positive Recorder curve, native energy statistics and separate tariffs with suitable real sources on .179. Ten widgets do not cover every widget option or many simultaneous clients. [Two-hour source report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Tablet report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Still open:** further tablet devices/browsers, iPadOS, longer standby/roaming cases, a positive Recorder curve, native energy statistics and separate tariffs with suitable real sources on .179. The [single-device Android test](./devices-tablet#android-tablet-323) is documented separately. Ten widgets do not cover every widget option or many simultaneous clients. [Two-hour source report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Earlier browser report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Seven package updates tested on the Pi {#package-catalog-sync}
 

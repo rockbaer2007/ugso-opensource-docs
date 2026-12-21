@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Physical Android tablet test passed on 21 December 2026:** screen off/wake, Wi-Fi recovery and power saving without errors or manual reload according to the user. [Report and limits](./devices-tablet#android-tablet-323).
+
 **0.1.323 — Material attributes and current practical reports.** [Fix and update ZIP](./editor#material-attributes-323) · [Tablet return](./editor#tablet-return-323) · [Two-hour stability run plus one-hour follow-up on Pi .179](./editor#stability-pi179-323).
 
 **Seven verified widget package updates on Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
@@ -92,11 +94,11 @@ New dialogs support DE/EN/FR. [ZIP and test report](https://github.com/rockbaer2
 
 Remaining work:
 
-1. **Physical tablet hardware:** verify sleep/wake, Wi-Fi return and OS power management on Android/iPadOS. Browser simulation and stopping Studio do not replace these checks.
+1. **Further tablet coverage:** the single-device Android browser test is documented as successful. Exact device details may be added later; iPadOS, other devices and longer standby/roaming/expired-login cases remain unverified.
 2. **Real Recorder/energy sources on .179:** verify a positive chart curve, native energy statistics and separate tariffs. Suitable measurement sources are still missing; this part remains explicitly deferred.
 3. **Further device coverage:** advanced Climate controls and Companion on real hardware. Existing results do not cover every widget option or device.
 
-**Next practical step:** a physical tablet test connected to .179; energy/tariff checks once suitable sources exist. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
+**Next practical step:** provide suitable real Recorder/energy sources on .179, then verify charts, long-term statistics and separate tariffs. Additional tablet/device cases as needed. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

@@ -5,11 +5,25 @@ description: Device tiles, floorplan markers, tablet return and package capabili
 
 # Devices and tablets
 
+## Physical Android tablet test passed {#android-tablet-323}
+
+Verified on **21 December 2026**, Studio **0.1.323**, HA **2026.12.3**, Pi .179, after a fresh complete 233.96 MB HA backup. The user operated a physical Android tablet in a browser. Ten own read-only widgets on two pages displayed sun state/elevation/azimuth, backup status and a clock. The following results were reported from the tablet; server checks are separate evidence.
+
+| Physical phase | Result confirmed by the user |
+| --- | --- |
+| Screen off and wake | “Tablet Details” retained, current clock, visible sun values |
+| Tablet Wi-Fi off/on | Page retained, values returned automatically |
+| Power saving with screen off | Page retained, current clock/values; previous power-saving setting restored |
+
+For **all three phases**, the user reported **no error and no need for manual reload**. No direct tablet DOM/console access; model, Android version, exact browser and battery exceptions were not recorded. Requested intervals were 5 minutes, 30 seconds and 10 minutes, without independent timing. Approximately eight minutes elapsed between the recorded power-saving baseline and feedback; an exact ten-minute run is not established. Exact reconnection times and numeric tablet values are unavailable. This result applies to one Android browser device; iPadOS, other devices, prolonged Doze, Wi-Fi roaming and expired logins remain unverified.
+
+**Separate server checks:** HA ready, current live values, app samples **0–0.2% CPU / 29.07–29.34 MB RAM**, final **0% / 29.19 MB**. These are neither tablet nor total Pi RAM measurements. PC editor diagnosis showed no isolated errors. Own fixture removed recoverably; original project/settings retained. No device commands, HA state/statistic writes or restarts. No reproducible app defect or new application update required. [Public DE/EN/FR report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/android-tablet-pi179-20261221.md).
+
 ## Current return verification – 0.1.323 {#tablet-return-323}
 
 Verified on Pi .179 / HA 2026.12.3 after a full backup, with ten own read-only widgets on two pages: **1280 × 800, 800 × 1280, 1024 × 768 and 768 × 1024**, page navigation and automatic clock/sun-attribute refresh on return. Temporarily stopping Studio makes HA values unknown; restarting it restored them on the same details page without manual runtime reload. Projects, settings and packages retained, own fixture removed recoverably, no device switching.
 
-The subsequent separate **two-hour and one-hour stability runs** confirmed automatic live values and no sustained memory growth within the tested scope. These are browser/server checks: physical tablet sleep, Wi-Fi roaming, OS power management and expired login remain unverified on actual hardware. [Tablet check and limits](./editor#tablet-return-323) · [Measurements from both stability runs](./editor#stability-pi179-323).
+The subsequent separate **two-hour and one-hour stability runs** confirmed automatic live values and no sustained memory growth within the tested scope. Those earlier browser/server checks did not include a physical tablet; the later [Android practical test](#android-tablet-323) and its limits are documented above. [Browser check](./editor#tablet-return-323) · [Measurements from both stability runs](./editor#stability-pi179-323).
 
 ## French interface and clearer legacy labels {#french-ui-321}
 

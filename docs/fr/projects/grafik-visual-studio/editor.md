@@ -14,6 +14,8 @@ Seul l’attribut choisi est demandé, sans transfert global des attributs. La m
 
 ## Retour de tablette et reconnexion vérifiés {#tablet-return-323}
 
+**Complément du 21 décembre 2026 :** l’utilisateur confirme aussi écran éteint/rallumé, retour du Wi-Fi et économie d’énergie sur une vraie tablette Android : page/valeurs actuelles conservées, aucune erreur ni recharge manuelle. [Rapport complet et limites des mesures](./devices-tablet#android-tablet-323). La section suivante décrit les vérifications antérieures navigateur/serveur du 20 décembre 2026.
+
 Test le **20 décembre 2026**, Pi .179 / HA 2026.12.3 / Studio 0.1.323, après sauvegarde complète, avec dix widgets propres en lecture seule sur deux pages. À **1280 × 800, 800 × 1280, 1024 × 768 et 768 × 1024**, les cinq widgets visibles tenaient dans la fenêtre après stabilisation ; navigation fonctionnelle.
 
 Au retour dans la runtime ouverte, horloge et attributs solaires actualisés, page de détails conservée. Arrêter temporairement Studio rendait les valeurs HA inconnues ; redémarrer l’application les rétablissait dans la même runtime sans rechargement manuel. Les cinq services du projet étaient actifs, sans erreur de widget isolée. 34 tests locaux ciblés couvrent notamment les événements de retour simultanés, la reprise après erreur et une pause simulée des minuteries.
@@ -40,7 +42,7 @@ Le second test comprend aussi **40 échantillons du Pi à partir de la minute 41
 
 Les deux pages enregistrées et leurs liaisons sont restées présentes après rechargement de l’éditeur. Projet initial/paramètres conservés, tests supprimés de façon récupérable. Aucune commande d’appareil, écriture d’état/statistique HA ni redémarrage application/Core/réseau pendant les tests de durée. Aucun correctif applicatif ou nouveau ZIP nécessaire pour ces rapports.
 
-**Encore à vérifier :** tablette physique, courbe Recorder positive, statistiques d’énergie natives et tarifs séparés avec de vraies sources sur .179. Dix widgets ne couvrent pas toutes les options ou de nombreux clients simultanés. [Rapport source de deux heures](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Rapport tablette](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Encore à vérifier :** autres tablettes/navigateurs, iPadOS, veille/itinérance prolongées, courbe Recorder positive, statistiques d’énergie natives et tarifs séparés avec de vraies sources sur .179. Le [test Android sur un appareil](./devices-tablet#android-tablet-323) est documenté séparément. Dix widgets ne couvrent pas toutes les options ou de nombreux clients simultanés. [Rapport source de deux heures](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Rapport antérieur du navigateur](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Sept mises à jour de paquets testées sur le Pi {#package-catalog-sync}
 
