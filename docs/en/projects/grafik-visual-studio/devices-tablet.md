@@ -5,6 +5,12 @@ description: Device tiles, floorplan markers, tablet return and package capabili
 
 # Devices and tablets
 
+## Current return verification – 0.1.323 {#tablet-return-323}
+
+Verified on Pi .179 / HA 2026.12.3 after a full backup, with ten own read-only widgets on two pages: **1280 × 800, 800 × 1280, 1024 × 768 and 768 × 1024**, page navigation and automatic clock/sun-attribute refresh on return. Temporarily stopping Studio makes HA values unknown; restarting it restored them on the same details page without manual runtime reload. Projects, settings and packages retained, own fixture removed recoverably, no device switching.
+
+The subsequent separate **two-hour and one-hour stability runs** confirmed automatic live values and no sustained memory growth within the tested scope. These are browser/server checks: physical tablet sleep, Wi-Fi roaming, OS power management and expired login remain unverified on actual hardware. [Tablet check and limits](./editor#tablet-return-323) · [Measurements from both stability runs](./editor#stability-pi179-323).
+
 ## French interface and clearer legacy labels {#french-ui-321}
 
 New in **0.1.321**: The first-party Studio interface fully supports **Deutsch, English and Français**: menus, dialogs, toolbars, palette, properties and help. Choose **Settings → Language → App language**. **Automatic (Home Assistant)** also recognises regional locales such as `fr-FR`, `fr-CH` and `de-DE`; other languages fall back to English. This app preference applies only to this browser and survives reloads.

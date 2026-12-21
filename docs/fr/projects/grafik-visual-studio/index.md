@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**0.1.323 — Attributs Material et rapports pratiques actuels.** [Correctif et ZIP](./editor#material-attributes-323) · [Retour de tablette](./editor#tablet-return-323) · [Stabilité pendant deux heures et test complémentaire d’une heure sur Pi .179](./editor#stability-pi179-323).
+
 **Sept mises à jour de paquets vérifiées sur Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
 
 **0.1.322 — Catalogue utilisant la version réelle de l’application.** [DE/EN/FR](./editor#package-version-322)
@@ -87,15 +89,15 @@ Nouveaux dialogues DE/EN/FR. [ZIP et rapport de test](https://github.com/rockbae
 
 ## Vérifications actuelles et prochaines étapes
 
-**Vérification complémentaire du 8 novembre 2026 : Studio 0.1.299.** Le test ultérieur des pages avec 0.1.300 est documenté plus haut. Miniatures, Utilisés récemment et runtime intégrée vérifiés sur le système de test ARM (Pi 5) et système de test PC (64), avec conservation des réglages et projets existants. [Utilisation et résultats](./palette-runtime). Appareils, retour de tablette, page d’accueil après inactivité, valeurs dans les titres, chargement à la demande et actualisation des paquets sont déjà implémentés.
+**État au 21 décembre 2026, Studio 0.1.323.** Les points 1–15 de la comparaison VIS2 existante et les ajouts de paquets prévus sont réalisés. L’interface complète prend en charge DE/EN/FR depuis 0.1.321. Correctif des attributs Material, retour du navigateur, reprise après indisponibilité de Studio et deux tests de stabilité distincts sur Pi .179 / HA 2026.12.3 vérifiés. [Résultats et limites](./editor#stability-pi179-323). Projets et paramètres conservés ; aucun appareil commandé.
 
 Travaux restants :
 
-2. **Tests pratiques sur appareils et tablettes :** commandes Climate avancées, données Recorder, Companion, veille/réveil et perte de connexion sur du matériel réel, en complément des tests automatiques. Les tests actuels ne couvrent pas tous les appareils.
-3. **Interface Studio entièrement française :** les textes des projets/widgets et la documentation prennent en charge DE/EN/FR ; l’interface générale reste DE/EN.
-4. **Projets ultérieurs plus importants :** runtime autonome, application de connexion et Web Components. Ces fonctions ne sont pas encore disponibles.
+1. **Tablette physique :** veille/réveil, retour du Wi-Fi et économie d’énergie Android/iPadOS. Simulation du navigateur et arrêt de Studio ne remplacent pas ces vérifications.
+2. **Vraies sources Recorder/énergie sur .179 :** courbe positive, statistiques d’énergie natives et tarifs séparés. Les sources adaptées manquent encore ; ce volet reste explicitement reporté.
+3. **Autres appareils :** commandes Climate avancées et Companion sur matériel réel. Les résultats actuels ne couvrent pas toutes les options ou tous les appareils.
 
-**Proposition suivante (point 14) :** isolation des erreurs des widgets et services d’arrière-plan du projet. La télécommande du runtime/tablette est disponible depuis 0.1.311. [Utilisation et vérification](./editor#runtime-remote).
+**Prochaine vérification pratique :** tablette physique reliée à .179 ; énergie/tarifs après disponibilité de sources adaptées. Isolation des erreurs et services du navigateur au niveau du projet réalisés depuis 0.1.312, sans tâche de base restante. Les autres idées produit figurent séparément sous « Extensions prévues ».
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
@@ -178,7 +180,7 @@ L'option **Dashboard in widget** (Tableau de bord dans un widget), située dans 
 
 À l'avenir, Grafik Visual Studio ne servira pas uniquement à la création de visualisations, mais aussi à leur distribution et à leur affichage de manière indépendante. Les points suivants constituent des objectifs de développement. Ils ne correspondent pas encore à des fonctionnalités pleinement disponibles ; leur périmètre et leur ordre de réalisation sont susceptibles d'évoluer en fonction des résultats des tests et des retours des utilisateurs. L'ensemble des fonctionnalités actuellement disponibles est présenté dans la section **Ce qui est possible actuellement**.
 
-- **Exportation et importation de projets complets :** Sauvegarder, transférer et restaurer des projets — incluant les images nécessaires, les paramètres et les informations sur les paquets — sur une autre installation. Cette fonctionnalité d'exportation de « paquets de projet » viendra compléter l'exportation JSON existante, qui ne concerne que des widgets individuels.
+Les paquets de projet complets et l’historique des versions sont **déjà disponibles depuis 0.1.301**, sans faire partie de cette planification. [Import/export et versions](./editor#project-packages-history).
 - **Environnement d'exécution (Runtime) séparé sur un appareil dédié :** Exécuter des visualisations finalisées indépendamment de l'éditeur, par exemple sur un Raspberry Pi utilisé comme écran mural ou panneau de contrôle. La connexion à Home Assistant sera configurable. La vue « Runtime » existante servira de base ; un paquet « Runtime » autonome, destiné à des appareils distincts, constitue un objectif supplémentaire.
 - **Application de couplage :** Une application complémentaire est prévue pour faciliter la configuration et l'établissement des connexions entre le Studio, le Runtime et Home Assistant. Le périmètre fonctionnel exact reste à définir.
 - **Outil de création de paquets (Packer) avancé avec intégration GitHub :** Créer localement des paquets de widgets ou d'outils, avec la possibilité de créer un dépôt GitHub et d'y publier des versions du paquet. La création de paquets en local restera possible sans recours à GitHub. De plus amples informations sur l'outil existant sont disponibles sous [Packer pour les paquets](/fr/projects/grafik-visual-studio/packer).

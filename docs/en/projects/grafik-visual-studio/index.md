@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**0.1.323 — Material attributes and current practical reports.** [Fix and update ZIP](./editor#material-attributes-323) · [Tablet return](./editor#tablet-return-323) · [Two-hour stability run plus one-hour follow-up on Pi .179](./editor#stability-pi179-323).
+
 **Seven verified widget package updates on Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
 
 **0.1.322 — Package catalog using the running app version.** [DE/EN/FR](./editor#package-version-322)
@@ -86,15 +88,15 @@ New dialogs support DE/EN/FR. [ZIP and test report](https://github.com/rockbaer2
 
 ## Current verification and next steps
 
-**Additional checkpoint on November 8, 2026: Studio 0.1.299.** The later page-import check with 0.1.300 is documented above. The thumbnail palette, Recently used and inline runtime have been verified on the ARM test system (Pi 5) and PC (64) test system, preserving settings and existing projects. [Usage and test results](./palette-runtime). Devices, tablet return, the inactivity home page, heading values, demand-loaded renderers and package refresh are already implemented, not outstanding basic tasks.
+**Status on 21 December 2026, Studio 0.1.323.** All points 1–15 of the existing VIS2 comparison and the planned widget-pack additions are implemented. The full Studio interface supports DE/EN/FR since 0.1.321. Material attribute fixes, browser return, recovery after Studio unavailability and two separate stability runs on Pi .179 / HA 2026.12.3 are verified. [Results and limits](./editor#stability-pi179-323). Projects and settings retained; no device switching.
 
 Remaining work:
 
-2. **Practical device and tablet tests:** Verify advanced Climate controls, Recorder data, Companion, sleep/wake and connection loss on actual hardware in addition to automated checks. Existing tests do not establish complete device coverage.
-3. **Complete French Studio interface:** Project/widget texts and documentation support DE/EN/FR; the general Studio interface remains DE/EN.
-4. **Larger follow-up projects:** Standalone runtime, companion connection app and Web Components. These are not available features yet.
+1. **Physical tablet hardware:** verify sleep/wake, Wi-Fi return and OS power management on Android/iPadOS. Browser simulation and stopping Studio do not replace these checks.
+2. **Real Recorder/energy sources on .179:** verify a positive chart curve, native energy statistics and separate tariffs. Suitable measurement sources are still missing; this part remains explicitly deferred.
+3. **Further device coverage:** advanced Climate controls and Companion on real hardware. Existing results do not cover every widget option or device.
 
-**Next proposal (point 14):** Widget error isolation and project-wide background services. Runtime/tablet remote control is implemented since 0.1.311. [Usage and verification](./editor#runtime-remote).
+**Next practical step:** a physical tablet test connected to .179; energy/tariff checks once suitable sources exist. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
@@ -175,7 +177,7 @@ The [widget reference](./widgets) now explains the VIS2-inspired value lists, Bo
 
 Grafik Visual Studio is intended to support creating, distributing and independently displaying visualizations. The following items are development goals. They do not describe fully available features yet; their scope and order may change based on testing and feedback. The current feature set is listed under **What works today**.
 
-- **Complete project export and import:** Back up and transfer projects, including required images, settings and package information, and restore them on another installation. The planned project package export extends the existing JSON export of individual widgets.
+Complete project packages and project version history are **already available since 0.1.301**, not part of this backlog. [Project import/export and versions](./editor#project-packages-history).
 - **Standalone runtime on a separate device:** Run finished visualizations independently of the editor, for example on a Raspberry Pi used as a wall display or control panel. The Home Assistant connection should be configurable. The existing runtime view provides the foundation; a standalone runtime package for separate devices is a further goal.
 - **Companion app for connecting installations:** An additional application should simplify setup and connections between Studio, the runtime and Home Assistant. Its exact scope is still to be defined.
 - **Extended Packer with GitHub features:** Create widget and tool packages locally, with optional creation of a GitHub repository and publishing of package versions. Local packaging should remain available without GitHub. See [Package packer](./packer) for information about the existing tool.

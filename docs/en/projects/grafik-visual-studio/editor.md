@@ -4,6 +4,44 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+## Correct Material attribute displays – 0.1.323 {#material-attributes-323}
+
+**0.1.323** fixes the shared live query for Material displays with an explicitly selected HA attribute. Previously only the state arrived, so an existing attribute could appear as “—”. Select the HA entity and enter, for example, `elevation` or `azimuth` for `sun.sun` in the attribute field. An empty attribute field still reads the state. Changing the attribute refreshes the editor preview immediately. Genuinely unknown or missing values remain unknown rather than becoming zero.
+
+Only the selected attribute is requested, without unrestricted attribute transfer. Updating Studio is sufficient; Material package 1.1.0, existing projects, IDs, settings and Industrial housings are retained. [Release and ZIP 0.1.323](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.323).
+
+**Verification:** 555 Node and 226 Python tests passed, with 58/1 environment-dependent skips. On Pi .179 / HA 2026.12.3, after a full backup, seven own widgets on two pages covered states, attributes, unknown values, timestamps and an empty Recorder chart. Sun elevation −40.75° and azimuth 282.37° matched an independent HA query in editor/runtime. Rebinding `elevation` → `azimuth` → `elevation` and save/reload succeeded. The empty chart correctly reported no data. No device switching; original project, options and eight package versions retained; own fixture removed recoverably. Natural live-value changes were subsequently confirmed in the duration tests below.
+
+## Tablet return and reconnection verified {#tablet-return-323}
+
+Verified on **20 December 2026**, Pi .179 / HA 2026.12.3 / Studio 0.1.323, after a full backup, with ten own read-only widgets on two pages. At **1280 × 800, 800 × 1280, 1024 × 768 and 768 × 1024**, all five visible widgets fit after layout settled; page changes worked.
+
+Returning to the open runtime updated the clock and sun attributes while retaining the details page. Only Studio was temporarily stopped: HA values became unknown; restarting the app restored them in the same open runtime without a manual reload. All five project services were active, with no isolated widget failures. 34 focused local tests cover concurrent return events, retry after failure and simulated timer suspension, among other cases.
+
+Original project, settings and package versions were retained; own fixture and temporary viewport sizes cleaned up. No device commands, HA state/statistic writes or Core/network restart. **Limit:** browser sizes and simulated return do not establish physical Android/iPadOS sleep, Wi-Fi roaming, OS power management or login coverage. Stopping the app tests server unavailability, not Wi-Fi failure. [Tablet usage](./devices-tablet#tablet-return-323).
+
+## Stability reports on Pi .179 {#stability-pi179-323}
+
+Two separate duration tests on **21 December 2026**, each after a fresh full backup, with HA 2026.12.3 and Studio 0.1.323. Ten own read-only widgets on two pages displayed sun state/attributes, backup status and a clock. Runtime remained open without manual reload during each run.
+
+| Check | Two-hour run | Additional follow-up |
+| --- | --- | --- |
+| Time, Europe/Berlin | 12:18:41–14:18:51 | 15:29:19–16:29:59 |
+| Duration | 2 hours 9 seconds | 1 hour 39 seconds |
+| Complete app-resource samples | 128 | 111 |
+| Page changes confirmed by widget IDs | at least 122 | 112 |
+| Studio app CPU | 0–1.9% | 0–1.9% |
+| Studio app RAM | 28.41–29.62 MB | 28.62–29.39 MB |
+| First/last complete RAM sample | 29.61 / 28.89 MB | 29.06 / 28.99 MB |
+
+Live values changed automatically: sun elevation 16.38° → 12.66° and azimuth 177.53° → 205.20° in the first run; 6.40° → −0.37° and 220.80° → 232.77° in the follow-up. Both clocks advanced. All five services were active at the respective diagnostic checks; no isolated widget failures or Studio console warnings/errors observed. No sustained memory growth or reproducible app defect within this scope. Browser-extension errors and one successfully retried browser-control action were assessed separately.
+
+The follow-up additionally recorded **40 Pi-system samples from minute 41.46**: CPU **0–2%**, displayed RAM **1.7 GB / 8 GB**. These refer to the Pi; the table covers only Studio. They are **samples**, not continuous peak measurements; the largest follow-up sampling gap was 377.749 seconds. Its initial still-empty RAM sample is excluded from the 111 complete pairs.
+
+Both saved test pages and bindings survived an editor reload after the runs. Original project/settings retained, own fixtures removed recoverably. No device commands, HA state/statistic writes or app/Core/network restart during the duration tests. These reports required no app-code fix or new ZIP.
+
+**Still open:** physical tablet hardware, a positive Recorder curve, native energy statistics and separate tariffs with suitable real sources on .179. Ten widgets do not cover every widget option or many simultaneous clients. [Two-hour source report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Tablet report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+
 ## Seven package updates tested on the Pi {#package-catalog-sync}
 
 The [widget catalog](https://visualstudio.ugso-software.de/?kind=widget&lang=en) was compared with the existing newer original packages:

@@ -5,6 +5,12 @@ description: Tuiles, marqueurs sur plan, retour de tablette et capacités des pa
 
 # Appareils et tablette
 
+## Vérification actuelle du retour – 0.1.323 {#tablet-return-323}
+
+Vérifié sur Pi .179 / HA 2026.12.3 après sauvegarde complète, avec dix widgets propres en lecture seule sur deux pages : **1280 × 800, 800 × 1280, 1024 × 768 et 768 × 1024**, navigation et actualisation automatique de l’horloge/attributs solaires au retour. Arrêter temporairement Studio rend les valeurs HA inconnues ; le redémarrer les rétablit sur la même page de détails sans rechargement manuel de la runtime. Projets, paramètres et paquets conservés, test supprimé de façon récupérable, aucun appareil commandé.
+
+Les tests distincts de **deux heures et d’une heure** réalisés ensuite confirment les valeurs automatiques et l’absence de croissance durable de mémoire dans ce périmètre. Ce sont des vérifications navigateur/serveur : veille physique, itinérance Wi-Fi, économie d’énergie et connexion expirée restent à vérifier sur tablette réelle. [Test tablette et limites](./editor#tablet-return-323) · [Mesures des deux tests de stabilité](./editor#stability-pi179-323).
+
 ## Interface française et libellés historiques clarifiés {#french-ui-321}
 
 Nouveau dans **0.1.321** : l’interface propre au Studio prend entièrement en charge **Deutsch, English et Français** : menus, dialogues, barres d’outils, palette, propriétés et aides. Choisir **Paramètres → Langue → Langue de l’application**. **Automatique (Home Assistant)** reconnaît aussi les variantes `fr-FR`, `fr-CH` et `de-DE` ; les autres langues utilisent l’anglais. Ce choix ne concerne que ce navigateur et reste mémorisé après rechargement.

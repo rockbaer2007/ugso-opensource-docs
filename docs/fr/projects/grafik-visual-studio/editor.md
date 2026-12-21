@@ -4,6 +4,44 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+## Affichage correct des attributs Material – 0.1.323 {#material-attributes-323}
+
+**0.1.323** corrige la requête partagée pour les affichages Material avec un attribut HA explicitement sélectionné. Auparavant, seul l’état était reçu ; un attribut existant pouvait apparaître comme « — ». Sélectionner l’entité HA et saisir, par exemple, `elevation` ou `azimuth` pour `sun.sun` dans le champ d’attribut. Un champ vide lit toujours l’état. Le changement d’attribut actualise immédiatement l’aperçu. Les valeurs réellement inconnues ou absentes restent inconnues, sans devenir zéro.
+
+Seul l’attribut choisi est demandé, sans transfert global des attributs. La mise à jour de Studio suffit ; paquet Material 1.1.0, projets, identifiants, paramètres et boîtiers Industrial conservés. [Version et ZIP 0.1.323](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.323).
+
+**Vérification :** 555 tests Node et 226 tests Python réussis, avec 58/1 tests ignorés selon l’environnement. Sur Pi .179 / HA 2026.12.3 après sauvegarde complète, sept widgets propres sur deux pages : états, attributs, valeur inconnue, horodatage et graphique Recorder vide. Élévation solaire −40,75° et azimut 282,37° identiques à une requête HA indépendante dans l’éditeur/runtime. Changement `elevation` → `azimuth` → `elevation` et enregistrement/rechargement réussis. Le graphique vide indiquait correctement l’absence de données. Aucun appareil commandé ; projet initial, paramètres et huit versions de paquets conservés ; test supprimé de façon récupérable. Les changements naturels des valeurs ont ensuite été confirmés par les tests de durée ci-dessous.
+
+## Retour de tablette et reconnexion vérifiés {#tablet-return-323}
+
+Test le **20 décembre 2026**, Pi .179 / HA 2026.12.3 / Studio 0.1.323, après sauvegarde complète, avec dix widgets propres en lecture seule sur deux pages. À **1280 × 800, 800 × 1280, 1024 × 768 et 768 × 1024**, les cinq widgets visibles tenaient dans la fenêtre après stabilisation ; navigation fonctionnelle.
+
+Au retour dans la runtime ouverte, horloge et attributs solaires actualisés, page de détails conservée. Arrêter temporairement Studio rendait les valeurs HA inconnues ; redémarrer l’application les rétablissait dans la même runtime sans rechargement manuel. Les cinq services du projet étaient actifs, sans erreur de widget isolée. 34 tests locaux ciblés couvrent notamment les événements de retour simultanés, la reprise après erreur et une pause simulée des minuteries.
+
+Projet initial, paramètres et versions de paquets conservés ; test et dimensions temporaires nettoyés. Aucune commande d’appareil, écriture d’état/statistique HA, ni redémarrage de Core ou du réseau. **Limite :** tailles de navigateur et retour simulé ne prouvent pas la veille physique Android/iPadOS, l’itinérance Wi-Fi, l’économie d’énergie ou la gestion d’une connexion expirée. L’arrêt de l’application vérifie une indisponibilité du serveur, pas une panne Wi-Fi. [Utilisation sur tablette](./devices-tablet#tablet-return-323).
+
+## Rapports de stabilité sur Pi .179 {#stability-pi179-323}
+
+Deux tests de durée distincts le **21 décembre 2026**, chacun après sauvegarde complète récente, avec HA 2026.12.3 et Studio 0.1.323. Dix widgets propres en lecture seule sur deux pages : état/attributs solaires, sauvegarde et horloge. Runtime maintenue ouverte sans rechargement manuel pendant chaque test.
+
+| Vérification | Test de deux heures | Test complémentaire |
+| --- | --- | --- |
+| Période, Europe/Berlin | 12:18:41–14:18:51 | 15:29:19–16:29:59 |
+| Durée | 2 heures 9 secondes | 1 heure 39 secondes |
+| Échantillons complets des ressources de l’application | 128 | 111 |
+| Changements de page confirmés par les ID des widgets | au moins 122 | 112 |
+| CPU de Studio | 0–1,9 % | 0–1,9 % |
+| RAM de Studio | 28,41–29,62 Mo | 28,62–29,39 Mo |
+| Premier/dernier échantillon RAM complet | 29,61 / 28,89 Mo | 29,06 / 28,99 Mo |
+
+Actualisation automatique : élévation solaire 16,38° → 12,66° et azimut 177,53° → 205,20° au premier test ; 6,40° → −0,37° et 220,80° → 232,77° au second. Les deux horloges ont avancé. Les cinq services étaient actifs aux contrôles respectifs ; aucune erreur de widget isolée, erreur ou alerte Studio observée dans la console. Aucune croissance durable de mémoire ni défaut reproductible dans ce périmètre. Erreurs d’extension du navigateur et une commande du navigateur répétée avec succès examinées séparément.
+
+Le second test comprend aussi **40 échantillons du Pi à partir de la minute 41,46** : CPU **0–2 %**, RAM affichée **1,7 Go / 8 Go**. Ces valeurs concernent le Pi ; le tableau décrit uniquement Studio. Ce sont des **échantillons**, pas des mesures continues des pointes ; intervalle maximal sans échantillon du second test : 377,749 secondes. Son premier relevé RAM encore vide est exclu des 111 paires complètes.
+
+Les deux pages enregistrées et leurs liaisons sont restées présentes après rechargement de l’éditeur. Projet initial/paramètres conservés, tests supprimés de façon récupérable. Aucune commande d’appareil, écriture d’état/statistique HA ni redémarrage application/Core/réseau pendant les tests de durée. Aucun correctif applicatif ou nouveau ZIP nécessaire pour ces rapports.
+
+**Encore à vérifier :** tablette physique, courbe Recorder positive, statistiques d’énergie natives et tarifs séparés avec de vraies sources sur .179. Dix widgets ne couvrent pas toutes les options ou de nombreux clients simultanés. [Rapport source de deux heures](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Rapport tablette](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+
 ## Sept mises à jour de paquets testées sur le Pi {#package-catalog-sync}
 
 Le [catalogue de widgets](https://visualstudio.ugso-software.de/?kind=widget&lang=fr) a été comparé aux paquets originaux plus récents déjà disponibles :

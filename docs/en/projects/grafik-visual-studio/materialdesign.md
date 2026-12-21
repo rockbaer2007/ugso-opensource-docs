@@ -5,6 +5,12 @@ description: Material Design 1.1.0 for Studio 0.1.292 with DE/EN/FR and compatib
 
 # Material Design
 
+## HA attributes from Studio 0.1.323 {#material-attributes-323}
+
+Material displays using `entityAttribute` now receive the explicitly selected HA attribute through the shared live query. For example, select `sun.sun` with `elevation` or `azimuth`; an empty attribute field reads the state. Changing the attribute refreshes the preview immediately. Genuinely unknown or missing values remain “—” rather than becoming zero.
+
+Updating **Studio to 0.1.323** is sufficient; package 1.1.0, saved bindings, IDs and settings are retained. Verified on Pi .179 / HA 2026.12.3 with save/reload and subsequent automatic value changes, without device commands. [Fix, release and precise test limits](./editor#material-attributes-323) · [Duration tests with CPU/RAM samples](./editor#stability-pi179-323).
+
 From **Studio 0.1.295**, package icons and their symbol area fill the sidebar/selector frame. Existing graphics and settings are retained; no package update is required. [Interactive additions](/en/projects/grafik-visual-studio/interaktiv).
 
 **Package 1.1.0 · Studio 0.1.292 or newer · 49 widgets · MIT.** Independent renderers inspired by [ioBroker VIS2 Material Design by typhosj/Scrounger](https://github.com/typhosj/ioBroker.vis2-materialdesign). Original MDI assignments remain local SVGs. Technical package ID: <code>ugso.materialdesign</code>.

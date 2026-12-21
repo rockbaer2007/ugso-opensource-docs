@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**0.1.323 — Material-Attribute und aktuelle Praxisberichte.** [Fix und Update-ZIP](./editor#material-attributes-323) · [Tablet-Rückkehr](./editor#tablet-return-323) · [Zwei Stunden Stabilität plus einstündiger Nachtest auf Pi .179](./editor#stability-pi179-323).
+
 **Sieben geprüfte Widgetpaket-Updates auf Pi .179.** [DE/EN/FR](./editor#package-catalog-sync)
 
 **0.1.322 — Paketkatalog mit tatsächlicher App-Version.** [DE/EN/FR](./editor#package-version-322)
@@ -88,15 +90,15 @@ Die neuen Dialoge unterstützen DE/EN/FR. [ZIP und Prüfbericht](https://github.
 
 ## Aktueller Prüfstand und nächste Schritte
 
-**Ergänzender Prüfstand vom 8. November 2026, Studio 0.1.299.** Die spätere Seitenprüfung mit 0.1.300 ist oben dokumentiert. Miniaturpalette, Zuletzt benutzt und Inline-Runtime sind auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und bestehende Projekte blieben erhalten. [Bedienung und Testnachweise](./palette-runtime). Geräte-Set, Tablet-Rückkehr, Inaktivitäts-Startseite, Überschriftenwerte, bedarfsgerechte Renderer und Paketaktualisierung sind bereits umgesetzt und keine offenen Basisaufgaben mehr.
+**Stand 21. Dezember 2026, Studio 0.1.323.** Alle Punkte 1–15 des bisherigen VIS2-Vergleichs und die vorgesehenen Widgetpack-Ergänzungen sind umgesetzt. Die vollständige Studio-Oberfläche unterstützt seit 0.1.321 DE/EN/FR. Material-Attributfix, Browser-Rückkehr, Wiederverbindung nach Studio-Ausfall sowie zwei getrennte Stabilitätsläufe auf Pi .179 / HA 2026.12.3 sind geprüft. [Ergebnisse und Grenzen](./editor#stability-pi179-323). Projekte und Einstellungen blieben erhalten; keine Geräte geschaltet.
 
 Offen bleiben:
 
-2. **Praktische Geräte- und Tablet-Prüfungen:** Climate-Sonderfunktionen, Recorder-Daten, Companion sowie Schlafen/Aufwecken und Verbindungsabbrüche auf tatsächlicher Hardware ergänzend zu den automatisierten Prüfungen testen. Die bisherigen Tests belegen keine vollständige Geräteabdeckung.
-3. **Vollständige französische Studio-Oberfläche:** Projekt-/Widgettexte und Dokumentation unterstützen DE/EN/FR; die allgemeine Studio-Oberfläche bleibt DE/EN.
-4. **Größere Folgevorhaben:** eigenständige Runtime, Koppel-App und Web Components. Diese sind noch keine verfügbaren Funktionen.
+1. **Echte Tablet-Hardware:** physisches Schlafen/Aufwecken, WLAN-Rückkehr und Betriebssystem-Energiesparen unter Android/iPadOS prüfen. Browser-Simulation und Studio-Stopp ersetzen diese Prüfung nicht.
+2. **Echte Recorder-/Energiequellen auf .179:** positive Diagrammkurve, native Energiestatistik und getrennte Tarife prüfen. Bisher fehlen geeignete Messquellen; dieser Teil bleibt ausdrücklich zurückgestellt.
+3. **Weitere Geräteabdeckung:** Climate-Sonderfunktionen und Companion auf realer Hardware ergänzend prüfen. Die bisherigen Ergebnisse belegen keine vollständige Abdeckung aller Widgetoptionen oder Geräte.
 
-**Nächster Vorschlag (Punkt 14):** Widget-Fehlerisolierung und projektweite Hintergrunddienste. Runtime-/Tablet-Fernsteuerung ist seit 0.1.311 umgesetzt. [Bedienung und Prüfstand](./editor#runtime-remote).
+**Nächster Praxisschritt:** echter Tablet-Test an .179; Energie-/Tarifprüfung erst mit geeigneten Quellen. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 
@@ -179,7 +181,7 @@ Die [Widget-Übersicht](./widgets) erklärt jetzt die VIS2-inspirierten Wertelis
 
 Grafik Visual Studio soll künftig nicht nur zum Erstellen, sondern auch zum Verteilen und unabhängigen Anzeigen von Visualisierungen dienen. Die folgenden Punkte sind Entwicklungsziele. Sie beschreiben noch keine vollständig verfügbaren Funktionen; Umfang und Reihenfolge können sich durch Testergebnisse und Rückmeldungen ändern. Der aktuelle Funktionsumfang steht unter **Was derzeit möglich ist**.
 
-- **Export und Import vollständiger Projekte:** Projekte einschließlich benötigter Bilder, Einstellungen und Paketinformationen sichern, übertragen und auf einer anderen Installation wiederherstellen. Der geplante Projektpaket-Export ergänzt den vorhandenen JSON-Export einzelner Widgets.
+Vollständige Projektpakete und Projektversionsverlauf sind seit **0.1.301 bereits verfügbar** und gehören nicht mehr zu dieser Planung. [Projektimport/-export und Versionen](./editor#project-packages-history).
 - **Separate Runtime auf einem eigenen Gerät:** Fertige Visualisierungen unabhängig vom Editor betreiben, beispielsweise auf einem Raspberry Pi als Wanddisplay oder Bedienpanel. Die Verbindung zu Home Assistant soll konfigurierbar sein. Die vorhandene Runtime-Ansicht bildet die Grundlage; ein eigenständiges Runtime-Paket für separate Geräte ist ein weiteres Ziel.
 - **Koppel-App:** Eine ergänzende Anwendung soll die Einrichtung und Verbindung zwischen Studio, Runtime und Home Assistant erleichtern. Der genaue Funktionsumfang wird noch festgelegt.
 - **Erweiterter Packer mit GitHub-Funktionen:** Widget- und Tool-Pakete lokal erstellen und optional ein GitHub-Repository anlegen sowie Paketversionen dort veröffentlichen. Lokales Packen soll weiterhin ohne GitHub möglich sein. Weitere Informationen zum vorhandenen Werkzeug stehen unter [Packer für Pakete](./packer).

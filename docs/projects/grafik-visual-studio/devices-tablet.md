@@ -5,6 +5,12 @@ description: Geräte-Kacheln, Grundriss-Marker, Tablet-Rückkehr und Paketfähig
 
 # Geräte und Tablet
 
+## Aktueller Rückkehr-Prüfstand – 0.1.323 {#tablet-return-323}
+
+Auf Pi .179 / HA 2026.12.3 mit zehn eigenen lesenden Widgets auf zwei Seiten nach Vollsicherung geprüft: **1280 × 800, 800 × 1280, 1024 × 768 und 768 × 1024**, Seitenwechsel sowie automatische Aktualisierung von Uhr und Sonnenattributen bei Rückkehr. Bei einem vorübergehenden Studio-App-Stopp werden HA-Werte unbekannt; nach dem Start kamen sie ohne manuelles Runtime-Neuladen auf derselben Detailseite zurück. Projekte, Einstellungen und Pakete erhalten, Testkopie wiederherstellbar bereinigt, nichts geschaltet.
+
+Die anschließenden getrennten **Zwei-Stunden- und Ein-Stunden-Stabilitätsläufe** zeigten automatische Live-Werte und keine anhaltende Speicherzunahme im geprüften Umfang. Das sind Browser-/Serverprüfungen: echter Tablet-Schlaf, WLAN-Roaming, Betriebssystem-Energiesparen und abgelaufene Anmeldung bleiben an physischer Hardware offen. [Tablet-Prüfung mit Grenzen](./editor#tablet-return-323) · [Messwerte beider Stabilitätsläufe](./editor#stability-pi179-323).
+
 ## Französische Oberfläche und bereinigte Texte {#french-ui-321}
 
 Neu in **0.1.321**: Die eigene Studio-Oberfläche unterstützt vollständig **Deutsch, English und Français**: Menüs, Dialoge, Werkzeugleisten, Palette, Eigenschaften und Hilfetexte. Unter **Einstellungen → Sprache → App-Sprache** wählen. **Automatisch (Home Assistant)** erkennt auch regionale Angaben wie `fr-FR`, `fr-CH` und `de-DE`; andere Sprachen verwenden Englisch. Die App-Auswahl gilt nur für diesen Browser und bleibt beim Neuladen erhalten.

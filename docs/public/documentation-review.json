@@ -247,9 +247,9 @@
         "fewer_headings": false
       },
       "disposition": "reference-completed",
-      "reason": "French already contained the documented 0.1.296 support note. Added corresponding German and English notes while preserving real-device testing limits.",
-      "source_sha256": "59362be5b528426afb01f4566741fd1e09a174b230abf8e76c3eb173215ec334",
-      "target_sha256": "25ffbd5f54219427451cf3ad9f0822e16055f796c200b1318a2e77998cf0c8ff"
+      "reason": "French already contained the documented 0.1.296 support note. Added corresponding German and English notes while preserving real-device testing limits. Rechecked the current DE/EN/FR Studio interface statement since 0.1.321; historical interaction behavior and limits retained.",
+      "source_sha256": "91e9ab9ee1c96c04d0e933c2815d38b5a64f75294bd3710ff9a296ec3ee79459",
+      "target_sha256": "f2baa94b86b2660198d78f755b4a05ce7af5850f4f2505b65d046a5e1ab15297"
     },
     {
       "source": "projects/index.md",

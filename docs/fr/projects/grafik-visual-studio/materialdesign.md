@@ -5,6 +5,12 @@ description: Material Design 1.1.0 pour Studio 0.1.292 avec DE/EN/FR et mises à
 
 # Material Design
 
+## Attributs HA à partir de Studio 0.1.323 {#material-attributes-323}
+
+Les affichages Material avec `entityAttribute` reçoivent désormais l’attribut HA explicitement choisi par la requête partagée. Sélectionner, par exemple, `sun.sun` avec `elevation` ou `azimuth` ; un champ d’attribut vide lit l’état. Le changement d’attribut actualise immédiatement l’aperçu. Les valeurs réellement inconnues ou absentes restent « — », sans devenir zéro.
+
+La mise à jour de **Studio vers 0.1.323** suffit ; paquet 1.1.0, liaisons, identifiants et paramètres conservés. Vérifié sur Pi .179 / HA 2026.12.3 avec enregistrement/rechargement puis changements automatiques des valeurs, sans commande d’appareil. [Correctif, version et limites précises](./editor#material-attributes-323) · [Tests de durée avec échantillons CPU/RAM](./editor#stability-pi179-323).
+
 Depuis **Studio 0.1.295**, les icônes et leur symbole remplissent le cadre de la barre latérale et du sélecteur. Graphiques et réglages conservés ; aucune mise à jour du paquet nécessaire. [Nouveautés interactives](/fr/projects/grafik-visual-studio/interaktiv).
 
 **Paquet 1.1.0 · Studio 0.1.292 ou plus récent · 49 widgets · MIT.** Moteurs indépendants inspirés de [ioBroker VIS2 Material Design de typhosj/Scrounger](https://github.com/typhosj/ioBroker.vis2-materialdesign). Les icônes MDI originales restent des SVG locaux. Identifiant technique : <code>ugso.materialdesign</code>.

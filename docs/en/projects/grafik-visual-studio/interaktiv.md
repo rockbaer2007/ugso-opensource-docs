@@ -27,4 +27,4 @@ Interactive previews fill their frames since 0.1.294. From 0.1.295 Material Desi
 
 HTTP GET runs in the browser with a 15-second timeout, without Studio credentials or a server proxy. CORS and mixed-content rules apply. The navigation PIN is an interface barrier stored in the project, not authorization. Browser/network failure may prevent hold-value restoration; critical devices need a HA-side timeout.
 
-Studio uses HA entities and project pages. Separate arbitrary ioBroker color-component bindings and every Inventwo clock detail are not reproduced; exact pixel parity is not claimed. The overall shell remains DE/EN. [Detailed DE/EN/FR guide](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/universal-0.1.295.md).
+Studio uses HA entities and project pages. Separate arbitrary ioBroker color-component bindings and every Inventwo clock detail are not reproduced; exact pixel parity is not claimed. The complete Studio interface supports DE/EN/FR since 0.1.321. [Detailed DE/EN/FR guide](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/universal-0.1.295.md).
