@@ -2,7 +2,7 @@
 title: Lock Spark
 description: Frontend-Sperren und sichere, auf dem Backend verwaltete Sperren für Forge-Elemente.
 ---
-> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/lock.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/923e897cad242be9d1500e4e6c157d3315e82c12/docs/source/forge/sparks/lock.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 22.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.2** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
 
 # Lock Spark
 
@@ -44,7 +44,11 @@ Quote numerische Codes in `secrets.yaml`, um führende Nullen zu erhalten. Der B
 
 `admins: true` bezieht Administratoren zusätzlich ein; allgemeine Sperren schließen sie sonst aus. `active: false` kennzeichnet einen passenden inaktiven Eintrag. `active` darf auch ein HA-Template mit booleschem Ergebnis sein. Es läuft auf dem Backend ohne Forge-`config`, Element- oder DOM-Variablen. `confirmation` akzeptiert `true`, Text oder ein Mapping mit `title` und `text`.
 
-Bestätigungstexte unterstützen HA-Templates mit `user`, `browser`, `panel` und `hash`. Bei Forge enthält `config` die Forge-Konfiguration und `config.element` das erzeugte Element. Bei Broker ist `config` die Zielkonfiguration, sofern verfügbar, sonst die Direktive; bei `locked_action` sind es die Aktionsdaten. Ein Template-Fehler verhindert die erfolgreiche Abfrage.
+Bestätigungstexte unterstützen HA-Templates mit `user`, `browser`, `panel` und `hash`. Bei Forge enthält `config` die Forge-Konfiguration und `config.element` das erzeugte Element. Bei Broker ist `config` die Zielkonfiguration, sofern verfügbar, sonst die Direktive; bei `locked_action` sind es die Aktionsdaten. Ein Template-Fehler verhindert die erfolgreiche Abfrage und wird in der Browserkonsole gemeldet.
+
+::: info Entwicklungsstand
+Diese Ergänzung beschreibt `dev` bis `923e897` (Paketmanifest: 10.1.0-beta.2). Der Commit behebt auch still fehlschlagende Bestätigungs-Templates für Nicht-Administratoren. Daraus folgt keine Zusage für einen bereits veröffentlichten Beta-Tag. Die stabile Basis bleibt 10.0.0; keine neue HA-Laufzeitprüfung.
+:::
 
 ```yaml
 confirmation:

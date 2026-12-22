@@ -4,6 +4,10 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## dev · 22.12.2026 · 923e897
+
+[`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) is incorporated in [Lock spark](./forge/sparks/lock) in DE/EN/FR: confirmation-template errors prevent completion and are reported in the browser console. The commit also fixes silently failing confirmations for non-administrators. Only this canonical documentation page differs from snapshot `dcf90fc`; the other 69 pages and all lock code examples are unchanged. Development snapshot, package manifest 10.1.0-beta.2, not a release guarantee; stable baseline 10.0.0. No new HA runtime test.
+
 ## dev · 20.12.2026 · 9153bd7 / dcf90fc
 
 Changes [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) and [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) are incorporated in [templates](./using/templates) and [themes](./using/themes#media-sources) in DE/EN/FR: theme macros and debug comments for media sources, immediate unsubscribe after the last consumer, and failed shared-subscription retries after five seconds with backoff up to one minute. The other 68 canonical pages are unchanged from the previous snapshot. Development snapshot, package manifest 10.1.0-beta.1; not a guarantee of inclusion in an already published beta tag. Stable baseline remains **10.0.0**. Sources and unchanged code examples reviewed; no new HA runtime test.

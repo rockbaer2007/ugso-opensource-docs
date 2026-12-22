@@ -2492,7 +2492,7 @@
       "source_sha256": "bccb84afd92e0c3ae32cb9edf5c65d94bd4a93f5dabaa523bcb469879d7780e1",
       "target_sha256": "07e7f7f34f841b607d1da0cd8192220144a59ee41a27d7f781110aacabd44f03",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/broker.md",
         "source_sha256": "d8f9b36c5a73183fb8117e5417a67b3ef2ea8d0f50a60e33f4bc65435ced7496"
       },
@@ -2508,7 +2508,7 @@
       "source_sha256": "bccb84afd92e0c3ae32cb9edf5c65d94bd4a93f5dabaa523bcb469879d7780e1",
       "target_sha256": "729c7f90bb35790c642839f0632e8006c6de119feda95c25dc5904f664008c5b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/broker.md",
         "source_sha256": "d8f9b36c5a73183fb8117e5417a67b3ef2ea8d0f50a60e33f4bc65435ced7496"
       },
@@ -2524,7 +2524,7 @@
       "source_sha256": "f33e7537d9eae5d52788453a494524b1d0933221b3122caf303495005cfacf1f",
       "target_sha256": "6480b3e9bd4ab366d331855815ed335b8147f8891502849d06d4bac9b4194a17",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/directives.md",
         "source_sha256": "51de8a7d65aa5631f005b8a53604cf04cd1820cd6227b0d2190b24c5dc05b83c"
       }
@@ -2539,7 +2539,7 @@
       "source_sha256": "f33e7537d9eae5d52788453a494524b1d0933221b3122caf303495005cfacf1f",
       "target_sha256": "9498118ecdbe227e7bdb0f3b62b4636d27109b1398cf9bc863989f8f3ba57c36",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/directives.md",
         "source_sha256": "51de8a7d65aa5631f005b8a53604cf04cd1820cd6227b0d2190b24c5dc05b83c"
       }
@@ -2554,7 +2554,7 @@
       "source_sha256": "097e9c74325cfac4a023fb7bc3556227762a2c62cd8e3dbaf2d67956d8478755",
       "target_sha256": "2f316d701c7ee1e9abf789444c4c9492069e17d8d59a74a3246c951f66c9b879",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/examples.md",
         "source_sha256": "7d21d9c9e45afec2d1e4f70d2cb07b4a59348b99bee48311d7eea623dfc49f82"
       }
@@ -2569,7 +2569,7 @@
       "source_sha256": "097e9c74325cfac4a023fb7bc3556227762a2c62cd8e3dbaf2d67956d8478755",
       "target_sha256": "1fd0920efea4236bd18ccc3bc0f7f662d2b33a2b444ed605011d0fab460b0ed0",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/examples.md",
         "source_sha256": "7d21d9c9e45afec2d1e4f70d2cb07b4a59348b99bee48311d7eea623dfc49f82"
       }
@@ -2584,7 +2584,7 @@
       "source_sha256": "229f9b710004cdba79778873c3965daf255d42b21090ddc8955836d72d233f75",
       "target_sha256": "7dbd945fee0bfd68be71a3f0f2329285f780fa84976920e919eab4decb90be33",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/index.md",
         "source_sha256": "d24a33f5935f20333804a11a1a8a9c47778c83bddd202109c01b513011e21e1e"
       }
@@ -2599,7 +2599,7 @@
       "source_sha256": "229f9b710004cdba79778873c3965daf255d42b21090ddc8955836d72d233f75",
       "target_sha256": "cf70195a190406e26cfc92a0b8af889010a8f65693e0ef515c322927b7f24b45",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/index.md",
         "source_sha256": "d24a33f5935f20333804a11a1a8a9c47778c83bddd202109c01b513011e21e1e"
       }
@@ -2614,7 +2614,7 @@
       "source_sha256": "ac81410047813f76e35af9d014b962c80eaaafaadba38604b5b08ef7deb12c01",
       "target_sha256": "f2a922237e0aaf881e8d575cee584fdcb836b90bdeabd2ef7b2bf1409e18e6c4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/interaction-anchors.md",
         "source_sha256": "c05a5eb870c98429c3021f926a25a10614d41266e42e92108d76fa62ae858485"
       }
@@ -2629,7 +2629,7 @@
       "source_sha256": "ac81410047813f76e35af9d014b962c80eaaafaadba38604b5b08ef7deb12c01",
       "target_sha256": "f0db17bb84287a760d75979238ff4ae363e3eb4411b8dc421ff2d023dcd08d4f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/interaction-anchors.md",
         "source_sha256": "c05a5eb870c98429c3021f926a25a10614d41266e42e92108d76fa62ae858485"
       }
@@ -2644,7 +2644,7 @@
       "source_sha256": "bb540671907b202280d2deb2d13e4db09f6d9375975ee854932f5976b8949268",
       "target_sha256": "db255a0fcd78a46f7c7f778df39da272f778a43586bac50bf60558bb8604f68c",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/realms.md",
         "source_sha256": "0ae6bb55547a00e2e181010d6f49604530aa3aabd353c6bb6508462a35b05bd1"
       }
@@ -2659,7 +2659,7 @@
       "source_sha256": "bb540671907b202280d2deb2d13e4db09f6d9375975ee854932f5976b8949268",
       "target_sha256": "3b7d95ff4e05c1401a101b0a1ff3f70b3780db8f99f6459b905935153e5302de",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/realms.md",
         "source_sha256": "0ae6bb55547a00e2e181010d6f49604530aa3aabd353c6bb6508462a35b05bd1"
       }
@@ -2674,7 +2674,7 @@
       "source_sha256": "25c6b48eff8acee52e149676162e6de16d2f8ad95f105063fcfcf75a27154c6d",
       "target_sha256": "269425b91ed4ba4e717a205f03cc827f5a41390bc1e9270e88f3ee8b32e01acd",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/rules.md",
         "source_sha256": "d6f6b7d2093fe5e1154418f0d229e52319ba1c8e75194094b6a0c7a05a72a69c"
       }
@@ -2689,7 +2689,7 @@
       "source_sha256": "25c6b48eff8acee52e149676162e6de16d2f8ad95f105063fcfcf75a27154c6d",
       "target_sha256": "678b810dc44f780fc90c8ca4555af56345031c1860d1c56b7eaf1ce5547c4715",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "broker/rules.md",
         "source_sha256": "d6f6b7d2093fe5e1154418f0d229e52319ba1c8e75194094b6a0c7a05a72a69c"
       }
@@ -2704,7 +2704,7 @@
       "source_sha256": "4b1ab46d5c13ea92d41a7b247267c00a98942d9f7c0cb618671194da307135e5",
       "target_sha256": "17692b249ff836d795bd5a68d6eb487a000ceddbeeff93b776634d9de441d304",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/application.md",
         "source_sha256": "8b97d60b308cae2c60d69ccf8d6bba79cf19ea0d59e74b4c94f528747bef3722"
       }
@@ -2719,7 +2719,7 @@
       "source_sha256": "4b1ab46d5c13ea92d41a7b247267c00a98942d9f7c0cb618671194da307135e5",
       "target_sha256": "b0b4e303da5581a359bd20c7947f261e5a97821b49f4b20fb63184cfb79094c3",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/application.md",
         "source_sha256": "8b97d60b308cae2c60d69ccf8d6bba79cf19ea0d59e74b4c94f528747bef3722"
       }
@@ -2734,7 +2734,7 @@
       "source_sha256": "82307cf722866d95889f5a7cce0658684b357f96ec87a2d10f0700e3fb6e5899",
       "target_sha256": "2cd6507bce3cd99cf5037a2f10035a9a6c5dcdc0e5668a2201af493a537a62e4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/context.md",
         "source_sha256": "d79451d755260833c3c6b6d607f90c228ba1a139bb7f0121f18913fa36f329c7"
       }
@@ -2749,7 +2749,7 @@
       "source_sha256": "82307cf722866d95889f5a7cce0658684b357f96ec87a2d10f0700e3fb6e5899",
       "target_sha256": "859b1803165f5b030e63c4963811b278afefbf758e3ba50eb3b75ca6420b4753",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/context.md",
         "source_sha256": "d79451d755260833c3c6b6d607f90c228ba1a139bb7f0121f18913fa36f329c7"
       }
@@ -2764,7 +2764,7 @@
       "source_sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
       "target_sha256": "f1133c83ca3a5b5d55f8fd6d42a98215fed9163a5f9563d807cf8c7b45cfd2b1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/dom.md",
         "source_sha256": "d39f1746e11b4f015264aaeb6a73a35c6b511ce3fd51fae727e7f916c5a6b01b"
       }
@@ -2779,7 +2779,7 @@
       "source_sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
       "target_sha256": "565ddf605d4cbf7cd55d93529bad2c2075ff811e6b948872bda3f3fd5c0bc12e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/dom.md",
         "source_sha256": "d39f1746e11b4f015264aaeb6a73a35c6b511ce3fd51fae727e7f916c5a6b01b"
       }
@@ -2794,7 +2794,7 @@
       "source_sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
       "target_sha256": "80e32375a4a70f2e30a2e6b5c5fd5b1b64120cda601711ae39ba7c4d2cc15399",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/index.md",
         "source_sha256": "7fb098c05095a8fa1fbaf4285058e3668b45173f3be4f14bb25c47946ef20c33"
       }
@@ -2809,7 +2809,7 @@
       "source_sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
       "target_sha256": "21bb92346bbd9a3756b9194a117df2634e403cc4a8e0b972d5a2182890d73f60",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "concepts/index.md",
         "source_sha256": "7fb098c05095a8fa1fbaf4285058e3668b45173f3be4f14bb25c47946ef20c33"
       }
@@ -2824,7 +2824,7 @@
       "source_sha256": "863123c45a9e1ae5562993ccdffa6d97ac8742e50dc9d01b2f066ca232772d92",
       "target_sha256": "b14ab043095db263ff9b6b22fc7f8066cd3aa410f809fc4f6c6b85bb76dc8948",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "contributing.md",
         "source_sha256": "6e095001fac172685a0d4a832ffcb6f359ef5c363c39b1d6a1baa33b310f1e93"
       }
@@ -2839,7 +2839,7 @@
       "source_sha256": "863123c45a9e1ae5562993ccdffa6d97ac8742e50dc9d01b2f066ca232772d92",
       "target_sha256": "c2b2daa5c204c9eb8f4d2c694609438018dd13e2f33581de581d94658f1837cd",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "contributing.md",
         "source_sha256": "6e095001fac172685a0d4a832ffcb6f359ef5c363c39b1d6a1baa33b310f1e93"
       }
@@ -2854,7 +2854,7 @@
       "source_sha256": "d1d50ace07e6941040ca56b1e550e56f350dc6674ca3a460be72f819b0686bf5",
       "target_sha256": "883b181bd2e2f1a4bf88bd46051f51bca765cb6bde164938d2875562cf0d260d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/cache.md",
         "source_sha256": "b890d460a55227522d612885a1fe8171d026ea4522bda74c564b0d75f1176514"
       }
@@ -2869,7 +2869,7 @@
       "source_sha256": "d1d50ace07e6941040ca56b1e550e56f350dc6674ca3a460be72f819b0686bf5",
       "target_sha256": "6f251ac69000254db49f947fac23f7d935b59e9357cb1bc9a2538197c4f0f5da",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/cache.md",
         "source_sha256": "b890d460a55227522d612885a1fe8171d026ea4522bda74c564b0d75f1176514"
       }
@@ -2884,7 +2884,7 @@
       "source_sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
       "target_sha256": "1ff18eaf3adabbc4000323a2a33328d3fd268cdf6359c20578dd27886f018209",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/cards.md",
         "source_sha256": "51d3f0cd8910c80e4c0962dbbdf93a3ff07b980b2917ac68d03fa9972b388abc"
       }
@@ -2899,7 +2899,7 @@
       "source_sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
       "target_sha256": "3841f3320bd1a051bb3bf82474456ef82359330fb10b56b43d21c86818fbc9f7",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/cards.md",
         "source_sha256": "51d3f0cd8910c80e4c0962dbbdf93a3ff07b980b2917ac68d03fa9972b388abc"
       }
@@ -2914,7 +2914,7 @@
       "source_sha256": "ed54e93ff049eeaa9e28569eea7cbd895b1deeec7b27da00f59a0a1c7ee3777c",
       "target_sha256": "3c430264a5f1640a929fb9ed4f04055ecc836af6b10c33155074ffad7d1c4bbc",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/index.md",
         "source_sha256": "bc5d8d48d018ab2285f912dbb58376a1c800731fdc476038db4ec1dba48c531c"
       }
@@ -2929,7 +2929,7 @@
       "source_sha256": "ed54e93ff049eeaa9e28569eea7cbd895b1deeec7b27da00f59a0a1c7ee3777c",
       "target_sha256": "78a2b4d30c556b9a32fab2995b2c40a2b1fce8f42548e1e94f8eaebfe252089e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/index.md",
         "source_sha256": "bc5d8d48d018ab2285f912dbb58376a1c800731fdc476038db4ec1dba48c531c"
       }
@@ -2944,7 +2944,7 @@
       "source_sha256": "88f722aa0105346ef57bcc980f443295536770d4e7f1eb0082423bb43207ed95",
       "target_sha256": "37863d0d0c37c268e3269602160b23ae62d6532353597f8b50606688d1b3f6dc",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/templates.md",
         "source_sha256": "f614ab2aec44a62ffb8ab77b1b13651f74907818936aed5ae89a949e4515a5f6"
       }
@@ -2959,7 +2959,7 @@
       "source_sha256": "88f722aa0105346ef57bcc980f443295536770d4e7f1eb0082423bb43207ed95",
       "target_sha256": "5b042fa284db9c681ba8c3c7e1fa707a70dfb18a1f9d3890492207716fcfd1e5",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "debugging/templates.md",
         "source_sha256": "f614ab2aec44a62ffb8ab77b1b13651f74907818936aed5ae89a949e4515a5f6"
       }
@@ -2974,7 +2974,7 @@
       "source_sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
       "target_sha256": "f08e9bacf72e6913c598117593e902e69dd4e069c05b3e8804faab8e903b6cc5",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/cards.md",
         "source_sha256": "e6744cd93fd936ccff238a6b1a1b6ff3593dd917bdc0d0906d22801ecbb0f770"
       }
@@ -2989,7 +2989,7 @@
       "source_sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
       "target_sha256": "c84be8f7648803c36dc90db8b9faf889492245a0d0146887079c7c99bdc669d6",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/cards.md",
         "source_sha256": "e6744cd93fd936ccff238a6b1a1b6ff3593dd917bdc0d0906d22801ecbb0f770"
       }
@@ -3004,7 +3004,7 @@
       "source_sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
       "target_sha256": "04a0793ebf1a0b6d61613a603968227a4e653f2d21eb458e74849143e814f75f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/index.md",
         "source_sha256": "401c20e019a4eae39b8662afd051bd194c40ad11bcc250228fcac9e5479a9132"
       }
@@ -3019,7 +3019,7 @@
       "source_sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
       "target_sha256": "7f6da8bb995ef15fb8e0bf3ad5f6652404b352e364ef6af32b58dfd38aeb0cb2",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/index.md",
         "source_sha256": "401c20e019a4eae39b8662afd051bd194c40ad11bcc250228fcac9e5479a9132"
       }
@@ -3034,7 +3034,7 @@
       "source_sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
       "target_sha256": "ac0101f40352b9b97c3c352b3c4305634e97a897ef11e5fa1def77b528eb4274",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/themes.md",
         "source_sha256": "2eb60e3a74f87e9107315402bf4fe11fa50984d8f41a0cda8f755935ea8f584c"
       }
@@ -3049,7 +3049,7 @@
       "source_sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
       "target_sha256": "6a2f22415d006e6febda62c57692cced4a7cbb864931125dcf30c652abc19b23",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "developers/themes.md",
         "source_sha256": "2eb60e3a74f87e9107315402bf4fe11fa50984d8f41a0cda8f755935ea8f584c"
       }
@@ -3064,7 +3064,7 @@
       "source_sha256": "2511ebb270f1d7a88a0674c9de258ae43f8f155e9abd9191efddf074d2dd7be4",
       "target_sha256": "ac66eda71ed50653903d211150904e34dad55303420f1ccfa8ae130b9cf649be",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/always-patch-ha-card.md",
         "source_sha256": "ba4f8b654bec8d5518fc969a3fa6a79ee4d07c5de3106b4c4789fbfe07c0925a"
       }
@@ -3079,7 +3079,7 @@
       "source_sha256": "2511ebb270f1d7a88a0674c9de258ae43f8f155e9abd9191efddf074d2dd7be4",
       "target_sha256": "138f9ee3c77e98adcf5bf10926afcd12f2a88deb00d63a42cf52cfe8804f7098",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/always-patch-ha-card.md",
         "source_sha256": "ba4f8b654bec8d5518fc969a3fa6a79ee4d07c5de3106b4c4789fbfe07c0925a"
       }
@@ -3094,7 +3094,7 @@
       "source_sha256": "cf8ebbae9cee8940e9d2745f02c3b1b8e4509a5bdbf65b343d379d8d5ba16cc9",
       "target_sha256": "1144d9bced655aaea8a359702ace7fb560c6b630e08683102672df49942abe3d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/custom-sidebar-panels.md",
         "source_sha256": "4237417509eb28adadeaf80244a3346d0a69cbbd427345ccd5e07db2d5e353b0"
       }
@@ -3109,7 +3109,7 @@
       "source_sha256": "cf8ebbae9cee8940e9d2745f02c3b1b8e4509a5bdbf65b343d379d8d5ba16cc9",
       "target_sha256": "e3aca79fa46689787f407cdd74daf0465fb53e2a188f64472dbf281166ac8e22",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/custom-sidebar-panels.md",
         "source_sha256": "4237417509eb28adadeaf80244a3346d0a69cbbd427345ccd5e07db2d5e353b0"
       }
@@ -3124,7 +3124,7 @@
       "source_sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
       "target_sha256": "59930e5acae740e70ce2d9a96d2287e0ac862068c7b821219ed89f944728f9d2",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/dialog-styling-delay.md",
         "source_sha256": "7e38de64552e564253d4bfdf561574075e069cae93266e1810d5c14cf9d60c60"
       }
@@ -3139,7 +3139,7 @@
       "source_sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
       "target_sha256": "08b2a7224d3ef66f21b31d6e1a60df0ea1515f2f0e62ff81f51c510474edf58a",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/dialog-styling-delay.md",
         "source_sha256": "7e38de64552e564253d4bfdf561574075e069cae93266e1810d5c14cf9d60c60"
       }
@@ -3154,7 +3154,7 @@
       "source_sha256": "c3c38f972956669cd6ea8b07ae8b611af87bfecd3bd8f467fd7b173fd41709be",
       "target_sha256": "0413920d87b89e1b426d7e3e5974c33aa02676b83d8a7371fd7c71b10db0dbf9",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/disable-entity-picture-image-override.md",
         "source_sha256": "3afb2d2fa4b2ac1853b6c3cfcc16bd2990df5e165b251cebccd1f5260242ad5d"
       }
@@ -3169,7 +3169,7 @@
       "source_sha256": "c3c38f972956669cd6ea8b07ae8b611af87bfecd3bd8f467fd7b173fd41709be",
       "target_sha256": "cfcb297240deae0719d5217a3abfa935d1dad2b39272ead64f0702c37136af02",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/disable-entity-picture-image-override.md",
         "source_sha256": "3afb2d2fa4b2ac1853b6c3cfcc16bd2990df5e165b251cebccd1f5260242ad5d"
       }
@@ -3184,7 +3184,7 @@
       "source_sha256": "cde67ad767edbaea46806437a283121eab6cd690a8bc8e98d046fe60dff793df",
       "target_sha256": "7371f748b263012a5099d5ff6311b2a326a5d4fdf62870b20946251a39d8fc3e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/disable-icon-styling.md",
         "source_sha256": "9b6e6bf6371e21907c18036f92fc12af50f392eb321f0b495f7bb57cf8f0baec"
       }
@@ -3199,7 +3199,7 @@
       "source_sha256": "cde67ad767edbaea46806437a283121eab6cd690a8bc8e98d046fe60dff793df",
       "target_sha256": "fab4b421845df50d535414d5f25470f1d6c3a6193aa70d125d4f88931db93f40",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/disable-icon-styling.md",
         "source_sha256": "9b6e6bf6371e21907c18036f92fc12af50f392eb321f0b495f7bb57cf8f0baec"
       }
@@ -3214,7 +3214,7 @@
       "source_sha256": "b764548bb404ede6defd8ad00af703665bcecaff52a0e0e40d0a075fe2395d83",
       "target_sha256": "fa2e0bd9a70da5bb2809c3d70c3d283c28f4c0f6c9ec13fc317cbd633510c28a",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/frontend-states-throttling.md",
         "source_sha256": "519f4161fd8b3fcd02100b0cf0d417dc8a5edc8199c5c2832229edade1b70fd9"
       }
@@ -3229,7 +3229,7 @@
       "source_sha256": "b764548bb404ede6defd8ad00af703665bcecaff52a0e0e40d0a075fe2395d83",
       "target_sha256": "62886a172237d863190f3981bc12ccbeb420199fbebbc8f9bfc1c1b17f9225a1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/frontend-states-throttling.md",
         "source_sha256": "519f4161fd8b3fcd02100b0cf0d417dc8a5edc8199c5c2832229edade1b70fd9"
       }
@@ -3244,7 +3244,7 @@
       "source_sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
       "target_sha256": "5cf7283da8f9dbeaf713ada97087354c8171da5e7b8e3be071f5cd2e7560fde0",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/hash-template-variable-updates.md",
         "source_sha256": "ad5ef301c2098c6c1aa6e2acc07e2efb0312218fc17eaaf68b15f9314f3e4070"
       }
@@ -3259,7 +3259,7 @@
       "source_sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
       "target_sha256": "6c7cb94f69209ba24bbebe530a5e1e84b1ea2224e2631036d4dda17c0ebb7da5",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/hash-template-variable-updates.md",
         "source_sha256": "ad5ef301c2098c6c1aa6e2acc07e2efb0312218fc17eaaf68b15f9314f3e4070"
       }
@@ -3274,7 +3274,7 @@
       "source_sha256": "7f3146dc75724966fbc62bf433f629c915c09fcc95aefbaa42a1f767234d41d3",
       "target_sha256": "936e27c9635edbbde9c3a9c768f68eeb3e0696224ab5016318b0f41a309dfa41",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/index.md",
         "source_sha256": "99da04c3e2cdb074b90c097c3cb8d883d28d969ce4b0b809018bb6a4762e1af4"
       }
@@ -3289,7 +3289,7 @@
       "source_sha256": "7f3146dc75724966fbc62bf433f629c915c09fcc95aefbaa42a1f767234d41d3",
       "target_sha256": "4d73e184debafd7ec6c6b9b28d6b5335c59d196996a186f7bdbba3fe4caf368d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/index.md",
         "source_sha256": "99da04c3e2cdb074b90c097c3cb8d883d28d969ce4b0b809018bb6a4762e1af4"
       }
@@ -3324,7 +3324,7 @@
       "source_sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
       "target_sha256": "fcef4f734956b456ce72572764f95c98f4fea8cc08ad25ae9727bd335526e832",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/style-frame-panels.md",
         "source_sha256": "97c7f20d5cb41cbd2ebd76c19ac02dc8c02ed5ad413e4bf2d426e6fb09890ee6"
       }
@@ -3339,7 +3339,7 @@
       "source_sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
       "target_sha256": "aca40bd087a9174da07d4c30d23a358cc9a6f238ea838ea43077fbb83a86e582",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/style-frame-panels.md",
         "source_sha256": "97c7f20d5cb41cbd2ebd76c19ac02dc8c02ed5ad413e4bf2d426e6fb09890ee6"
       }
@@ -3354,7 +3354,7 @@
       "source_sha256": "c5445aa0573d764c080c149c8088f2ef68bf7d2b873c39d58b470d18227f665a",
       "target_sha256": "6a8829c1dae577064fab804b88cd8d522046750c32fb422e2227e6d23892fd73",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/uix-actions.md",
         "source_sha256": "c06d48a99b3d2fc8ac60de9437c248142b22d99c1a50aeb3899f4bb0efab91f5"
       }
@@ -3369,7 +3369,7 @@
       "source_sha256": "c5445aa0573d764c080c149c8088f2ef68bf7d2b873c39d58b470d18227f665a",
       "target_sha256": "08b68c0315c5063562053a7bd8c2bb4177826d6d0a6028c31193d36caa42f698",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "extras/uix-actions.md",
         "source_sha256": "c06d48a99b3d2fc8ac60de9437c248142b22d99c1a50aeb3899f4bb0efab91f5"
       }
@@ -3384,7 +3384,7 @@
       "source_sha256": "24c6030afdb3e436c9fe2d31afdf2ca72ebdae82bad78ee24f17fd15c7efe293",
       "target_sha256": "b210e20d8f0cb7e212dcdc7e1c211f2e82687148e19487305dbb391cfcfe1fbb",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "faq.md",
         "source_sha256": "fe1333cf79e3d0c740384559acb6ecea7bd19692b987e3368d11cfe488099f3e"
       }
@@ -3399,7 +3399,7 @@
       "source_sha256": "24c6030afdb3e436c9fe2d31afdf2ca72ebdae82bad78ee24f17fd15c7efe293",
       "target_sha256": "d7629b3617563edb1e088790ab1ce3a8d1a015aeda4abe6e51f924d6e07e19de",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "faq.md",
         "source_sha256": "fe1333cf79e3d0c740384559acb6ecea7bd19692b987e3368d11cfe488099f3e"
       }
@@ -3414,7 +3414,7 @@
       "source_sha256": "7fa3aca03f31c95c6482b030ead2f3bb9e1ada5053e19d90fea675e1c91808cb",
       "target_sha256": "21b4bd6b6e027ba1ee9cf748877d8e45a5b07f518adb5dd9bcbc011478ac62c5",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/forge.md",
         "source_sha256": "39a7d00e6ce03d37f6c76dba6d542af1962f705d4fe70ca97294d8176d4f876d"
       }
@@ -3429,7 +3429,7 @@
       "source_sha256": "7fa3aca03f31c95c6482b030ead2f3bb9e1ada5053e19d90fea675e1c91808cb",
       "target_sha256": "40319eaa1e39be451b7db141321ff180f99550efbf557367ad79d8c4a380764d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/forge.md",
         "source_sha256": "39a7d00e6ce03d37f6c76dba6d542af1962f705d4fe70ca97294d8176d4f876d"
       }
@@ -3444,7 +3444,7 @@
       "source_sha256": "8ff86601f8b32bf5d4c67bd89ed98031db7253d11b97f259e45802f12f1f6d03",
       "target_sha256": "18c666f94a4b21c8a933050f6c9691f60349f428822952bac632bd8299c7cbf9",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/foundries.md",
         "source_sha256": "d7df97e7c7237b10ebee98c62970f13ef92f5e91f5ecf2f81b44f3231b39d54f"
       },
@@ -3460,7 +3460,7 @@
       "source_sha256": "8ff86601f8b32bf5d4c67bd89ed98031db7253d11b97f259e45802f12f1f6d03",
       "target_sha256": "2050b0bda10b4b1b925f3bc7f1c70b2732a6e8c58ec435859852f986698e9595",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/foundries.md",
         "source_sha256": "d7df97e7c7237b10ebee98c62970f13ef92f5e91f5ecf2f81b44f3231b39d54f"
       },
@@ -3476,7 +3476,7 @@
       "source_sha256": "914e9cd8c2cb664ec9143f7a1cd577903b92fc6a2e397c348c3f010706b32d77",
       "target_sha256": "743fa74a934cc6b400acb83726ffebfe67a20eb30df93ddc420cc5626bc3574b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/index.md",
         "source_sha256": "04534f5aca0f836d44c5a1b8d62184ebdf417ca75985d686724f5cec27aee41b"
       }
@@ -3491,7 +3491,7 @@
       "source_sha256": "914e9cd8c2cb664ec9143f7a1cd577903b92fc6a2e397c348c3f010706b32d77",
       "target_sha256": "87b4115e72418f3604b94807433dd781261f576f35c452b46864f6aeb3001ed3",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/index.md",
         "source_sha256": "04534f5aca0f836d44c5a1b8d62184ebdf417ca75985d686724f5cec27aee41b"
       }
@@ -3506,7 +3506,7 @@
       "source_sha256": "108c2c0c9ac1520b19e893f5125dbc485575616aeb2de6e85025cc4533113f94",
       "target_sha256": "65a0dd82ca01b402bbf3527717421603ad46715dfe163f6773f3355a8ee9b1e0",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/attribute.md",
         "source_sha256": "68911ba0a04728dd593185a34ebf27c0bfcf55857e904a1c2369af12e138a146"
       }
@@ -3521,7 +3521,7 @@
       "source_sha256": "108c2c0c9ac1520b19e893f5125dbc485575616aeb2de6e85025cc4533113f94",
       "target_sha256": "dc331358453f39de3e828b27446401c7c6ac5b5f0ea3d34414e8573852ab1675",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/attribute.md",
         "source_sha256": "68911ba0a04728dd593185a34ebf27c0bfcf55857e904a1c2369af12e138a146"
       }
@@ -3536,7 +3536,7 @@
       "source_sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
       "target_sha256": "e08aaf63a3d95a53792e889aaf86f50d4f943b2b3d862f55261ef49fbeb5e85e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/background.md",
         "source_sha256": "0b7cd79ddd28f264dd5cc9b2015fbd128fbe7b74e80d5c0f6ca5cd14b487a50e"
       }
@@ -3551,7 +3551,7 @@
       "source_sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
       "target_sha256": "83d8708b2cdcfc1ac8cbf37f818121dbe01bfe778a3198d8a46e2b0efac5ae7e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/background.md",
         "source_sha256": "0b7cd79ddd28f264dd5cc9b2015fbd128fbe7b74e80d5c0f6ca5cd14b487a50e"
       }
@@ -3566,7 +3566,7 @@
       "source_sha256": "d4d488746f16bea0afd6c688cb0f9972a7577898c40da0ab2c1d931c8428b772",
       "target_sha256": "e14a8b2307596b1db8f24dca2e933c29ebabfc97579431f457167c4d237c0102",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/badge.md",
         "source_sha256": "6d1ccad22ac27673aa23f0a511ecf9b8e5519e2eabf27f780917cd368300c151"
       }
@@ -3581,7 +3581,7 @@
       "source_sha256": "d4d488746f16bea0afd6c688cb0f9972a7577898c40da0ab2c1d931c8428b772",
       "target_sha256": "726e74b6eed20fec8cf36ee5105b8e40096674bb39b386024c47839dc157e50c",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/badge.md",
         "source_sha256": "6d1ccad22ac27673aa23f0a511ecf9b8e5519e2eabf27f780917cd368300c151"
       }
@@ -3596,7 +3596,7 @@
       "source_sha256": "e7b3c7b00c9951351861676ef6fde3d658b257c768e83a4fa7523b90312fed4f",
       "target_sha256": "c3b8bc3cdd59cec4774179af14b7bfcbf92765952004a3869f2b3ab878d91f15",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/button.md",
         "source_sha256": "67da379e31aea9e3311da204f6f83ef9fdeca72b4e68e6b51b20255820b781b6"
       }
@@ -3611,7 +3611,7 @@
       "source_sha256": "e7b3c7b00c9951351861676ef6fde3d658b257c768e83a4fa7523b90312fed4f",
       "target_sha256": "ae2f8bb7b440065daf250f89f966ad8d9c7984b7ca96d1ce491a40d8df9029ea",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/button.md",
         "source_sha256": "67da379e31aea9e3311da204f6f83ef9fdeca72b4e68e6b51b20255820b781b6"
       }
@@ -3626,7 +3626,7 @@
       "source_sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
       "target_sha256": "a4da10dc80d8bd0fa01a84d2beea3d651eb278587984dfbcaf71b175cf36d404",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/event.md",
         "source_sha256": "9a88e9d8e81ce567242c5f20533556eb512929dbf4547ea96d7234e41d9eb9a6"
       }
@@ -3641,7 +3641,7 @@
       "source_sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
       "target_sha256": "257bfe0749d1b7466dfec6cfdc5c687853a509e3af522858813b1827bbb292cd",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/event.md",
         "source_sha256": "9a88e9d8e81ce567242c5f20533556eb512929dbf4547ea96d7234e41d9eb9a6"
       }
@@ -3656,7 +3656,7 @@
       "source_sha256": "2c4ba363fe1d3f26bacb3cd5c93eb51cf260446eadec77f5c2c7e91462bb73d0",
       "target_sha256": "2bc0f3de9672a4f064befd5f0837203cc1ab5376e2310e2cea2accb79c6fcbd1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/form.md",
         "source_sha256": "f6a3c8c7baeb5fa71574e4c60cc6a47a231b68e20e2bb022c3572d180136975d"
       }
@@ -3671,7 +3671,7 @@
       "source_sha256": "2c4ba363fe1d3f26bacb3cd5c93eb51cf260446eadec77f5c2c7e91462bb73d0",
       "target_sha256": "7fc31f68556225efc6bb68fe2993c3f151d3aff256010fa9a2f375d6ae81248b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/form.md",
         "source_sha256": "f6a3c8c7baeb5fa71574e4c60cc6a47a231b68e20e2bb022c3572d180136975d"
       }
@@ -3686,7 +3686,7 @@
       "source_sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
       "target_sha256": "5b2e398d8a8da80a67aeccda0413cf576149f63522158e6612c0010f5ab496d5",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/grid.md",
         "source_sha256": "a30c96d333ac72a406719fc15c9ef93fbe8ebaede79b8ae9ab4a3d84202d2101"
       }
@@ -3701,7 +3701,7 @@
       "source_sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
       "target_sha256": "398b3c0178b84a353f8336073362409036c4a3b6b2d771cd9e7b09acba7b4968",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/grid.md",
         "source_sha256": "a30c96d333ac72a406719fc15c9ef93fbe8ebaede79b8ae9ab4a3d84202d2101"
       }
@@ -3716,7 +3716,7 @@
       "source_sha256": "8c2e26f432bf6104fd8db934040c13b8351f8b6123d2abdfe13077d4298705a8",
       "target_sha256": "e26c759595ded1f81a30baf6b20a7081754949df0e0b91d50f4309c619cd87a1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/index.md",
         "source_sha256": "a38215f3800a183fa197b22e23aa32e3790c043d7aef61e54a0dfc85bc77130c"
       }
@@ -3731,7 +3731,7 @@
       "source_sha256": "8c2e26f432bf6104fd8db934040c13b8351f8b6123d2abdfe13077d4298705a8",
       "target_sha256": "e26b34fcc3fe586b6a92b89f40ddd2247948a5fa9149f8456eeaa5726578159f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/index.md",
         "source_sha256": "a38215f3800a183fa197b22e23aa32e3790c043d7aef61e54a0dfc85bc77130c"
       }
@@ -3740,30 +3740,30 @@
       "source": "projects/uix/forge/sparks/lock.md",
       "locale": "en",
       "target": "en/projects/uix/forge/sparks/lock.md",
-      "reviewed_at": "2026-12-15",
-      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
+      "reviewed_at": "2026-12-22",
+      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review. Canonical English UIX is authoritative where the German page is an editorial overview; intentional differences are recorded in the assessment.",
-      "source_sha256": "bd5d6da87035ae3a6a92828b565b357a58bf91fe79a6e03379996200c486f2d1",
-      "target_sha256": "7aeee7a4a69e379167dc5f41dfe1c48421a371c435b38f9c8e375c4b93534fce",
+      "source_sha256": "9a49f97c24d6ddbf8e5d73067e7ca46a815ebc56dededc7ada9ecc6cf757f0dc",
+      "target_sha256": "a80c96ff7421c165e25ec47dc8dd0ff248c059427594ca7844372dc09ad9c883",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/lock.md",
-        "source_sha256": "4fc4c7900ffd10e22d5ee8beb3a60c3f08de64cbf25960c4e53549d5e46b8ea4"
+        "source_sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4"
       }
     },
     {
       "source": "projects/uix/forge/sparks/lock.md",
       "locale": "fr",
       "target": "fr/projects/uix/forge/sparks/lock.md",
-      "reviewed_at": "2026-12-15",
-      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
+      "reviewed_at": "2026-12-22",
+      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review. Canonical English UIX is authoritative where the German page is an editorial overview; intentional differences are recorded in the assessment.",
-      "source_sha256": "bd5d6da87035ae3a6a92828b565b357a58bf91fe79a6e03379996200c486f2d1",
-      "target_sha256": "cbf288f5fc268e7cfa071633c6d540d5adca9b2255a43a04c70742ce0e288dde",
+      "source_sha256": "9a49f97c24d6ddbf8e5d73067e7ca46a815ebc56dededc7ada9ecc6cf757f0dc",
+      "target_sha256": "13d862afbf794f757304cb3402f3b2b78c3ed2a582322ba002cd4eb75e2a914f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/lock.md",
-        "source_sha256": "4fc4c7900ffd10e22d5ee8beb3a60c3f08de64cbf25960c4e53549d5e46b8ea4"
+        "source_sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4"
       }
     },
     {
@@ -3776,7 +3776,7 @@
       "source_sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
       "target_sha256": "9e6ffa25a01a507ad296ced594ce478e09f1fb805221528b5030da0b50caf37f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/map.md",
         "source_sha256": "1d0f8e5d06fa39df55867277c7b7c9132a91bb079d46453ff6b5a65f027a81a7"
       }
@@ -3791,7 +3791,7 @@
       "source_sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
       "target_sha256": "5a295fa7561a824b21021fac877660906669fe042d42de9d64c8a984ddd1c023",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/map.md",
         "source_sha256": "1d0f8e5d06fa39df55867277c7b7c9132a91bb079d46453ff6b5a65f027a81a7"
       }
@@ -3806,7 +3806,7 @@
       "source_sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
       "target_sha256": "defb7415c542fcc5e605a44e95b2e10506eb576db7cd59dd53b2473d4387aef1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/more-info.md",
         "source_sha256": "604b16ed340da29d34459882d69fd0577eadf038d62252ef4aaade1831c329f8"
       }
@@ -3821,7 +3821,7 @@
       "source_sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
       "target_sha256": "bd9442b1039cefffcddd228568c9690e30669dbe03a01bc2c6c9414d5df92385",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/more-info.md",
         "source_sha256": "604b16ed340da29d34459882d69fd0577eadf038d62252ef4aaade1831c329f8"
       }
@@ -3836,7 +3836,7 @@
       "source_sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
       "target_sha256": "bde0f54cc7e6ba5a1e2e1a71fe4a19357170beb4d68a86a1d75585d6b16200d1",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/overlay-icon.md",
         "source_sha256": "ea4b4540bf4d2471e085709f1abdfd37f32586a38d180b7357fdeab7a2de8886"
       }
@@ -3851,7 +3851,7 @@
       "source_sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
       "target_sha256": "7b318b580821421483170b429629e42c970bc58c261ea52754582ef91a6393e9",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/overlay-icon.md",
         "source_sha256": "ea4b4540bf4d2471e085709f1abdfd37f32586a38d180b7357fdeab7a2de8886"
       }
@@ -3866,7 +3866,7 @@
       "source_sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
       "target_sha256": "2947479ec217abfed4d4e31a74c84251ba53202249b7f846ea02b48f2adb8bc9",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/search.md",
         "source_sha256": "558b468bc719b723d8664fc77fed9b16258d45a6ad7b4e2cabc911accec86e6c"
       }
@@ -3881,7 +3881,7 @@
       "source_sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
       "target_sha256": "28ccedaee04537ab5e6be9ab311ba8be4bb50b700ae09fa522d5d306fcdf6e15",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/search.md",
         "source_sha256": "558b468bc719b723d8664fc77fed9b16258d45a6ad7b4e2cabc911accec86e6c"
       }
@@ -3896,7 +3896,7 @@
       "source_sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
       "target_sha256": "237aa3e583ce220f3f41ac253afc3281e87280c17077a4ed419166ece5794d40",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/state-badge.md",
         "source_sha256": "38d805ed52789fe7df7852342cb2c0668699ff23c875f5f56a9ba03034591439"
       }
@@ -3911,7 +3911,7 @@
       "source_sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
       "target_sha256": "328733374dd77626d87587f7dc29eef98f035cd61b5021162aa1a54af43947e4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/state-badge.md",
         "source_sha256": "38d805ed52789fe7df7852342cb2c0668699ff23c875f5f56a9ba03034591439"
       }
@@ -3926,7 +3926,7 @@
       "source_sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
       "target_sha256": "176f6c605fb33f6ec7f90110d541e4e4d261cb0da423c5c846f6f998490a722f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/theme.md",
         "source_sha256": "be34384d2ba8c73e345eebcdf6e30b4347f354267e07bdb6592cc185e0d003cf"
       }
@@ -3941,7 +3941,7 @@
       "source_sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
       "target_sha256": "f15064442cb66579e48363855f34569bed8ac9b6cd9efdbad61e2b2ccc5c0c42",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/theme.md",
         "source_sha256": "be34384d2ba8c73e345eebcdf6e30b4347f354267e07bdb6592cc185e0d003cf"
       }
@@ -3956,7 +3956,7 @@
       "source_sha256": "b2adcabe38edca24f93a860c3511adc087f3f24b2e36babd0ce2ba88698a074c",
       "target_sha256": "55c44bd29e9770169ee5f01522a1d6b5e53eb83e70892f8ef837e90cec54b2bd",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/tile-icon.md",
         "source_sha256": "1486bb3a78c218f6377381fe046a8e248c7e59976bc230ad1e74a0ca3b2b524f"
       }
@@ -3971,7 +3971,7 @@
       "source_sha256": "b2adcabe38edca24f93a860c3511adc087f3f24b2e36babd0ce2ba88698a074c",
       "target_sha256": "6ec5690ea6834516b92db09e0884b95b91b5abfd19192845aa3ec489a9a4b567",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/tile-icon.md",
         "source_sha256": "1486bb3a78c218f6377381fe046a8e248c7e59976bc230ad1e74a0ca3b2b524f"
       }
@@ -3986,7 +3986,7 @@
       "source_sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
       "target_sha256": "b817666f959c2e15a8909fa8719542562fbc780cd56ade08af29dec38938445d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/tooltip.md",
         "source_sha256": "d35562cbfc2045d9e6afe39d2d224acacbdb897db95bae3d5caa79b278f478a6"
       }
@@ -4001,7 +4001,7 @@
       "source_sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
       "target_sha256": "c1dfdd4d975be0d45a483b07169df102f37e9b41d5c06f8b38e2adf45d03db4d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/tooltip.md",
         "source_sha256": "d35562cbfc2045d9e6afe39d2d224acacbdb897db95bae3d5caa79b278f478a6"
       }
@@ -4016,7 +4016,7 @@
       "source_sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
       "target_sha256": "1920a4a013321e205ea8c626ad20fde8b38d44c682c2729c89acf23e43ab5ec4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "guides.md",
         "source_sha256": "5d6bc38ade1b1177d096a80e45313deb4f2d5217e266c7370749f30e67e7bd5b"
       }
@@ -4031,7 +4031,7 @@
       "source_sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
       "target_sha256": "ca3df618761d9f3ba5424f40f3869dd2a4579b92a2195d21d415de8406a8fe8c",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "guides.md",
         "source_sha256": "5d6bc38ade1b1177d096a80e45313deb4f2d5217e266c7370749f30e67e7bd5b"
       }
@@ -4046,7 +4046,7 @@
       "source_sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
       "target_sha256": "99ae041f2fdb2b3abeca28abc63a6118792c040f819681878a305917b040e71b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "index.md",
         "source_sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30"
       },
@@ -4062,7 +4062,7 @@
       "source_sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
       "target_sha256": "2cdf95281533ca0ae5e89d849ac2910f4a27f20c6240e1f36c81cee508890a03",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "index.md",
         "source_sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30"
       },
@@ -4078,7 +4078,7 @@
       "source_sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
       "target_sha256": "03dd7cbce1d29328c8cb46c54f3122d5f63bec7f1bb78e884c479cf482728013",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "license.md",
         "source_sha256": "14fd13c6d78a723764e4c4e3004eacbd7345467538cf439c2b346ef3c7c0bb50"
       }
@@ -4093,7 +4093,7 @@
       "source_sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
       "target_sha256": "9078f3658e4020073abbc1426f8af67ec7440fbbd8697bb92ae6e9e318e6ecd4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "license.md",
         "source_sha256": "14fd13c6d78a723764e4c4e3004eacbd7345467538cf439c2b346ef3c7c0bb50"
       }
@@ -4108,7 +4108,7 @@
       "source_sha256": "c59aef49a2c259d6e1590813637ed7c7fa2d79df4fa4666bdd48cef30d019970",
       "target_sha256": "fb59e8cd75ec6725e5103087ecad22b35ead9d04fc85af856614a899f81f805d",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "quick-start.md",
         "source_sha256": "044597020399a57006501934fa13b052ab91855b45848fd06cce18b05097e920"
       },
@@ -4124,7 +4124,7 @@
       "source_sha256": "c59aef49a2c259d6e1590813637ed7c7fa2d79df4fa4666bdd48cef30d019970",
       "target_sha256": "a46312ec95ff2a6dc02264a48c2a9933412048e50935980b29514b80ad643d7e",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "quick-start.md",
         "source_sha256": "044597020399a57006501934fa13b052ab91855b45848fd06cce18b05097e920"
       },
@@ -4134,22 +4134,22 @@
       "source": "projects/uix/translation-status.md",
       "locale": "en",
       "target": "en/projects/uix/translation-status.md",
-      "reviewed_at": "2026-12-20",
-      "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test.",
+      "reviewed_at": "2026-12-22",
+      "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "4812908b664e48366a85c163bead70722ef5a693b087cafa7caf6f2899bf2835",
-      "target_sha256": "183b888ff4d179dd4c7db6fc0dbb3dcbdf699087617443a06ac6b5d899f8df01",
+      "source_sha256": "50690bf279139d85ef0a917c2ed94317db9ce283c8c6cbacfa29feaf83ba9e0d",
+      "target_sha256": "306e7355974352f276a10f0eb87e8beff68e773a696813b60587018f2bf3afa8",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim."
     },
     {
       "source": "projects/uix/translation-status.md",
       "locale": "fr",
       "target": "fr/projects/uix/translation-status.md",
-      "reviewed_at": "2026-12-20",
-      "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test.",
+      "reviewed_at": "2026-12-22",
+      "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "4812908b664e48366a85c163bead70722ef5a693b087cafa7caf6f2899bf2835",
-      "target_sha256": "e433f2718fb3dd5fa5b287630f563d56b38e9b6cd91402092315652b8ee8fd28",
+      "source_sha256": "50690bf279139d85ef0a917c2ed94317db9ce283c8c6cbacfa29feaf83ba9e0d",
+      "target_sha256": "c4acc9b3ae8545a9bee47cca333115f00b2469f956fff05e58f1d8fd0f31de05",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim."
     },
     {
@@ -4162,7 +4162,7 @@
       "source_sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
       "target_sha256": "c85bede4df9544acb8a5b8815af3b39de7ed1250235079942a223a4818f59e02",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/apps.md",
         "source_sha256": "623325538837adae42d907eb13a0fdd5a2ba76adac15c7e45c7e479ccb9f2345"
       }
@@ -4177,7 +4177,7 @@
       "source_sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
       "target_sha256": "447f5a8f044a4c04355b66c4d8733d8d0639b5392afbe8cc295db8b3e07ef90f",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/apps.md",
         "source_sha256": "623325538837adae42d907eb13a0fdd5a2ba76adac15c7e45c7e479ccb9f2345"
       }
@@ -4192,7 +4192,7 @@
       "source_sha256": "06986eb53e48ffc51cfc3538d1a8d76169a0c3955fcfd0f2e3597c7893004c72",
       "target_sha256": "859fbb2e2b60a81814e063f7642db1dab86a32b7488e21b7a8fa8b797beec9d4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/cards.md",
         "source_sha256": "1188135b35f3e3e638af1347a7082cab8c71d842bd8352c78a69b78283b99088"
       }
@@ -4207,7 +4207,7 @@
       "source_sha256": "06986eb53e48ffc51cfc3538d1a8d76169a0c3955fcfd0f2e3597c7893004c72",
       "target_sha256": "e1979d7b96bb04336af8835cd05f1b3002349879e41f21c0d4696a4592ea1df2",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/cards.md",
         "source_sha256": "1188135b35f3e3e638af1347a7082cab8c71d842bd8352c78a69b78283b99088"
       }
@@ -4222,7 +4222,7 @@
       "source_sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
       "target_sha256": "1ab6c3da8b1cd92256463883dbcdf4aa754fbe07999a2c8c483c58bbb70fb211",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/custom-panels.md",
         "source_sha256": "aa153a4ababddd7531d11ca092435e5663885a533d6cb33ecda38abf7ac95c10"
       }
@@ -4237,7 +4237,7 @@
       "source_sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
       "target_sha256": "5496609292e00f2cdc30e084496404b2203ef68a31fd8685f7617edc9801ea1a",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/custom-panels.md",
         "source_sha256": "aa153a4ababddd7531d11ca092435e5663885a533d6cb33ecda38abf7ac95c10"
       }
@@ -4272,7 +4272,7 @@
       "source_sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
       "target_sha256": "7a4710260021bb96a4555db62c078324339b57a4e70a12c0f220a5ef01495012",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/entities.md",
         "source_sha256": "a07bc123a46db491c7d44842996c5b4b8f493a10cfe815f2e7e80bef81fd071b"
       }
@@ -4287,7 +4287,7 @@
       "source_sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
       "target_sha256": "cf36661329b19bd3c4e81a780d7e2e4f56f3e294186c25b56996fb636ce5cc77",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/entities.md",
         "source_sha256": "a07bc123a46db491c7d44842996c5b4b8f493a10cfe815f2e7e80bef81fd071b"
       }
@@ -4302,7 +4302,7 @@
       "source_sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
       "target_sha256": "378d3dbefe7cfb6778705659e2ca97b310bd1cceb6d4d75f94a56a915c7338e4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/icons.md",
         "source_sha256": "caf62f846e9fe3c4f01f17f6ade457c56753ab1143c45bce1cbe9c9e24d6eb1a"
       }
@@ -4317,7 +4317,7 @@
       "source_sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
       "target_sha256": "fad8de069a4fb853eae6a80646f17fc9adcc37f2aa1c2b9831ceb17dafe69513",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/icons.md",
         "source_sha256": "caf62f846e9fe3c4f01f17f6ade457c56753ab1143c45bce1cbe9c9e24d6eb1a"
       }
@@ -4332,7 +4332,7 @@
       "source_sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
       "target_sha256": "9d43b2159adaa499b43f0501159c10f2736cba4bfb46246c38072961272249be",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/images.md",
         "source_sha256": "c9066e27ace1ba4393c93cee7fcecbd6d144f55a4adc6c1f44103004456c14a9"
       }
@@ -4347,7 +4347,7 @@
       "source_sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
       "target_sha256": "924ed3edb6742c5c0e8c8ac4d1af1803885752b701ea991d90e42a91b4fc9019",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/images.md",
         "source_sha256": "c9066e27ace1ba4393c93cee7fcecbd6d144f55a4adc6c1f44103004456c14a9"
       }
@@ -4362,7 +4362,7 @@
       "source_sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
       "target_sha256": "017741dc95e115fd82307073224d9c7f1443692e79b4e74153a202aca352299c",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/index.md",
         "source_sha256": "9a8e4c4c3c2a1c109f2dfb96cff4f0e65f097dab00b6b15d9867574858437b72"
       }
@@ -4377,7 +4377,7 @@
       "source_sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
       "target_sha256": "89fcbbb433970979bfc4632c38206b472d947c847f87519bd6a57e1cd21d0704",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/index.md",
         "source_sha256": "9a8e4c4c3c2a1c109f2dfb96cff4f0e65f097dab00b6b15d9867574858437b72"
       }
@@ -4392,7 +4392,7 @@
       "source_sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
       "target_sha256": "6e0fbd9544729d46eeb86616910a68d60893c2693b5246ec6a26020c31898a61",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/other.md",
         "source_sha256": "b38516c4d03c00600b6cd5f893723d0d0814b1252aa3df1431a5bb9c5a3d707e"
       }
@@ -4407,7 +4407,7 @@
       "source_sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
       "target_sha256": "317de8aabc96eb99e08b0a197417e3c587f1daecd8d111412d80c804a88408ae",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/other.md",
         "source_sha256": "b38516c4d03c00600b6cd5f893723d0d0814b1252aa3df1431a5bb9c5a3d707e"
       }
@@ -4422,7 +4422,7 @@
       "source_sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
       "target_sha256": "eb0d6cf8186c8ed31bc9b638129f5469037737e492f8ea3185cb5431d8bbaa8b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/section-backgrounds.md",
         "source_sha256": "993ae1d580d866a9fb8502ef3faa4382fa604f2e7384ee1936b63b6c155ae16d"
       }
@@ -4437,7 +4437,7 @@
       "source_sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
       "target_sha256": "e92e3d57ed1d471def5c96cccc369ea351b1ffaff9675b5d3ae43dc1dc7ac4ef",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/section-backgrounds.md",
         "source_sha256": "993ae1d580d866a9fb8502ef3faa4382fa604f2e7384ee1936b63b6c155ae16d"
       }
@@ -4452,7 +4452,7 @@
       "source_sha256": "04023aef2031457b9254b4af2d0fcedfa8a8bdd44c7eef4a5c36a4567c2e1e3a",
       "target_sha256": "77774a016321e55e496221512461503aa48cdc17058d745ed377a5e6a3c18e66",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/templates.md",
         "source_sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c"
       }
@@ -4467,7 +4467,7 @@
       "source_sha256": "04023aef2031457b9254b4af2d0fcedfa8a8bdd44c7eef4a5c36a4567c2e1e3a",
       "target_sha256": "d3a59c2cc1f441496f996844fd8d8541379cdcdbc076049e89fc15d13369b6e4",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/templates.md",
         "source_sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c"
       }
@@ -4482,7 +4482,7 @@
       "source_sha256": "07d1cf6ecfe0a5583bdb4208ec0d888488e9046e136a9d023ac2fc77f17f8cf3",
       "target_sha256": "34642b918f5b44cd5816a8b02df02b925820e28676cb586894def3eece085e45",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/themes.md",
         "source_sha256": "326c287f55451b0ad6b85ac3d36563702f6fec5128f74b1f1f419164767b9ac0"
       }
@@ -4497,7 +4497,7 @@
       "source_sha256": "07d1cf6ecfe0a5583bdb4208ec0d888488e9046e136a9d023ac2fc77f17f8cf3",
       "target_sha256": "8568f565585c12eeb7a89049f3e345eb3b8d1d44693c8cd871249c47639deee3",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/themes.md",
         "source_sha256": "326c287f55451b0ad6b85ac3d36563702f6fec5128f74b1f1f419164767b9ac0"
       }
@@ -4512,7 +4512,7 @@
       "source_sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
       "target_sha256": "be7e23523f69efdcb4991347fc72c86157c9c224490570eef505a1028635463b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/view-backgrounds.md",
         "source_sha256": "308968c9a96deb1669f1da90d39ef71f899123dfb8b29c6232f71e2afddac12b"
       }
@@ -4527,7 +4527,7 @@
       "source_sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
       "target_sha256": "d347415876c980c6e97b3a36bd7cffd80d5b7c11ad16b051ecf5ca36e3e0bc2b",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "using/view-backgrounds.md",
         "source_sha256": "308968c9a96deb1669f1da90d39ef71f899123dfb8b29c6232f71e2afddac12b"
       }
@@ -5722,7 +5722,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/config.md",
         "source_sha256": "345cc7509b9570e1d66a932a9f87b94bd7e0da17fd9aaa91a24414d2ab9ae999"
       }
@@ -5737,7 +5737,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/config.md",
         "source_sha256": "345cc7509b9570e1d66a932a9f87b94bd7e0da17fd9aaa91a24414d2ab9ae999"
       }
@@ -5752,7 +5752,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/entities.md",
         "source_sha256": "4c81c9d3788fb7085cf5f54e9b75eed7784d3ed47e458c85191f05f3290104b4"
       }
@@ -5767,7 +5767,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/entities.md",
         "source_sha256": "4c81c9d3788fb7085cf5f54e9b75eed7784d3ed47e458c85191f05f3290104b4"
       }
@@ -5782,7 +5782,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/home-summary.md",
         "source_sha256": "16e5df0119e517b596f3180c0aeaceeb02a2992036654c006709aeb4ceea28ae"
       }
@@ -5797,7 +5797,7 @@
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "method": "Section-by-section technical/reference and explanatory review against canonical revision 6a2bad2 and the complete German guide; not a Home Assistant runtime test.",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/home-summary.md",
         "source_sha256": "16e5df0119e517b596f3180c0aeaceeb02a2992036654c006709aeb4ceea28ae"
       }
@@ -5856,7 +5856,7 @@
       "source_sha256": "25599d7c7e16fa0b9f3f8a3196a2f002f00ad3db99f0d9c87ab8e334950709b8",
       "target_sha256": "780aadfec3759297a06759dc996b5751c4b00c2148a6495b4bda6ab1146935a2",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/alert.md",
         "source_sha256": "809a4bedd90394263cba40d5c34c5fd36ba75102607107fab7e9630e2f340220"
       }
@@ -5871,7 +5871,7 @@
       "source_sha256": "25599d7c7e16fa0b9f3f8a3196a2f002f00ad3db99f0d9c87ab8e334950709b8",
       "target_sha256": "99c558af613f2239501f1935b09cb4e9f4cbb38011e2b2934412e230295b83be",
       "canonical_reference": {
-        "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+        "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
         "path": "forge/sparks/alert.md",
         "source_sha256": "809a4bedd90394263cba40d5c34c5fd36ba75102607107fab7e9630e2f340220"
       }

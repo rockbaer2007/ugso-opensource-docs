@@ -3,7 +3,7 @@ title: Lock spark
 description: Apply a frontend or secure lock challenge to a Forge element.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.2**, revision [923e897](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12), reviewed 2026-12-22. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Lock spark
 
@@ -47,7 +47,11 @@ Quote numeric codes in `secrets.yaml` to retain leading zeroes. UIX tells the br
 
 A lock can set `users` to a list of names, `except` to names excluded from a general lock, and `admins: true` to include administrators. A general lock excludes administrators by default. `active: false` marks a matching inactive lock. `active` can also be a Home Assistant template returning a boolean. It runs on the backend and does not have access to frontend Forge `config`, element, or DOM variables. A lock can instead or additionally use `confirmation: true`, a confirmation string, or a mapping containing `title` and `text`.
 
-Confirmation strings, including `title` and `text`, can contain Home Assistant templates. UIX renders them when the confirmation opens, using the standard `user`, `browser`, `panel`, and `hash` template variables. For a Forge lock, `config` contains the Forge configuration and `config.element` contains the forged element configuration. For a Broker lock, `config` is the target element's configuration when available, otherwise the lock directive configuration; for `locked_action`, it is the action data. A template error prevents the challenge from completing.
+Confirmation strings, including `title` and `text`, can contain Home Assistant templates. UIX renders them when the confirmation opens, using the standard `user`, `browser`, `panel`, and `hash` template variables. For a Forge lock, `config` contains the Forge configuration and `config.element` contains the forged element configuration. For a Broker lock, `config` is the target element's configuration when available, otherwise the lock directive configuration; for `locked_action`, it is the action data. A template error prevents the challenge from completing and is reported in the browser console.
+
+::: info Development snapshot
+This addition describes `dev` through `923e897` (package manifest: 10.1.0-beta.2). The commit also fixes silently failing confirmation templates for non-administrators. This does not guarantee inclusion in an already published beta tag. The stable baseline remains 10.0.0; no new HA runtime test.
+:::
 
 ```yaml
 confirmation:

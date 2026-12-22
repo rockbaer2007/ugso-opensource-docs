@@ -4,6 +4,10 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## dev · 22.12.2026 · 923e897
+
+[`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) ist in [Lock Spark](./forge/sparks/lock) in DE/EN/FR übernommen: Fehler in Bestätigungs-Templates verhindern die Freigabe und werden in der Browserkonsole gemeldet. Der Commit behebt zudem still fehlschlagende Bestätigungen für Nicht-Administratoren. Gegenüber dem bisherigen Snapshot `dcf90fc` ist nur diese kanonische Dokumentationsseite geändert; 69 weitere Seiten und sämtliche Lock-Codebeispiele bleiben unverändert. Entwicklungsstand, Paketmanifest 10.1.0-beta.2, keine Release-Zusage; stabile Basis 10.0.0. Kein neuer HA-Laufzeittest.
+
 ## dev · 20.12.2026 · 9153bd7 / dcf90fc
 
 Die Änderungen [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) und [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) sind in [Templates](./using/templates) und [Themes](./using/themes#media-sources) in DE/EN/FR übernommen: Theme-Makros und Debug-Kommentar für Medienquellen, sofortiges Abmelden nach dem letzten Nutzer sowie Wiederholung fehlgeschlagener gemeinsamer Abonnements nach fünf Sekunden mit Wartezeit bis zu einer Minute. Alle übrigen 68 kanonischen Seiten sind gegenüber dem bisherigen Snapshot unverändert. Entwicklungsstand mit Paketmanifest 10.1.0-beta.1; keine Zusage für einen bereits veröffentlichten Beta-Tag. Stabile Basis weiterhin **10.0.0**. Quellen und unveränderte Codebeispiele geprüft; keine neue HA-Laufzeitprüfung.

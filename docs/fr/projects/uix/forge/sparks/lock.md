@@ -2,7 +2,7 @@
 title: Spark Lock
 description: Verrous du frontend et verrous sécurisés gérés sur le backend pour les éléments Forge.
 ---
-> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/lock.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/923e897cad242be9d1500e4e6c157d3315e82c12/docs/source/forge/sparks/lock.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 22/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.2** explicitement indiqué. Home Assistant **2026.12.0** minimum.
 
 # Spark Lock
 
@@ -44,7 +44,11 @@ Dans `secrets.yaml`, mettez les codes numériques entre guillemets pour conserve
 
 `admins: true` ajoute les administrateurs, exclus par défaut d’un verrou général. `active: false` indique une règle inactive correspondante. `active` accepte aussi un modèle HA booléen, exécuté sur le backend sans `config` Forge, élément ou variable DOM. `confirmation` accepte `true`, un texte ou un mapping avec `title` et `text`.
 
-Les confirmations acceptent les modèles HA avec `user`, `browser`, `panel` et `hash`. Pour Forge, `config` contient la configuration Forge et `config.element` celle de l’élément. Pour Broker, `config` contient celle de la cible si disponible, sinon la directive ; pour `locked_action`, les données de l’action. Une erreur de modèle empêche la validation.
+Les confirmations acceptent les modèles HA avec `user`, `browser`, `panel` et `hash`. Pour Forge, `config` contient la configuration Forge et `config.element` celle de l’élément. Pour Broker, `config` contient celle de la cible si disponible, sinon la directive ; pour `locked_action`, les données de l’action. Une erreur de modèle empêche la validation et est signalée dans la console du navigateur.
+
+::: info Version de développement
+Cet ajout décrit `dev` jusqu’à `923e897` (manifeste : 10.1.0-beta.2). Le commit corrige aussi les confirmations avec modèles qui échouaient silencieusement pour les non-administrateurs. Aucune garantie de présence dans un tag bêta déjà publié. La base stable reste 10.0.0 ; aucun nouveau test d’exécution HA.
+:::
 
 ```yaml
 confirmation:

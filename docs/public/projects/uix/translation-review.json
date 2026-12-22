@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-20",
-  "source_revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
+  "reviewed_at": "2026-12-22",
+  "source_revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
   "pages": [
@@ -770,7 +770,7 @@
     },
     {
       "path": "forge/sparks/lock.md",
-      "source_sha256": "4fc4c7900ffd10e22d5ee8beb3a60c3f08de64cbf25960c4e53549d5e46b8ea4",
+      "source_sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4",
       "table_identifiers": [
         "--uix-lock-background",
         "--uix-lock-background-blocked",
@@ -807,9 +807,9 @@
         "retry_delay",
         "users"
       ],
-      "de_sha256": "bd5d6da87035ae3a6a92828b565b357a58bf91fe79a6e03379996200c486f2d1",
+      "de_sha256": "9a49f97c24d6ddbf8e5d73067e7ca46a815ebc56dededc7ada9ecc6cf757f0dc",
       "de_example_blocks": 10,
-      "fr_sha256": "cbf288f5fc268e7cfa071633c6d540d5adca9b2255a43a04c70742ce0e288dde",
+      "fr_sha256": "13d862afbf794f757304cb3402f3b2b78c3ed2a582322ba002cd4eb75e2a914f",
       "fr_example_blocks": 10
     },
     {

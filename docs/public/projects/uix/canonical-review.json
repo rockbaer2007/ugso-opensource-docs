@@ -1,6 +1,6 @@
 {
-  "revision": "dcf90fc342632ac19f14e44d6acc6f8450f13af4",
-  "reviewed_at": "2026-12-20",
+  "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
+  "reviewed_at": "2026-12-22",
   "pages": [
     {
       "path": "broker/broker.md",
@@ -636,8 +636,8 @@
     },
     {
       "path": "forge/sparks/lock.md",
-      "sha256": "4fc4c7900ffd10e22d5ee8beb3a60c3f08de64cbf25960c4e53549d5e46b8ea4",
-      "english_sha256": "7aeee7a4a69e379167dc5f41dfe1c48421a371c435b38f9c8e375c4b93534fce",
+      "sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4",
+      "english_sha256": "a80c96ff7421c165e25ec47dc8dd0ff248c059427594ca7844372dc09ad9c883",
       "code_sha256": [
         "81fe28004ba6b59e3dfee462b2793ab9027184a4da54d08240ed513eb18fbc41",
         "134c3bac014cc3ffa561665dd8417d9b1b1a7d9322d6a33d9a02baf00dfdf25f",
@@ -968,5 +968,5 @@
   },
   "baseline_revision": "f63ebbdda5294fe0b9d31d89d4942496ebe55722",
   "source_branch": "dev",
-  "source_version": "10.1.0-beta.1"
+  "source_version": "10.1.0-beta.2"
 }

@@ -4,6 +4,10 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## dev · 22.12.2026 · 923e897
+
+[`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) est intégré au [spark Lock](./forge/sparks/lock) en DE/EN/FR : les erreurs de modèles de confirmation bloquent la validation et sont signalées dans la console du navigateur. Le commit corrige aussi les confirmations qui échouaient silencieusement pour les non-administrateurs. Seule cette page canonique diffère de `dcf90fc` ; les 69 autres pages et tous les exemples de code Lock restent inchangés. Instantané de développement, manifeste 10.1.0-beta.2, sans garantie de publication ; base stable 10.0.0. Aucun nouveau test d’exécution HA.
+
 ## dev · 20.12.2026 · 9153bd7 / dcf90fc
 
 Les changements [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) et [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) sont intégrés aux [modèles](./using/templates) et [thèmes](./using/themes#media-sources) en DE/EN/FR : macros et débogage des sources multimédias, désabonnement immédiat après le dernier consommateur et nouvelles tentatives des abonnements partagés après cinq secondes, avec délai croissant jusqu’à une minute. Les 68 autres pages canoniques restent inchangées. Instantané de développement, manifeste 10.1.0-beta.1, sans garantie de présence dans un tag bêta déjà publié. Base stable **10.0.0** conservée. Sources et exemples inchangés vérifiés ; aucun nouveau test d’exécution HA.
