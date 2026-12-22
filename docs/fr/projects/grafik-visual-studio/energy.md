@@ -69,6 +69,19 @@ Test le 22 décembre 2026 avec Studio 0.1.323 / HA 2026.12.3 sur Raspberry Pi ap
 
 Deux tarifs séparés avec des ID de statistiques distincts et leurs propres prix fixes sont enregistrés et vérifiés. **Un affichage positif des coûts journaliers totaux reste à vérifier :** capteurs créés à midi, heures du matin absentes. Une couverture manquante reste inconnue, sans devenir zéro. Après minuit, attendre au moins une heure de statistiques terminée du nouveau jour, puis contrôler les deux coûts et leur somme. Les prix fixes du widget sont réglés séparément ; les aides de prix ne sont pas automatiquement utilisées comme séries de prix historiques. Aucun défaut applicatif reproductible, nouveau ZIP inutile. [Rapport DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/meter-recorder-tariffs-20261222.md).
 
+## Rapport de plusieurs heures sur Raspberry Pi {#multi-hour-check-323}
+
+**Vérification du 22 décembre 2026 : Studio 0.1.323 / HA 2026.12.3.** Après une nouvelle sauvegarde complète, deux compteurs MQTT réels ont été observés dans une copie de test distincte pendant **2 heures et 8 secondes, avec 112 relevés horodatés**, sans rechargement manuel durant cette période. Projets et paramètres conservés ; aucun appareil commandé ni valeur statistique modifiée.
+
+- Les deux séries de consommation Recorder ont progressé automatiquement. Deux changements d'heure sont également apparus dans les statistiques HA natives à long terme, sans requête manuelle d'état.
+- Pour chaque compteur, les deux heures entièrement observées correspondaient exactement aux données d'historique exportées indépendamment depuis HA. Les valeurs des heures terminées sont restées stables.
+- Enregistrement, rechargement de l'exécution séparée et de tout le cadre de l'application, puis réouverture du projet de test réussis. Sources, trois widgets de test et affectations tarifaires fixes distinctes conservés ; les valeurs en direct ont continué à évoluer.
+- Le diagnostic final ne signalait aucune erreur isolée ; les cinq services du projet étaient actifs. Un relevé DOM a capturé un redessin sans titres de graphique ; le contrôle suivant, environ cinq secondes plus tard, était complet. Aucun affichage vide persistant observé. Ces relevés ne constituent pas un enregistrement vidéo continu ; l'intervalle maximal était d'environ deux minutes.
+
+**Les coûts journaliers restent une vérification distincte à effectuer.** Les heures du matin manquaient encore le jour de création ; coûts individuels et total sont donc correctement restés inconnus. Le contrôle ultérieur le même jour a confirmé cette lacune. Les comparaisons horaires ne valident pas une facture journalière complète. Reprendre uniquement à la demande de l'utilisateur après un changement de jour, avec une couverture complète depuis minuit et au moins une heure de statistiques terminée ; aucun suivi automatique programmé. Les prix fixes des widgets ne sont pas liés dynamiquement aux aides de prix.
+
+Ce rapport public ne contient aucun relevé privé de compteur, valeur de consommation ou de prix, coût, identifiant secret ou export brut. Les preuves détaillées restent locales. Aucun défaut applicatif reproductible constaté pendant ce test ; aucune nouvelle version ni archive ZIP nécessaire.
+
 ## Données tarifaires {#preisdaten}
 
 Les tableaux (arrays) contenus dans un état ou dans un attribut sélectionné sont pris en charge, y compris lorsqu'ils sont imbriqués dans `prices`, `today`, `data`, `values` ou `result`. Les champs temporels sont détectés à partir de `startsAt`, `start_timestamp`, `start`, `date` et `x` ; les champs tarifaires, à partir de `total`, `marketprice`, `price`, `value` et `y`. Il est possible de saisir d'autres noms. Les horodatages peuvent être au format ISO, en secondes ou en millisecondes. Un tableau de nombres correspond aux heures de la journée locale en cours.

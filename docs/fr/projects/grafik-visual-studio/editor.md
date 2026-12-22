@@ -4,6 +4,8 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+**Rapport énergétique complémentaire :** [deux heures avec des compteurs réels et deux changements d'heure automatiques](./energy#multi-hour-check-323). Enregistrement et rechargement vérifiés ; coûts journaliers inconnus si la couverture est incomplète. Les mesures privées restent locales.
+
 ## Affichage correct des attributs Material – 0.1.323 {#material-attributes-323}
 
 **0.1.323** corrige la requête partagée pour les affichages Material avec un attribut HA explicitement sélectionné. Auparavant, seul l’état était reçu ; un attribut existant pouvait apparaître comme « — ». Sélectionner l’entité HA et saisir, par exemple, `elevation` ou `azimuth` pour `sun.sun` dans le champ d’attribut. Un champ vide lit toujours l’état. Le changement d’attribut actualise immédiatement l’aperçu. Les valeurs réellement inconnues ou absentes restent inconnues, sans devenir zéro.

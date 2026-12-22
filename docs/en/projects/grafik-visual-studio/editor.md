@@ -4,6 +4,8 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+**Additional energy report:** [Two hours with real meters and two automatic hour transitions](./energy#multi-hour-check-323). Saving and reloading verified; daily costs remain unknown when coverage is incomplete. Private measurements remain local.
+
 ## Correct Material attribute displays – 0.1.323 {#material-attributes-323}
 
 **0.1.323** fixes the shared live query for Material displays with an explicitly selected HA attribute. Previously only the state arrived, so an existing attribute could appear as “—”. Select the HA entity and enter, for example, `elevation` or `azimuth` for `sun.sun` in the attribute field. An empty attribute field still reads the state. Changing the attribute refreshes the editor preview immediately. Genuinely unknown or missing values remain unknown rather than becoming zero.

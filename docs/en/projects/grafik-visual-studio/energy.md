@@ -69,6 +69,19 @@ Tested on 22 December 2026 with Studio 0.1.323 / HA 2026.12.3 on Raspberry Pi af
 
 Two separate tariffs with distinct statistic IDs and fixed import prices are saved and checked. **A positive daily total-cost display remains unverified:** sensors were created at midday, leaving morning hours missing. Missing coverage remains unknown rather than becoming zero. After midnight, wait for at least one completed statistics hour of the new day, then verify both costs and their sum. Fixed widget prices are separate settings; price helpers are not automatically used as historical price series. No reproducible app defect or new app ZIP required. [DE/EN/FR report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/meter-recorder-tariffs-20261222.md).
 
+## Multi-hour Raspberry Pi report {#multi-hour-check-323}
+
+**Verification dated 22 December 2026: Studio 0.1.323 / HA 2026.12.3.** After a fresh full backup, two real MQTT meters were observed in a separate test copy for **2 hours 8 seconds, with 112 timestamped samples**, without manual reloads during the observation period. Projects and settings were preserved; no devices were operated and no statistics values were changed.
+
+- Both Recorder consumption series advanced automatically. Two hour transitions also appeared in native HA long-term statistics without manual status queries.
+- The two fully observed hours matched independently exported HA history data exactly for each meter. Completed hourly values remained stable.
+- Subsequent saving, reloading the separate runtime and the entire app frame, and reopening the test project passed. Sources, three test widgets and separate fixed tariff assignments were retained; live values continued updating.
+- The final runtime diagnosis reported no isolated errors; all five project-wide services were active. One DOM sample captured a redraw with no chart titles; the next check about five seconds later was complete. No persistent empty-data display was observed. Samples are not a continuous screen recording; the largest interval was about two minutes.
+
+**Daily costs remain a separate pending check.** Morning hours were still missing on the creation day, so individual costs and the total correctly remained unknown. A follow-up on the same day confirmed this coverage gap. Hourly comparisons do not verify a complete daily bill. Repeat only at the user's request after a day boundary, with complete coverage from midnight and at least one completed statistics hour; no automatic follow-up was scheduled. Fixed widget prices are not dynamic bindings to price helpers.
+
+This public report contains no private meter readings, consumption or price values, costs, credentials or raw exports. Detailed measurement evidence remains local. This run found no reproducible application defect; no new application version or ZIP was required.
+
 ## Price data
 
 Arrays can come from a state or selected attribute, optionally wrapped in `prices`, `today`, `data`, `values` or `result`. Automatic time fields: `startsAt`, `start_timestamp`, `start`, `date`, `x`; price fields: `total`, `marketprice`, `price`, `value`, `y`. Custom field names are supported. Times may be ISO, seconds or milliseconds. A numeric array represents hours starting at local midnight today.

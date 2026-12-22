@@ -69,6 +69,19 @@ Am 22. Dezember 2026 mit Studio 0.1.323 / HA 2026.12.3 auf Raspberry Pi nach vol
 
 Zwei getrennte Tarife mit eigenen Statistik-IDs und festen Bezugspreisen sind gespeichert und geprüft. **Die positive Tageskosten-Gesamtsumme bleibt offen:** Die Sensoren wurden mittags angelegt; deshalb fehlen die Morgenstunden. Fehlende Abdeckung bleibt unbekannt und wird nicht zu null. Nach Mitternacht mindestens eine abgeschlossene Statistikstunde des neuen Tages abwarten und dann beide Kosten und ihre Summe prüfen. Feste Widget-Preise werden separat eingestellt; Preis-Helfer sind keine automatisch übernommene historische Preisreihe. Kein reproduzierbarer Programmfehler, kein neues App-ZIP erforderlich. [Prüfbericht DE/EN/FR](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/meter-recorder-tariffs-20261222.md).
 
+## Mehrstundenbericht auf Raspberry Pi {#multi-hour-check-323}
+
+**Prüfstand 22. Dezember 2026: Studio 0.1.323 / HA 2026.12.3.** Nach frischer Vollsicherung zwei reale MQTT-Zähler in einer getrennten Prüfkopie beobachtet: **2 Stunden 8 Sekunden, 112 zeitgestempelte Stichproben**, ohne manuelles Neuladen während des Beobachtungszeitraums. Projekte und Einstellungen erhalten; keine Geräte geschaltet und keine Statistikwerte verändert.
+
+- Beide Recorder-Verbrauchsreihen wurden automatisch fortgeschrieben. Zwei Stundenwechsel erschienen auch in der nativen HA-Langzeitstatistik ohne manuelle Statusabfrage.
+- Die beiden vollständig beobachteten Stunden stimmten je Zähler exakt mit unabhängig exportierten HA-Verlaufdaten überein. Abgeschlossene Stundenwerte blieben stabil.
+- Anschließendes Speichern, Neuladen der separaten Runtime und des gesamten App-Rahmens sowie erneutes Öffnen des Prüfprojekts bestanden. Quellen, drei Prüfwidgets und getrennte feste Tarifzuordnungen blieben erhalten; laufende Werte aktualisierten sich weiter.
+- Die abschließende Runtime-Diagnose meldete keine isolierten Fehler, alle fünf projektweiten Dienste waren aktiv. Eine DOM-Stichprobe erfasste einen Neuzeichenzustand ohne Diagrammtitel; die nächste Kontrolle rund fünf Sekunden später war vollständig. Keine dauerhafte Leerdatenanzeige beobachtet. Stichproben sind keine lückenlose Bildschirmaufzeichnung; größter Abstand rund zwei Minuten.
+
+**Tageskosten bleiben ein eigener offener Prüfpunkt.** Am Anlagetag fehlten weiterhin die Morgenstunden; Einzelkosten und Gesamtsumme blieben deshalb korrekt unbekannt. Die Nachprüfung am selben Tag bestätigte diese Datenlücke. Stundenvergleiche belegen keine vollständige Tagesabrechnung. Erst nach Tageswechsel mit vollständiger Abdeckung ab Mitternacht und mindestens einer abgeschlossenen Statistikstunde erneut auf Nutzerzuruf prüfen; keine automatische Fortsetzung eingerichtet. Feste Widgetpreise sind keine dynamische Bindung an Preis-Helfer.
+
+Dieser öffentliche Bericht enthält keine privaten Zählerstände, Verbrauchs- oder Preiswerte, Kosten, Zugangsdaten oder Rohdatenexporte. Die detaillierten Messbelege bleiben lokal. Kein reproduzierbarer Programmfehler aus diesem Lauf, keine neue App-Version und kein neues ZIP erforderlich.
+
 ## Preisdaten
 
 Unterstützt werden Arrays im Zustand oder einem ausgewählten Attribut, auch in `prices`, `today`, `data`, `values` oder `result` verschachtelt. Zeitfelder werden aus `startsAt`, `start_timestamp`, `start`, `date`, `x` erkannt; Preisfelder aus `total`, `marketprice`, `price`, `value`, `y`. Andere Namen lassen sich eintragen. Zeitstempel können ISO, Sekunden oder Millisekunden sein. Ein Zahlenarray entspricht den Stunden des heutigen lokalen Tages.

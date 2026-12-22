@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Mehrstundenprüfung am 22.12.2026 abgeschlossen:** Zwei reale Zähler über zwei Stunden beobachtet, zwei automatische Stundenwechsel mit unabhängigem HA-Verlauf abgeglichen, Speichern/Neuladen bestanden. Vollständige Tageskosten bleiben wegen fehlender Morgenstunden offen. [Öffentlicher Bericht ohne private Messwerte](./energy#multi-hour-check-323).
+
 **Echter Android-Tablet-Test am 21.12.2026 erfolgreich:** Schlafen/Aufwecken, WLAN-Rückkehr und Energiesparen laut Nutzer ohne Fehler oder manuelles Neuladen. [Prüfbericht und Grenzen](./devices-tablet#android-tablet-323).
 
 **0.1.323 — Material-Attribute und aktuelle Praxisberichte.** [Fix und Update-ZIP](./editor#material-attributes-323) · [Tablet-Rückkehr](./editor#tablet-return-323) · [Zwei Stunden Stabilität plus einstündiger Nachtest auf Pi .179](./editor#stability-pi179-323).

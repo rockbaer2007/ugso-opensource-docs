@@ -4,6 +4,8 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+**Ergänzender Energie-Prüfbericht:** [Zwei Stunden mit echten Zählern und zwei automatischen Stundenwechseln](./energy#multi-hour-check-323). Speichern und Neuladen geprüft; Tageskosten bei fehlender Abdeckung weiterhin unbekannt. Private Messwerte bleiben lokal.
+
 ## Material-Attribute richtig anzeigen – 0.1.323 {#material-attributes-323}
 
 **0.1.323** behebt die gemeinsame Live-Abfrage für Material-Anzeigen mit ausdrücklich ausgewähltem HA-Attribut. Zuvor kam nur der Zustand an; ein vorhandenes Attribut konnte als „—“ erscheinen. Wähle die HA-Entität und trage im Attributfeld beispielsweise `elevation` oder `azimuth` für `sun.sun` ein. Ein leeres Attributfeld liest weiterhin den Zustand. Ein Attributwechsel aktualisiert die Editor-Vorschau sofort. Echte unbekannte oder fehlende Werte bleiben unbekannt und werden nicht durch null ersetzt.

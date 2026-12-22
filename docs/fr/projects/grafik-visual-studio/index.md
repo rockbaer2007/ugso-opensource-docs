@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Test de plusieurs heures terminé le 22 décembre 2026 :** deux compteurs réels observés pendant deux heures, deux changements d'heure automatiques comparés à un historique HA indépendant, enregistrement/rechargement réussis. Coûts journaliers complets encore à vérifier, car les heures du matin manquent. [Rapport public sans mesures privées](./energy#multi-hour-check-323).
+
 **Test réussi sur une vraie tablette Android le 21 décembre 2026 :** écran éteint/réveil, retour du Wi-Fi et économie d’énergie sans erreur ni rechargement manuel selon l’utilisateur. [Rapport et limites](./devices-tablet#android-tablet-323).
 
 **0.1.323 — Attributs Material et rapports pratiques actuels.** [Correctif et ZIP](./editor#material-attributes-323) · [Retour de tablette](./editor#tablet-return-323) · [Stabilité pendant deux heures et test complémentaire d’une heure sur Pi .179](./editor#stability-pi179-323).

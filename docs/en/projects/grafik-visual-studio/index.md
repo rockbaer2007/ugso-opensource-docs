@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Multi-hour check completed on 22 December 2026:** Two real meters observed for two hours, two automatic hour transitions compared against independent HA history, saving/reloading passed. Complete daily costs remain pending because morning hours are missing. [Public report without private measurements](./energy#multi-hour-check-323).
+
 **Physical Android tablet test passed on 21 December 2026:** screen off/wake, Wi-Fi recovery and power saving without errors or manual reload according to the user. [Report and limits](./devices-tablet#android-tablet-323).
 
 **0.1.323 — Material attributes and current practical reports.** [Fix and update ZIP](./editor#material-attributes-323) · [Tablet return](./editor#tablet-return-323) · [Two-hour stability run plus one-hour follow-up on Pi .179](./editor#stability-pi179-323).
