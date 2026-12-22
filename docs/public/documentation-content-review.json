@@ -2706,8 +2706,8 @@
       "target": "en/projects/grafik-visual-studio/energy.md",
       "locale": "en",
       "reviewed_at": "2026-12-22",
-      "source_sha256": "d6f7bb27648ac220ec9f45f6056c753545ecb1ac932ed768943e9dc0b855d1ce",
-      "target_sha256": "8bea7c39d0cf97e4e6e193c125a45503206c1c97d32e3808811cf87bc1b94a83",
+      "source_sha256": "d1f8753e88e6f9cecff5b7f7c81f2b8b4f154155250ec2a8e265b2734654c56d",
+      "target_sha256": "6646120e6ae8e80273a0855283d83d11f2568eae899fce40095df46ac4fd5c6d",
       "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained. Real-meter follow-up reviewed in DE/EN/FR: Recorder/native-hour evidence, saved distinct tariffs, midday coverage gap and pending positive daily-cost runtime proof; no fabricated completion claim. Compared the public multi-hour report in DE/EN/FR against local evidence: duration/sample count, two native hour transitions, independent history comparison, save/reload preservation, transient redraw and sampling limits. Daily-cost coverage remains pending; no private readings, consumption/prices, costs, credentials or raw exports added. Existing examples unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -2727,8 +2727,8 @@
       "target": "fr/projects/grafik-visual-studio/energy.md",
       "locale": "fr",
       "reviewed_at": "2026-12-22",
-      "source_sha256": "d6f7bb27648ac220ec9f45f6056c753545ecb1ac932ed768943e9dc0b855d1ce",
-      "target_sha256": "090974d1b6e271b706b6c5b039898fc3edf42a37d72e49e138ab27687fa09980",
+      "source_sha256": "d1f8753e88e6f9cecff5b7f7c81f2b8b4f154155250ec2a8e265b2734654c56d",
+      "target_sha256": "f9ab165ad251e6440098e8b9cbc647f928c5f67a53c548612192b1dd28b874aa",
       "assessment": "Compared DE/EN/FR native energy statistics/separate fixed tariffs, stored-unit metadata compatibility, complete-hour gaps/DST/kWh, distinct sources/currencies, elapsed fees and opt-in Recorder preservation. 469Node/172Python passed. Live .193 HA2026.12.2: two archived hour changes match independent native query exactly; five widgets, locales/editor/runtime, persisted tariffs, export/history and four rejected requests checked. Daily totals correctly unknown because archives contain only one hour each; positive complete costs/currency totals locally simulated. Original projects/options/package inventory preserved; own fixture cleaned. Updated Energy/source guides to distinguish Recorder and native mode, next roadmap11. Earlier proof retained. Real-meter follow-up reviewed in DE/EN/FR: Recorder/native-hour evidence, saved distinct tariffs, midday coverage gap and pending positive daily-cost runtime proof; no fabricated completion claim. Compared the public multi-hour report in DE/EN/FR against local evidence: duration/sample count, two native hour transitions, independent history comparison, save/reload preservation, transient redraw and sampling limits. Daily-cost coverage remains pending; no private readings, consumption/prices, costs, credentials or raw exports added. Existing examples unchanged.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {

@@ -74,7 +74,7 @@ Zwei getrennte Tarife mit eigenen Statistik-IDs und festen Bezugspreisen sind ge
 **Prüfstand 22. Dezember 2026: Studio 0.1.323 / HA 2026.12.3.** Nach frischer Vollsicherung zwei reale MQTT-Zähler in einer getrennten Prüfkopie beobachtet: **2 Stunden 8 Sekunden, 112 zeitgestempelte Stichproben**, ohne manuelles Neuladen während des Beobachtungszeitraums. Projekte und Einstellungen erhalten; keine Geräte geschaltet und keine Statistikwerte verändert.
 
 - Beide Recorder-Verbrauchsreihen wurden automatisch fortgeschrieben. Zwei Stundenwechsel erschienen auch in der nativen HA-Langzeitstatistik ohne manuelle Statusabfrage.
-- Die beiden vollständig beobachteten Stunden stimmten je Zähler exakt mit unabhängig exportierten HA-Verlaufdaten überein. Abgeschlossene Stundenwerte blieben stabil.
+- Zwei abgeschlossene Stundenintervalle stimmten je Zähler exakt mit unabhängig exportierten HA-Verlaufdaten überein. Abgeschlossene Stundenwerte blieben stabil.
 - Anschließendes Speichern, Neuladen der separaten Runtime und des gesamten App-Rahmens sowie erneutes Öffnen des Prüfprojekts bestanden. Quellen, drei Prüfwidgets und getrennte feste Tarifzuordnungen blieben erhalten; laufende Werte aktualisierten sich weiter.
 - Die abschließende Runtime-Diagnose meldete keine isolierten Fehler, alle fünf projektweiten Dienste waren aktiv. Eine DOM-Stichprobe erfasste einen Neuzeichenzustand ohne Diagrammtitel; die nächste Kontrolle rund fünf Sekunden später war vollständig. Keine dauerhafte Leerdatenanzeige beobachtet. Stichproben sind keine lückenlose Bildschirmaufzeichnung; größter Abstand rund zwei Minuten.
 

@@ -74,7 +74,7 @@ Deux tarifs séparés avec des ID de statistiques distincts et leurs propres pri
 **Vérification du 22 décembre 2026 : Studio 0.1.323 / HA 2026.12.3.** Après une nouvelle sauvegarde complète, deux compteurs MQTT réels ont été observés dans une copie de test distincte pendant **2 heures et 8 secondes, avec 112 relevés horodatés**, sans rechargement manuel durant cette période. Projets et paramètres conservés ; aucun appareil commandé ni valeur statistique modifiée.
 
 - Les deux séries de consommation Recorder ont progressé automatiquement. Deux changements d'heure sont également apparus dans les statistiques HA natives à long terme, sans requête manuelle d'état.
-- Pour chaque compteur, les deux heures entièrement observées correspondaient exactement aux données d'historique exportées indépendamment depuis HA. Les valeurs des heures terminées sont restées stables.
+- Pour chaque compteur, deux intervalles horaires terminés correspondaient exactement aux données d'historique exportées indépendamment depuis HA. Les valeurs des heures terminées sont restées stables.
 - Enregistrement, rechargement de l'exécution séparée et de tout le cadre de l'application, puis réouverture du projet de test réussis. Sources, trois widgets de test et affectations tarifaires fixes distinctes conservés ; les valeurs en direct ont continué à évoluer.
 - Le diagnostic final ne signalait aucune erreur isolée ; les cinq services du projet étaient actifs. Un relevé DOM a capturé un redessin sans titres de graphique ; le contrôle suivant, environ cinq secondes plus tard, était complet. Aucun affichage vide persistant observé. Ces relevés ne constituent pas un enregistrement vidéo continu ; l'intervalle maximal était d'environ deux minutes.
 

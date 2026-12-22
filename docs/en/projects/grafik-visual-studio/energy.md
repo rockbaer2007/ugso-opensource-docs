@@ -74,7 +74,7 @@ Two separate tariffs with distinct statistic IDs and fixed import prices are sav
 **Verification dated 22 December 2026: Studio 0.1.323 / HA 2026.12.3.** After a fresh full backup, two real MQTT meters were observed in a separate test copy for **2 hours 8 seconds, with 112 timestamped samples**, without manual reloads during the observation period. Projects and settings were preserved; no devices were operated and no statistics values were changed.
 
 - Both Recorder consumption series advanced automatically. Two hour transitions also appeared in native HA long-term statistics without manual status queries.
-- The two fully observed hours matched independently exported HA history data exactly for each meter. Completed hourly values remained stable.
+- Two completed hourly intervals matched independently exported HA history data exactly for each meter. Completed hourly values remained stable.
 - Subsequent saving, reloading the separate runtime and the entire app frame, and reopening the test project passed. Sources, three test widgets and separate fixed tariff assignments were retained; live values continued updating.
 - The final runtime diagnosis reported no isolated errors; all five project-wide services were active. One DOM sample captured a redraw with no chart titles; the next check about five seconds later was complete. No persistent empty-data display was observed. Samples are not a continuous screen recording; the largest interval was about two minutes.
 
