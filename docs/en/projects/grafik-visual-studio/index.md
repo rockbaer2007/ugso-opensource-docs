@@ -95,10 +95,10 @@ New dialogs support DE/EN/FR. [ZIP and test report](https://github.com/rockbaer2
 Remaining work:
 
 1. **Further tablet coverage:** the single-device Android browser test is documented as successful. Exact device details may be added later; iPadOS, other devices and longer standby/roaming/expired-login cases remain unverified.
-2. **Real Recorder/energy sources on .179:** verify a positive chart curve, native energy statistics and separate tariffs. Suitable measurement sources are still missing; this part remains explicitly deferred.
+2. **Complete daily costs:** Real MQTT meters, automatically advancing Recorder consumption, the first native statistics hour and separate tariff assignments were checked on 22 December. After one completed statistics hour of a day fully covered from midnight, still confirm both costs and their sum. [Evidence and creation-day coverage gap](./energy#real-meter-check-323).
 3. **Further device coverage:** advanced Climate controls and Companion on real hardware. Existing results do not cover every widget option or device.
 
-**Next practical step:** provide suitable real Recorder/energy sources on .179, then verify charts, long-term statistics and separate tariffs. Additional tablet/device cases as needed. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
+**Next practical step:** Use the existing meter sources to verify a positive daily cost display after the next day boundary; do not fabricate missing hours. Additional tablet/device cases as needed. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

@@ -97,10 +97,10 @@ Die neuen Dialoge unterstützen DE/EN/FR. [ZIP und Prüfbericht](https://github.
 Offen bleiben:
 
 1. **Weitere Tablet-Abdeckung:** Der einzelne Android-Browser-Praxistest ist erfolgreich dokumentiert. Genaue Gerätedaten können nachgereicht werden; iPadOS, andere Geräte und längere Standby-/Roaming-/Anmeldungsfälle bleiben ungeprüft.
-2. **Echte Recorder-/Energiequellen auf .179:** positive Diagrammkurve, native Energiestatistik und getrennte Tarife prüfen. Bisher fehlen geeignete Messquellen; dieser Teil bleibt ausdrücklich zurückgestellt.
+2. **Vollständige Tageskosten:** Echte MQTT-Zähler, automatisch steigende Recorder-Verbrauchsreihen, erste native Statistikstunde und getrennte Tarifzuordnungen sind am 22. Dezember geprüft. Nach einer abgeschlossenen Statistikstunde eines ab Mitternacht vollständig erfassten Tages noch beide Kosten und ihre Summe bestätigen. [Prüfstand und Datenlücke am Anlagetag](./energy#real-meter-check-323).
 3. **Weitere Geräteabdeckung:** Climate-Sonderfunktionen und Companion auf realer Hardware ergänzend prüfen. Die bisherigen Ergebnisse belegen keine vollständige Abdeckung aller Widgetoptionen oder Geräte.
 
-**Nächster Praxisschritt:** geeignete echte Recorder-/Energiequellen für .179 bereitstellen und danach Diagramme, Langzeitstatistik und getrennte Tarife prüfen. Zusätzliche Tablet-/Gerätefälle nach Bedarf. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
+**Nächster Praxisschritt:** Mit den bereits vorhandenen Zählerquellen die positive Tageskostenanzeige nach dem nächsten Tageswechsel prüfen; keine fehlenden Stunden künstlich ergänzen. Zusätzliche Tablet-/Gerätefälle nach Bedarf. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

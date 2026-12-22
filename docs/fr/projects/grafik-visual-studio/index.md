@@ -96,10 +96,10 @@ Nouveaux dialogues DE/EN/FR. [ZIP et rapport de test](https://github.com/rockbae
 Travaux restants :
 
 1. **Autres tablettes :** le test Android avec navigateur sur un appareil est documenté comme réussi. Les données précises de l’appareil pourront être ajoutées ; iPadOS, autres appareils et veille/itinérance/connexion expirée prolongées restent non vérifiés.
-2. **Vraies sources Recorder/énergie sur .179 :** courbe positive, statistiques d’énergie natives et tarifs séparés. Les sources adaptées manquent encore ; ce volet reste explicitement reporté.
+2. **Coûts journaliers complets :** vrais compteurs MQTT, progression automatique des consommations Recorder, première heure de statistiques natives et affectations tarifaires séparées vérifiés le 22 décembre. Après une heure de statistiques terminée d’un jour entièrement couvert depuis minuit, confirmer les deux coûts et leur somme. [Preuves et lacune du jour de création](./energy#real-meter-check-323).
 3. **Autres appareils :** commandes Climate avancées et Companion sur matériel réel. Les résultats actuels ne couvrent pas toutes les options ou tous les appareils.
 
-**Prochaine vérification pratique :** fournir de vraies sources Recorder/énergie adaptées sur .179, puis vérifier graphiques, statistiques à long terme et tarifs séparés. Autres tablettes/appareils selon les besoins. Isolation des erreurs et services du navigateur au niveau du projet réalisés depuis 0.1.312, sans tâche de base restante. Les autres idées produit figurent séparément sous « Extensions prévues ».
+**Prochaine vérification pratique :** utiliser les compteurs existants pour vérifier des coûts journaliers positifs après le prochain changement de jour ; ne pas inventer les heures manquantes. Autres tablettes/appareils selon les besoins. Isolation des erreurs et services du navigateur au niveau du projet réalisés depuis 0.1.312, sans tâche de base restante. Les autres idées produit figurent séparément sous « Extensions prévues ».
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

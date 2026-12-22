@@ -63,6 +63,12 @@ History and historical costs require numeric entities retained by the **Home Ass
 
 Limits: **366 days**, **six entities**, **20,000 states per series**. Excessive responses are rejected with a notice rather than silently truncated. Calendar boundaries use the local browser time zone. Older periods may be unavailable due to Recorder retention. These limits apply to Recorder mode. Studio 0.1.308 adds optional [native HA long-term statistics](./editor#energy-statistics) (eight statistic IDs, hourly changes in kWh); no ioBroker history instances or automatic power integration. Base fees cover the selected calendar period; live counters must match that period.
 
+## Real meter test {#real-meter-check-323}
+
+Tested on 22 December 2026 with Studio 0.1.323 / HA 2026.12.3 on Raspberry Pi after a complete backup: two real MQTT meters, each supplying power, import and export, plus two local price helpers. Read-only access, no device commands. Live displays and a separate fixture survive saving/reloading. Both Recorder consumption series advance automatically; the completed native statistics hour matches counter differences independently exported from HA. All six sensors report “No problem” in statistics; no isolated runtime errors.
+
+Two separate tariffs with distinct statistic IDs and fixed import prices are saved and checked. **A positive daily total-cost display remains unverified:** sensors were created at midday, leaving morning hours missing. Missing coverage remains unknown rather than becoming zero. After midnight, wait for at least one completed statistics hour of the new day, then verify both costs and their sum. Fixed widget prices are separate settings; price helpers are not automatically used as historical price series. No reproducible app defect or new app ZIP required. [DE/EN/FR report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/meter-recorder-tariffs-20261222.md).
+
 ## Price data
 
 Arrays can come from a state or selected attribute, optionally wrapped in `prices`, `today`, `data`, `values` or `result`. Automatic time fields: `startsAt`, `start_timestamp`, `start`, `date`, `x`; price fields: `total`, `marketprice`, `price`, `value`, `y`. Custom field names are supported. Times may be ISO, seconds or milliseconds. A numeric array represents hours starting at local midnight today.
