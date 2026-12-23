@@ -4,6 +4,8 @@ title: Editor and keyboard shortcuts
 
 # Editor and keyboard shortcuts
 
+**New daily-cost evidence:** [Separate costs checked after a power outage for the current day up to 17:00](./energy#daily-cost-outage-323). No claim of uninterrupted Recorder availability or a completed 24-hour day; private measurements remain local.
+
 **Additional energy report:** [Two hours with real meters and two automatic hour transitions](./energy#multi-hour-check-323). Saving and reloading verified; daily costs remain unknown when coverage is incomplete. Private measurements remain local.
 
 ## Correct Material attribute displays – 0.1.323 {#material-attributes-323}
@@ -44,7 +46,7 @@ The follow-up additionally recorded **40 Pi-system samples from minute 41.46**: 
 
 Both saved test pages and bindings survived an editor reload after the runs. Original project/settings retained, own fixtures removed recoverably. No device commands, HA state/statistic writes or app/Core/network restart during the duration tests. These reports required no app-code fix or new ZIP.
 
-**Still open:** further tablet devices/browsers, iPadOS, longer standby/roaming cases, a positive daily cost display for a period fully covered from midnight. Real MQTT Recorder curves, the first native meter statistics and separate tariff assignments have since been [checked separately](./energy#real-meter-check-323). The [single-device Android test](./devices-tablet#android-tablet-323) is documented separately. Ten widgets do not cover every widget option or many simultaneous clients. [Two-hour source report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Earlier browser report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Still open:** further tablet devices/browsers, iPadOS, longer standby/roaming cases, a comparison of a fully completed billing day. Real MQTT Recorder curves, the first native meter statistics and separate tariff assignments have since been [checked separately](./energy#real-meter-check-323). The [single-device Android test](./devices-tablet#android-tablet-323) is documented separately. Ten widgets do not cover every widget option or many simultaneous clients. [Two-hour source report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Earlier browser report](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Seven package updates tested on the Pi {#package-catalog-sync}
 

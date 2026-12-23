@@ -4,6 +4,8 @@ title: Éditeur et raccourcis clavier
 
 # Éditeur et raccourcis clavier {#editor-und-tastenkombinationen}
 
+**Nouveau contrôle des coûts journaliers :** [coûts distincts confirmés après une coupure pour la journée en cours jusqu’à 17 h](./energy#daily-cost-outage-323). Aucune disponibilité Recorder ininterrompue ni journée complète de 24 heures affirmée ; mesures privées conservées localement.
+
 **Rapport énergétique complémentaire :** [deux heures avec des compteurs réels et deux changements d'heure automatiques](./energy#multi-hour-check-323). Enregistrement et rechargement vérifiés ; coûts journaliers inconnus si la couverture est incomplète. Les mesures privées restent locales.
 
 ## Affichage correct des attributs Material – 0.1.323 {#material-attributes-323}
@@ -44,7 +46,7 @@ Le second test comprend aussi **40 échantillons du Pi à partir de la minute 41
 
 Les deux pages enregistrées et leurs liaisons sont restées présentes après rechargement de l’éditeur. Projet initial/paramètres conservés, tests supprimés de façon récupérable. Aucune commande d’appareil, écriture d’état/statistique HA ni redémarrage application/Core/réseau pendant les tests de durée. Aucun correctif applicatif ou nouveau ZIP nécessaire pour ces rapports.
 
-**Encore à vérifier :** autres tablettes/navigateurs, iPadOS, veille/itinérance prolongées, affichage positif des coûts journaliers sur une période entièrement couverte depuis minuit. Courbes Recorder MQTT réelles, première statistique native et affectations tarifaires séparées sont désormais [vérifiées séparément](./energy#real-meter-check-323). Le [test Android sur un appareil](./devices-tablet#android-tablet-323) est documenté séparément. Dix widgets ne couvrent pas toutes les options ou de nombreux clients simultanés. [Rapport source de deux heures](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Rapport antérieur du navigateur](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Encore à vérifier :** autres tablettes/navigateurs, iPadOS, veille/itinérance prolongées, comparaison d’une journée de facturation entièrement terminée. Courbes Recorder MQTT réelles, première statistique native et affectations tarifaires séparées sont désormais [vérifiées séparément](./energy#real-meter-check-323). Le [test Android sur un appareil](./devices-tablet#android-tablet-323) est documenté séparément. Dix widgets ne couvrent pas toutes les options ou de nombreux clients simultanés. [Rapport source de deux heures](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Rapport antérieur du navigateur](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Sept mises à jour de paquets testées sur le Pi {#package-catalog-sync}
 

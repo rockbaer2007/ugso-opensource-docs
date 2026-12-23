@@ -82,6 +82,19 @@ Deux tarifs séparés avec des ID de statistiques distincts et leurs propres pri
 
 Ce rapport public ne contient aucun relevé privé de compteur, valeur de consommation ou de prix, coût, identifiant secret ou export brut. Les preuves détaillées restent locales. Aucun défaut applicatif reproductible constaté pendant ce test ; aucune nouvelle version ni archive ZIP nécessaire.
 
+## Coûts journaliers vérifiés après une coupure de courant {#daily-cost-outage-323}
+
+**Contrôle du 23 décembre 2026 avec Studio 0.1.323 / HA 2026.12.3 sur Raspberry Pi, après une nouvelle sauvegarde complète.** Les coûts positifs distincts des deux tarifs et leur total ont désormais été vérifiés indépendamment pour la partie terminée de la journée en cours, **de minuit à 17 h**. L'affichage positif des coûts journaliers auparavant en attente est donc confirmé pour cette période ; cela ne valide pas une facture complète sur 24 heures.
+
+- Les **17 intervalles horaires terminés par compteur d'importation (34 valeurs)** correspondent exactement aux données d'historique exportées indépendamment depuis HA. Les deux différences journalières d'injection sont également confirmées ; aucune remise à zéro observée. Affectations tarifaires fixes et coûts recalculés séparément et sous forme de total.
+- La coupure apparaît sous forme d'états `unavailable` et `unknown`, suivis du retour des valeurs numériques. La durée réelle exacte de la coupure ne peut pas en être déduite. **Aucune disponibilité ininterrompue de Recorder affirmée :** le graphique de consommation Recorder omet l'heure concernée, tandis que les statistiques HA natives l'incluent. Son énergie et les différences journalières correspondent aux relevés cumulatifs aux limites temporelles. Cela confirme les quantités et coûts fixes de la période vérifiée, sans décrire la charge seconde par seconde pendant l'interruption. Aucune lacune comblée artificiellement ni valeur statistique modifiée.
+- L'éditeur et l'exécution séparée affichent les mêmes résultats ; les valeurs terminées sont conservées après rechargement. Les valeurs Recorder en cours évoluent automatiquement, mais n'entrent dans le total natif des coûts qu'une fois l'heure terminée. Diagnostic sans erreur isolée ; cinq services du projet actifs.
+- Projets, paramètres et sources tarifaires conservés. Aucune définition de projet modifiée ou enregistrée, aucun appareil commandé ni redémarrage déclenché. Filtres temporaires d'historique rétablis. Aucune nouvelle version ni archive ZIP nécessaire.
+
+**Encore à vérifier :** comparer indépendamment une journée entièrement terminée après le prochain changement de jour ; ce test ne prouve ni une journée complète de 24 heures ni une disponibilité ininterrompue toute la journée. Aucun suivi automatique programmé. Les indications précédentes de coûts journaliers en attente décrivent la situation du 22 décembre ; elles sont résolues pour la période de la journée en cours désormais vérifiée.
+
+Relevés privés de compteurs, valeurs de consommation, de prix et de coûts, heures précises de coupure, identifiants secrets et exports bruts restent locaux. Ce rapport publie uniquement le périmètre, le résultat et les limites du test.
+
 ## Données tarifaires {#preisdaten}
 
 Les tableaux (arrays) contenus dans un état ou dans un attribut sélectionné sont pris en charge, y compris lorsqu'ils sont imbriqués dans `prices`, `today`, `data`, `values` ou `result`. Les champs temporels sont détectés à partir de `startsAt`, `start_timestamp`, `start`, `date` et `x` ; les champs tarifaires, à partir de `total`, `marketprice`, `price`, `value` et `y`. Il est possible de saisir d'autres noms. Les horodatages peuvent être au format ISO, en secondes ou en millisecondes. Un tableau de nombres correspond aux heures de la journée locale en cours.

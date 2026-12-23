@@ -4,6 +4,8 @@ title: Editor und Tastenkombinationen
 
 # Editor und Tastenkombinationen
 
+**Neuer Tageskosten-Prüfstand:** [Getrennte Kosten nach Stromausfall für den laufenden Tag bis 17 Uhr bestätigt](./energy#daily-cost-outage-323). Keine durchgehende Recorder-Verfügbarkeit und kein fertiger 24-Stunden-Abschluss behauptet; private Messwerte bleiben lokal.
+
 **Ergänzender Energie-Prüfbericht:** [Zwei Stunden mit echten Zählern und zwei automatischen Stundenwechseln](./energy#multi-hour-check-323). Speichern und Neuladen geprüft; Tageskosten bei fehlender Abdeckung weiterhin unbekannt. Private Messwerte bleiben lokal.
 
 ## Material-Attribute richtig anzeigen – 0.1.323 {#material-attributes-323}
@@ -44,7 +46,7 @@ Im Nachtest wurden zusätzlich **40 Pi-Systemproben ab Minute 41,46** gelesen: C
 
 Nach den Läufen blieben beide gespeicherten Testseiten und Bindungen beim Editor-Neuladen erhalten. Originalprojekt und Einstellungen erhalten, eigene Testkopien wiederherstellbar bereinigt. Keine Geräte geschaltet, HA-Zustände oder Statistiken geschrieben und keine App-/Core-/Netzwerkneustarts während der Dauerläufe. Kein App-Code-Fix oder neues ZIP für diese Prüfberichte nötig.
 
-**Noch offen:** weitere Tablet-Geräte/Browser, iPadOS und längere Standby-/Roamingfälle sowie die positive Tageskostenanzeige nach einem vollständig ab Mitternacht erfassten Zeitraum. Echte MQTT-Recorder-Kurven, erste native Zählerstatistik und getrennte Tarifzuordnungen sind inzwischen [gesondert geprüft](./energy#real-meter-check-323). Der [einzelne Android-Praxistest](./devices-tablet#android-tablet-323) ist separat dokumentiert. Die zehn Testwidgets belegen nicht alle Widgetoptionen oder viele parallele Clients. [Zweistündiger Quellbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Früherer Browser-Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
+**Noch offen:** weitere Tablet-Geräte/Browser, iPadOS und längere Standby-/Roamingfälle sowie der Vergleich eines vollständig abgeschlossenen Abrechnungstags. Echte MQTT-Recorder-Kurven, erste native Zählerstatistik und getrennte Tarifzuordnungen sind inzwischen [gesondert geprüft](./energy#real-meter-check-323). Der [einzelne Android-Praxistest](./devices-tablet#android-tablet-323) ist separat dokumentiert. Die zehn Testwidgets belegen nicht alle Widgetoptionen oder viele parallele Clients. [Zweistündiger Quellbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/stability-pi179-20261221.md) · [Früherer Browser-Prüfbericht](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/blob/master/ha_grafik_visual_studio/docs/tablet-return-pi179.md).
 
 ## Sieben Paketupdates auf dem Pi geprüft {#package-catalog-sync}
 

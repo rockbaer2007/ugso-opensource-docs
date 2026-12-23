@@ -5,6 +5,8 @@ description: "Das etwas andere Dashboard für Home Assistant: aktueller Entwickl
 
 # HA Grafik Visual Studio
 
+**Tageskosten-Nachprüfung am 23.12.2026 erfolgreich:** Beide Tarife und Gesamtsumme von Mitternacht bis 17 Uhr unabhängig abgeglichen, einschließlich kurzer Verfügbarkeitsunterbrechung. Laufender Tageszeitraum geprüft; vollständiger 24-Stunden-Abschluss bleibt offen. [Bericht ohne private Messwerte](./energy#daily-cost-outage-323).
+
 **Mehrstundenprüfung am 22.12.2026 abgeschlossen:** Zwei reale Zähler über zwei Stunden beobachtet, zwei automatische Stundenwechsel mit unabhängigem HA-Verlauf abgeglichen, Speichern/Neuladen bestanden. Vollständige Tageskosten bleiben wegen fehlender Morgenstunden offen. [Öffentlicher Bericht ohne private Messwerte](./energy#multi-hour-check-323).
 
 **Echter Android-Tablet-Test am 21.12.2026 erfolgreich:** Schlafen/Aufwecken, WLAN-Rückkehr und Energiesparen laut Nutzer ohne Fehler oder manuelles Neuladen. [Prüfbericht und Grenzen](./devices-tablet#android-tablet-323).
@@ -99,10 +101,10 @@ Die neuen Dialoge unterstützen DE/EN/FR. [ZIP und Prüfbericht](https://github.
 Offen bleiben:
 
 1. **Weitere Tablet-Abdeckung:** Der einzelne Android-Browser-Praxistest ist erfolgreich dokumentiert. Genaue Gerätedaten können nachgereicht werden; iPadOS, andere Geräte und längere Standby-/Roaming-/Anmeldungsfälle bleiben ungeprüft.
-2. **Vollständige Tageskosten:** Echte MQTT-Zähler, automatisch steigende Recorder-Verbrauchsreihen, erste native Statistikstunde und getrennte Tarifzuordnungen sind am 22. Dezember geprüft. Nach einer abgeschlossenen Statistikstunde eines ab Mitternacht vollständig erfassten Tages noch beide Kosten und ihre Summe bestätigen. [Prüfstand und Datenlücke am Anlagetag](./energy#real-meter-check-323).
+2. **Abgeschlossener Abrechnungstag:** Positive Kosten beider Tarife und ihre Summe sind am 23. Dezember für den laufenden Tag bis 17 Uhr unabhängig bestätigt, trotz kurzer Recorder-Unterbrechung. Noch offen ist der Vergleich eines vollständig abgeschlossenen Tages nach Tageswechsel. [Prüfstand und Ausfallgrenzen](./energy#daily-cost-outage-323).
 3. **Weitere Geräteabdeckung:** Climate-Sonderfunktionen und Companion auf realer Hardware ergänzend prüfen. Die bisherigen Ergebnisse belegen keine vollständige Abdeckung aller Widgetoptionen oder Geräte.
 
-**Nächster Praxisschritt:** Mit den bereits vorhandenen Zählerquellen die positive Tageskostenanzeige nach dem nächsten Tageswechsel prüfen; keine fehlenden Stunden künstlich ergänzen. Zusätzliche Tablet-/Gerätefälle nach Bedarf. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
+**Nächster Praxisschritt:** Mit den vorhandenen Zählerquellen nach Tageswechsel einen vollständig abgeschlossenen Abrechnungstag vergleichen; keine fehlenden Stunden künstlich ergänzen. Zusätzliche Tablet-/Gerätefälle nach Bedarf. Widget-Fehlerisolierung und projektweite Browserdienste sind seit 0.1.312 umgesetzt und keine offenen Basisaufgaben. Größere Produktideen stehen getrennt unter „Geplante Erweiterungen“.
 
 **Studio 0.1.297:** Neues integriertes [Geräte-Set und Tablet-Funktionen](./devices-tablet): fünf Gerätetypen jeweils als Kachel und Grundriss-Marker, Live-Werte in Überschriften, Tablet-Rückkehr, optionale Inaktivitäts-Startseite und bedarfsgerechte Renderer. Paketänderungen und optionale Fähigkeiten werden ohne Neustart angezeigt. Auf dem Testsystem ARM (Pi 5) und Testsystem PC (64) geprüft; Einstellungen und Projekte bleiben erhalten. [GitHub-Update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

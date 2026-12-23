@@ -5,6 +5,8 @@ description: 'Un tableau de bord (dashboard) pour Home Assistant qui sort de l''
 
 # HA Grafik Visual Studio {#ha-grafik-visual-studio}
 
+**Contrôle des coûts journaliers réussi le 23 décembre 2026 :** les deux tarifs et leur total vérifiés indépendamment de minuit à 17 h, y compris une courte interruption de disponibilité. Période de la journée en cours vérifiée ; bilan complet de 24 heures encore à contrôler. [Rapport sans mesures privées](./energy#daily-cost-outage-323).
+
 **Test de plusieurs heures terminé le 22 décembre 2026 :** deux compteurs réels observés pendant deux heures, deux changements d'heure automatiques comparés à un historique HA indépendant, enregistrement/rechargement réussis. Coûts journaliers complets encore à vérifier, car les heures du matin manquent. [Rapport public sans mesures privées](./energy#multi-hour-check-323).
 
 **Test réussi sur une vraie tablette Android le 21 décembre 2026 :** écran éteint/réveil, retour du Wi-Fi et économie d’énergie sans erreur ni rechargement manuel selon l’utilisateur. [Rapport et limites](./devices-tablet#android-tablet-323).
@@ -98,10 +100,10 @@ Nouveaux dialogues DE/EN/FR. [ZIP et rapport de test](https://github.com/rockbae
 Travaux restants :
 
 1. **Autres tablettes :** le test Android avec navigateur sur un appareil est documenté comme réussi. Les données précises de l’appareil pourront être ajoutées ; iPadOS, autres appareils et veille/itinérance/connexion expirée prolongées restent non vérifiés.
-2. **Coûts journaliers complets :** vrais compteurs MQTT, progression automatique des consommations Recorder, première heure de statistiques natives et affectations tarifaires séparées vérifiés le 22 décembre. Après une heure de statistiques terminée d’un jour entièrement couvert depuis minuit, confirmer les deux coûts et leur somme. [Preuves et lacune du jour de création](./energy#real-meter-check-323).
+2. **Journée de facturation terminée :** coûts positifs des deux tarifs et leur somme confirmés indépendamment le 23 décembre pour la journée en cours jusqu'à 17 h, malgré une courte interruption Recorder. Une journée entièrement terminée reste à comparer après un changement de jour. [Preuves et limites liées à la coupure](./energy#daily-cost-outage-323).
 3. **Autres appareils :** commandes Climate avancées et Companion sur matériel réel. Les résultats actuels ne couvrent pas toutes les options ou tous les appareils.
 
-**Prochaine vérification pratique :** utiliser les compteurs existants pour vérifier des coûts journaliers positifs après le prochain changement de jour ; ne pas inventer les heures manquantes. Autres tablettes/appareils selon les besoins. Isolation des erreurs et services du navigateur au niveau du projet réalisés depuis 0.1.312, sans tâche de base restante. Les autres idées produit figurent séparément sous « Extensions prévues ».
+**Prochaine vérification pratique :** utiliser les compteurs existants pour comparer une journée de facturation entièrement terminée après un changement de jour ; ne pas inventer les heures manquantes. Autres tablettes/appareils selon les besoins. Isolation des erreurs et services du navigateur au niveau du projet réalisés depuis 0.1.312, sans tâche de base restante. Les autres idées produit figurent séparément sous « Extensions prévues ».
 
 **Studio 0.1.297 :** [Appareils intégrés et fonctions tablette](./devices-tablet) : cinq types en tuiles et marqueurs sur plan, valeurs dans les titres, retour de tablette, page d’accueil après inactivité et rendu à la demande. Modifications des paquets et capacités optionnelles visibles sans redémarrage. Vérifié sur le système de test ARM (Pi 5) et système de test PC (64) ; projets et réglages conservés. [Mise à jour GitHub 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

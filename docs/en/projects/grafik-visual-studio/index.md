@@ -5,6 +5,8 @@ description: A different kind of Home Assistant dashboard, with its current deve
 
 # HA Grafik Visual Studio
 
+**Daily-cost follow-up passed on 23 December 2026:** Both tariffs and their combined total independently checked from midnight to 17:00, including a short availability interruption. Current-day period verified; a completed 24-hour bill remains pending. [Report without private measurements](./energy#daily-cost-outage-323).
+
 **Multi-hour check completed on 22 December 2026:** Two real meters observed for two hours, two automatic hour transitions compared against independent HA history, saving/reloading passed. Complete daily costs remain pending because morning hours are missing. [Public report without private measurements](./energy#multi-hour-check-323).
 
 **Physical Android tablet test passed on 21 December 2026:** screen off/wake, Wi-Fi recovery and power saving without errors or manual reload according to the user. [Report and limits](./devices-tablet#android-tablet-323).
@@ -97,10 +99,10 @@ New dialogs support DE/EN/FR. [ZIP and test report](https://github.com/rockbaer2
 Remaining work:
 
 1. **Further tablet coverage:** the single-device Android browser test is documented as successful. Exact device details may be added later; iPadOS, other devices and longer standby/roaming/expired-login cases remain unverified.
-2. **Complete daily costs:** Real MQTT meters, automatically advancing Recorder consumption, the first native statistics hour and separate tariff assignments were checked on 22 December. After one completed statistics hour of a day fully covered from midnight, still confirm both costs and their sum. [Evidence and creation-day coverage gap](./energy#real-meter-check-323).
+2. **Completed billing day:** Positive costs for both tariffs and their sum were independently confirmed on 23 December for the current day up to 17:00, despite a short Recorder interruption. A fully completed day still needs comparing after a day boundary. [Evidence and outage limitations](./energy#daily-cost-outage-323).
 3. **Further device coverage:** advanced Climate controls and Companion on real hardware. Existing results do not cover every widget option or device.
 
-**Next practical step:** Use the existing meter sources to verify a positive daily cost display after the next day boundary; do not fabricate missing hours. Additional tablet/device cases as needed. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
+**Next practical step:** Use the existing meter sources to compare a fully completed billing day after a day boundary; do not fabricate missing hours. Additional tablet/device cases as needed. Widget error isolation and project-wide browser services are implemented since 0.1.312, not outstanding basic tasks. Larger product ideas are listed separately under “Planned extensions”.
 
 **Studio 0.1.297:** Built-in [device set and tablet features](./devices-tablet): five device types as tiles and floorplan markers, live heading values, tablet return, optional inactivity home page and demand-loaded renderers. Package changes and optional capabilities appear without restarting. Checked on the ARM test system (Pi 5) and PC (64) test system; existing settings and projects are retained. [GitHub update 0.1.297](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/grafik-visual-studio-v0.1.297).
 

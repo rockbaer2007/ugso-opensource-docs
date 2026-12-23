@@ -82,6 +82,19 @@ Two separate tariffs with distinct statistic IDs and fixed import prices are sav
 
 This public report contains no private meter readings, consumption or price values, costs, credentials or raw exports. Detailed measurement evidence remains local. This run found no reproducible application defect; no new application version or ZIP was required.
 
+## Daily costs checked after a power outage {#daily-cost-outage-323}
+
+**Follow-up on 23 December 2026 with Studio 0.1.323 / HA 2026.12.3 on Raspberry Pi, after a fresh full backup.** Positive separate costs for both tariffs and their combined total have now been independently verified for the completed part of the current day **from midnight to 17:00**. This confirms the previously pending positive daily-cost display for that period; it does not establish a completed 24-hour bill.
+
+- All **17 completed hourly intervals per import meter (34 values)** match independently exported HA history data exactly. Both daily export-counter differences also match; no counter reset was observed. Fixed tariff assignments and costs were independently checked separately and as a total.
+- The power outage is visible as `unavailable` and `unknown`, followed by numeric states returning. This does not determine the exact outage duration. **No claim of uninterrupted Recorder availability:** The Recorder consumption chart omits the affected hour, while native HA statistics include it. Its energy amount and the daily differences match cumulative counter readings at the time boundaries. This confirms amounts and fixed costs for the checked period, not second-by-second load distribution during the interruption. No gap was artificially filled and no statistics values were changed.
+- Editor and separate runtime show identical results; completed values survive a runtime reload. Current Recorder values update automatically but only enter the native cost total after the hour completes. No isolated errors in runtime diagnosis; all five project-wide services active.
+- Projects, settings and tariff sources preserved. No project definition changed or saved, no devices operated and no restart triggered. Temporary history filters restored. No new application version or ZIP required.
+
+**Still pending:** Independently compare a fully completed daily bill after the next day boundary; this test proves neither a finished 24-hour day nor uninterrupted availability throughout a whole day. No automatic follow-up scheduled. Earlier pending daily-cost notes above describe the position on 22 December; they are resolved for the current-day period now checked.
+
+Private counter readings, consumption, price and cost values, exact outage timestamps, credentials and raw exports remain local. This report publishes only the test scope, outcome and limitations.
+
 ## Price data
 
 Arrays can come from a state or selected attribute, optionally wrapped in `prices`, `today`, `data`, `values` or `result`. Automatic time fields: `startsAt`, `start_timestamp`, `start`, `date`, `x`; price fields: `total`, `marketprice`, `price`, `value`, `y`. Custom field names are supported. Times may be ISO, seconds or milliseconds. A numeric array represents hours starting at local midnight today.

@@ -82,6 +82,19 @@ Zwei getrennte Tarife mit eigenen Statistik-IDs und festen Bezugspreisen sind ge
 
 Dieser öffentliche Bericht enthält keine privaten Zählerstände, Verbrauchs- oder Preiswerte, Kosten, Zugangsdaten oder Rohdatenexporte. Die detaillierten Messbelege bleiben lokal. Kein reproduzierbarer Programmfehler aus diesem Lauf, keine neue App-Version und kein neues ZIP erforderlich.
 
+## Tageskosten nach Stromausfall geprüft {#daily-cost-outage-323}
+
+**Nachprüfung am 23. Dezember 2026 mit Studio 0.1.323 / HA 2026.12.3 auf Raspberry Pi, nach frischer Vollsicherung.** Positive getrennte Kosten beider Tarife und ihre Gesamtsumme sind jetzt für den abgeschlossenen Teil des laufenden Tages **von Mitternacht bis 17 Uhr** unabhängig geprüft. Damit ist die zuvor offene positive Tageskostenanzeige für diesen Zeitraum bestätigt; eine fertige 24-Stunden-Abrechnung ist damit nicht belegt.
+
+- Alle **17 abgeschlossenen Stundenintervalle je Bezugszähler (34 Werte)** stimmen exakt mit unabhängig exportierten HA-Verlaufdaten überein. Beide Einspeise-Tagesdifferenzen sind ebenfalls bestätigt; keine Zählerrücksetzung beobachtet. Feste Tarifzuordnungen und Kosten getrennt sowie als Summe nachgerechnet.
+- Der Stromausfall ist durch `unavailable` und `unknown` mit anschließender numerischer Rückkehr erkennbar. Daraus lässt sich die tatsächliche Ausfalldauer nicht exakt bestimmen. **Keine ununterbrochene Recorder-Verfügbarkeit behauptet:** Das Recorder-Verbrauchsdiagramm lässt die betroffene Stunde aus, die native HA-Statistik enthält sie dagegen. Ihre Energiemenge und die Tagesdifferenzen stimmen mit den kumulativen Zählerständen an den Zeitgrenzen überein. Dies bestätigt die Mengen und festen Kosten für den geprüften Zeitraum, keine sekundengenaue Lastverteilung während der Unterbrechung. Keine Lücke künstlich aufgefüllt oder Statistikwerte verändert.
+- Editor und separate Runtime zeigen identische Ergebnisse; nach Runtime-Neuladen bleiben die abgeschlossenen Werte erhalten. Laufende Recorder-Werte aktualisieren sich automatisch, gehören aber erst nach Stundenabschluss zur nativen Kostensumme. Runtime-Diagnose ohne isolierte Fehler, alle fünf projektweiten Dienste aktiv.
+- Projekte, Einstellungen und Tarifquellen erhalten. Keine Projektdefinition geändert oder gespeichert, keine Geräte geschaltet und kein Neustart ausgelöst. Temporäre Verlaufsfilter zurückgestellt. Keine neue App-Version oder ZIP erforderlich.
+
+**Weiter offen:** Eine vollständig abgeschlossene Tagesabrechnung nach dem nächsten Tageswechsel unabhängig vergleichen; dieser Test beweist weder einen fertigen 24-Stunden-Tag noch ganztägig ununterbrochene Verfügbarkeit. Keine automatische Fortsetzung eingerichtet. Die früheren offenen Tageskostenhinweise oben beschreiben den Stand vom 22. Dezember; für den jetzt geprüften laufenden Tageszeitraum sind sie erledigt.
+
+Private Zählerstände, Verbrauchs-, Preis- und Kostenwerte, genaue Ausfallzeitpunkte, Zugangsdaten und Rohdatenexporte bleiben lokal. Dieser Bericht veröffentlicht ausschließlich Prüfumfang, Ergebnis und Grenzen.
+
 ## Preisdaten
 
 Unterstützt werden Arrays im Zustand oder einem ausgewählten Attribut, auch in `prices`, `today`, `data`, `values` oder `result` verschachtelt. Zeitfelder werden aus `startsAt`, `start_timestamp`, `start`, `date`, `x` erkannt; Preisfelder aus `total`, `marketprice`, `price`, `value`, `y`. Andere Namen lassen sich eintragen. Zeitstempel können ISO, Sekunden oder Millisekunden sein. Ein Zahlenarray entspricht den Stunden des heutigen lokalen Tages.
