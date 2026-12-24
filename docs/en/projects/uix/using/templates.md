@@ -2,7 +2,7 @@
 description: Learn all about using templates.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.1**, revision [dcf90fc](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4), reviewed 2026-12-20. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.8**, revision [cd57527](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17), reviewed 2026-12-24. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Templates
 
@@ -41,6 +41,8 @@ Theme media-source templates also support theme macros and the `{# uix.debug #}`
 If a shared template subscription fails, UIX retries it while it has active consumers. The first retry is after five seconds; repeated failures increase the delay up to one minute. Existing consumers receive updates after the subscription is restored.
 
 In UIX Forge, element templates and wrapper styling can also use the results of an Entities Spark, for example to show the number of entities with a label. See [Use a query result in templates](../forge/sparks/entities.md#use-a-query-result-in-templates).
+
+Broker template directives and Forge strategy templates render once. Home Assistant may convert numeric-looking text to a number before UIX receives it, so output such as `1.00` can become `1`.
 
 ## Macros
 

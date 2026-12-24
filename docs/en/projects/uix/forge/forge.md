@@ -3,7 +3,7 @@ title: Forge
 description: UIX Forge config details including macros, billets, template nesting and UIX Styling.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.8**, revision [cd57527](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17), reviewed 2026-12-24. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UIX Forge
 
@@ -1049,7 +1049,7 @@ Strategies are YAML-only and support the usual Foundries, `element_base`, macros
 
 A strategy produces configuration without creating a Forge element on the page. Save display and styling options such as `hidden`, `grid_options`, `show_error`, `delayed_hass`, and `forge.uix` for an element Forge. To add a Spark to a generated card, [wrap the card](sparks/config.md#wrap-generated-cards) with a Configuration Spark.
 
-Strategy templates receive UIX's user, browser, and hash context, plus the last known panel context. The panel context can be empty during the first generation.
+Strategy templates receive UIX's user, browser, and hash context, plus the last known panel context. The panel context can be empty during the first generation. Home Assistant's template renderer can normalize numeric-looking output, for example changing `1.00` to `1`; add a text prefix when the exact formatting is needed.
 
 ::: info When a strategy updates
 Forge regenerates when the base strategy's Home Assistant update rules call for it or an Entities Spark result changes. Strategy templates are evaluated when this happens. A template such as <code v-pre>{{ now() }}</code> waits for the next generation.
@@ -1269,3 +1269,5 @@ element:
 :::
 
 Forge supports both frontend and secure locks through the [lock spark](./sparks/lock.md).
+
+The lock overlay's stack order can be customised when card content appears above it.

@@ -2,7 +2,7 @@
 title: Directives
 description: "Appliquer des opérations déclaratives UIX Broker à un élément sélectionné."
 ---
-> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/directives.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/broker/directives.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 24/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.8** explicitement indiqué. Home Assistant **2026.12.0** minimum.
 
 # Directives
 
@@ -530,7 +530,7 @@ Utilisez JavaScript uniquement à partir de configurations UIX fiables.
 
 ## Modèle
 
-`template` restitue un modèle Home Assistant Jinja2 une fois via l'API du modèle ; il ne crée pas d'abonnement modèle. Son résultat de chaîne est stocké sous `id` pour les directives restantes de cette interaction.
+`template` rend un modèle Home Assistant Jinja2 une seule fois. Son résultat textuel est stocké sous `id` pour les autres directives de cette interaction. Home Assistant peut d’abord interpréter le résultat comme un nombre, un booléen ou une valeur structurée avant que UIX le reconvertisse en texte ; par exemple, `1.00` devient `1`. Ajoutez un préfixe textuel si le format numérique exact est important.
 
 Chaque rendu non mis en cache est un aller-retour vers le serveur Home Assistant. Évitez de l'utiliser sur des interactions qui peuvent s'exécuter fréquemment. Définissez `cache` sur un nombre positif de millisecondes lorsqu'une valeur légèrement obsolète est acceptable :
 

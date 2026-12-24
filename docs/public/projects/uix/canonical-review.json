@@ -1,6 +1,6 @@
 {
-  "revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
-  "reviewed_at": "2026-12-22",
+  "revision": "cd575278a135f228e2974b498233967023137d17",
+  "reviewed_at": "2026-12-24",
   "pages": [
     {
       "path": "broker/broker.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "broker/directives.md",
-      "sha256": "51de8a7d65aa5631f005b8a53604cf04cd1820cd6227b0d2190b24c5dc05b83c",
-      "english_sha256": "6480b3e9bd4ab366d331855815ed335b8147f8891502849d06d4bac9b4194a17",
+      "sha256": "2ea9e17b84d6cb9eae6b95799108d94bcf1c5b64a65be0f46c68c94ee145e4e3",
+      "english_sha256": "e03a34d6d817953bab4567ff44e5c8c76e8f6634d7bf12d64aa2cd416963c5cc",
       "code_sha256": [
         "849daa475f9b13ee1906f5a2f412223a3249c6825b572ca78795e1e6ee2f70d1",
         "29dfea12863911ffb5b9aea8bb81b08d83f3ad6f8599b500dfd17ea870f32688",
@@ -373,8 +373,8 @@
     },
     {
       "path": "forge/forge.md",
-      "sha256": "39a7d00e6ce03d37f6c76dba6d542af1962f705d4fe70ca97294d8176d4f876d",
-      "english_sha256": "21b4bd6b6e027ba1ee9cf748877d8e45a5b07f518adb5dd9bcbc011478ac62c5",
+      "sha256": "202cb548ca16f5c1168ea108db94dcf689967f9c52030e824751ddd0f09a7237",
+      "english_sha256": "2cc04883e2dc3afd796db56240ea235f884ad635cb9aaeb485b17342cf908a6f",
       "code_sha256": [
         "fbe6fdd91b38514886ce9f637f455d2ba63c24f51e2673616d7a90b3ac97f4ec",
         "ff2e0e4a60e3312b7ca056f11324cf1b2033ef5fe07f3abe2bc2fb3857f0a594",
@@ -636,8 +636,8 @@
     },
     {
       "path": "forge/sparks/lock.md",
-      "sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4",
-      "english_sha256": "a80c96ff7421c165e25ec47dc8dd0ff248c059427594ca7844372dc09ad9c883",
+      "sha256": "0afab419dbcd195513e9c54ba81c585a5a1ca0023f4eac0410ac4ce1a1fa3f38",
+      "english_sha256": "3b369bf760874e30f0f4d2af111d9b3b631c4976de673c6ddcdf3e37b3ab289d",
       "code_sha256": [
         "81fe28004ba6b59e3dfee462b2793ab9027184a4da54d08240ed513eb18fbc41",
         "134c3bac014cc3ffa561665dd8417d9b1b1a7d9322d6a33d9a02baf00dfdf25f",
@@ -875,8 +875,8 @@
     },
     {
       "path": "using/templates.md",
-      "sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c",
-      "english_sha256": "77774a016321e55e496221512461503aa48cdc17058d745ed377a5e6a3c18e66",
+      "sha256": "74256620c247bd9bbdd897d6c98db7eb217f9ef8e92e9508536bc978782e5346",
+      "english_sha256": "bb2249867fec101722f648f6a6d52cf7b655fc2a81dc88a59b71715f35f98f61",
       "code_sha256": [
         "b63b6d17ae3974ec391b24def573db10fd2fcdc55ca950bf5fa5a56b7cef95fe",
         "a0f8e6a270e5ef1803d83eb4326730ed642b64fdd9f9fbcaed7cecaf3246055a",
@@ -968,5 +968,5 @@
   },
   "baseline_revision": "f63ebbdda5294fe0b9d31d89d4942496ebe55722",
   "source_branch": "dev",
-  "source_version": "10.1.0-beta.2"
+  "source_version": "10.1.0-beta.8"
 }

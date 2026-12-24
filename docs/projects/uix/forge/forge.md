@@ -2,7 +2,7 @@
 title: UIX Forge
 description: Deutsche Referenz für UIX Forge, Molds, Templates, Billets, Styling und Sparks
 ---
-> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/forge.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/forge/forge.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 24.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.8** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
 
 # UIX Forge
 
@@ -601,7 +601,7 @@ Strategien sind nur per YAML konfigurierbar. Sie unterstützen Foundries, `eleme
 
 Eine Strategie erzeugt Konfiguration ohne ein Forge-Element auf der Seite. Anzeigeoptionen `hidden`, `grid_options`, `show_error`, `delayed_hass` und `forge.uix` gehören zu einer Element-Forge. Um erzeugte Karten mit Sparks zu ergänzen, verwende [`wrap_card`](./sparks/config#wrap-generated-cards).
 
-Strategie-Templates erhalten Benutzer-, Browser- und Hash-Kontext sowie den zuletzt bekannten Panelkontext. Dieser kann bei der ersten Erzeugung leer sein.
+Strategie-Templates erhalten Benutzer-, Browser- und Hash-Kontext sowie den zuletzt bekannten Panelkontext. Dieser kann bei der ersten Erzeugung leer sein. Der Template-Renderer von Home Assistant kann zahlenähnliche Ausgaben normalisieren, etwa `1.00` zu `1`. Füge ein Textpräfix hinzu, wenn die genaue Formatierung erhalten bleiben soll.
 
 ::: info Aktualisierung einer Strategie
 Forge erzeugt die Konfiguration neu, wenn die HA-Aktualisierungsregeln der Basisstrategie dies verlangen oder sich ein Entities-Spark-Ergebnis ändert. Templates wie <code v-pre>{{ now() }}</code> werden erst bei dieser nächsten Erzeugung neu ausgewertet. Eine erzeugte Karte aktualisiert ihre Werte unabhängig davon: Beispielsweise kann eine Energiezusammenfassung neue Energiedaten erhalten, während das Overview-Layout bestehen bleibt. Für laufend aktualisierte Templatewerte eine gewöhnliche Card Forge verwenden.
@@ -1002,3 +1002,5 @@ elements:
 ## Sichere Sperren und YAML-Sicherheit
 
 Forge unterstützt Frontend-`locks` und benannte private `secure_locks`. Siehe [Konfiguration und Migration](sparks/lock.md#define-secure-locks). Lies vor Includes oder privaten Werten die [YAML-Sicherheitsregeln](foundries.md#yaml-security). Das gilt auch für den Foundry-Reiter und die vollständige Spark-Konfiguration im YAML-Editor.
+
+Die Stapelreihenfolge des Sperr-Overlays lässt sich anpassen, falls Karteninhalt darüber erscheint.

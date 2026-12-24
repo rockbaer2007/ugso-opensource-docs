@@ -330,13 +330,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "f33e7537d9eae5d52788453a494524b1d0933221b3122caf303495005cfacf1f",
-      "target_sha256": "6480b3e9bd4ab366d331855815ed335b8147f8891502849d06d4bac9b4194a17",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "24e79b0245a5fad2dc81a241805fd6989bd800cc19b3589b822e770dfa6bfd54",
+      "target_sha256": "e03a34d6d817953bab4567ff44e5c8c76e8f6634d7bf12d64aa2cd416963c5cc",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/broker/directives.md",
@@ -352,12 +352,12 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "f33e7537d9eae5d52788453a494524b1d0933221b3122caf303495005cfacf1f",
-      "target_sha256": "9498118ecdbe227e7bdb0f3b62b4636d27109b1398cf9bc863989f8f3ba57c36",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "24e79b0245a5fad2dc81a241805fd6989bd800cc19b3589b822e770dfa6bfd54",
+      "target_sha256": "9f2e0e71b87998c2908e89a58d40b1457e5a268d1fb2fff36d968bf61d72d52d",
       "revalidated_at": "2026-11-20",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/broker/examples.md",
@@ -1335,13 +1335,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "7fa3aca03f31c95c6482b030ead2f3bb9e1ada5053e19d90fea675e1c91808cb",
-      "target_sha256": "21b4bd6b6e027ba1ee9cf748877d8e45a5b07f518adb5dd9bcbc011478ac62c5",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "a601d5401228734fa1a429e363b145d096b1d2a90fbde5c49f933a18327006e3",
+      "target_sha256": "2cc04883e2dc3afd796db56240ea235f884ad635cb9aaeb485b17342cf908a6f",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/forge/forge.md",
@@ -1355,13 +1355,13 @@
         "fewer_headings": true
       },
       "disposition": "supplemented",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "source_sha256": "7fa3aca03f31c95c6482b030ead2f3bb9e1ada5053e19d90fea675e1c91808cb",
-      "target_sha256": "40319eaa1e39be451b7db141321ff180f99550efbf557367ad79d8c4a380764d",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "a601d5401228734fa1a429e363b145d096b1d2a90fbde5c49f933a18327006e3",
+      "target_sha256": "df9b96671b23fbc80faac231686b1acbd7b6485cd3b49e6935794b0cb3aff075",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-15"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/forge/foundries.md",
@@ -1757,13 +1757,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
-      "source_sha256": "9a49f97c24d6ddbf8e5d73067e7ca46a815ebc56dededc7ada9ecc6cf757f0dc",
-      "target_sha256": "a80c96ff7421c165e25ec47dc8dd0ff248c059427594ca7844372dc09ad9c883",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "b1ed96c7f21135707529fc1ae93ee0099ea7d50b8a2c9c9190013dff3d4eb5fd",
+      "target_sha256": "3b369bf760874e30f0f4d2af111d9b3b631c4976de673c6ddcdf3e37b3ab289d",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-22"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
@@ -2227,13 +2227,13 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
-      "source_sha256": "50690bf279139d85ef0a917c2ed94317db9ce283c8c6cbacfa29feaf83ba9e0d",
-      "target_sha256": "306e7355974352f276a10f0eb87e8beff68e773a696813b60587018f2bf3afa8",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "ff3ce5a1f1b98e8f9dde3572cfb29612ac97245b3e33f2f21cedc4a92eab40d9",
+      "target_sha256": "92df27046716abbd740764f141464c4daa10eb937f53d6f93f854b3b0da4d645",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim.",
-      "reviewed_at": "2026-12-22"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/translation-status.md",
@@ -2251,14 +2251,14 @@
         "fewer_headings": true
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim.",
-      "source_sha256": "50690bf279139d85ef0a917c2ed94317db9ce283c8c6cbacfa29feaf83ba9e0d",
-      "target_sha256": "c4acc9b3ae8545a9bee47cca333115f00b2469f956fff05e58f1d8fd0f31de05",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed 18 December: media-source beta.1 additions aligned in DE/EN/FR; historical entries and stable security guidance preserved. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "ff3ce5a1f1b98e8f9dde3572cfb29612ac97245b3e33f2f21cedc4a92eab40d9",
+      "target_sha256": "0c39b5c462f2b27f35afed601a93a032231b531542067f7c9e117a90a0ad5804",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "earlier_assessment": "Re-reviewed 2026-11-07 against archived dev e7b5bdd: the current desktop-tab restriction, Companion behavior, external URL exception and 9.1.0-beta.0 preview are covered in the linked guides and matching latest review sections. Stable 9.0.0 remains separate. Unchanged English overview retains canonical wording; older historical translation summaries intentionally differ in length and version coverage.",
       "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim.",
-      "reviewed_at": "2026-12-22"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/using/apps.md",
@@ -2508,13 +2508,13 @@
         "fewer_headings": false
       },
       "disposition": "intentional-difference",
-      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test.",
-      "source_sha256": "04023aef2031457b9254b4af2d0fcedfa8a8bdd44c7eef4a5c36a4567c2e1e3a",
-      "target_sha256": "77774a016321e55e496221512461503aa48cdc17058d745ed377a5e6a3c18e66",
+      "reason": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
+      "source_sha256": "f7443347eff8372fe3713f76dae14c0df0093e3c4bc377fc6d6784c20b884645",
+      "target_sha256": "bb2249867fec101722f648f6a6d52cf7b655fc2a81dc88a59b71715f35f98f61",
       "revalidated_at": "2026-11-20",
       "canonical_revision": "a36e175ee1326afbc848e13cf061e0b82026da35",
       "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json.",
-      "reviewed_at": "2026-12-20"
+      "reviewed_at": "2026-12-24"
     },
     {
       "source": "projects/uix/using/themes.md",

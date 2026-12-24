@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-22",
-  "source_revision": "923e897cad242be9d1500e4e6c157d3315e82c12",
+  "reviewed_at": "2026-12-24",
+  "source_revision": "cd575278a135f228e2974b498233967023137d17",
   "scope": "Editorial technical-reference review; page coverage, table identifiers, defaults and selected missing examples",
   "limitations": "Translations retain editorial summaries. Not sentence-by-sentence identity, independent linguistic certification or a Home Assistant runtime test.",
   "pages": [
@@ -24,7 +24,7 @@
     },
     {
       "path": "broker/directives.md",
-      "source_sha256": "51de8a7d65aa5631f005b8a53604cf04cd1820cd6227b0d2190b24c5dc05b83c",
+      "source_sha256": "2ea9e17b84d6cb9eae6b95799108d94bcf1c5b64a65be0f46c68c94ee145e4e3",
       "table_identifiers": [
         "after",
         "appearance",
@@ -60,9 +60,9 @@
         "variant",
         "without_arrow"
       ],
-      "de_sha256": "f33e7537d9eae5d52788453a494524b1d0933221b3122caf303495005cfacf1f",
+      "de_sha256": "24e79b0245a5fad2dc81a241805fd6989bd800cc19b3589b822e770dfa6bfd54",
       "de_example_blocks": 43,
-      "fr_sha256": "9498118ecdbe227e7bdb0f3b62b4636d27109b1398cf9bc863989f8f3ba57c36",
+      "fr_sha256": "9f2e0e71b87998c2908e89a58d40b1457e5a268d1fb2fff36d968bf61d72d52d",
       "fr_example_blocks": 43
     },
     {
@@ -376,7 +376,7 @@
     },
     {
       "path": "forge/forge.md",
-      "source_sha256": "39a7d00e6ce03d37f6c76dba6d542af1962f705d4fe70ca97294d8176d4f876d",
+      "source_sha256": "202cb548ca16f5c1168ea108db94dcf689967f9c52030e824751ddd0f09a7237",
       "table_identifiers": [
         "--uix-forge-footer-border-width",
         "--uix-forge-footer-bottom",
@@ -406,9 +406,9 @@
         "uix",
         "~"
       ],
-      "de_sha256": "7fa3aca03f31c95c6482b030ead2f3bb9e1ada5053e19d90fea675e1c91808cb",
+      "de_sha256": "a601d5401228734fa1a429e363b145d096b1d2a90fbde5c49f933a18327006e3",
       "de_example_blocks": 43,
-      "fr_sha256": "40319eaa1e39be451b7db141321ff180f99550efbf557367ad79d8c4a380764d",
+      "fr_sha256": "df9b96671b23fbc80faac231686b1acbd7b6485cd3b49e6935794b0cb3aff075",
       "fr_example_blocks": 78
     },
     {
@@ -770,7 +770,7 @@
     },
     {
       "path": "forge/sparks/lock.md",
-      "source_sha256": "20ea2b3109b502f98144b12e6bc9a0db50af9594b62d94b67453d8a72d626ce4",
+      "source_sha256": "0afab419dbcd195513e9c54ba81c585a5a1ca0023f4eac0410ac4ce1a1fa3f38",
       "table_identifiers": [
         "--uix-lock-background",
         "--uix-lock-background-blocked",
@@ -807,9 +807,9 @@
         "retry_delay",
         "users"
       ],
-      "de_sha256": "9a49f97c24d6ddbf8e5d73067e7ca46a815ebc56dededc7ada9ecc6cf757f0dc",
+      "de_sha256": "b1ed96c7f21135707529fc1ae93ee0099ea7d50b8a2c9c9190013dff3d4eb5fd",
       "de_example_blocks": 10,
-      "fr_sha256": "13d862afbf794f757304cb3402f3b2b78c3ed2a582322ba002cd4eb75e2a914f",
+      "fr_sha256": "c28666557e2481be3222bb38448dd20472cb6d1bce92a9cff3e5ad6e76bc73ba",
       "fr_example_blocks": 10
     },
     {
@@ -1186,15 +1186,15 @@
     },
     {
       "path": "using/templates.md",
-      "source_sha256": "56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c",
+      "source_sha256": "74256620c247bd9bbdd897d6c98db7eb217f9ef8e92e9508536bc978782e5346",
       "table_identifiers": [
         "params",
         "returns",
         "template"
       ],
-      "de_sha256": "04023aef2031457b9254b4af2d0fcedfa8a8bdd44c7eef4a5c36a4567c2e1e3a",
+      "de_sha256": "f7443347eff8372fe3713f76dae14c0df0093e3c4bc377fc6d6784c20b884645",
       "de_example_blocks": 13,
-      "fr_sha256": "d3a59c2cc1f441496f996844fd8d8541379cdcdbc076049e89fc15d13369b6e4",
+      "fr_sha256": "1470919046875bfb6db322171f19f13f06405c12d604c52e16e6d6cae8bc2769",
       "fr_example_blocks": 14
     },
     {

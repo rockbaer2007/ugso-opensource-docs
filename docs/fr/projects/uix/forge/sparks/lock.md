@@ -2,7 +2,7 @@
 title: Spark Lock
 description: Verrous du frontend et verrous sécurisés gérés sur le backend pour les éléments Forge.
 ---
-> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/923e897cad242be9d1500e4e6c157d3315e82c12/docs/source/forge/sparks/lock.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 22/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.2** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/forge/sparks/lock.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 24/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.8** explicitement indiqué. Home Assistant **2026.12.0** minimum.
 
 # Spark Lock
 
@@ -184,9 +184,11 @@ uix_locks:
 
 La superposition de verrou utilise les propriétés CSS personnalisées suivantes. Définissez-les dans `uix.style` de l'élément Forge ou dans un thème pour personnaliser son apparence :
 
+L’ordre de superposition par défaut maintient la superposition sous l’en-tête du dashboard et la barre latérale de Home Assistant lorsqu’ils partagent le même contexte d’empilement. Si du contenu de carte apparaît au-dessus, ajustez `--uix-lock-z-index` ou le contexte d’empilement de la carte. Une valeur plus élevée peut aussi placer la superposition au-dessus de l’en-tête.
+
 | Variable CSS | Valeur par défaut | Description |
 | --- | --- | --- |
-| `--uix-lock-z-index` | `10` | Ordre de superposition. |
+| `--uix-lock-z-index` | `3` | Ordre de superposition. |
 | `--uix-lock-display` | `block` | Valeur CSS `display` de la superposition. À ajuster si la position doit être adaptée à la cible. |
 | `--uix-lock-opacity` | `0.5` | Opacité de la superposition, icône et arrière-plan compris. |
 | `--uix-lock-background` | `transparent` | Arrière-plan lorsque l'élément est verrouillé. |

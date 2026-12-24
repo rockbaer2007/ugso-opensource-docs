@@ -1,6 +1,8 @@
 ---
 description: Utiliser les modèles dans UIX.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/using/templates.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 24/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.8** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+
 # Modèles
 
 Depuis **9.2.0**, les templates d'élément Forge et de style de l'enveloppe peuvent lire `uixForge.entities["spark-id"]`, résultat d'une requête seule nommée. Voir [résultats Entities dans les templates](../forge/sparks/entities#use-a-query-result-in-templates).
@@ -41,6 +43,8 @@ Si un abonnement partagé échoue, UIX réessaie tant que des consommateurs sont
 ::: info Version de développement
 Ces ajouts décrivent `dev` jusqu’à `dcf90fc` (manifeste : 10.1.0-beta.1), sans garantir leur présence dans le tag bêta déjà publié. La base stable reste 10.0.0.
 :::
+
+Les directives de modèle Broker et les modèles de stratégie Forge sont rendus une seule fois. Home Assistant peut convertir un texte ressemblant à un nombre avant que UIX le reçoive ; une sortie telle que `1.00` peut donc devenir `1`.
 
 ## Macros
 

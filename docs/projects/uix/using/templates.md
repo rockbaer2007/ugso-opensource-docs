@@ -2,6 +2,8 @@
 title: Templates
 description: Templates in UIX verwenden.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/using/templates.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 24.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.8** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+
 # Templates
 
 Ab **9.2.0** können Forge-Element- und Hüllen-Styling-Templates auch Ergebnisse eines benannten Entities Sparks als `uixForge.entities["spark-id"]` lesen, etwa zum Zählen von Entitäten mit einem Label. Siehe [Abfrageergebnisse in Templates](../forge/sparks/entities#use-a-query-result-in-templates).
@@ -49,6 +51,8 @@ Schlägt ein gemeinsam genutztes Template-Abonnement fehl, versucht UIX es erneu
 ::: info Entwicklungsstand
 Diese Ergänzungen beschreiben `dev` bis `dcf90fc` (Paketmanifest: 10.1.0-beta.1), keine zugesicherte Verfügbarkeit im bereits veröffentlichten Beta-Tag. Die stabile Basis dieser Doku bleibt 10.0.0.
 :::
+
+Broker-Template-Direktiven und Forge-Strategie-Templates werden einmal gerendert. Home Assistant kann zahlenähnlichen Text in eine Zahl umwandeln, bevor UIX ihn erhält; daher kann aus `1.00` der Wert `1` werden.
 
 ## Makros
 

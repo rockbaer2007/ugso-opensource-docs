@@ -2,7 +2,7 @@
 title: Directives
 description: Deklarative UIX-Broker-Operationen auf ein ausgewähltes Element anwenden.
 ---
-> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/broker/directives.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/broker/directives.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 24.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.8** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
 
 # Directives
 
@@ -532,7 +532,7 @@ Nutze JavaScript nur aus vertrauenswürdigen UIX-Konfigurationen.
 
 ## Template
 
-`template` rendert ein Home-Assistant-Jinja2-Template einmal über die Template-API; es erzeugt keine Template-Subscription. Das String-Ergebnis wird unter `id` für die übrigen Direktiven dieser Interaktion gespeichert.
+`template` rendert ein Home-Assistant-Jinja2-Template einmal. Das String-Ergebnis wird unter `id` für die übrigen Direktiven dieser Interaktion gespeichert. Home Assistant kann das Ergebnis zunächst als Zahl, Wahrheitswert oder strukturierten Wert interpretieren, bevor UIX es wieder in Text umwandelt. Beispielsweise wird aus `1.00` der Wert `1`. Füge ein Textpräfix hinzu, wenn die genaue Zahlenformatierung wichtig ist.
 
 Jedes nicht gecachte Rendern ist ein Roundtrip zum Home-Assistant-Server. Vermeide das bei Interaktionen, die häufig laufen können. Setze `cache` auf eine positive Anzahl Millisekunden, wenn ein leicht veralteter Wert akzeptabel ist:
 

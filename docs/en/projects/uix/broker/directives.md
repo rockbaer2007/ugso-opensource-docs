@@ -3,7 +3,7 @@ title: Directives
 description: Apply declarative UIX Broker operations to a selected element.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.8**, revision [cd57527](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17), reviewed 2026-12-24. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Directives
 
@@ -637,7 +637,7 @@ Use JavaScript only from trusted UIX configurations.
 
 ## Template
 
-`template` renders a Home Assistant Jinja2 template once through the template API; it does not create a template subscription. Its string result is stored under `id` for the remaining directives in that interaction.
+`template` renders a Home Assistant Jinja2 template once. Its string result is stored under `id` for the remaining directives in that interaction. Home Assistant may interpret a result as a number, boolean, or structured value before UIX converts it back to text; for example, `1.00` becomes `1`. Prefix the value with text if its exact numeric formatting matters.
 
 Every uncached render is a round trip to the Home Assistant server. Avoid using it on interactions that can run frequently. Set `cache` to a positive number of milliseconds when a slightly stale value is acceptable:
 

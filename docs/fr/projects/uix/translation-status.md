@@ -4,6 +4,10 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## dev · 24.12.2026 · cd57527
+
+[`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Superposition de verrou : `--uix-lock-z-index` vaut désormais `3` au lieu de `10` afin de rester sous l’en-tête HA et la barre latérale dans le même contexte d’empilement. Ajout des conseils pour le contenu de carte superposé et la normalisation des sorties numériques des modèles Broker/stratégie rendus une seule fois. Quatre pages canoniques diffèrent de `923e897` : [Forge](./forge/forge), [Lock](./forge/sparks/lock), [directives Broker](./broker/directives) et [modèles](./using/templates). Les 66 autres pages et tous les exemples de code restent inchangés. Instantané de développement avec manifeste 10.1.0-beta.8, sans garantie de présence dans un tag bêta publié. Base stable toujours 10.0.0. Aucun nouveau test d’exécution HA.
+
 ## dev · 22.12.2026 · 923e897
 
 [`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) est intégré au [spark Lock](./forge/sparks/lock) en DE/EN/FR : les erreurs de modèles de confirmation bloquent la validation et sont signalées dans la console du navigateur. Le commit corrige aussi les confirmations qui échouaient silencieusement pour les non-administrateurs. Seule cette page canonique diffère de `dcf90fc` ; les 69 autres pages et tous les exemples de code Lock restent inchangés. Instantané de développement, manifeste 10.1.0-beta.2, sans garantie de publication ; base stable 10.0.0. Aucun nouveau test d’exécution HA.

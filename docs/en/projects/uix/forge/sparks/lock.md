@@ -3,7 +3,7 @@ title: Lock spark
 description: Apply a frontend or secure lock challenge to a Forge element.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.2**, revision [923e897](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12), reviewed 2026-12-22. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.8**, revision [cd57527](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17), reviewed 2026-12-24. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Lock spark
 
@@ -198,9 +198,11 @@ Use `for` to select the element to overlay. `action` chooses `tap`, `hold`, or `
 
 The lock overlay respects a set of CSS custom properties. Set these on the forged element's `uix.style` (or in a theme) to customise the look:
 
+The default stack order keeps the overlay below Home Assistant's dashboard header and sidebar when they share a stacking context. If card content appears above the overlay, adjust `--uix-lock-z-index` or the card's stacking context; a higher value can also place the overlay above the header.
+
 | CSS variable | Default | Description |
 | --- | --- | --- |
-| `--uix-lock-z-index` | `10` | Stack order of the overlay. |
+| `--uix-lock-z-index` | `3` | Stack order of the overlay. |
 | `--uix-lock-display` | `block` | CSS display of the lock overlay. Adjust for any positioning workarounds required with target element scenarios. |
 | `--uix-lock-opacity` | `0.5` | Opacity of the overlay (icon and background combined). |
 | `--uix-lock-background` | `transparent` | Background color of the overlay when locked. |

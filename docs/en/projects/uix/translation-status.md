@@ -4,6 +4,10 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## dev · 24.12.2026 · cd57527
+
+[`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Lock overlay: `--uix-lock-z-index` now defaults to `3` instead of `10`, keeping it below the HA header and sidebar within the same stacking context. Added guidance for overlapping card content and normalization of numeric-looking output in one-shot Broker/strategy templates. Four canonical pages differ from `923e897`: [Forge](./forge/forge), [Lock](./forge/sparks/lock), [Broker directives](./broker/directives) and [Templates](./using/templates). The other 66 pages and all code examples are unchanged. Development snapshot with package manifest 10.1.0-beta.8, not a guarantee of inclusion in a published beta tag. Stable baseline remains 10.0.0. No new HA runtime test.
+
 ## dev · 22.12.2026 · 923e897
 
 [`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) is incorporated in [Lock spark](./forge/sparks/lock) in DE/EN/FR: confirmation-template errors prevent completion and are reported in the browser console. The commit also fixes silently failing confirmations for non-administrators. Only this canonical documentation page differs from snapshot `dcf90fc`; the other 69 pages and all lock code examples are unchanged. Development snapshot, package manifest 10.1.0-beta.2, not a release guarantee; stable baseline 10.0.0. No new HA runtime test.

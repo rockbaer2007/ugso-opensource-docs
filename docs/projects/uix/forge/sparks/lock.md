@@ -2,7 +2,7 @@
 title: Lock Spark
 description: Frontend-Sperren und sichere, auf dem Backend verwaltete Sperren für Forge-Elemente.
 ---
-> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/923e897cad242be9d1500e4e6c157d3315e82c12/docs/source/forge/sparks/lock.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 22.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.2** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/cd575278a135f228e2974b498233967023137d17/docs/source/forge/sparks/lock.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 24.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.8** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
 
 # Lock Spark
 
@@ -182,9 +182,11 @@ uix_locks:
 ## Overlay anpassen {#customizing-the-overlay-appearance}
 
 
+Die Standard-Stapelreihenfolge hält das Overlay unter der Dashboard-Kopfzeile und der Seitenleiste von Home Assistant, sofern sie denselben Stapelkontext teilen. Erscheint Karteninhalt über dem Overlay, passe `--uix-lock-z-index` oder den Stapelkontext der Karte an. Ein höherer Wert kann das Overlay auch über die Kopfzeile legen.
+
 | CSS-Variable | Standard | Beschreibung |
 | --- | --- | --- |
-| `--uix-lock-z-index` | `10` | Stapelreihenfolge des Overlays. |
+| `--uix-lock-z-index` | `3` | Stapelreihenfolge des Overlays. |
 | `--uix-lock-display` | `block` | CSS-Display des Overlays. |
 | `--uix-lock-opacity` | `0.5` | Deckkraft von Icon und Hintergrund zusammen. |
 | `--uix-lock-background` | `transparent` | Hintergrundfarbe im gesperrten Zustand. |

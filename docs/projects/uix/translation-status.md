@@ -4,6 +4,10 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## dev · 24.12.2026 · cd57527
+
+[`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Sperr-Overlay: Standardwert von `--uix-lock-z-index` jetzt `3` statt `10`, damit es im selben Stapelkontext unter HA-Kopfzeile und Seitenleiste bleibt. Hinweise zur Anpassung bei überlagerndem Karteninhalt und zur Normalisierung zahlenähnlicher Ausgaben bei einmalig gerenderten Broker-/Strategie-Templates ergänzt. Gegenüber `923e897` sind vier kanonische Seiten geändert: [Forge](./forge/forge), [Lock](./forge/sparks/lock), [Broker-Direktiven](./broker/directives) und [Templates](./using/templates). Die übrigen 66 Seiten und sämtliche Codebeispiele bleiben unverändert. Entwicklungsstand mit Paketmanifest 10.1.0-beta.8, keine Zusage für einen veröffentlichten Beta-Tag. Stabile Basis weiterhin 10.0.0. Keine neue HA-Laufzeitprüfung.
+
 ## dev · 22.12.2026 · 923e897
 
 [`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) ist in [Lock Spark](./forge/sparks/lock) in DE/EN/FR übernommen: Fehler in Bestätigungs-Templates verhindern die Freigabe und werden in der Browserkonsole gemeldet. Der Commit behebt zudem still fehlschlagende Bestätigungen für Nicht-Administratoren. Gegenüber dem bisherigen Snapshot `dcf90fc` ist nur diese kanonische Dokumentationsseite geändert; 69 weitere Seiten und sämtliche Lock-Codebeispiele bleiben unverändert. Entwicklungsstand, Paketmanifest 10.1.0-beta.2, keine Release-Zusage; stabile Basis 10.0.0. Kein neuer HA-Laufzeittest.
