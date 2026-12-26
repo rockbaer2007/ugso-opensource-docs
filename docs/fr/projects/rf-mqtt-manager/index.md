@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.7
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Intégration locale Home Assistant pour apprendre des codes radio provenant de
-plusieurs sources MQTT. Version **0.1.6**, Home Assistant **2026.12 ou ultérieur**.
+plusieurs sources MQTT. Version **0.1.7**, Home Assistant **2026.12 ou ultérieur**.
 Réception uniquement.
 
 **Testé avec une Sonoff RF Bridge 433 équipée du firmware Tasmota.**
@@ -110,8 +110,9 @@ Sans valeur enregistrée, le défaut reste 0,5 seconde ; 0 désactive le filtre.
 Pour un retard de 1–1,8 seconde entre récepteurs, **2,5 secondes** est un point de départ utile.
 Un code identique reçu par différents récepteurs sélectionnés dans cette fenêtre
 est traité comme une réception en double. L’événement d’appui ne se
-produit qu’une fois, même avec un anti-rebond d’événement nul. Impulsion et mouvement
-sont prolongés jusqu’au dernier paquet correspondant. Les contacts n’appliquent pas
+produit qu’une fois, même avec un anti-rebond d’événement nul. Les copies prolongent
+uniquement les temporisations d’impulsion/mouvement encore actives. Une temporisation
+terminée reste arrêtée : aucune seconde impulsion due à une copie tardive. Les contacts n’appliquent pas
 ces copies : une copie d’ouverture retardée ne rouvre pas un contact déjà fermé dans ce délai.
 
 Le délai utilise l’heure de réception, pas l’horodatage de l’émetteur à la seconde.
@@ -135,6 +136,10 @@ l’écouteur MQTT de HA. Les messages conservés sont volontairement ignorés. 
 panneau nécessite un compte administrateur ; consulter les erreurs dans le journal HA.
 
 ## Validation et développement
+
+0.1.7 : **65 tests Python et les tests Node du panneau** réussis. Les nouvelles
+régressions vérifient qu’une copie retardée ne réactive pas une impulsion ou un
+mouvement déjà terminé. Les temporisations encore actives restent prolongées.
 
 0.1.6 : **62 tests Python et les tests Node du panneau** réussis. Une copie retardée
 de 1,867 seconde a été filtrée avec une fenêtre de 2,5 secondes ; une copie d’ouverture

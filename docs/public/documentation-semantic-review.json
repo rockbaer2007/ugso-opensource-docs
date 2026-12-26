@@ -15,9 +15,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.6 reviewed against implementation and native tests: configurable 0-10 second duplicate window, 1.867-second replica filtered at 2.5 seconds, delayed open copy suppressed after close, saved 1-600 second learning duration, manual start/stop and remaining time. Full 600-second boundary covered with a controlled test clock. 62 Python tests and Node panel tests pass; existing IDs preserved.",
-      "source_sha256": "567fd1606fe2ee3b6c90dbc4716e2db8179f0681a3ee1d34f700d478bf5f8540",
-      "target_sha256": "552c5c6a3f07af9a608dd5bbe561f582d7beba048ffbad9cec7eea92f9bd454b"
+      "revalidation_note": "0.1.7 implementation and regression review: configurable duplicate window, bounded timed/manual learning, copies extend active timers but cannot restart finished pulse/motion states. 65 Python tests and Node panel tests pass. Historical 0.1.6 native delayed-copy and learning results remain explicitly identified; 600-second boundary covered with a controlled clock. Technical identifiers and limits agree across DE/EN/FR.",
+      "source_sha256": "3648b2b46c2d8ee5f5dfb1b2e7da69535427ad65e34ff1cc46d9c067d0295fe3",
+      "target_sha256": "fa9c5817be24dae0f497afe2099762f09210dba3c54ca55a8276ed4f6a8db835"
     },
     {
       "source": "projects/rf-mqtt-manager/index.md",
@@ -26,9 +26,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.6 reviewed against implementation and native tests: configurable 0-10 second duplicate window, 1.867-second replica filtered at 2.5 seconds, delayed open copy suppressed after close, saved 1-600 second learning duration, manual start/stop and remaining time. Full 600-second boundary covered with a controlled test clock. 62 Python tests and Node panel tests pass; existing IDs preserved.",
-      "source_sha256": "567fd1606fe2ee3b6c90dbc4716e2db8179f0681a3ee1d34f700d478bf5f8540",
-      "target_sha256": "76b22be59bc2786e1eba23fcdb6b1faad0beed48ee19c897b2b1924ae595a1cd"
+      "revalidation_note": "0.1.7 implementation and regression review: configurable duplicate window, bounded timed/manual learning, copies extend active timers but cannot restart finished pulse/motion states. 65 Python tests and Node panel tests pass. Historical 0.1.6 native delayed-copy and learning results remain explicitly identified; 600-second boundary covered with a controlled clock. Technical identifiers and limits agree across DE/EN/FR.",
+      "source_sha256": "3648b2b46c2d8ee5f5dfb1b2e7da69535427ad65e34ff1cc46d9c067d0295fe3",
+      "target_sha256": "b6eef4a0890d98d80198be89a1138861d36295ff12aec1305d625f6f9e3aa0ad"
     },
     {
       "source": "projects/3d-printer-card/index.md",

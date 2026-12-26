@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.7
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Lokale Home-Assistant-Integration zum Anlernen von Funkcodes aus mehreren MQTT-Quellen.
-Stand 0.1.6, für HA 2026.12 oder neuer; keine Sendefunktion.
+Stand 0.1.7, für HA 2026.12 oder neuer; keine Sendefunktion.
 
 **Getestet mit Sonoff RF Bridge 433 mit Tasmota-Firmware.**
 
@@ -128,8 +128,9 @@ gespeicherten Wert gelten weiterhin 0,5 Sekunden; 0 deaktiviert den Filter.
 Bei um 1–1,8 Sekunden verzögerten Bridges sind beispielsweise **2,5 Sekunden** sinnvoll.
 Gleiche Codes von verschiedenen ausgewählten Empfängern werden innerhalb dieses Fensters
 als doppelte Empfangsmeldung erkannt. Taster-Ereignisse lösen dadurch nur einmal aus,
-auch bei Ereignis-Entprellung 0. Impuls und Bewegung verlängern sich weiterhin bis zur
-letzten passenden Meldung. Bei Kontakten werden solche Kopien nicht erneut angewendet;
+auch bei Ereignis-Entprellung 0. Noch aktive Impuls-/Bewegungstimer werden durch Kopien
+verlängert. Bereits beendete Timer werden nicht erneut gestartet; damit erzeugt eine
+verspätete Kopie keinen zweiten Ein-Impuls. Bei Kontakten werden Kopien nicht erneut angewendet;
 eine verzögerte Offen-Kopie setzt einen inzwischen geschlossenen Kontakt innerhalb
 dieses Fensters nicht wieder auf offen.
 
@@ -151,6 +152,10 @@ Galerie und Geräte werden über HA Store gesichert und sind Teil einer Konfigur
 Keine eigenen Anmeldedaten, externen Bildabrufe oder Drittanbieter-Skripte.
 
 ## Entwicklung
+
+0.1.7: **65 Python-Tests und Node-Paneltests** erfolgreich. Zusätzliche Regressionen
+stellen sicher, dass eine verspätete Empfängerkopie einen bereits beendeten Impuls
+oder Bewegungszustand nicht erneut einschaltet. Aktive Timer werden weiterhin verlängert.
 
 0.1.6: **62 Python-Tests und Node-Paneltests** erfolgreich. Nativ: 1,867 Sekunden
 versetzte Empfangskopie bei 2,5-Sekunden-Fenster gefiltert, Kontakt blieb nach einer

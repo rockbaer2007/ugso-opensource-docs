@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.7
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Local Home Assistant integration for learning RF codes from several MQTT sources.
-Version **0.1.6**, Home Assistant **2026.12 or newer**. Receive only.
+Version **0.1.7**, Home Assistant **2026.12 or newer**. Receive only.
 
 **Tested with a Sonoff RF Bridge 433 running Tasmota firmware.**
 
@@ -104,7 +104,8 @@ settings retain the 0.5-second default; 0 disables the filter. For receivers del
 by 1–1.8 seconds, **2.5 seconds** is a useful starting point.
 The same code from different selected receivers within that window is treated as a
 duplicate reception. Button events fire once, even with event debounce set to zero.
-Pulse and motion still extend until the last matching packet. Contacts do not reapply
+Copies extend pulse/motion timers that are still active. Finished timers stay off,
+so a delayed copy cannot create a second on-pulse. Contacts do not reapply
 these copies: a delayed open copy cannot reopen an already closed contact within this window.
 
 The window uses reception time, not the transmitter’s second-resolution timestamp.
@@ -127,6 +128,10 @@ HA MQTT listener. Retained packets are intentionally ignored. The panel requires
 an administrator account; the HA log provides integration errors.
 
 ## Validation and development
+
+0.1.7: **65 Python tests and Node panel tests** pass. Additional regressions ensure
+that delayed receiver copies cannot restart a finished pulse or motion state.
+Active timers continue to extend.
 
 0.1.6: **62 Python tests and Node panel tests** pass. Native tests filtered a copy
 delayed by 1.867 seconds with a 2.5-second window; a delayed open copy left the contact
