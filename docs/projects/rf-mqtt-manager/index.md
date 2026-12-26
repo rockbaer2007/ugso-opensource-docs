@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Lokale Home-Assistant-Integration zum Anlernen von Funkcodes aus mehreren MQTT-Quellen.
-Stand 0.1.4, für HA 2026.12 oder neuer; keine Sendefunktion.
+Stand 0.1.5, für HA 2026.12 oder neuer; keine Sendefunktion.
 
 **Getestet mit Sonoff RF Bridge 433 mit Tasmota-Firmware.**
 
@@ -109,6 +109,32 @@ gelöscht oder umgewandelt; alle bisherigen IDs bleiben erhalten. Nur ein weiter
 Kontakt mit überlappenden Codes derselben Quelle und desselben Topics wird abgewiesen.
 Automationen bei Bedarf selbst auf die neue Kontaktentität umstellen.
 
+## Über mehrere Quellen empfangen ab 0.1.5
+
+Im Geräteeditor **Über mehrere Quellen empfangen** aktivieren. Dann die zusätzlichen
+Quellen ausdrücklich anhaken und je Quelle ein **konkretes Geräte-Topic** eintragen.
+Die Codes müssen denselben physischen Sender bezeichnen. Die Option gilt für Taster,
+Bewegungsmelder und Öffnungskontakte; Namen, Geräte-UUID und Entitäts-IDs bleiben erhalten.
+
+Standardmäßig bleibt jedes Gerät an seine ursprüngliche Quelle gebunden. Neue Quellen
+werden nie automatisch als zusätzliche Empfänger übernommen. Die Hauptquelle besitzt
+weiterhin die HA-Entitäten und muss geladen bleiben, auch wenn gerade eine Zusatzquelle empfängt.
+Ein anderes Topic oder eine nicht gewählte Quelle darf das Gerät nicht auslösen.
+
+Gleiche Codes von verschiedenen ausgewählten Empfängern werden innerhalb von **0,5 Sekunden**
+als doppelte Empfangsmeldung erkannt. Taster-Ereignisse lösen dadurch nur einmal aus,
+auch bei Ereignis-Entprellung 0. Impuls und Bewegung verlängern sich weiterhin bis zur
+letzten passenden Meldung. Bei Kontakten werden solche Kopien nicht erneut angewendet;
+eine verzögerte Offen-Kopie setzt einen inzwischen geschlossenen Kontakt innerhalb
+dieses Fensters nicht wieder auf offen.
+
+Die Grenze verwendet die Empfangszeit, nicht den Sekunden-Zeitstempel des Senders.
+Neue gleiche Betätigungen desselben Empfängers folgen der normalen Geräte-Entprellung.
+Sehr schnelle gleiche Betätigungen über wechselnde Empfänger innerhalb von 0,5 s können
+zusammenfallen. Später eintreffende Kopien außerhalb des Fensters sind nicht sicher
+von einer neuen Betätigung unterscheidbar. Das Abschalten der Option entfernt nur die
+Zusatzzuordnung, keine Geräte oder Entitäten.
+
 ## Grenzen
 
 Diese Version behandelt Codes als Taster, optionale Bewegung und Öffnungskontakte.
@@ -120,6 +146,12 @@ Galerie und Geräte werden über HA Store gesichert und sind Teil einer Konfigur
 Keine eigenen Anmeldedaten, externen Bildabrufe oder Drittanbieter-Skripte.
 
 ## Entwicklung
+
+0.1.5: **53 Python-Tests und Node-Paneltests** erfolgreich. Zwei isolierte MQTT-Quellen
+am selben Gerät nativ geprüft: doppelte Empfangsmeldung erkannt, Kontakt über den
+zweiten Empfänger geöffnet und über den ersten geschlossen. Auswahl und Kontaktzustand
+beim Neuladen erhalten. Bestehende Geräte bleiben ohne ausdrückliche Auswahl getrennt.
+Keine RF-Aussendungen; eigene Testobjekte anschließend bereinigt. [Prüfbericht](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.4: **44 Python-Tests und zusätzliche UI-Regressionstests** erfolgreich. Checkboxen,
 Zuordnungsdialog, Offen/Geschlossen, Tür/Fenster, unbekannter Anfangszustand und

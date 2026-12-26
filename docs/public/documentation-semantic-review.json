@@ -15,9 +15,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.4 reviewed against implementation and native .197 tests: learning checkboxes, stable deduplication, explicit open/closed mapping, door/window class, independent latched contact, restore on test-source reload and retained replay isolation. Five original devices, image data and all 17 IDs unchanged after cleanup. 44 Python tests and Node panel tests pass.",
-      "source_sha256": "e1a7ecd0fb8e170a2822564d729be3589b46b3a4f2ccffc1039093638d67eaa0",
-      "target_sha256": "b850e976baeac65887c2c1ee19d3e410a18437420b0d00ecbf63937d71b4a986"
+      "revalidation_note": "0.1.5 reviewed against implementation and native tests: explicit additional receivers, 0.5-second cross-source duplicate filtering, contact open/closed through separate receivers, saved selection and contact restore on reload. Current five devices, two images and all 15 IDs unchanged after cleanup. 53 Python tests and Node panel tests pass.",
+      "source_sha256": "0af6317bbcfa45a140f399357fcee0ba39998c71106ed98e22daa6374b7b7a4d",
+      "target_sha256": "7c9fe88aa7dfbb53e049de01fd7b4005b4e648544809cabb4e0bdd8adff0cd47"
     },
     {
       "source": "projects/rf-mqtt-manager/index.md",
@@ -26,9 +26,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.4 reviewed against implementation and native .197 tests: learning checkboxes, stable deduplication, explicit open/closed mapping, door/window class, independent latched contact, restore on test-source reload and retained replay isolation. Five original devices, image data and all 17 IDs unchanged after cleanup. 44 Python tests and Node panel tests pass.",
-      "source_sha256": "e1a7ecd0fb8e170a2822564d729be3589b46b3a4f2ccffc1039093638d67eaa0",
-      "target_sha256": "bcee07fdab067b5e4f810dd152674c41722fad5f041e9cf3d6b2e313b2d73e1a"
+      "revalidation_note": "0.1.5 reviewed against implementation and native tests: explicit additional receivers, 0.5-second cross-source duplicate filtering, contact open/closed through separate receivers, saved selection and contact restore on reload. Current five devices, two images and all 15 IDs unchanged after cleanup. 53 Python tests and Node panel tests pass.",
+      "source_sha256": "0af6317bbcfa45a140f399357fcee0ba39998c71106ed98e22daa6374b7b7a4d",
+      "target_sha256": "94dc8ee44a6772d3bf3b6b0ed393d0e2a014b1d1a94b02d024e03fba73becbf4"
     },
     {
       "source": "projects/3d-printer-card/index.md",

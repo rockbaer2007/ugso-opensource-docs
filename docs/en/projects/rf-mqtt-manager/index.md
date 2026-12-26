@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Local Home Assistant integration for learning RF codes from several MQTT sources.
-Version **0.1.4**, Home Assistant **2026.12 or newer**. Receive only.
+Version **0.1.5**, Home Assistant **2026.12 or newer**. Receive only.
 
 **Tested with a Sonoff RF Bridge 433 running Tasmota firmware.**
 
@@ -21,7 +21,7 @@ Version **0.1.4**, Home Assistant **2026.12 or newer**. Receive only.
 - Up to 20 independent MQTT sources with configurable topic, code path and optional timestamp path. Example: `tele/rf_bridge/RESULT`, `RfReceived.Data`, `Time`.
 - Add sources from the administrator sidebar panel **RF MQTT Manager**. Each source has its own native HA configuration entry; all use the existing HA MQTT connection.
 - Learn for 60 seconds; at most 100 recent messages held temporarily in memory. Assign codes explicitly to a device. Several codes may belong to one device.
-- Source, actual topic and code identify a reception. Identical codes from different sources remain separate.
+- Source, actual topic and code identify a reception. Identical codes from different sources remain separate by default; additional receivers require explicit selection.
 - Three native entities per button device: pulse binary sensor, button-press event and image.
 - Default pulse: 0.5 seconds after the last matching packet. Repeated packets restart the timer.
 - Optional separate motion binary sensor with `device_class: motion`. Enable it in the device editor. Default reset after 10 seconds without a matching packet; configurable from 0.5 to 3600 seconds. Motion and pulse have independent timers.
@@ -88,6 +88,28 @@ Existing individual devices may continue using the same codes. They are neither
 deleted nor converted, preserving all old IDs. A second contact with overlapping
 codes from the same source/topic is rejected. Reassign automations explicitly if wanted.
 
+## Receive through multiple sources in 0.1.5
+
+Enable **Über mehrere Quellen empfangen** in the device editor. Explicitly tick each
+additional source and provide its **actual device topic**. Codes must refer to the same
+physical transmitter. This works for buttons, motion detectors and open/closed contacts,
+preserving the name, device UUID and entity IDs.
+
+The option is off by default. Newly configured sources never join automatically. The
+primary source still owns the HA entities and must remain loaded even when an additional
+receiver provides packets. Unselected sources and different topics cannot trigger the device.
+
+The same code from different selected receivers within **0.5 seconds** is treated as a
+duplicate reception. Button events fire once, even with event debounce set to zero.
+Pulse and motion still extend until the last matching packet. Contacts do not reapply
+these copies: a delayed open copy cannot reopen an already closed contact within this window.
+
+The window uses reception time, not the transmitter’s second-resolution timestamp.
+New presses from the same receiver follow normal device debounce. Very fast identical
+presses through alternating receivers within 0.5 s may be grouped; later copies outside
+the window cannot reliably be distinguished from a new press. Turning the option off
+only removes additional receiver bindings, never devices or entities.
+
 ## Limits and troubleshooting
 
 Version 0.1.4 supports buttons, optional motion and open/closed contacts.
@@ -102,6 +124,12 @@ HA MQTT listener. Retained packets are intentionally ignored. The panel requires
 an administrator account; the HA log provides integration errors.
 
 ## Validation and development
+
+0.1.5: **53 Python tests and Node panel tests** pass. Native tests used two isolated
+MQTT sources for one device: duplicate reception was detected, and the contact opened
+through the second receiver and closed through the first. Selection and contact state
+survived reloading. Existing devices stay separate unless explicitly configured.
+No RF transmissions; temporary test objects were removed. [Validation](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.4: **44 Python tests and additional panel regression tests** pass. Native checks
 on HA Core 2026.12.3 cover checkboxes, assignment dialog, open/closed state, door/window

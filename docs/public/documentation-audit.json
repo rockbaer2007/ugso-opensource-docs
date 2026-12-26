@@ -12057,12 +12057,13 @@
         "de": {
           "path": "projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "e1a7ecd0fb8e170a2822564d729be3589b46b3a4f2ccffc1039093638d67eaa0",
-          "words": 1111,
-          "headings": 6,
+          "sha256": "0af6317bbcfa45a140f399357fcee0ba39998c71106ed98e22daa6374b7b7a4d",
+          "words": 1401,
+          "headings": 7,
           "examples": 1,
           "versions": [
             "0.1.4",
+            "0.1.5",
             "2026.12.3"
           ],
           "unresolved_local_references": []
@@ -12070,12 +12071,13 @@
         "en": {
           "path": "en/projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "b850e976baeac65887c2c1ee19d3e410a18437420b0d00ecbf63937d71b4a986",
-          "words": 1134,
-          "headings": 7,
+          "sha256": "7c9fe88aa7dfbb53e049de01fd7b4005b4e648544809cabb4e0bdd8adff0cd47",
+          "words": 1426,
+          "headings": 8,
           "examples": 1,
           "versions": [
             "0.1.4",
+            "0.1.5",
             "2026.12.3"
           ],
           "unresolved_local_references": [],
@@ -12095,12 +12097,13 @@
         "fr": {
           "path": "fr/projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "bcee07fdab067b5e4f810dd152674c41722fad5f041e9cf3d6b2e313b2d73e1a",
-          "words": 1280,
-          "headings": 7,
+          "sha256": "94dc8ee44a6772d3bf3b6b0ed393d0e2a014b1d1a94b02d024e03fba73becbf4",
+          "words": 1623,
+          "headings": 8,
           "examples": 1,
           "versions": [
             "0.1.4",
+            "0.1.5",
             "2026.12.3"
           ],
           "unresolved_local_references": [],

@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Intégration locale Home Assistant pour apprendre des codes radio provenant de
-plusieurs sources MQTT. Version **0.1.4**, Home Assistant **2026.12 ou ultérieur**.
+plusieurs sources MQTT. Version **0.1.5**, Home Assistant **2026.12 ou ultérieur**.
 Réception uniquement.
 
 **Testé avec une Sonoff RF Bridge 433 équipée du firmware Tasmota.**
@@ -22,7 +22,7 @@ Réception uniquement.
 - Jusqu’à 20 sources MQTT indépendantes avec sujet, chemin du code et chemin facultatif de l’horodatage configurables. Exemple : `tele/rf_bridge/RESULT`, `RfReceived.Data`, `Time`.
 - Ajouter les sources dans le panneau administrateur **RF MQTT Manager** du menu latéral. Chaque source possède sa propre entrée de configuration HA ; toutes utilisent la connexion MQTT existante de HA.
 - Apprentissage pendant 60 secondes ; au maximum 100 messages récents conservés temporairement en mémoire. Affectation explicite des codes à un appareil ; plusieurs codes peuvent correspondre au même appareil.
-- La source, le sujet concret et le code identifient la réception. Des codes identiques provenant de sources différentes restent séparés.
+- La source, le sujet concret et le code identifient la réception. Les codes identiques de sources différentes restent séparés par défaut ; les récepteurs supplémentaires doivent être sélectionnés explicitement.
 - Trois entités natives par appareil de type bouton : capteur binaire d’impulsion, événement d’appui et image.
 - Impulsion par défaut : 0,5 seconde après le dernier paquet correspondant. Chaque nouveau paquet relance le délai.
 - Capteur binaire de mouvement séparé en option, avec `device_class: motion`. L’activer dans l’éditeur de l’appareil. Retour au repos après 10 secondes sans paquet correspondant, réglable de 0,5 à 3600 secondes. Les temporisations de mouvement et d’impulsion sont indépendantes.
@@ -92,6 +92,31 @@ ni supprimés ni convertis ; leurs identifiants restent inchangés. Un second co
 utilisant des codes communs de la même source et du même sujet est refusé. Réaffecter
 explicitement les automatisations si nécessaire.
 
+## Réception par plusieurs sources depuis 0.1.5
+
+Activer **Über mehrere Quellen empfangen** dans l’éditeur de l’appareil. Cocher
+explicitement les sources supplémentaires et indiquer le **sujet concret de l’appareil**
+pour chacune. Les codes doivent désigner le même émetteur physique. Cette option couvre
+les boutons, détecteurs de mouvement et contacts ouvert/fermé, en conservant le nom,
+l’UUID de l’appareil et les identifiants d’entités.
+
+L’option est désactivée par défaut. Les nouvelles sources ne sont jamais ajoutées
+automatiquement. La source principale possède toujours les entités HA et doit rester
+chargée, même lorsqu’un récepteur supplémentaire fournit les paquets. Une source non
+sélectionnée ou un autre sujet ne peut pas déclencher l’appareil.
+
+Un code identique reçu par différents récepteurs sélectionnés dans un délai de
+**0,5 seconde** est traité comme une réception en double. L’événement d’appui ne se
+produit qu’une fois, même avec un anti-rebond d’événement nul. Impulsion et mouvement
+sont prolongés jusqu’au dernier paquet correspondant. Les contacts n’appliquent pas
+ces copies : une copie d’ouverture retardée ne rouvre pas un contact déjà fermé dans ce délai.
+
+Le délai utilise l’heure de réception, pas l’horodatage de l’émetteur à la seconde.
+Les nouveaux appuis du même récepteur suivent l’anti-rebond habituel. Des appuis identiques
+très rapides via des récepteurs alternés dans les 0,5 s peuvent être regroupés ; au-delà,
+une copie tardive ne peut pas être distinguée avec certitude d’un nouvel appui. Désactiver
+l’option retire uniquement les récepteurs supplémentaires, sans supprimer d’appareil ni d’entité.
+
 ## Limites et dépannage
 
 La version 0.1.4 traite les boutons, le mouvement facultatif et les contacts ouvert/fermé.
@@ -107,6 +132,12 @@ l’écouteur MQTT de HA. Les messages conservés sont volontairement ignorés. 
 panneau nécessite un compte administrateur ; consulter les erreurs dans le journal HA.
 
 ## Validation et développement
+
+0.1.5 : **53 tests Python et les tests Node du panneau** réussis. Deux sources MQTT
+isolées ont été testées avec un même appareil : réception en double reconnue,
+contact ouvert par le second récepteur et fermé par le premier. Sélection et état
+conservés après rechargement. Les appareils existants restent séparés sans sélection explicite.
+Aucune émission RF ; objets temporaires supprimés. [Validation](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.4 : **44 tests Python et des tests de régression du panneau** réussis. Vérification
 native sur HA Core 2026.12.3 : cases à cocher, dialogue d’attribution, ouvert/fermé,
