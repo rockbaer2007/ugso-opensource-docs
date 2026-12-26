@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Local Home Assistant integration for learning RF codes from several MQTT sources.
-Version **0.1.5**, Home Assistant **2026.12 or newer**. Receive only.
+Version **0.1.6**, Home Assistant **2026.12 or newer**. Receive only.
 
 **Tested with a Sonoff RF Bridge 433 running Tasmota firmware.**
 
@@ -20,7 +20,7 @@ Version **0.1.5**, Home Assistant **2026.12 or newer**. Receive only.
 
 - Up to 20 independent MQTT sources with configurable topic, code path and optional timestamp path. Example: `tele/rf_bridge/RESULT`, `RfReceived.Data`, `Time`.
 - Add sources from the administrator sidebar panel **RF MQTT Manager**. Each source has its own native HA configuration entry; all use the existing HA MQTT connection.
-- Learn for 60 seconds; at most 100 recent messages held temporarily in memory. Assign codes explicitly to a device. Several codes may belong to one device.
+- Learning duration per source: 1–600 seconds (default 60). Manual mode runs until stopped, at most 10 minutes; remaining time is displayed. Off after restart. At most 100 recent messages in memory. Assign codes explicitly; several codes may belong to one device.
 - Source, actual topic and code identify a reception. Identical codes from different sources remain separate by default; additional receivers require explicit selection.
 - Three native entities per button device: pulse binary sensor, button-press event and image.
 - Default pulse: 0.5 seconds after the last matching packet. Repeated packets restart the timer.
@@ -99,20 +99,23 @@ The option is off by default. Newly configured sources never join automatically.
 primary source still owns the HA entities and must remain loaded even when an additional
 receiver provides packets. Unselected sources and different topics cannot trigger the device.
 
-The same code from different selected receivers within **0.5 seconds** is treated as a
+The **duplicate window** is adjustable per device from **0 to 10 seconds**. Missing
+settings retain the 0.5-second default; 0 disables the filter. For receivers delayed
+by 1–1.8 seconds, **2.5 seconds** is a useful starting point.
+The same code from different selected receivers within that window is treated as a
 duplicate reception. Button events fire once, even with event debounce set to zero.
 Pulse and motion still extend until the last matching packet. Contacts do not reapply
 these copies: a delayed open copy cannot reopen an already closed contact within this window.
 
 The window uses reception time, not the transmitter’s second-resolution timestamp.
 New presses from the same receiver follow normal device debounce. Very fast identical
-presses through alternating receivers within 0.5 s may be grouped; later copies outside
+presses through alternating receivers within the configured window may be grouped; later copies outside
 the window cannot reliably be distinguished from a new press. Turning the option off
 only removes additional receiver bindings, never devices or entities.
 
 ## Limits and troubleshooting
 
-Version 0.1.4 supports buttons, optional motion and open/closed contacts.
+This version supports buttons, optional motion and open/closed contacts.
 Tamper states, RF protocol decoding and RF transmission are not included. Lost
 radio packets cannot be reconstructed. Differently compressed or cropped images
 can have different hashes despite looking similar.
@@ -124,6 +127,12 @@ HA MQTT listener. Retained packets are intentionally ignored. The panel requires
 an administrator account; the HA log provides integration errors.
 
 ## Validation and development
+
+0.1.6: **62 Python tests and Node panel tests** pass. Native tests filtered a copy
+delayed by 1.867 seconds with a 2.5-second window; a delayed open copy left the contact
+closed. Short learning duration expired automatically; manual start showed 600 seconds
+remaining and could be stopped. The 10-minute boundary is additionally covered by
+a controlled-clock unit test. [Validation](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.5: **53 Python tests and Node panel tests** pass. Native tests used two isolated
 MQTT sources for one device: duplicate reception was detected, and the contact opened

@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Intégration locale Home Assistant pour apprendre des codes radio provenant de
-plusieurs sources MQTT. Version **0.1.5**, Home Assistant **2026.12 ou ultérieur**.
+plusieurs sources MQTT. Version **0.1.6**, Home Assistant **2026.12 ou ultérieur**.
 Réception uniquement.
 
 **Testé avec une Sonoff RF Bridge 433 équipée du firmware Tasmota.**
@@ -21,7 +21,7 @@ Réception uniquement.
 
 - Jusqu’à 20 sources MQTT indépendantes avec sujet, chemin du code et chemin facultatif de l’horodatage configurables. Exemple : `tele/rf_bridge/RESULT`, `RfReceived.Data`, `Time`.
 - Ajouter les sources dans le panneau administrateur **RF MQTT Manager** du menu latéral. Chaque source possède sa propre entrée de configuration HA ; toutes utilisent la connexion MQTT existante de HA.
-- Apprentissage pendant 60 secondes ; au maximum 100 messages récents conservés temporairement en mémoire. Affectation explicite des codes à un appareil ; plusieurs codes peuvent correspondre au même appareil.
+- Durée d’apprentissage par source : 1–600 secondes (60 par défaut). Le mode manuel fonctionne jusqu’à l’arrêt, au maximum 10 minutes ; le temps restant est affiché. Désactivé après redémarrage. Au maximum 100 messages en mémoire. Affectation explicite des codes ; plusieurs codes par appareil possibles.
 - La source, le sujet concret et le code identifient la réception. Les codes identiques de sources différentes restent séparés par défaut ; les récepteurs supplémentaires doivent être sélectionnés explicitement.
 - Trois entités natives par appareil de type bouton : capteur binaire d’impulsion, événement d’appui et image.
 - Impulsion par défaut : 0,5 seconde après le dernier paquet correspondant. Chaque nouveau paquet relance le délai.
@@ -105,21 +105,24 @@ automatiquement. La source principale possède toujours les entités HA et doit 
 chargée, même lorsqu’un récepteur supplémentaire fournit les paquets. Une source non
 sélectionnée ou un autre sujet ne peut pas déclencher l’appareil.
 
-Un code identique reçu par différents récepteurs sélectionnés dans un délai de
-**0,5 seconde** est traité comme une réception en double. L’événement d’appui ne se
+La **fenêtre de dédoublonnage** est réglable par appareil de **0 à 10 secondes**.
+Sans valeur enregistrée, le défaut reste 0,5 seconde ; 0 désactive le filtre.
+Pour un retard de 1–1,8 seconde entre récepteurs, **2,5 secondes** est un point de départ utile.
+Un code identique reçu par différents récepteurs sélectionnés dans cette fenêtre
+est traité comme une réception en double. L’événement d’appui ne se
 produit qu’une fois, même avec un anti-rebond d’événement nul. Impulsion et mouvement
 sont prolongés jusqu’au dernier paquet correspondant. Les contacts n’appliquent pas
 ces copies : une copie d’ouverture retardée ne rouvre pas un contact déjà fermé dans ce délai.
 
 Le délai utilise l’heure de réception, pas l’horodatage de l’émetteur à la seconde.
 Les nouveaux appuis du même récepteur suivent l’anti-rebond habituel. Des appuis identiques
-très rapides via des récepteurs alternés dans les 0,5 s peuvent être regroupés ; au-delà,
+très rapides via des récepteurs alternés dans la fenêtre configurée peuvent être regroupés ; au-delà,
 une copie tardive ne peut pas être distinguée avec certitude d’un nouvel appui. Désactiver
 l’option retire uniquement les récepteurs supplémentaires, sans supprimer d’appareil ni d’entité.
 
 ## Limites et dépannage
 
-La version 0.1.4 traite les boutons, le mouvement facultatif et les contacts ouvert/fermé.
+Cette version traite les boutons, le mouvement facultatif et les contacts ouvert/fermé.
 Les états de sabotage, le décodage des protocoles radio
 et l’émission radio ne sont pas inclus. Un paquet perdu ne peut pas être reconstitué.
 Des images recadrées ou compressées différemment peuvent avoir des empreintes
@@ -132,6 +135,12 @@ l’écouteur MQTT de HA. Les messages conservés sont volontairement ignorés. 
 panneau nécessite un compte administrateur ; consulter les erreurs dans le journal HA.
 
 ## Validation et développement
+
+0.1.6 : **62 tests Python et les tests Node du panneau** réussis. Une copie retardée
+de 1,867 seconde a été filtrée avec une fenêtre de 2,5 secondes ; une copie d’ouverture
+retardée a laissé le contact fermé. Arrêt automatique d’un apprentissage court et
+mode manuel avec 600 secondes restantes puis arrêt vérifiés. La limite de 10 minutes
+est aussi testée avec une horloge contrôlée. [Validation](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.5 : **53 tests Python et les tests Node du panneau** réussis. Deux sources MQTT
 isolées ont été testées avec un même appareil : réception en double reconnue,

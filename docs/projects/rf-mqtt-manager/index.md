@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.6
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.5
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Lokale Home-Assistant-Integration zum Anlernen von Funkcodes aus mehreren MQTT-Quellen.
-Stand 0.1.5, für HA 2026.12 oder neuer; keine Sendefunktion.
+Stand 0.1.6, für HA 2026.12 oder neuer; keine Sendefunktion.
 
 **Getestet mit Sonoff RF Bridge 433 mit Tasmota-Firmware.**
 
@@ -22,7 +22,9 @@ Stand 0.1.5, für HA 2026.12 oder neuer; keine Sendefunktion.
 - Weitere Quellen über **Quelle hinzufügen**, nicht durch Kopieren einer Integration.
   Technisch erhält jede Quelle einen eigenen nativen HA-Konfigurationseintrag.
 - Eigenes Administrator-Panel **RF MQTT Manager** in der Seitenleiste.
-- Anlernen für 60 Sekunden; höchstens 100 temporäre Empfangseinträge im Speicher.
+- Anlernzeit je Quelle einstellbar von 1 bis 600 Sekunden (Standard 60). „Manuell ein“
+  läuft bis zum Stoppen, höchstens 10 Minuten. Restzeit sichtbar; nach Neustart aus.
+  Höchstens 100 temporäre Empfangseinträge im Speicher.
 - Gerätezuteilung nach Quelle, konkretem Topic und Code. Mehrere Codes können
   denselben Taster auslösen. Keine automatische Übernahme unbekannter Codes.
 - Pro Taster drei native Entitäten: Impuls-Binärsensor, Tastendruck-Ereignis und Bild.
@@ -84,7 +86,7 @@ ein Administratorkonto erforderlich. Fehler stehen im HA-Systemprotokoll.
 
 ## Öffnungs-/Schließkontakte ab 0.1.4
 
-1. Bei der passenden Quelle **60 s anlernen** starten und den Kontakt öffnen und schließen.
+1. Bei der passenden Quelle Anlernen starten (Dauer unter **Bearbeiten** einstellbar) und den Kontakt öffnen und schließen.
 2. Die Checkboxen vor den beiden unterschiedlichen Codes markieren. Wiederholungen
    erscheinen je Quelle, Topic und Code nur einmal; die Auswahl bleibt beim Aktualisieren erhalten.
 3. **Auswahl übernehmen** öffnet die Zuordnung: **Code für OFFEN**, **Code für GESCHLOSSEN**,
@@ -121,7 +123,10 @@ werden nie automatisch als zusätzliche Empfänger übernommen. Die Hauptquelle 
 weiterhin die HA-Entitäten und muss geladen bleiben, auch wenn gerade eine Zusatzquelle empfängt.
 Ein anderes Topic oder eine nicht gewählte Quelle darf das Gerät nicht auslösen.
 
-Gleiche Codes von verschiedenen ausgewählten Empfängern werden innerhalb von **0,5 Sekunden**
+Das **Dublettenfenster** ist pro Gerät von **0 bis 10 Sekunden** einstellbar. Ohne
+gespeicherten Wert gelten weiterhin 0,5 Sekunden; 0 deaktiviert den Filter.
+Bei um 1–1,8 Sekunden verzögerten Bridges sind beispielsweise **2,5 Sekunden** sinnvoll.
+Gleiche Codes von verschiedenen ausgewählten Empfängern werden innerhalb dieses Fensters
 als doppelte Empfangsmeldung erkannt. Taster-Ereignisse lösen dadurch nur einmal aus,
 auch bei Ereignis-Entprellung 0. Impuls und Bewegung verlängern sich weiterhin bis zur
 letzten passenden Meldung. Bei Kontakten werden solche Kopien nicht erneut angewendet;
@@ -130,7 +135,7 @@ dieses Fensters nicht wieder auf offen.
 
 Die Grenze verwendet die Empfangszeit, nicht den Sekunden-Zeitstempel des Senders.
 Neue gleiche Betätigungen desselben Empfängers folgen der normalen Geräte-Entprellung.
-Sehr schnelle gleiche Betätigungen über wechselnde Empfänger innerhalb von 0,5 s können
+Sehr schnelle gleiche Betätigungen über wechselnde Empfänger innerhalb des eingestellten Fensters können
 zusammenfallen. Später eintreffende Kopien außerhalb des Fensters sind nicht sicher
 von einer neuen Betätigung unterscheidbar. Das Abschalten der Option entfernt nur die
 Zusatzzuordnung, keine Geräte oder Entitäten.
@@ -146,6 +151,12 @@ Galerie und Geräte werden über HA Store gesichert und sind Teil einer Konfigur
 Keine eigenen Anmeldedaten, externen Bildabrufe oder Drittanbieter-Skripte.
 
 ## Entwicklung
+
+0.1.6: **62 Python-Tests und Node-Paneltests** erfolgreich. Nativ: 1,867 Sekunden
+versetzte Empfangskopie bei 2,5-Sekunden-Fenster gefiltert, Kontakt blieb nach einer
+verspäteten Öffnungskopie geschlossen. Kurze Anlernzeit automatisch beendet;
+manueller Start mit 600 Sekunden Restzeit und Stopp geprüft. Die 10-Minuten-Grenze
+ist zusätzlich mit kontrollierter Testuhr geprüft. [Prüfbericht](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 0.1.5: **53 Python-Tests und Node-Paneltests** erfolgreich. Zwei isolierte MQTT-Quellen
 am selben Gerät nativ geprüft: doppelte Empfangsmeldung erkannt, Kontakt über den

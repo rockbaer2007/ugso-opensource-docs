@@ -15,9 +15,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.5 reviewed against implementation and native tests: explicit additional receivers, 0.5-second cross-source duplicate filtering, contact open/closed through separate receivers, saved selection and contact restore on reload. Current five devices, two images and all 15 IDs unchanged after cleanup. 53 Python tests and Node panel tests pass.",
-      "source_sha256": "0af6317bbcfa45a140f399357fcee0ba39998c71106ed98e22daa6374b7b7a4d",
-      "target_sha256": "7c9fe88aa7dfbb53e049de01fd7b4005b4e648544809cabb4e0bdd8adff0cd47"
+      "revalidation_note": "0.1.6 reviewed against implementation and native tests: configurable 0-10 second duplicate window, 1.867-second replica filtered at 2.5 seconds, delayed open copy suppressed after close, saved 1-600 second learning duration, manual start/stop and remaining time. Full 600-second boundary covered with a controlled test clock. 62 Python tests and Node panel tests pass; existing IDs preserved.",
+      "source_sha256": "567fd1606fe2ee3b6c90dbc4716e2db8179f0681a3ee1d34f700d478bf5f8540",
+      "target_sha256": "552c5c6a3f07af9a608dd5bbe561f582d7beba048ffbad9cec7eea92f9bd454b"
     },
     {
       "source": "projects/rf-mqtt-manager/index.md",
@@ -26,9 +26,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "revalidation_note": "0.1.5 reviewed against implementation and native tests: explicit additional receivers, 0.5-second cross-source duplicate filtering, contact open/closed through separate receivers, saved selection and contact restore on reload. Current five devices, two images and all 15 IDs unchanged after cleanup. 53 Python tests and Node panel tests pass.",
-      "source_sha256": "0af6317bbcfa45a140f399357fcee0ba39998c71106ed98e22daa6374b7b7a4d",
-      "target_sha256": "94dc8ee44a6772d3bf3b6b0ed393d0e2a014b1d1a94b02d024e03fba73becbf4"
+      "revalidation_note": "0.1.6 reviewed against implementation and native tests: configurable 0-10 second duplicate window, 1.867-second replica filtered at 2.5 seconds, delayed open copy suppressed after close, saved 1-600 second learning duration, manual start/stop and remaining time. Full 600-second boundary covered with a controlled test clock. 62 Python tests and Node panel tests pass; existing IDs preserved.",
+      "source_sha256": "567fd1606fe2ee3b6c90dbc4716e2db8179f0681a3ee1d34f700d478bf5f8540",
+      "target_sha256": "76b22be59bc2786e1eba23fcdb6b1faad0beed48ee19c897b2b1924ae595a1cd"
     },
     {
       "source": "projects/3d-printer-card/index.md",
