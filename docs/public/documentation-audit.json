@@ -12057,9 +12057,9 @@
         "de": {
           "path": "projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "3648b2b46c2d8ee5f5dfb1b2e7da69535427ad65e34ff1cc46d9c067d0295fe3",
-          "words": 1567,
-          "headings": 7,
+          "sha256": "1204c570961999bb7ba1c5e03687c50a0fa67e5f12d1fd0ba683a64c498bc6df",
+          "words": 1744,
+          "headings": 11,
           "examples": 1,
           "versions": [
             "0.1.4",
@@ -12073,9 +12073,9 @@
         "en": {
           "path": "en/projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "fa9c5817be24dae0f497afe2099762f09210dba3c54ca55a8276ed4f6a8db835",
-          "words": 1599,
-          "headings": 8,
+          "sha256": "92de703f9f6aecf5aa98e1f6e59c2461ac72e4c079097bff10b94456cdb30593",
+          "words": 1790,
+          "headings": 12,
           "examples": 1,
           "versions": [
             "0.1.4",
@@ -12101,9 +12101,9 @@
         "fr": {
           "path": "fr/projects/rf-mqtt-manager/index.md",
           "status": "content-present",
-          "sha256": "b6eef4a0890d98d80198be89a1138861d36295ff12aec1305d625f6f9e3aa0ad",
-          "words": 1811,
-          "headings": 8,
+          "sha256": "993efe15bbc3a381491ee1f00c87ecd1dbc37b88fcc9e672af95cfd57e49de89",
+          "words": 2021,
+          "headings": 12,
           "examples": 1,
           "versions": [
             "0.1.4",

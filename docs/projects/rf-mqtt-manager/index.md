@@ -45,6 +45,35 @@ Stand 0.1.7, für HA 2026.12 oder neuer; keine Sendefunktion.
   MQTT-Entitäten oder Automationen. Bestehende Automationen separat umstellen,
   falls später ausdrücklich gewünscht.
 
+## Screenshots
+
+Die folgenden Screenshots wurden zur Veröffentlichung bereitgestellt und zeigen die
+deutsche Oberfläche von 0.1.7. Namen, Topics und Funkcodes gehören zur gezeigten
+Beispielkonfiguration; für die eigene Installation eigene Werte verwenden.
+Eine vorbereitete MQTT-Quelle bestätigt noch keinen Funkempfang.
+
+### MQTT-Quellen
+
+Vier angelegte Quellen mit getrennter Topic-Zuordnung, hier jeweils 120 Sekunden
+Anlernzeit, manuellem Start mit maximal 10 Minuten und Stopp.
+
+[![Vier MQTT-Quellen mit Anlernzeit und manuellem Start](/images/rf-mqtt-manager/mqtt-sources.png)](/images/rf-mqtt-manager/mqtt-sources.png)
+
+### Geräteübersicht
+
+Bewegungsmelder sowie Fenster- und Türkontakte mit Gerätebildern, Codes,
+Offen/Geschlossen-Zuordnung und ausdrücklich gewählten zusätzlichen Empfängern.
+
+[![Geräteübersicht mit Meldern, Kontakten und Mehrquellenempfang](/images/rf-mqtt-manager/devices.png)](/images/rf-mqtt-manager/devices.png)
+
+### Anlernen und Bildergalerie
+
+Bereich für Anlernauswahl und gemeinsame Übernahme (hier ohne Empfangseinträge)
+sowie wiederverwendbare Gerätebilder. Die Ansicht zeigt ausgeschaltetes Anlernen; verwendete Bilder sind
+gegen Löschen geschützt. Bilder anklicken, um sie in voller Größe zu öffnen.
+
+[![Anlernauswahl und zentrale Bildergalerie](/images/rf-mqtt-manager/learning-and-gallery.png)](/images/rf-mqtt-manager/learning-and-gallery.png)
+
 ## Installation
 
 Vorher HA sichern. `custom_components/ugso_rf_manager` nach
@@ -188,7 +217,7 @@ Quellentrennung, Retained-Nachrichten, Bilder und beständige IDs. Synthetische
 MQTT-Tests ergaben etwa 0,501 Sekunden je Impuls; zwei Meldungen im Abstand von
 2,361 Sekunden hielten Bewegung 12,362 Sekunden aktiv, bis 10,001 Sekunden nach
 der letzten Meldung. Temporäre Testobjekte wurden bereinigt, keine Geräte geschaltet.
-Private Codes, Topics, Fotos und Konfigurationssicherungen werden nicht veröffentlicht.
+Nicht zur Veröffentlichung freigegebene Codes, Topics, Fotos und Konfigurationssicherungen werden nicht veröffentlicht.
 
 ```sh
 python -m pip install Pillow voluptuous

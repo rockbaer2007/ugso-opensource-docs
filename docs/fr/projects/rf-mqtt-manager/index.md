@@ -33,6 +33,34 @@ Réception uniquement.
 - Entités image natives et authentifiées de HA ; aucun répertoire public de téléversement ni requête d’image externe.
 - Les identifiants basés sur UUID sont conservés lors des modifications. Les entités MQTT et automatisations existantes ne sont pas modifiées.
 
+## Captures d’écran
+
+Ces captures ont été fournies pour publication et montrent l’interface allemande
+de 0.1.7. Noms, sujets et codes radio appartiennent à la configuration illustrée ;
+utiliser ses propres valeurs. Une source MQTT préparée ne prouve pas la réception radio.
+
+### Sources MQTT
+
+Quatre sources configurées avec des sujets distincts, chacune affichant une durée
+d’apprentissage de 120 secondes, un démarrage manuel limité à 10 minutes et un arrêt.
+
+[![Quatre sources MQTT avec durée d’apprentissage et démarrage manuel](/images/rf-mqtt-manager/mqtt-sources.png)](/images/rf-mqtt-manager/mqtt-sources.png)
+
+### Vue des appareils
+
+Détecteurs de mouvement et contacts de fenêtre/porte avec images, codes,
+affectation ouvert/fermé et récepteurs supplémentaires explicitement sélectionnés.
+
+[![Vue des détecteurs, contacts et récepteurs multiples](/images/rf-mqtt-manager/devices.png)](/images/rf-mqtt-manager/devices.png)
+
+### Apprentissage et galerie d’images
+
+Zone de sélection d’apprentissage avec reprise groupée (sans entrée reçue ici) et images réutilisables.
+L’apprentissage est désactivé dans cette vue ; les images utilisées sont protégées
+contre la suppression. Cliquer sur une image pour l’ouvrir en taille réelle.
+
+[![Sélection d’apprentissage et galerie d’images partagée](/images/rf-mqtt-manager/learning-and-gallery.png)](/images/rf-mqtt-manager/learning-and-gallery.png)
+
 ## Installation et mises à jour
 
 Sauvegarder Home Assistant. Télécharger le ZIP de la version et copier son dossier
@@ -168,8 +196,8 @@ maintenu le mouvement pendant 12,362 secondes, jusqu’à 10,001 secondes après
 dernier paquet. Les objets temporaires ont été supprimés ; aucune commande émise.
 
 35 tests locaux déterministes réussis. Les interfaces HA sont simulées dans les
-tests unitaires ; les tests natifs complètent la vérification. Codes, sujets,
-photos et sauvegardes privés ne sont pas publiés.
+tests unitaires ; les tests natifs complètent la vérification. Les codes, sujets,
+photos et sauvegardes non explicitement autorisés pour publication ne sont pas publiés.
 
 ```sh
 python -m pip install Pillow voluptuous
