@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Intégration locale Home Assistant pour apprendre des codes radio provenant de
-plusieurs sources MQTT. Version **0.1.3**, Home Assistant **2026.12 ou ultérieur**.
+plusieurs sources MQTT. Version **0.1.4**, Home Assistant **2026.12 ou ultérieur**.
 Réception uniquement.
 
 **Testé avec une Sonoff RF Bridge 433 équipée du firmware Tasmota.**
@@ -23,7 +23,7 @@ Réception uniquement.
 - Ajouter les sources dans le panneau administrateur **RF MQTT Manager** du menu latéral. Chaque source possède sa propre entrée de configuration HA ; toutes utilisent la connexion MQTT existante de HA.
 - Apprentissage pendant 60 secondes ; au maximum 100 messages récents conservés temporairement en mémoire. Affectation explicite des codes à un appareil ; plusieurs codes peuvent correspondre au même appareil.
 - La source, le sujet concret et le code identifient la réception. Des codes identiques provenant de sources différentes restent séparés.
-- Trois entités natives par appareil : capteur binaire d’impulsion, événement d’appui et image.
+- Trois entités natives par appareil de type bouton : capteur binaire d’impulsion, événement d’appui et image.
 - Impulsion par défaut : 0,5 seconde après le dernier paquet correspondant. Chaque nouveau paquet relance le délai.
 - Capteur binaire de mouvement séparé en option, avec `device_class: motion`. L’activer dans l’éditeur de l’appareil. Retour au repos après 10 secondes sans paquet correspondant, réglable de 0,5 à 3600 secondes. Les temporisations de mouvement et d’impulsion sont indépendantes.
 - Anti-rebond des événements : 0,15 seconde de silence radio par défaut ; zéro produit un événement par paquet. Chaque paquet correspondant prolonge le mouvement, même lorsque l’anti-rebond regroupe les événements.
@@ -65,10 +65,37 @@ pour les appuis ou le capteur de mouvement dans les automatisations HA. Employer
 l’identifiant réellement attribué par HA. Les automatisations existantes ne sont
 pas réaffectées automatiquement. Aucune commande radio ou de pilotage n’est émise.
 
+## Contacts ouvert/fermé depuis 0.1.4
+
+1. Démarrer l’apprentissage sur la bonne source, puis ouvrir et fermer le contact.
+2. Cocher les deux codes distincts. Les répétitions apparaissent une seule fois par
+   source, sujet et code ; la sélection est conservée pendant l’actualisation automatique.
+3. Choisir **Auswahl übernehmen** (reprendre la sélection), attribuer **Code für OFFEN**
+   (ouvert) et **Code für GESCHLOSSEN** (fermé), un nom, le type porte/fenêtre et une image facultative de la galerie.
+4. Vérifier les deux attributions avec l’émetteur, puis enregistrer.
+
+Un code seul peut toujours créer un bouton. Les deux codes doivent appartenir à
+la même source et au même sujet concret. L’ordre de réception ne détermine pas
+leur sens : vérifier explicitement les codes d’ouverture et de fermeture.
+
+Le contact possède un capteur binaire natif unique de `device_class` porte/fenêtre :
+`on` signifie ouvert et `off` fermé. Aucun retour automatique au repos, ni entité
+d’impulsion ou d’appui supplémentaire pour ce contact. Son entité image native
+reste disponible comme fonction séparée. Avant la première réception, l’état est
+inconnu. Au redémarrage normal, HA restaure le dernier état connu si l’attribution
+des codes reste identique. Ce n’est pas une nouvelle lecture physique : les paquets
+perdus et les changements pendant l’arrêt de HA ne sont pas détectés. Modifier
+l’attribution ouvert/fermé remet l’état à inconnu jusqu’au prochain paquet.
+
+Les appareils individuels existants peuvent conserver les mêmes codes. Ils ne sont
+ni supprimés ni convertis ; leurs identifiants restent inchangés. Un second contact
+utilisant des codes communs de la même source et du même sujet est refusé. Réaffecter
+explicitement les automatisations si nécessaire.
+
 ## Limites et dépannage
 
-La version 0.1.3 traite les boutons et le mouvement facultatif. Les contacts de
-fenêtre à état persistant, les états de sabotage, le décodage des protocoles radio
+La version 0.1.4 traite les boutons, le mouvement facultatif et les contacts ouvert/fermé.
+Les états de sabotage, le décodage des protocoles radio
 et l’émission radio ne sont pas inclus. Un paquet perdu ne peut pas être reconstitué.
 Des images recadrées ou compressées différemment peuvent avoir des empreintes
 différentes malgré une apparence similaire.
@@ -80,6 +107,13 @@ l’écouteur MQTT de HA. Les messages conservés sont volontairement ignorés. 
 panneau nécessite un compte administrateur ; consulter les erreurs dans le journal HA.
 
 ## Validation et développement
+
+0.1.4 : **44 tests Python et des tests de régression du panneau** réussis. Vérification
+native sur HA Core 2026.12.3 : cases à cocher, dialogue d’attribution, ouvert/fermé,
+types porte/fenêtre, état initial inconnu et restauration lors du rechargement de la
+source de test. Source et contact temporaires supprimés ensuite. Les 17 identifiants
+existants et les données des appareils/images sont conservés. Une ancienne alerte de
+connexion disparaît après une connexion API réussie. [Rapport de validation](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 L’utilisateur a confirmé le test réel Sonoff/Tasmota. Des tests natifs sur HA Core
 2026.12.3 ont aussi vérifié l’isolation des sources, les messages conservés, les
@@ -96,6 +130,7 @@ photos et sauvegardes privés ne sont pas publiés.
 python -m pip install Pillow voluptuous
 python -m unittest discover -s tests -v
 node --check custom_components/ugso_rf_manager/panel.js
+node tests/panel.test.cjs
 python scripts/package.py
 ```
 

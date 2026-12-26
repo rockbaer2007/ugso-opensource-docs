@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Lokale Home-Assistant-Integration zum Anlernen von Funkcodes aus mehreren MQTT-Quellen.
-Stand 0.1.3, für HA 2026.12 oder neuer; keine Sendefunktion.
+Stand 0.1.4, für HA 2026.12 oder neuer; keine Sendefunktion.
 
 **Getestet mit Sonoff RF Bridge 433 mit Tasmota-Firmware.**
 
@@ -25,7 +25,7 @@ Stand 0.1.3, für HA 2026.12 oder neuer; keine Sendefunktion.
 - Anlernen für 60 Sekunden; höchstens 100 temporäre Empfangseinträge im Speicher.
 - Gerätezuteilung nach Quelle, konkretem Topic und Code. Mehrere Codes können
   denselben Taster auslösen. Keine automatische Übernahme unbekannter Codes.
-- Pro Gerät drei native Entitäten: Impuls-Binärsensor, Tastendruck-Ereignis und Bild.
+- Pro Taster drei native Entitäten: Impuls-Binärsensor, Tastendruck-Ereignis und Bild.
 - Standardimpuls 0,5 Sekunden, nach jedem passenden Paket neu gestartet.
 - Optionale Bewegungserkennung pro Gerät: eigener Binärsensor mit Geräteklasse
   `motion`. Standardmäßig 10 Sekunden bis frei nach der letzten Funkmeldung,
@@ -82,9 +82,36 @@ Bei fehlendem Empfang das genaue Topic und den JSON-Datenpfad mit dem MQTT-Liste
 in HA prüfen. Retained-Nachrichten werden absichtlich ignoriert. Für das Panel ist
 ein Administratorkonto erforderlich. Fehler stehen im HA-Systemprotokoll.
 
+## Öffnungs-/Schließkontakte ab 0.1.4
+
+1. Bei der passenden Quelle **60 s anlernen** starten und den Kontakt öffnen und schließen.
+2. Die Checkboxen vor den beiden unterschiedlichen Codes markieren. Wiederholungen
+   erscheinen je Quelle, Topic und Code nur einmal; die Auswahl bleibt beim Aktualisieren erhalten.
+3. **Auswahl übernehmen** öffnet die Zuordnung: **Code für OFFEN**, **Code für GESCHLOSSEN**,
+   Kontaktname, Kontaktart **Tür/Fenster** und optional ein vorhandenes Gerätebild.
+4. Zuordnung anhand des Senders kontrollieren und speichern.
+
+Ein Code lässt sich weiterhin einzeln als Taster übernehmen. Zwei Codes müssen
+derselben Quelle und demselben konkreten Topic entstammen. Die Empfangsreihenfolge
+bestimmt nicht verbindlich den Zustand: beide Zuordnungen sind ausdrücklich prüfbar.
+
+Der neue Kontakt besitzt eine gemeinsame native Binärsensor-Entität mit `device_class`
+Tür oder Fenster: `on` bedeutet offen, `off` geschlossen. Kein Rücksetztimer, keine
+zusätzlichen Impuls-/Tastendruck-Entitäten für diesen Kontakt. Die Bildentität bleibt
+als eigene Bildfunktion verfügbar. Bis zur ersten Meldung ist der Kontakt unbekannt.
+HA stellt bei einem normalen Neustart den letzten bekannten Zustand wieder her,
+sofern die Codezuordnung unverändert ist. Das ist keine neue physische Abfrage:
+Funkmeldungen während eines Ausfalls oder verlorene Meldungen können nicht erkannt werden.
+Geänderte Offen/Geschlossen-Zuordnungen setzen den Kontakt bis zur nächsten Meldung auf unbekannt.
+
+Vorhandene Einzelgeräte dürfen dieselben Codes weiterverwenden und werden nicht
+gelöscht oder umgewandelt; alle bisherigen IDs bleiben erhalten. Nur ein weiterer
+Kontakt mit überlappenden Codes derselben Quelle und desselben Topics wird abgewiesen.
+Automationen bei Bedarf selbst auf die neue Kontaktentität umstellen.
+
 ## Grenzen
 
-Diese Version behandelt Codes als Taster und optional als Bewegung. Zustandsbehaftete Fensterkontakte,
+Diese Version behandelt Codes als Taster, optionale Bewegung und Öffnungskontakte.
 Sabotagezustände, RF-Protokolldekodierung und RF-Senden sind nicht enthalten.
 Bei Paketverlust kann kein Tastendruck erfunden werden. Identische Bilder werden
 bytegenau erkannt; anders komprimierte oder zugeschnittene Bilder können verschieden sein.
@@ -93,6 +120,13 @@ Galerie und Geräte werden über HA Store gesichert und sind Teil einer Konfigur
 Keine eigenen Anmeldedaten, externen Bildabrufe oder Drittanbieter-Skripte.
 
 ## Entwicklung
+
+0.1.4: **44 Python-Tests und zusätzliche UI-Regressionstests** erfolgreich. Checkboxen,
+Zuordnungsdialog, Offen/Geschlossen, Tür/Fenster, unbekannter Anfangszustand und
+Wiederherstellung beim Neuladen der Testquelle auf HA Core 2026.12.3 geprüft.
+Testquelle und Testkontakt anschließend bereinigt. Alle 17 bisherigen Entitäts-IDs
+und die vorhandenen Geräte-/Bilddaten erhalten. Eine alte Verbindungswarnung wird
+nach erfolgreicher API-Verbindung zurückgenommen. [Prüfbericht](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 `python -m unittest discover -s tests -v`
 
@@ -112,6 +146,7 @@ Private Codes, Topics, Fotos und Konfigurationssicherungen werden nicht veröffe
 python -m pip install Pillow voluptuous
 python -m unittest discover -s tests -v
 node --check custom_components/ugso_rf_manager/panel.js
+node tests/panel.test.cjs
 python scripts/package.py
 ```
 

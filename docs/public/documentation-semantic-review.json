@@ -15,8 +15,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "source_sha256": "797dd5f2cc4f52bcc2f03885dad6c35624539995923fc6e10bd7f7b40946d61f",
-      "target_sha256": "f8142bba56a2dedb78d4213490c5b39e7089deb71396d31534e8b4a2b50e8a65"
+      "revalidation_note": "0.1.4 reviewed against implementation and native .197 tests: learning checkboxes, stable deduplication, explicit open/closed mapping, door/window class, independent latched contact, restore on test-source reload and retained replay isolation. Five original devices, image data and all 17 IDs unchanged after cleanup. 44 Python tests and Node panel tests pass.",
+      "source_sha256": "e1a7ecd0fb8e170a2822564d729be3589b46b3a4f2ccffc1039093638d67eaa0",
+      "target_sha256": "b850e976baeac65887c2c1ee19d3e410a18437420b0d00ecbf63937d71b4a986"
     },
     {
       "source": "projects/rf-mqtt-manager/index.md",
@@ -25,8 +26,9 @@
       "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
       "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
       "reviewed_at": "2026-12-26",
-      "source_sha256": "797dd5f2cc4f52bcc2f03885dad6c35624539995923fc6e10bd7f7b40946d61f",
-      "target_sha256": "69c40a53f9ce2cf422f9aaecf5b832a661135158ef956d93fcbbf6295cf1be43"
+      "revalidation_note": "0.1.4 reviewed against implementation and native .197 tests: learning checkboxes, stable deduplication, explicit open/closed mapping, door/window class, independent latched contact, restore on test-source reload and retained replay isolation. Five original devices, image data and all 17 IDs unchanged after cleanup. 44 Python tests and Node panel tests pass.",
+      "source_sha256": "e1a7ecd0fb8e170a2822564d729be3589b46b3a4f2ccffc1039093638d67eaa0",
+      "target_sha256": "bcee07fdab067b5e4f810dd152674c41722fad5f041e9cf3d6b2e313b2d73e1a"
     },
     {
       "source": "projects/3d-printer-card/index.md",

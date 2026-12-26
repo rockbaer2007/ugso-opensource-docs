@@ -1,6 +1,6 @@
 ---
 title: RF MQTT Manager
-description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.4
 ---
 
 # UGSo RF MQTT Manager
@@ -8,7 +8,7 @@ description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
 [DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
 
 Local Home Assistant integration for learning RF codes from several MQTT sources.
-Version **0.1.3**, Home Assistant **2026.12 or newer**. Receive only.
+Version **0.1.4**, Home Assistant **2026.12 or newer**. Receive only.
 
 **Tested with a Sonoff RF Bridge 433 running Tasmota firmware.**
 
@@ -22,7 +22,7 @@ Version **0.1.3**, Home Assistant **2026.12 or newer**. Receive only.
 - Add sources from the administrator sidebar panel **RF MQTT Manager**. Each source has its own native HA configuration entry; all use the existing HA MQTT connection.
 - Learn for 60 seconds; at most 100 recent messages held temporarily in memory. Assign codes explicitly to a device. Several codes may belong to one device.
 - Source, actual topic and code identify a reception. Identical codes from different sources remain separate.
-- Three native entities per device: pulse binary sensor, button-press event and image.
+- Three native entities per button device: pulse binary sensor, button-press event and image.
 - Default pulse: 0.5 seconds after the last matching packet. Repeated packets restart the timer.
 - Optional separate motion binary sensor with `device_class: motion`. Enable it in the device editor. Default reset after 10 seconds without a matching packet; configurable from 0.5 to 3600 seconds. Motion and pulse have independent timers.
 - Default event debounce: 0.15 seconds of radio silence; zero produces an event for every packet. Matching packets extend motion even when event debounce groups them.
@@ -63,10 +63,35 @@ actions, or the motion binary sensor for HA motion automations. Use the actual
 entity ID assigned by HA. Existing automations are not reassigned automatically.
 No RF or device-control commands are transmitted.
 
+## Open/closed contacts in 0.1.4
+
+1. Start learning on the appropriate source, then open and close the contact.
+2. Tick the checkboxes beside two distinct codes. Repeated packets appear once per
+   source, topic and code; selection survives automatic refreshes.
+3. Choose **Auswahl übernehmen** (use selection) and assign **Code für OFFEN**
+   (open) and **Code für GESCHLOSSEN** (closed), a name, door/window type and an optional gallery image.
+4. Verify both assignments against the transmitter, then save.
+
+A single selected code can still create a button device. A pair must belong to the
+same source and actual topic. Reception order is not authoritative: explicitly
+check which code means open and which means closed.
+
+The new contact has one native binary sensor with door/window `device_class`:
+`on` means open and `off` closed. There is no reset timer and no extra pulse or press
+entity for the contact. Its native image entity remains available as a separate
+image feature. Before its first reception the contact is unknown. A normal restart
+restores its last known state if the code mapping is unchanged. This is not a new
+physical reading: lost packets or changes while HA was offline cannot be detected.
+Changing the open/closed mapping resets the state to unknown until the next packet.
+
+Existing individual devices may continue using the same codes. They are neither
+deleted nor converted, preserving all old IDs. A second contact with overlapping
+codes from the same source/topic is rejected. Reassign automations explicitly if wanted.
+
 ## Limits and troubleshooting
 
-Version 0.1.3 supports buttons and optional motion. Stateful window contacts,
-tamper states, RF protocol decoding and RF transmission are not included. Lost
+Version 0.1.4 supports buttons, optional motion and open/closed contacts.
+Tamper states, RF protocol decoding and RF transmission are not included. Lost
 radio packets cannot be reconstructed. Differently compressed or cropped images
 can have different hashes despite looking similar.
 
@@ -77,6 +102,13 @@ HA MQTT listener. Retained packets are intentionally ignored. The panel requires
 an administrator account; the HA log provides integration errors.
 
 ## Validation and development
+
+0.1.4: **44 Python tests and additional panel regression tests** pass. Native checks
+on HA Core 2026.12.3 cover checkboxes, assignment dialog, open/closed state, door/window
+classes, initial unknown state and restoration when reloading the test source.
+Temporary source and contact removed afterwards. All 17 existing entity IDs and
+existing device/image data preserved. A stale connection warning is cleared after
+a successful API connection. [Validation report](https://github.com/rockbaer2007/ha-rf-mqtt-manager/blob/main/VALIDATION.md).
 
 The user confirmed the real Sonoff/Tasmota test. Native tests on HA Core 2026.12.3
 also verified source isolation, retained-message handling, images and stable IDs.
@@ -92,6 +124,7 @@ photos and configuration backups are not part of this publication.
 python -m pip install Pillow voluptuous
 python -m unittest discover -s tests -v
 node --check custom_components/ugso_rf_manager/panel.js
+node tests/panel.test.cjs
 python scripts/package.py
 ```
 
