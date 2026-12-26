@@ -1,0 +1,97 @@
+---
+title: RF MQTT Manager
+description: Sonoff RF Bridge 433 / Tasmota · MQTT · Home Assistant · 0.1.3
+---
+
+# UGSo RF MQTT Manager
+
+[DE](/projects/rf-mqtt-manager/) · [EN](/en/projects/rf-mqtt-manager/) · [FR](/fr/projects/rf-mqtt-manager/)
+
+Local Home Assistant integration for learning RF codes from several MQTT sources.
+Version **0.1.3**, Home Assistant **2026.12 or newer**. Receive only.
+
+**Tested with a Sonoff RF Bridge 433 running Tasmota firmware.**
+
+[Release and ZIP](https://github.com/rockbaer2007/ha-rf-mqtt-manager/releases/latest) ·
+[Documentation](https://opensource.ugso-software.de/en/projects/rf-mqtt-manager/) ·
+[Second domain](https://ugso-opensource.net/en/projects/rf-mqtt-manager/)
+
+## Features
+
+- Up to 20 independent MQTT sources with configurable topic, code path and optional timestamp path. Example: `tele/rf_bridge/RESULT`, `RfReceived.Data`, `Time`.
+- Add sources from the administrator sidebar panel **RF MQTT Manager**. Each source has its own native HA configuration entry; all use the existing HA MQTT connection.
+- Learn for 60 seconds; at most 100 recent messages held temporarily in memory. Assign codes explicitly to a device. Several codes may belong to one device.
+- Source, actual topic and code identify a reception. Identical codes from different sources remain separate.
+- Three native entities per device: pulse binary sensor, button-press event and image.
+- Default pulse: 0.5 seconds after the last matching packet. Repeated packets restart the timer.
+- Optional separate motion binary sensor with `device_class: motion`. Enable it in the device editor. Default reset after 10 seconds without a matching packet; configurable from 0.5 to 3600 seconds. Motion and pulse have independent timers.
+- Default event debounce: 0.15 seconds of radio silence; zero produces an event for every packet. Matching packets extend motion even when event debounce groups them.
+- A new reception with the same code and the same sender timestamp still counts. Reception time and debounce determine events, rather than comparing sender timestamps.
+- Retained messages do not trigger entities. Pulse and motion start off.
+- Shared image gallery with previews: PNG/JPEG/WebP, up to 2 MB per image. Exact content hashes prevent byte-identical duplicates. Reuse an existing image; images still assigned to devices cannot be deleted.
+- Native authenticated HA image entities; no public upload directory or external image requests.
+- UUID-based identifiers survive editing. Existing MQTT entities and automations are not modified.
+
+## Installation and updates
+
+Back up Home Assistant first. Download the release ZIP and extract its
+`custom_components/ugso_rf_manager` directory into `/config/custom_components/ugso_rf_manager`.
+The ZIP already contains the `custom_components` prefix: extract into `/config`,
+not into another nested `custom_components` directory. Restart HA Core once.
+
+Open **Settings → Devices & services → Add integration** and search for
+**UGSo RF MQTT Manager**. Add the first source, then add further sources and devices
+in the sidebar panel. An operational HA MQTT integration is required; no second
+broker or separate credentials are needed.
+
+Alternatively add this repository to HACS as a custom repository, category
+**Integration**, and download it there. Publication does not imply inclusion in
+the default HACS catalogue.
+
+For updates replace only the program directory. Keep the integration, devices and
+HA registry entries: do not delete and recreate them. This preserves settings,
+UUIDs and entity IDs. Store backups outside `custom_components`.
+
+## Learning and automation
+
+Select a source, start learning, then operate the RF transmitter. Create a device
+from the received code and optionally select an existing gallery image or upload
+one. For a motion detector enable motion and set its reset delay.
+
+Use the pulse sensor for a short on/off signal, the native press event for button
+actions, or the motion binary sensor for HA motion automations. Use the actual
+entity ID assigned by HA. Existing automations are not reassigned automatically.
+No RF or device-control commands are transmitted.
+
+## Limits and troubleshooting
+
+Version 0.1.3 supports buttons and optional motion. Stateful window contacts,
+tamper states, RF protocol decoding and RF transmission are not included. Lost
+radio packets cannot be reconstructed. Differently compressed or cropped images
+can have different hashes despite looking similar.
+
+Limits: 20 sources, 256 devices, 30 images / approximately 12 MB of image data.
+Device and gallery data use HA Store and belong in HA configuration backups.
+If no reception appears, check the exact MQTT topic and JSON code path using the
+HA MQTT listener. Retained packets are intentionally ignored. The panel requires
+an administrator account; the HA log provides integration errors.
+
+## Validation and development
+
+The user confirmed the real Sonoff/Tasmota test. Native tests on HA Core 2026.12.3
+also verified source isolation, retained-message handling, images and stable IDs.
+Synthetic MQTT tests measured approximately 0.501 seconds per pulse; two packets
+2.361 seconds apart kept motion on for 12.362 seconds, ending 10.001 seconds after
+the last packet. Temporary test objects were removed; no device commands sent.
+
+35 deterministic local tests pass. HA interfaces are stubbed in unit tests;
+native HA tests provide additional compatibility coverage. Private codes, topics,
+photos and configuration backups are not part of this publication.
+
+```sh
+python -m pip install Pillow voluptuous
+python -m unittest discover -s tests -v
+node --check custom_components/ugso_rf_manager/panel.js
+python scripts/package.py
+```
+

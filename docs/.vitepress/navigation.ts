@@ -44,6 +44,7 @@ export function reorganizeNavigation(
     ] },
     { text: text.integrations, items: [
       overview(locale === 'de' ? 'ha-integrationen' : 'ha-integrations'),
+      { text: 'RF MQTT Manager', link: `${prefix}/projects/rf-mqtt-manager/` },
       page('Zendure Home Assistant Integration', 'zendure-ha/'),
       page('Frosted Glass Theme Manager', 'frosted-glass-manager/'),
       collectionLink(locale === 'de' ? 'ha-empfehlungen' : 'ha-recommendations'),
@@ -62,7 +63,7 @@ export function reorganizeNavigation(
   return [
     source[0],
     byText('EEP'),
-    { text: 'Home Assistant', activeMatch: '^' + prefix + '/(?:projects-mqtt/|(?:sammlung|collection)/(?:ha-|hacs-|dashboard-layout|frosted-|neomorphix-|zendure-|calendar-card|mushroom|flex-table|testsysteme|test-systems)|projects/(?:mariadb-hygiene-manager|usb-extender|festtags-card-editor|automation-status-card|sidebar-manager|sidebar-colors|dashboard-user-manager|mqtt-client|blocks-for-ha|logic-studio|grafik-visual-studio|callmebot|callmebot-signal|fritzbox-to-mqtt|heizoel-to-mqtt|parcel-to-mqtt|hadash)/)', items: haItems },
+    { text: 'Home Assistant', activeMatch: '^' + prefix + '/(?:projects-mqtt/|(?:sammlung|collection)/(?:ha-|hacs-|dashboard-layout|frosted-|neomorphix-|zendure-|calendar-card|mushroom|flex-table|testsysteme|test-systems)|projects/(?:rf-mqtt-manager|mariadb-hygiene-manager|usb-extender|festtags-card-editor|automation-status-card|sidebar-manager|sidebar-colors|dashboard-user-manager|mqtt-client|blocks-for-ha|logic-studio|grafik-visual-studio|callmebot|callmebot-signal|fritzbox-to-mqtt|heizoel-to-mqtt|parcel-to-mqtt|hadash)/)', items: haItems },
     { text: 'ATLAS', activeMatch: '^' + prefix + '/projects/atlas(?:-plugins)?/', items: [
       { items: links(`${prefix}/projects/atlas/`) },
       { text: 'ATLAS Plugins', items: links(`${prefix}/projects/atlas-plugins/`) }

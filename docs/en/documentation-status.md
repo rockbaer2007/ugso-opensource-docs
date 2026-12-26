@@ -16,9 +16,9 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 262 | 0 | 0 | 0 |
-| EN | 262 | 0 | 0 | 6 |
-| FR | 262 | 0 | 0 | 1 |
+| DE | 263 | 0 | 0 | 0 |
+| EN | 263 | 0 | 0 | 6 |
+| FR | 263 | 0 | 0 | 1 |
 
 **Technical comparison of 2026-12-20:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 258 | 4 |
-| FR | 258 | 4 |
+| EN | 259 | 4 |
+| FR | 259 | 4 |
 
 ## Complete page inventory
 
@@ -176,6 +176,7 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/parcel-to-mqtt/index.md](/projects/parcel-to-mqtt/) | [Content reviewed](/en/projects/parcel-to-mqtt/) | [Content reviewed](/fr/projects/parcel-to-mqtt/) |
 | [projects/parcel-to-mqtt/installation.md](/projects/parcel-to-mqtt/installation) | [Content reviewed](/en/projects/parcel-to-mqtt/installation) | [Content reviewed](/fr/projects/parcel-to-mqtt/installation) |
 | [projects/parcel-to-mqtt/konfiguration.md](/projects/parcel-to-mqtt/konfiguration) | [Content reviewed](/en/projects/parcel-to-mqtt/configuration) | [Content reviewed](/fr/projects/parcel-to-mqtt/configuration) |
+| [projects/rf-mqtt-manager/index.md](/projects/rf-mqtt-manager/) | [Content reviewed](/en/projects/rf-mqtt-manager/) | [Content reviewed](/fr/projects/rf-mqtt-manager/) |
 | [projects/sidebar-colors/index.md](/projects/sidebar-colors/) | [Content reviewed](/en/projects/sidebar-colors/) | [Content reviewed](/fr/projects/sidebar-colors/) |
 | [projects/sidebar-manager/index.md](/projects/sidebar-manager/) | [Content reviewed](/en/projects/sidebar-manager/) | [Content reviewed](/fr/projects/sidebar-manager/) |
 | [projects/uix/broker/broker.md](/projects/uix/broker/broker) | [Content reviewed](/en/projects/uix/broker/broker) | [Content reviewed](/fr/projects/uix/broker/broker) |

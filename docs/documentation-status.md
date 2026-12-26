@@ -16,9 +16,9 @@ Geprüft wurden sämtliche Markdown-Inhaltsseiten, ohne diese drei erzeugten Ber
 
 | Sprache | Seiten vorhanden | Fehlende Seiten | Platzhalter | Offene Prüfhinweise |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 262 | 0 | 0 | 0 |
-| EN | 262 | 0 | 0 | 6 |
-| FR | 262 | 0 | 0 | 1 |
+| DE | 263 | 0 | 0 | 0 |
+| EN | 263 | 0 | 0 | 6 |
+| FR | 263 | 0 | 0 | 1 |
 
 **Technischer Abgleich vom 2026-12-20:** Vorhandene Einzelbewertungen sind an die aktuellen Datei-Prüfsummen gebunden; Änderungen erfordern eine erneute Prüfung. Echte Lücken und widersprüchliche Angaben werden korrigiert, bewusst unterschiedliche Versionshistorien und redaktionelle Gliederungen mit Begründung eingeordnet. Die Tabelle zeigt die noch offenen Hinweise; der JSON-Bericht behält die automatischen Rohsignale bei. „0 offen“ bedeutet geprüft und eingeordnet, nicht wortgleiche Übersetzungen. [Dokumentierte Einzelbewertungen](/documentation-review.json).
 
@@ -41,8 +41,8 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 
 | Sprache | Geprüft | Noch offen |
 | --- | ---: | ---: |
-| EN | 258 | 4 |
-| FR | 258 | 4 |
+| EN | 259 | 4 |
+| FR | 259 | 4 |
 
 ## Vollständiges Seiteninventar
 
@@ -176,6 +176,7 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 | [projects/parcel-to-mqtt/index.md](/projects/parcel-to-mqtt/) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/) |
 | [projects/parcel-to-mqtt/installation.md](/projects/parcel-to-mqtt/installation) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/installation) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/installation) |
 | [projects/parcel-to-mqtt/konfiguration.md](/projects/parcel-to-mqtt/konfiguration) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/configuration) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/configuration) |
+| [projects/rf-mqtt-manager/index.md](/projects/rf-mqtt-manager/) | [Inhaltlich geprüft](/en/projects/rf-mqtt-manager/) | [Inhaltlich geprüft](/fr/projects/rf-mqtt-manager/) |
 | [projects/sidebar-colors/index.md](/projects/sidebar-colors/) | [Inhaltlich geprüft](/en/projects/sidebar-colors/) | [Inhaltlich geprüft](/fr/projects/sidebar-colors/) |
 | [projects/sidebar-manager/index.md](/projects/sidebar-manager/) | [Inhaltlich geprüft](/en/projects/sidebar-manager/) | [Inhaltlich geprüft](/fr/projects/sidebar-manager/) |
 | [projects/uix/broker/broker.md](/projects/uix/broker/broker) | [Inhaltlich geprüft](/en/projects/uix/broker/broker) | [Inhaltlich geprüft](/fr/projects/uix/broker/broker) |

@@ -141,6 +141,7 @@ const sourceNavFr = [
 ]
 
 const sidebarDe = {
+  '/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, Bedienung und Prüfung',link:'/projects/rf-mqtt-manager/'}]}],
   '/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation und Profile',link:'/projects/3d-printer-card/'}]}],
   '/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, Einrichtung und Prüfstand',link:'/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/projects-mqtt/'}]}],
   '/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Einrichtung und Chrome-Test',link:'/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/projects-mqtt/'}]}],
@@ -638,6 +639,7 @@ const sidebarDe = {
 }
 
 const sidebarEn = {
+  '/en/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, use and validation',link:'/en/projects/rf-mqtt-manager/'}]}],
   '/en/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation and profiles',link:'/en/projects/3d-printer-card/'}]}],
   '/en/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, setup and verification',link:'/en/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/en/projects-mqtt/'}]}],
   '/en/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Setup and Chrome test',link:'/en/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/en/projects-mqtt/'}]}],
@@ -983,6 +985,7 @@ const sidebarEn = {
 }
 
 const sidebarFr = {
+  '/fr/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, utilisation et validation',link:'/fr/projects/rf-mqtt-manager/'}]}],
   '/fr/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation et profils',link:'/fr/projects/3d-printer-card/'}]}],
   '/fr/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, configuration et vérifications',link:'/fr/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/fr/projects-mqtt/'}]}],
   '/fr/projects/festtags-card-editor/': [{text:'Festtags-Card-Editor',items:[{text:'Installation et test Chrome',link:'/fr/projects/festtags-card-editor/'},{text:'UGSo HA Apps',link:'/fr/projects-mqtt/'}]}],

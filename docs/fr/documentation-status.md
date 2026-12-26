@@ -16,9 +16,9 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 
 | Langue | Pages existantes | Pages absentes | Textes provisoires | Points restant à examiner |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 262 | 0 | 0 | 0 |
-| EN | 262 | 0 | 0 | 6 |
-| FR | 262 | 0 | 0 | 1 |
+| DE | 263 | 0 | 0 | 0 |
+| EN | 263 | 0 | 0 | 6 |
+| FR | 263 | 0 | 0 | 1 |
 
 **Comparaison technique du 2026-12-20 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
@@ -41,8 +41,8 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 
 | Langue | Vérifié | Restant |
 | --- | ---: | ---: |
-| EN | 258 | 4 |
-| FR | 258 | 4 |
+| EN | 259 | 4 |
+| FR | 259 | 4 |
 
 ## Inventaire complet des pages
 
@@ -176,6 +176,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/parcel-to-mqtt/index.md](/projects/parcel-to-mqtt/) | [Contenu vérifié](/en/projects/parcel-to-mqtt/) | [Contenu vérifié](/fr/projects/parcel-to-mqtt/) |
 | [projects/parcel-to-mqtt/installation.md](/projects/parcel-to-mqtt/installation) | [Contenu vérifié](/en/projects/parcel-to-mqtt/installation) | [Contenu vérifié](/fr/projects/parcel-to-mqtt/installation) |
 | [projects/parcel-to-mqtt/konfiguration.md](/projects/parcel-to-mqtt/konfiguration) | [Contenu vérifié](/en/projects/parcel-to-mqtt/configuration) | [Contenu vérifié](/fr/projects/parcel-to-mqtt/configuration) |
+| [projects/rf-mqtt-manager/index.md](/projects/rf-mqtt-manager/) | [Contenu vérifié](/en/projects/rf-mqtt-manager/) | [Contenu vérifié](/fr/projects/rf-mqtt-manager/) |
 | [projects/sidebar-colors/index.md](/projects/sidebar-colors/) | [Contenu vérifié](/en/projects/sidebar-colors/) | [Contenu vérifié](/fr/projects/sidebar-colors/) |
 | [projects/sidebar-manager/index.md](/projects/sidebar-manager/) | [Contenu vérifié](/en/projects/sidebar-manager/) | [Contenu vérifié](/fr/projects/sidebar-manager/) |
 | [projects/uix/broker/broker.md](/projects/uix/broker/broker) | [Contenu vérifié](/en/projects/uix/broker/broker) | [Contenu vérifié](/fr/projects/uix/broker/broker) |

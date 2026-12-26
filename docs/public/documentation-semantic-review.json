@@ -1,13 +1,33 @@
 {
   "reviewed_at": "2026-12-17",
-  "scope_pages": 524,
+  "scope_pages": 526,
   "coverage": {
-    "en": 258,
-    "fr": 258
+    "en": 259,
+    "fr": 259
   },
   "scope": "Current inventory including the new UIX Alert page in EN/FR; only listed pages have an editorial review. Earlier pending items remain pending.",
   "limitations": "Reference-based editorial content review, not legal certification, a new upstream-release audit or an application runtime test.",
   "pages": [
+    {
+      "source": "projects/rf-mqtt-manager/index.md",
+      "target": "en/projects/rf-mqtt-manager/index.md",
+      "locale": "en",
+      "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
+      "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
+      "reviewed_at": "2026-12-26",
+      "source_sha256": "797dd5f2cc4f52bcc2f03885dad6c35624539995923fc6e10bd7f7b40946d61f",
+      "target_sha256": "f8142bba56a2dedb78d4213490c5b39e7089deb71396d31534e8b4a2b50e8a65"
+    },
+    {
+      "source": "projects/rf-mqtt-manager/index.md",
+      "target": "fr/projects/rf-mqtt-manager/index.md",
+      "locale": "fr",
+      "assessment": "Compared source configuration, learning, pulse and motion timers, image reuse, update preservation, limits and Sonoff RF Bridge 433 / Tasmota test scope against the implementation and confirmed tests.",
+      "method": "Section-by-section DE/EN/FR content review and comparison of unchanged technical paths and timing values.",
+      "reviewed_at": "2026-12-26",
+      "source_sha256": "797dd5f2cc4f52bcc2f03885dad6c35624539995923fc6e10bd7f7b40946d61f",
+      "target_sha256": "69c40a53f9ce2cf422f9aaecf5b832a661135158ef956d93fcbbf6295cf1be43"
+    },
     {
       "source": "projects/3d-printer-card/index.md",
       "locale": "en",

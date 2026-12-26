@@ -1919,6 +1919,21 @@
     "EN": "/en/projects/parcel-to-mqtt/configuration",
     "FR": "/fr/projects/parcel-to-mqtt/configuration"
   },
+  "/projects/rf-mqtt-manager/": {
+    "DE": "/projects/rf-mqtt-manager/",
+    "EN": "/en/projects/rf-mqtt-manager/",
+    "FR": "/fr/projects/rf-mqtt-manager/"
+  },
+  "/en/projects/rf-mqtt-manager/": {
+    "DE": "/projects/rf-mqtt-manager/",
+    "EN": "/en/projects/rf-mqtt-manager/",
+    "FR": "/fr/projects/rf-mqtt-manager/"
+  },
+  "/fr/projects/rf-mqtt-manager/": {
+    "DE": "/projects/rf-mqtt-manager/",
+    "EN": "/en/projects/rf-mqtt-manager/",
+    "FR": "/fr/projects/rf-mqtt-manager/"
+  },
   "/projects/sidebar-colors/": {
     "DE": "/projects/sidebar-colors/",
     "EN": "/en/projects/sidebar-colors/",
