@@ -1844,6 +1844,21 @@
     "EN": "/en/projects/mqtt-client/iobroker-roles",
     "FR": "/fr/projects/mqtt-client/iobroker-roles"
   },
+  "/projects/mqtt-distributor/": {
+    "DE": "/projects/mqtt-distributor/",
+    "EN": "/en/projects/mqtt-distributor/",
+    "FR": "/fr/projects/mqtt-distributor/"
+  },
+  "/en/projects/mqtt-distributor/": {
+    "DE": "/projects/mqtt-distributor/",
+    "EN": "/en/projects/mqtt-distributor/",
+    "FR": "/fr/projects/mqtt-distributor/"
+  },
+  "/fr/projects/mqtt-distributor/": {
+    "DE": "/projects/mqtt-distributor/",
+    "EN": "/en/projects/mqtt-distributor/",
+    "FR": "/fr/projects/mqtt-distributor/"
+  },
   "/projects/parcel-to-mqtt/beispiele": {
     "DE": "/projects/parcel-to-mqtt/beispiele",
     "EN": "/en/projects/parcel-to-mqtt/examples",

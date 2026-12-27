@@ -16,9 +16,9 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 263 | 0 | 0 | 0 |
-| EN | 263 | 0 | 0 | 6 |
-| FR | 263 | 0 | 0 | 1 |
+| DE | 264 | 0 | 0 | 0 |
+| EN | 264 | 0 | 0 | 6 |
+| FR | 264 | 0 | 0 | 1 |
 
 **Technical comparison of 2026-12-20:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 259 | 4 |
-| FR | 259 | 4 |
+| EN | 260 | 4 |
+| FR | 260 | 4 |
 
 ## Complete page inventory
 
@@ -171,6 +171,7 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Content reviewed · Review signals](/en/projects/mariadb-hygiene-manager/) | [Content reviewed · Review signals](/fr/projects/mariadb-hygiene-manager/) |
 | [projects/mqtt-client/index.md](/projects/mqtt-client/) | [Content reviewed](/en/projects/mqtt-client/) | [Content reviewed](/fr/projects/mqtt-client/) |
 | [projects/mqtt-client/iobroker-roles.md](/projects/mqtt-client/iobroker-roles) | [Content reviewed](/en/projects/mqtt-client/iobroker-roles) | [Content reviewed](/fr/projects/mqtt-client/iobroker-roles) |
+| [projects/mqtt-distributor/index.md](/projects/mqtt-distributor/) | [Content reviewed](/en/projects/mqtt-distributor/) | [Content reviewed](/fr/projects/mqtt-distributor/) |
 | [projects/parcel-to-mqtt/beispiele.md](/projects/parcel-to-mqtt/beispiele) | [Content reviewed](/en/projects/parcel-to-mqtt/examples) | [Content reviewed](/fr/projects/parcel-to-mqtt/examples) |
 | [projects/parcel-to-mqtt/entitaeten.md](/projects/parcel-to-mqtt/entitaeten) | [Content reviewed](/en/projects/parcel-to-mqtt/entities) | [Content reviewed](/fr/projects/parcel-to-mqtt/entities) |
 | [projects/parcel-to-mqtt/index.md](/projects/parcel-to-mqtt/) | [Content reviewed](/en/projects/parcel-to-mqtt/) | [Content reviewed](/fr/projects/parcel-to-mqtt/) |

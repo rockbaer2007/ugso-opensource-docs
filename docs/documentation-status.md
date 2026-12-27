@@ -16,9 +16,9 @@ Geprüft wurden sämtliche Markdown-Inhaltsseiten, ohne diese drei erzeugten Ber
 
 | Sprache | Seiten vorhanden | Fehlende Seiten | Platzhalter | Offene Prüfhinweise |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 263 | 0 | 0 | 0 |
-| EN | 263 | 0 | 0 | 6 |
-| FR | 263 | 0 | 0 | 1 |
+| DE | 264 | 0 | 0 | 0 |
+| EN | 264 | 0 | 0 | 6 |
+| FR | 264 | 0 | 0 | 1 |
 
 **Technischer Abgleich vom 2026-12-20:** Vorhandene Einzelbewertungen sind an die aktuellen Datei-Prüfsummen gebunden; Änderungen erfordern eine erneute Prüfung. Echte Lücken und widersprüchliche Angaben werden korrigiert, bewusst unterschiedliche Versionshistorien und redaktionelle Gliederungen mit Begründung eingeordnet. Die Tabelle zeigt die noch offenen Hinweise; der JSON-Bericht behält die automatischen Rohsignale bei. „0 offen“ bedeutet geprüft und eingeordnet, nicht wortgleiche Übersetzungen. [Dokumentierte Einzelbewertungen](/documentation-review.json).
 
@@ -41,8 +41,8 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 
 | Sprache | Geprüft | Noch offen |
 | --- | ---: | ---: |
-| EN | 259 | 4 |
-| FR | 259 | 4 |
+| EN | 260 | 4 |
+| FR | 260 | 4 |
 
 ## Vollständiges Seiteninventar
 
@@ -171,6 +171,7 @@ Korrigiert wurden französische UIX-Textreste in Konzepten, Makros, Themes und K
 | [projects/mariadb-hygiene-manager/index.md](/projects/mariadb-hygiene-manager/) | [Inhaltlich geprüft · Prüfhinweise](/en/projects/mariadb-hygiene-manager/) | [Inhaltlich geprüft · Prüfhinweise](/fr/projects/mariadb-hygiene-manager/) |
 | [projects/mqtt-client/index.md](/projects/mqtt-client/) | [Inhaltlich geprüft](/en/projects/mqtt-client/) | [Inhaltlich geprüft](/fr/projects/mqtt-client/) |
 | [projects/mqtt-client/iobroker-roles.md](/projects/mqtt-client/iobroker-roles) | [Inhaltlich geprüft](/en/projects/mqtt-client/iobroker-roles) | [Inhaltlich geprüft](/fr/projects/mqtt-client/iobroker-roles) |
+| [projects/mqtt-distributor/index.md](/projects/mqtt-distributor/) | [Inhaltlich geprüft](/en/projects/mqtt-distributor/) | [Inhaltlich geprüft](/fr/projects/mqtt-distributor/) |
 | [projects/parcel-to-mqtt/beispiele.md](/projects/parcel-to-mqtt/beispiele) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/examples) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/examples) |
 | [projects/parcel-to-mqtt/entitaeten.md](/projects/parcel-to-mqtt/entitaeten) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/entities) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/entities) |
 | [projects/parcel-to-mqtt/index.md](/projects/parcel-to-mqtt/) | [Inhaltlich geprüft](/en/projects/parcel-to-mqtt/) | [Inhaltlich geprüft](/fr/projects/parcel-to-mqtt/) |

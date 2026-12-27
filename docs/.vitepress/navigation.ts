@@ -37,6 +37,7 @@ export function reorganizeNavigation(
     { text: text.apps, items: [
       overview('ha-apps'),
       { text: 'USB Extender (Raspberry Pi)', link: `${prefix}/projects/usb-extender/` },
+      { text: { de: 'MQTT-Verteiler: ioBroker-Beispiel', en: 'MQTT Distributor: ioBroker example', fr: 'Distributeur MQTT : exemple ioBroker' }[locale], link: `${prefix}/projects/mqtt-distributor/` },
       ...apps.filter(item => item.link !== `${prefix}/projects-mqtt/` && !['sidebar-manager', 'sidebar-colors', 'automation-status-card', 'parcel-to-mqtt'].some(slug => item.link === `${prefix}/projects/${slug}/`)),
       { text: 'UGSo HA Apps', link: `${prefix}/projects-mqtt/` },
       { ...project('parcel-to-mqtt'), text: `${project('parcel-to-mqtt').text} (${text.archived})` },

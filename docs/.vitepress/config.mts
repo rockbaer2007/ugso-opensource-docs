@@ -141,6 +141,7 @@ const sourceNavFr = [
 ]
 
 const sidebarDe = {
+  '/projects/mqtt-distributor/': [{text:'MQTT-Verteiler',items:[{text:'Keller-Skript 1.1.2 für ioBroker',link:'/projects/mqtt-distributor/'}]}],
   '/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, Bedienung und Prüfung',link:'/projects/rf-mqtt-manager/'}]}],
   '/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation und Profile',link:'/projects/3d-printer-card/'}]}],
   '/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, Einrichtung und Prüfstand',link:'/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/projects-mqtt/'}]}],
@@ -639,6 +640,7 @@ const sidebarDe = {
 }
 
 const sidebarEn = {
+  '/en/projects/mqtt-distributor/': [{text:'MQTT Distributor',items:[{text:'Keller script 1.1.2 for ioBroker',link:'/en/projects/mqtt-distributor/'}]}],
   '/en/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, use and validation',link:'/en/projects/rf-mqtt-manager/'}]}],
   '/en/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation and profiles',link:'/en/projects/3d-printer-card/'}]}],
   '/en/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, setup and verification',link:'/en/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/en/projects-mqtt/'}]}],
@@ -985,6 +987,7 @@ const sidebarEn = {
 }
 
 const sidebarFr = {
+  '/fr/projects/mqtt-distributor/': [{text:'Distributeur MQTT',items:[{text:'Script Keller 1.1.2 pour ioBroker',link:'/fr/projects/mqtt-distributor/'}]}],
   '/fr/projects/rf-mqtt-manager/': [{text:'RF MQTT Manager',items:[{text:'Installation, utilisation et validation',link:'/fr/projects/rf-mqtt-manager/'}]}],
   '/fr/projects/3d-printer-card/': [{text:'3D Printer Card',items:[{text:'Installation et profils',link:'/fr/projects/3d-printer-card/'}]}],
   '/fr/projects/mariadb-hygiene-manager/': [{text:'UGSo MariaDB Hygiene Manager',items:[{text:'Original, configuration et vérifications',link:'/fr/projects/mariadb-hygiene-manager/'},{text:'UGSo HA Apps',link:'/fr/projects-mqtt/'}]}],

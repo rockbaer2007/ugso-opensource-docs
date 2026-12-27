@@ -1,0 +1,57 @@
+---
+title: "MQTT-Verteiler: Keller-Skript für ioBroker"
+description: "Zigbee2MQTT · ioBroker · Keller 1.1.2 · MQTT"
+---
+
+# Zigbee2MQTT Keller – ioBroker-Beispiel 1.1.2
+
+[DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
+
+`zigbee2mqtt-keller-json.js` ist ein eigenständiges JavaScript für den ioBroker-JavaScript-Adapter. Der MQTT-Verteiler transportiert die Nachrichten; das Skript läuft in ioBroker, nicht auf dem Verteiler. Erforderlich sind der Adapter **MQTT Broker/Client** (`mqtt.0` im Beispiel) und Geräteinformationen unter `zigbee2mqtt-keller/bridge/devices`. Der separate Adapter `mqtt-client.0` wird nicht verwendet.
+
+Beispiel für den UGSo MQTT-Verteiler mit JSON-Aufteilung, Rollen, Einheiten und gemeinsamem MQTT-Rückweg. Eigenständiges Skript 1.1.2; Broker/Installer weiterhin 0.1.5.
+
+[GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/projects/mqtt-distributor/)
+
+## Einrichtung und Erhalt bestehender Daten
+
+1. Vorhandenes Skript und Objektdefinitionen/Zustände sichern. Vorhandene CONFIG-Werte und IDs beim Übernehmen erhalten; keine Datenpunkte oder Ordner löschen.
+2. `MQTT_INSTANCE`, `BASE_TOPIC` und `ROOT` an die eigene Umgebung anpassen. Im Original stehen `mqtt.0`, `zigbee2mqtt-keller` und `0_userdata.0.zigbee2mqtt_keller`. Bei bestehenden IDs den Zielordner und die Namenscodierung nicht ändern.
+3. Vor dem ersten Start `MODE: 'preview'` und `ENABLE_COMMANDS: false` setzen. **Die unveränderte Datei enthält die Betriebswerte `apply` / `true`.** Die Vorschau protokolliert nur; sie legt keine Objekte an und sendet nichts. Nur eine Skriptversion gleichzeitig betreiben.
+4. Nach Prüfung `MODE: 'apply'` für das Anlegen/Aktualisieren eigener Datenpunkte wählen. `ENABLE_COMMANDS: false` lässt die Steuerung aus. Ein explizites späteres Aktivieren erlaubt nur neue gezielte Schreibzugriffe mit `ack=false`; alte Befehle werden nicht wiederholt.
+
+Das MQTT-Quellobjekt muss in `native.topic` das originale Topic enthalten. Weiterleitung von Daten-Topics einschließlich `bridge/devices` genügt; HA-Discovery wird für dieses Beispiel nicht benötigt. Der Installer verändert ioBroker nicht. Das Skript setzt keine Broker-Zugangsdaten.
+
+## Ein Datenpunkt für Zustand und Steuerung
+
+Pro Eigenschaft entsteht `ROOT.devices.<codierter Gerätename>.values.<Eigenschaft>`. Ein schreibbarer Schalter hat `type=boolean`, `role=switch`, `true` für Ein und `false` für Aus. Es wird kein zusätzlicher `.set.*`-Datenpunkt erzeugt. Unterstriche, Leerzeichen und Punkte werden eindeutig codiert; das MQTT-Geräte-Topic bleibt unverändert.
+
+Ein neuer zulässiger Schreibzugriff wird über `mqtt.0` an das originale Geräte-Topic mit `/set` und **ohne retain** gesendet. Erst eine neuere MQTT-Rückmeldung bestätigt den Datenpunkt mit `ack=true`. Nach 30 Sekunden ohne Rückmeldung folgt ein Qualitätsfehler, kein automatisches Wiederholen. Start, eingehende Meldungen und Vorschau senden keine Befehle.
+
+## Rollen und Einheiten
+
+| Messwert | Rolle | Beispiel-Einheit |
+| --- | --- | --- |
+| Leistung | `value.power` | W |
+| Energie, Tages-/Monatsenergie | `value.energy` | kWh |
+| Spannung / Strom | `value.voltage` / `value.current` | V / A |
+| Temperatur / Feuchte | `value.temperature` / `value.humidity` | °C / % |
+| Batterie | `value.battery` | % |
+| Verbindungsqualität | `value` | lqi |
+| Frequenz / Druck / Beleuchtungsstärke | `value.frequency` / `value.pressure` / `value.brightness` | Hz / hPa / lx |
+
+Die Einheit muss zu den numerischen `exposes` passen. Unterstützte andere Einheiten bleiben erhalten; keine Umrechnung. Ohne passende Metadaten wird keine Messrolle geraten. Später eintreffende Geräteinformationen ergänzen eigene generische Messpunkte anhand des letzten empfangenen MQTT-Zustands. Numerische Stellwerte/Grenzwerte bleiben `level`.
+
+Vor notwendigen Änderungen eigener Objektdefinitionen sichert das Skript die alte Definition samt Zustand unter `ROOT_helper.backup` und liest die Sicherung zurück. Individuelle Namen, aussagekräftige Rollen, bereits gesetzte Einheiten, Zusatzkonfiguration und ACL bleiben erhalten. Fremde Objekte werden abgewiesen. Die gezielte Reparatur des exakt bekannten alten `mixed`-Fehlformats ist abgesichert; unbekannte Typwechsel werden nicht erzwungen. `setObject` muss für solche Reparaturen im JavaScript-Adapter freigegeben sein; diese Freigabe ändert das Skript nicht.
+
+## Prüfstand 27.12.2026
+
+Mit ioBroker-JavaScript-Adapter 10.8.0 und MQTT Broker/Client geprüft: 14 lokale Tests bestanden, vier Trockner-/Waschmaschinen-Schalter korrekt als `boolean` / `switch`. Im passiven Praxistest neue Meldungen von drei Quellen und vier veränderte Zielwerte beobachtet; alle 91 zuletzt geprüften Objektdefinitionen einschließlich Rollen, Einheiten und IDs unverändert. Ein weiterer Sensor wurde durch echten Empfang automatisch mit fünf Messpunkten angelegt. Keine Gerätebefehle im Test; kein Langzeitnachweis für jeden Sensor. Private Messwerte sind nicht enthalten.
+
+Lokale Prüfung ohne Verbindung zu ioBroker:
+
+```bash
+node --check zigbee2mqtt-keller-json.js
+node --test test.cjs
+```
+

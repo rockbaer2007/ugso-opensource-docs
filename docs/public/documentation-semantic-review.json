@@ -1,13 +1,33 @@
 {
   "reviewed_at": "2026-12-17",
-  "scope_pages": 526,
+  "scope_pages": 528,
   "coverage": {
-    "en": 259,
-    "fr": 259
+    "en": 260,
+    "fr": 260
   },
   "scope": "Current inventory including the new UIX Alert page in EN/FR; only listed pages have an editorial review. Earlier pending items remain pending.",
   "limitations": "Reference-based editorial content review, not legal certification, a new upstream-release audit or an application runtime test.",
   "pages": [
+    {
+      "source": "projects/mqtt-distributor/index.md",
+      "target": "en/projects/mqtt-distributor/index.md",
+      "locale": "en",
+      "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included.",
+      "method": "Manual DE/EN/FR content comparison; technical identifiers, configuration defaults and test scope verified against the unchanged source and 14 local tests.",
+      "reviewed_at": "2026-12-27",
+      "source_sha256": "c945c58f701d10eeff3029874b1c703ca4050937127afa4a325c0133fdeede1f",
+      "target_sha256": "f9a08830af7e57f8efa909277a871a24a15e5f6f970ad05b09bbe0ccfa500251"
+    },
+    {
+      "source": "projects/mqtt-distributor/index.md",
+      "target": "fr/projects/mqtt-distributor/index.md",
+      "locale": "fr",
+      "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included.",
+      "method": "Manual DE/EN/FR content comparison; technical identifiers, configuration defaults and test scope verified against the unchanged source and 14 local tests.",
+      "reviewed_at": "2026-12-27",
+      "source_sha256": "c945c58f701d10eeff3029874b1c703ca4050937127afa4a325c0133fdeede1f",
+      "target_sha256": "3033e5bcef054df931f14d0cb0a6fde0732ee6f265d7131e2ae3d99e10e8f88e"
+    },
     {
       "source": "projects/rf-mqtt-manager/index.md",
       "target": "en/projects/rf-mqtt-manager/index.md",
