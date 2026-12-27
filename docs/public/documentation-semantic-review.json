@@ -12,21 +12,21 @@
       "source": "projects/mqtt-distributor/index.md",
       "target": "en/projects/mqtt-distributor/index.md",
       "locale": "en",
-      "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included.",
-      "method": "Manual DE/EN/FR content comparison; technical identifiers, configuration defaults and test scope verified against the unchanged source and 14 local tests.",
+      "assessment": "Reviewed MQTT Distributor 0.1.6 independent targets, scoped user revocation, Zigbee return filtering and settings export/import with credential warning, merge rules, ID preservation and pending Pi deployment. Existing Keller 1.1.2 guidance remains unchanged. No private measurements included.",
+      "method": "Manual DE/EN/FR comparison against source, transfer validation tests and successful Linux CI; verified equivalent limitations and retained the existing Keller review.",
       "reviewed_at": "2026-12-27",
-      "source_sha256": "bb2b18498a7d7ae4b01d545a59a385cf5dd8bfe0d9a94d07ac78414f29cd52e5",
-      "target_sha256": "1fa1bb8f009a0043949ed5ceb36f4c016c89096acd4d2406d0e19e2126c05bd1"
+      "source_sha256": "39d2e4aae5edd58ac17d364bab49db94c6ea6ada5d227b28ed3273b6e7d36a77",
+      "target_sha256": "33824383366562b14c340b1399d035285e68fd50815f0e1f89e310baf9b7b775"
     },
     {
       "source": "projects/mqtt-distributor/index.md",
       "target": "fr/projects/mqtt-distributor/index.md",
       "locale": "fr",
-      "assessment": "Reviewed the complete Keller 1.1.2 setup, preview/command defaults, MQTT adapter and metadata requirements, state/ack handling, roles and units, object preservation and qualified passive test results against the script, tests and German guide. No private measurements included.",
-      "method": "Manual DE/EN/FR content comparison; technical identifiers, configuration defaults and test scope verified against the unchanged source and 14 local tests.",
+      "assessment": "Reviewed MQTT Distributor 0.1.6 independent targets, scoped user revocation, Zigbee return filtering and settings export/import with credential warning, merge rules, ID preservation and pending Pi deployment. Existing Keller 1.1.2 guidance remains unchanged. No private measurements included.",
+      "method": "Manual DE/EN/FR comparison against source, transfer validation tests and successful Linux CI; verified equivalent limitations and retained the existing Keller review.",
       "reviewed_at": "2026-12-27",
-      "source_sha256": "bb2b18498a7d7ae4b01d545a59a385cf5dd8bfe0d9a94d07ac78414f29cd52e5",
-      "target_sha256": "e362e4a1e8187a0fb313d80b43a4279d715b46a2f6b08415c5bef9b541a27ad5"
+      "source_sha256": "39d2e4aae5edd58ac17d364bab49db94c6ea6ada5d227b28ed3273b6e7d36a77",
+      "target_sha256": "0f239e536876b5e75010622bc9f6652ba1d93ee5ccc9138571665ab7532a1bb6"
     },
     {
       "source": "projects/rf-mqtt-manager/index.md",

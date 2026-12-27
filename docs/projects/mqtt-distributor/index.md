@@ -1,17 +1,31 @@
 ---
-title: "MQTT-Verteiler: Keller-Skript für ioBroker"
-description: "Zigbee2MQTT · ioBroker · Keller 1.1.2 · MQTT"
+title: "MQTT-Verteiler: Einstellungen und ioBroker-Beispiel"
+description: "MQTT-Verteiler 0.1.6 · Export/Import · getrennte Ziele · Keller 1.1.2"
 ---
 
-# Zigbee2MQTT Keller – ioBroker-Beispiel 1.1.2
+# MQTT-Verteiler 0.1.6 und ioBroker-Beispiel 1.1.2
 
 [DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
 
 `zigbee2mqtt-keller-json.js` ist ein eigenständiges JavaScript für den ioBroker-JavaScript-Adapter. Der MQTT-Verteiler transportiert die Nachrichten; das Skript läuft in ioBroker, nicht auf dem Verteiler. Erforderlich sind der Adapter **MQTT Broker/Client** (`mqtt.0` im Beispiel) und Geräteinformationen unter `zigbee2mqtt-keller/bridge/devices`. Der separate Adapter `mqtt-client.0` wird nicht verwendet.
 
-Beispiel für den UGSo MQTT-Verteiler mit JSON-Aufteilung, Rollen, Einheiten und gemeinsamem MQTT-Rückweg. Eigenständiges Skript 1.1.2; Broker/Installer weiterhin 0.1.5.
+Beispiel für den UGSo MQTT-Verteiler mit JSON-Aufteilung, Rollen, Einheiten und gemeinsamem MQTT-Rückweg. Das eigenständige Keller-Skript bleibt unverändert bei 1.1.2; Broker/Installer ist 0.1.6.
 
 [GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/projects/mqtt-distributor/)
+
+## Verteiler 0.1.6: getrennte Verbindungen und Einstellungen
+
+[Installer und ZIP 0.1.6](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.6) · [Prüfbericht](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
+
+Benutzeränderungen laden die Passwortdatei ohne zentralen Neustart nach. Bei Deaktivierung, Entfernen oder Passwortwechsel werden nur die anhand aktueller Anmeldeprotokolle und TCP-Verbindungen zugeordneten Clients getrennt. Bei unvollständiger Zuordnung oder fehlender Kernel-Unterstützung wird die Änderung zurückgenommen. Jeder MQTT-Ausgang hat einen eigenen Zieldienst; Änderungen betreffen nur diesen Ausgang. Nur eine Änderung des zentralen MQTT-Ports startet den Broker neu. Beim Installieren dieses Architekturupdates werden die Dienste einmal neu gestartet.
+
+Die Option **Zigbee-Rückweg auf Steuerbefehle begrenzen** schützt aktuelle Zustände vor alten Rückmeldungen eines Zielbrokers. Für vollständige Basisfilter wie `zigbee2mqtt/#`, `zigbee_garten/#` oder `z2m/#` laufen Zustände zum Ziel, zurück nur `/set`, `/get` und `/bridge/request/...`. Auch Gerätenamen mit Schrägstrichen werden unterstützt. Andere Datenbereiche bleiben bidirektional. HA-Discovery-Konfiguration läuft nur zum Ziel; zurück ist nur eine neue, nicht gespeicherte Discovery-Statusmeldung erlaubt. Gespeicherte Zigbee-Befehle werden beim Wiederverbinden verworfen; neue Befehle ohne Retain senden.
+
+Unter **Sicherung, Export und Import** lädt **Einstellungen exportieren** eine JSON-Datei mit Servereinstellungen, Benutzern, Zielzugängen und Discovery-Zuordnungen einschließlich ihrer IDs herunter. **Die Datei enthält unverschlüsselte Zielpasswörter und Passworthashes. Geschützt aufbewahren und nicht veröffentlichen.** MQTT-Messwerte, Broker-Persistenz und interne Statuszugänge werden nicht exportiert.
+
+Für den Import Datei auswählen, **Import prüfen**, Vorschau lesen und **Import übernehmen**. Vorher wird automatisch gesichert. Gleiche Benutzernamen und Ziel-/Discovery-IDs werden aktualisiert; zusätzliche vorhandene Einträge bleiben erhalten. Lokale IP und Netzwerkfreigabe bleiben unverändert. Eine abweichende Discovery-Installations-ID wird bei vorhandenen Werten abgewiesen. Vorhandene lokale Messwerte bleiben erhalten; ein unveränderter Import startet keine Verbindungen neu. Bei geänderter Konfiguration ist eine neue Vorschau erforderlich. Der Export ersetzt kein vollständiges Pi-Backup.
+
+Prüfstand: lokale Tests und isolierte Linux-Brokerprüfungen erfolgreich, einschließlich MQTT 5/3.1.1, Rückwegfilter, unabhängiger Zielneustarts, gezielter Benutzertrennung und Import ohne Neustart. Die Installation und Nachprüfung auf dem tatsächlichen Pi sind noch offen. Keine Geräte wurden in diesen Tests geschaltet; private Messwerte werden nicht veröffentlicht.
 
 ## Einrichtung und Erhalt bestehender Daten
 

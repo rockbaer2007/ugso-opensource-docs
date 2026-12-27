@@ -1,17 +1,31 @@
 ---
-title: "MQTT Distributor: Keller script for ioBroker"
-description: "Zigbee2MQTT · ioBroker · Keller 1.1.2 · MQTT"
+title: "MQTT Distributor: settings and ioBroker example"
+description: "MQTT Distributor 0.1.6 · export/import · independent targets · Keller 1.1.2"
 ---
 
-# Zigbee2MQTT Keller – ioBroker example 1.1.2
+# MQTT Distributor 0.1.6 and ioBroker example 1.1.2
 
 [DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
 
 The standalone script runs in the ioBroker JavaScript adapter, not on the MQTT distributor. It uses **MQTT Broker/Client** (`mqtt.0`) and original Zigbee2MQTT messages plus `zigbee2mqtt-keller/bridge/devices` metadata. The separate `mqtt-client.0` adapter and HA discovery are not required. The distributor installer does not install or start this example in ioBroker.
 
-Example for the UGSo MQTT Distributor: JSON splitting, roles, units and a shared MQTT command path. Standalone script 1.1.2; broker/installer remains 0.1.5.
+Example for the UGSo MQTT Distributor: JSON splitting, roles, units and a shared MQTT command path. The standalone Keller script remains unchanged at 1.1.2; the broker/installer is 0.1.6.
 
 [GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/en/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/en/projects/mqtt-distributor/)
+
+## Distributor 0.1.6: independent connections and settings
+
+[Installer and ZIP 0.1.6](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.6) · [Test report](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
+
+User changes reload the password file without restarting the central broker. Disabling, removing or changing a password disconnects only clients attributed through current authentication logs and TCP connections. Incomplete attribution or missing kernel support rolls the change back. Each MQTT destination has its own service; changes affect only that destination. Only changing the central MQTT port restarts the broker. Installing this architecture update restarts the services once.
+
+The **Restrict Zigbee return path to commands** option protects current states against old messages from a destination broker. For complete base filters such as `zigbee2mqtt/#`, `zigbee_garten/#` or `z2m/#`, states travel to the destination; only `/set`, `/get` and `/bridge/request/...` return. Device names containing slashes are supported. Other data ranges remain bidirectional. HA discovery configuration travels only to the destination; only a new, non-retained discovery status message may return. Stored Zigbee commands are discarded on reconnection; send new commands without Retain.
+
+Under **Backup, export and import**, **Export settings** downloads a JSON file containing server settings, users, destination credentials and discovery mappings with their IDs. **It contains unencrypted destination passwords and password hashes. Store it securely and do not publish it.** MQTT measurements, broker persistence and internal status credentials are excluded.
+
+To import, select the file, choose **Check import**, read the preview and choose **Apply import**. A backup is created first. Matching usernames and destination/discovery IDs are updated; additional existing entries remain. The local IP and network boundary remain unchanged. A different discovery installation ID is rejected if values already exist. Existing local measurements remain intact; importing an unchanged export does not restart connections. Configuration changes require a new preview. The export does not replace a full Pi backup. The current web interface uses German button labels.
+
+Test status: local tests and isolated Linux broker checks passed, including MQTT 5/3.1.1, return-path filtering, independent destination restarts, targeted user disconnection and import without restart. Installation and follow-up checks on the actual Pi remain pending. No devices were switched in these tests; private measurements are not published.
 
 ## Setup
 

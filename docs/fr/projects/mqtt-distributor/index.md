@@ -1,17 +1,31 @@
 ---
-title: "Distributeur MQTT : script Keller pour ioBroker"
-description: "Zigbee2MQTT · ioBroker · Keller 1.1.2 · MQTT"
+title: "Distributeur MQTT : paramètres et exemple ioBroker"
+description: "Distributeur MQTT 0.1.6 · export/import · destinations indépendantes · Keller 1.1.2"
 ---
 
-# Zigbee2MQTT Keller – exemple ioBroker 1.1.2
+# Distributeur MQTT 0.1.6 et exemple ioBroker 1.1.2
 
 [DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
 
 Ce script autonome fonctionne dans l’adaptateur JavaScript d’ioBroker, pas sur le distributeur MQTT. Il utilise **MQTT Broker/Client** (`mqtt.0`), les messages Zigbee2MQTT d’origine et les métadonnées `zigbee2mqtt-keller/bridge/devices`. L’adaptateur distinct `mqtt-client.0` et la découverte HA ne sont pas nécessaires. L’installateur du distributeur n’installe ni ne démarre cet exemple dans ioBroker.
 
-Exemple pour le distributeur MQTT UGSo : séparation JSON, rôles, unités et voie de commande MQTT commune. Script autonome 1.1.2 ; broker/installateur toujours en 0.1.5.
+Exemple pour le distributeur MQTT UGSo : séparation JSON, rôles, unités et voie de commande MQTT commune. Le script Keller autonome reste inchangé en 1.1.2 ; le broker/installateur est en 0.1.6.
 
 [GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/fr/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/fr/projects/mqtt-distributor/)
+
+## Distributeur 0.1.6 : connexions indépendantes et paramètres
+
+[Installateur et ZIP 0.1.6](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.6) · [Rapport de test](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
+
+Les modifications d’utilisateurs rechargent le fichier de mots de passe sans redémarrer le broker central. Une désactivation, une suppression ou un changement de mot de passe déconnecte uniquement les clients identifiés par les journaux d’authentification actuels et les connexions TCP. Si l’identification est incomplète ou si le noyau ne permet pas cette déconnexion, la modification est annulée. Chaque destination MQTT possède son propre service ; une modification ne concerne que cette destination. Seul un changement du port MQTT central redémarre le broker. L’installation de cette nouvelle architecture redémarre les services une fois.
+
+L’option **Limiter le retour Zigbee aux commandes** protège les états actuels contre les anciens messages d’un broker destinataire. Pour les filtres de base complets comme `zigbee2mqtt/#`, `zigbee_garten/#` ou `z2m/#`, les états vont vers la destination ; seuls `/set`, `/get` et `/bridge/request/...` reviennent. Les noms d’appareils contenant des barres obliques sont pris en charge. Les autres plages de données restent bidirectionnelles. La configuration de découverte HA va uniquement vers la destination ; seul un nouveau message d’état de découverte non conservé peut revenir. Les commandes Zigbee conservées sont ignorées à la reconnexion ; envoyer les nouvelles commandes sans Retain.
+
+Dans **Sauvegarde, export et import**, **Exporter les paramètres** télécharge un fichier JSON contenant les paramètres du serveur, les utilisateurs, les identifiants des destinations et les associations de découverte avec leurs ID. **Ce fichier contient des mots de passe de destination non chiffrés et des empreintes de mots de passe. Le conserver en lieu sûr et ne pas le publier.** Les mesures MQTT, la persistance du broker et les identifiants d’état internes sont exclus.
+
+Pour importer, sélectionner le fichier, choisir **Vérifier l’import**, lire l’aperçu puis **Appliquer l’import**. Une sauvegarde est créée avant toute modification. Les mêmes noms d’utilisateurs et ID de destination/découverte sont mis à jour ; les autres entrées existantes sont conservées. L’IP locale et la limite réseau restent inchangées. Un ID d’installation de découverte différent est refusé si des valeurs existent déjà. Les mesures locales existantes sont préservées ; réimporter un export inchangé ne redémarre aucune connexion. Toute modification de configuration exige un nouvel aperçu. L’export ne remplace pas une sauvegarde complète du Pi. L’interface Web actuelle utilise des libellés de boutons en allemand.
+
+État des tests : tests locaux et vérifications avec des brokers Linux isolés réussis, notamment MQTT 5/3.1.1, filtrage du retour, redémarrage indépendant des destinations, déconnexion ciblée d’utilisateurs et import sans redémarrage. L’installation et les contrôles sur le Pi réel restent à effectuer. Aucun appareil n’a été commandé pendant ces tests ; aucune mesure privée n’est publiée.
 
 ## Mise en place
 
