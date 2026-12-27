@@ -54,4 +54,3 @@ Lokale Prüfung ohne Verbindung zu ioBroker:
 node --check zigbee2mqtt-keller-json.js
 node --test test.cjs
 ```
-

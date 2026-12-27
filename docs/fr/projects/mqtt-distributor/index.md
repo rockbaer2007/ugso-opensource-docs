@@ -41,4 +41,3 @@ Vérifications hors ligne :
 node --check zigbee2mqtt-keller-json.js
 node --test test.cjs
 ```
-
