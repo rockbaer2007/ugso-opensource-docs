@@ -1,21 +1,21 @@
 ---
 title: "MQTT-Verteiler: Einstellungen und ioBroker-Beispiel"
-description: "MQTT-Verteiler 0.1.6 · Export/Import · getrennte Ziele · Keller 1.1.2"
+description: "MQTT-Verteiler 0.1.7 · Export/Import · getrennte Ziele · Keller 1.1.2"
 ---
 
-# MQTT-Verteiler 0.1.6 und ioBroker-Beispiel 1.1.2
+# MQTT-Verteiler 0.1.7 und ioBroker-Beispiel 1.1.2
 
 [DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
 
 `zigbee2mqtt-keller-json.js` ist ein eigenständiges JavaScript für den ioBroker-JavaScript-Adapter. Der MQTT-Verteiler transportiert die Nachrichten; das Skript läuft in ioBroker, nicht auf dem Verteiler. Erforderlich sind der Adapter **MQTT Broker/Client** (`mqtt.0` im Beispiel) und Geräteinformationen unter `zigbee2mqtt-keller/bridge/devices`. Der separate Adapter `mqtt-client.0` wird nicht verwendet.
 
-Beispiel für den UGSo MQTT-Verteiler mit JSON-Aufteilung, Rollen, Einheiten und gemeinsamem MQTT-Rückweg. Das eigenständige Keller-Skript bleibt unverändert bei 1.1.2; Broker/Installer ist 0.1.6.
+Beispiel für den UGSo MQTT-Verteiler mit JSON-Aufteilung, Rollen, Einheiten und gemeinsamem MQTT-Rückweg. Das eigenständige Keller-Skript bleibt unverändert bei 1.1.2; Broker/Installer ist 0.1.7.
 
 [GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/projects/mqtt-distributor/)
 
-## Verteiler 0.1.6: getrennte Verbindungen und Einstellungen
+## Verteiler 0.1.7: getrennte Verbindungen und Einstellungen
 
-[Installer und ZIP 0.1.6](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.6) · [Prüfbericht](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
+[Installer und ZIP 0.1.7](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.7) · [Prüfbericht](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
 
 Benutzeränderungen laden die Passwortdatei ohne zentralen Neustart nach. Bei Deaktivierung, Entfernen oder Passwortwechsel werden nur die anhand aktueller Anmeldeprotokolle und TCP-Verbindungen zugeordneten Clients getrennt. Bei unvollständiger Zuordnung oder fehlender Kernel-Unterstützung wird die Änderung zurückgenommen. Jeder MQTT-Ausgang hat einen eigenen Zieldienst; Änderungen betreffen nur diesen Ausgang. Nur eine Änderung des zentralen MQTT-Ports startet den Broker neu. Beim Installieren dieses Architekturupdates werden die Dienste einmal neu gestartet.
 
@@ -25,7 +25,9 @@ Unter **Sicherung, Export und Import** lädt **Einstellungen exportieren** eine 
 
 Für den Import Datei auswählen, **Import prüfen**, Vorschau lesen und **Import übernehmen**. Vorher wird automatisch gesichert. Gleiche Benutzernamen und Ziel-/Discovery-IDs werden aktualisiert; zusätzliche vorhandene Einträge bleiben erhalten. Lokale IP und Netzwerkfreigabe bleiben unverändert. Eine abweichende Discovery-Installations-ID wird bei vorhandenen Werten abgewiesen. Vorhandene lokale Messwerte bleiben erhalten; ein unveränderter Import startet keine Verbindungen neu. Bei geänderter Konfiguration ist eine neue Vorschau erforderlich. Der Export ersetzt kein vollständiges Pi-Backup.
 
-Prüfstand: lokale Tests und isolierte Linux-Brokerprüfungen erfolgreich, einschließlich MQTT 5/3.1.1, Rückwegfilter, unabhängiger Zielneustarts, gezielter Benutzertrennung und Import ohne Neustart. Die Installation und Nachprüfung auf dem tatsächlichen Pi sind noch offen. Keine Geräte wurden in diesen Tests geschaltet; private Messwerte werden nicht veröffentlicht.
+0.1.7 behebt zusätzlich einen Verlust gespeicherter Meldungen bei voller Paho-Versandwarteschlange. Eine getrennte FIFO-Zwischenablage versucht den Versand erneut; Netzwerk-Callbacks bleiben frei. Je Richtung gelten 4096 Nachrichten und 16 MiB als Grenze. Bei Überlast wird nur der betroffene Zieldienst neu aufgebaut. Der neue Lasttest überträgt alle 120 gespeicherten Werte, obwohl die Paho-Warteschlange nur zwei Plätze hat und nur ein Paket gleichzeitig unbestätigt sein darf. Der Fehler wurde zuvor mit 0.1.6 reproduziert. Linux-Tests laufen mit den Distributionspaketen und zusätzlich mit Paho 2.1.0 wie Debian Trixie.
+
+Prüfstand: lokale und isolierte Linux-Tests erfolgreich, einschließlich MQTT 5/3.1.1, Rückwegfilter, unabhängiger Zielneustarts, gezielter Benutzertrennung und Import ohne Neustart. 0.1.7 ist auf dem Pi installiert; alle 95 Python-Prüfungen sowie Export, Vorschau und unveränderter Import waren erfolgreich. Ein eigener Testbenutzer wurde gezielt deaktiviert und anschließend entfernt. Sechs bestehende TCP-Verbindungen und beide Ziele blieben verbunden; Einstellungen und Ziel-IDs blieben unverändert. Nach dem Update waren 532 geprüfte HA-Entitäten ohne weitere manuelle HA-Online-Meldung wieder erreichbar. Automatische Änderungen in HA und neue Zeitstempel in allen vier ioBroker-Datenbereichen wurden passiv beobachtet. Bereits unbekannte optionale Werte wurden nicht künstlich gesetzt. Dies ist ein kurzer Nachtest, kein Langzeitnachweis für jeden Sensor. Keine Geräte wurden geschaltet; private Messwerte werden nicht veröffentlicht.
 
 ## Einrichtung und Erhalt bestehender Daten
 

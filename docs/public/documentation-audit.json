@@ -11702,14 +11702,16 @@
         "de": {
           "path": "projects/mqtt-distributor/index.md",
           "status": "content-present",
-          "sha256": "39d2e4aae5edd58ac17d364bab49db94c6ea6ada5d227b28ed3273b6e7d36a77",
-          "words": 1016,
+          "sha256": "fcdfb2b7f327c19a855cfcc15374de40f57e43a471750865f8e11c5e2ce0c981",
+          "words": 1187,
           "headings": 6,
           "examples": 1,
           "versions": [
             "0.1.6",
+            "0.1.7",
             "1.1.2",
             "10.8.0",
+            "2.1.0",
             "3.1.1"
           ],
           "unresolved_local_references": []
@@ -11717,14 +11719,16 @@
         "en": {
           "path": "en/projects/mqtt-distributor/index.md",
           "status": "content-present",
-          "sha256": "33824383366562b14c340b1399d035285e68fd50815f0e1f89e310baf9b7b775",
-          "words": 1008,
+          "sha256": "4d034f915b410f2e5c54eabd8060d7a3765507fd681f3d502706bc9ab48facc3",
+          "words": 1189,
           "headings": 6,
           "examples": 1,
           "versions": [
             "0.1.6",
+            "0.1.7",
             "1.1.2",
             "10.8.0",
+            "2.1.0",
             "3.1.1"
           ],
           "unresolved_local_references": [],
@@ -11738,20 +11742,22 @@
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-27",
-            "assessment": "Reviewed MQTT Distributor 0.1.6 independent targets, scoped user revocation, Zigbee return filtering and settings export/import with credential warning, merge rules, ID preservation and pending Pi deployment. Existing Keller 1.1.2 guidance remains unchanged. No private measurements included."
+            "assessment": "Reviewed MQTT Distributor 0.1.7 independent targets, scoped user revocation, Zigbee return filtering, settings transfer and bounded retry for retained-message bursts. Compared credential warnings, merge/ID rules and qualified successful Pi results. Keller 1.1.2 remains unchanged; no private measurements included."
           }
         },
         "fr": {
           "path": "fr/projects/mqtt-distributor/index.md",
           "status": "content-present",
-          "sha256": "0f239e536876b5e75010622bc9f6652ba1d93ee5ccc9138571665ab7532a1bb6",
-          "words": 1178,
+          "sha256": "fddccfe63f5a37da14027bd779c55f49227d72a33aabfec96255b08a1568b578",
+          "words": 1394,
           "headings": 6,
           "examples": 1,
           "versions": [
             "0.1.6",
+            "0.1.7",
             "1.1.2",
             "10.8.0",
+            "2.1.0",
             "3.1.1"
           ],
           "unresolved_local_references": [],
@@ -11765,7 +11771,7 @@
           "semantic_review": {
             "status": "content-reviewed",
             "reviewed_at": "2026-12-27",
-            "assessment": "Reviewed MQTT Distributor 0.1.6 independent targets, scoped user revocation, Zigbee return filtering and settings export/import with credential warning, merge rules, ID preservation and pending Pi deployment. Existing Keller 1.1.2 guidance remains unchanged. No private measurements included."
+            "assessment": "Reviewed MQTT Distributor 0.1.7 independent targets, scoped user revocation, Zigbee return filtering, settings transfer and bounded retry for retained-message bursts. Compared credential warnings, merge/ID rules and qualified successful Pi results. Keller 1.1.2 remains unchanged; no private measurements included."
           }
         }
       }

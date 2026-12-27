@@ -1,21 +1,21 @@
 ---
 title: "MQTT Distributor: settings and ioBroker example"
-description: "MQTT Distributor 0.1.6 · export/import · independent targets · Keller 1.1.2"
+description: "MQTT Distributor 0.1.7 · export/import · independent targets · Keller 1.1.2"
 ---
 
-# MQTT Distributor 0.1.6 and ioBroker example 1.1.2
+# MQTT Distributor 0.1.7 and ioBroker example 1.1.2
 
 [DE](/projects/mqtt-distributor/) · [EN](/en/projects/mqtt-distributor/) · [FR](/fr/projects/mqtt-distributor/)
 
 The standalone script runs in the ioBroker JavaScript adapter, not on the MQTT distributor. It uses **MQTT Broker/Client** (`mqtt.0`) and original Zigbee2MQTT messages plus `zigbee2mqtt-keller/bridge/devices` metadata. The separate `mqtt-client.0` adapter and HA discovery are not required. The distributor installer does not install or start this example in ioBroker.
 
-Example for the UGSo MQTT Distributor: JSON splitting, roles, units and a shared MQTT command path. The standalone Keller script remains unchanged at 1.1.2; the broker/installer is 0.1.6.
+Example for the UGSo MQTT Distributor: JSON splitting, roles, units and a shared MQTT command path. The standalone Keller script remains unchanged at 1.1.2; the broker/installer is 0.1.7.
 
 [GitHub](https://github.com/rockbaer2007/ugso-mqtt-distributor/tree/main/examples/zigbee2mqtt-keller) · [JavaScript 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.js) · [ZIP 1.1.2](/downloads/mqtt-distributor/zigbee2mqtt-keller-1.1.2.zip) · [Domain 1](https://opensource.ugso-software.de/en/projects/mqtt-distributor/) · [Domain 2](https://ugso-opensource.net/en/projects/mqtt-distributor/)
 
-## Distributor 0.1.6: independent connections and settings
+## Distributor 0.1.7: independent connections and settings
 
-[Installer and ZIP 0.1.6](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.6) · [Test report](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
+[Installer and ZIP 0.1.7](https://github.com/rockbaer2007/ugso-mqtt-distributor/releases/tag/v0.1.7) · [Test report](https://github.com/rockbaer2007/ugso-mqtt-distributor/blob/main/docs/TESTBERICHT.md)
 
 User changes reload the password file without restarting the central broker. Disabling, removing or changing a password disconnects only clients attributed through current authentication logs and TCP connections. Incomplete attribution or missing kernel support rolls the change back. Each MQTT destination has its own service; changes affect only that destination. Only changing the central MQTT port restarts the broker. Installing this architecture update restarts the services once.
 
@@ -25,7 +25,9 @@ Under **Backup, export and import**, **Export settings** downloads a JSON file c
 
 To import, select the file, choose **Check import**, read the preview and choose **Apply import**. A backup is created first. Matching usernames and destination/discovery IDs are updated; additional existing entries remain. The local IP and network boundary remain unchanged. A different discovery installation ID is rejected if values already exist. Existing local measurements remain intact; importing an unchanged export does not restart connections. Configuration changes require a new preview. The export does not replace a full Pi backup. The current web interface uses German button labels.
 
-Test status: local tests and isolated Linux broker checks passed, including MQTT 5/3.1.1, return-path filtering, independent destination restarts, targeted user disconnection and import without restart. Installation and follow-up checks on the actual Pi remain pending. No devices were switched in these tests; private measurements are not published.
+0.1.7 also fixes the loss of retained messages when Paho's outgoing queue is full. A separate FIFO buffer retries delivery while network callbacks remain free. Each direction is limited to 4096 messages and 16 MiB. Overload rebuilds only the affected destination service. The new load test delivers all 120 retained values despite a Paho queue of only two slots and just one unacknowledged packet at a time. The failure was first reproduced with 0.1.6. Linux tests use the distribution packages and additionally Paho 2.1.0 as used by Debian Trixie.
+
+Test status: local and isolated Linux tests passed, including MQTT 5/3.1.1, return-path filtering, independent destination restarts, targeted user disconnection and import without restart. 0.1.7 is installed on the Pi; all 95 Python checks and export, preview and unchanged import passed. An own temporary test user was selectively disabled and then removed. Six existing TCP connections and both destinations stayed connected; settings and destination IDs remained unchanged. After the update, 532 checked HA entities were available again without another manual HA-online announcement. Automatic HA changes and new timestamps in all four ioBroker data ranges were observed passively. Optional values that were already unknown were not assigned artificial states. This is a short follow-up, not a long-term result for every sensor. No devices were switched; private measurements are not published.
 
 ## Setup
 
