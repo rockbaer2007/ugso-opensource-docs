@@ -5,7 +5,9 @@ title: Übersicht
 
 # UI eXtension für Home Assistant
 
-## Upgrade auf 10.0.0 {#upgrade-10-0-0}
+## Historische Sicherheitsmigration: 10.0.0 {#upgrade-10-0-0}
+
+**Aktuelle stabile Version: UIX 10.1.0.** Die folgende Checkliste beschreibt Sicherheitsänderungen, die mit 10.0.0 eingeführt wurden. Beim Upgrade von älteren Versionen bleibt sie relevant.
 
 Das [Sicherheitsrelease 10.0.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) behebt die im [Sicherheitshinweis](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq) beschriebenen Probleme. Vor dem Update:
 
@@ -18,7 +20,7 @@ Das [Sicherheitsrelease 10.0.0](https://github.com/Lint-Free-Technology/uix/rele
 
 Browser-Meldungen an das HA-Protokoll sind außerdem [begrenzt und bereinigt](./debugging/index). **Alert, relative Zeit, Medienquellen und Marketplace-Styling sind in der stabilen UIX 10.1.0 enthalten.**
 
-::: warning Sicherheitsupdate UIX 10.0.0
+::: warning Historischer Sicherheitshinweis: UIX 10.0.0
 Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) zu YAML-Sicherheit und sicheren Sperren. Die früheren Vorschaufunktionen relative Zeit und Alert gehören jetzt zur stabilen **10.1.0**.
 :::
 

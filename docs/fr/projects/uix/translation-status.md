@@ -11,21 +11,36 @@ Les **70 pages canoniques** et la navigation de `docs/mkdocs.yml` ont été comp
 
 ## dev · 24.12.2026 · cd57527
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 [`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Superposition de verrou : `--uix-lock-z-index` vaut désormais `3` au lieu de `10` afin de rester sous l’en-tête HA et la barre latérale dans le même contexte d’empilement. Ajout des conseils pour le contenu de carte superposé et la normalisation des sorties numériques des modèles Broker/stratégie rendus une seule fois. Quatre pages canoniques diffèrent de `923e897` : [Forge](./forge/forge), [Lock](./forge/sparks/lock), [directives Broker](./broker/directives) et [modèles](./using/templates). Les 66 autres pages et tous les exemples de code restent inchangés. Instantané de développement avec manifeste 10.1.0-beta.8, sans garantie de présence dans un tag bêta publié. Base stable toujours 10.0.0. Aucun nouveau test d’exécution HA.
 
 ## dev · 22.12.2026 · 923e897
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 [`923e897`](https://github.com/Lint-Free-Technology/uix/commit/923e897cad242be9d1500e4e6c157d3315e82c12) est intégré au [spark Lock](./forge/sparks/lock) en DE/EN/FR : les erreurs de modèles de confirmation bloquent la validation et sont signalées dans la console du navigateur. Le commit corrige aussi les confirmations qui échouaient silencieusement pour les non-administrateurs. Seule cette page canonique diffère de `dcf90fc` ; les 69 autres pages et tous les exemples de code Lock restent inchangés. Instantané de développement, manifeste 10.1.0-beta.2, sans garantie de publication ; base stable 10.0.0. Aucun nouveau test d’exécution HA.
 
 ## dev · 20.12.2026 · 9153bd7 / dcf90fc
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les changements [`9153bd7`](https://github.com/Lint-Free-Technology/uix/commit/9153bd7a38e1b7b4004512a49448f18210ad25ee) et [`dcf90fc`](https://github.com/Lint-Free-Technology/uix/commit/dcf90fc342632ac19f14e44d6acc6f8450f13af4) sont intégrés aux [modèles](./using/templates) et [thèmes](./using/themes#media-sources) en DE/EN/FR : macros et débogage des sources multimédias, désabonnement immédiat après le dernier consommateur et nouvelles tentatives des abonnements partagés après cinq secondes, avec délai croissant jusqu’à une minute. Les 68 autres pages canoniques restent inchangées. Instantané de développement, manifeste 10.1.0-beta.1, sans garantie de présence dans un tag bêta déjà publié. Base stable **10.0.0** conservée. Sources et exemples inchangés vérifiés ; aucun nouveau test d’exécution HA.
 
 ## 10.1.0-beta.1 · 18.12.2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Sources multimédias à partir de 10.1.0-beta.1 : les modifications `92154b2` et `188a8c0` ont été comparées aux pages [images](./using/images), [thèmes](./using/themes#media-sources) et [arrière-plans](./using/view-backgrounds), puis intégrées en DE/EN/FR. Variables URL/CSS, modèles, actualisation, erreurs et replis, médias privés et couches d’arrière-plan sont documentés. La base stable reste **10.0.0**. Sources et exemples vérifiés ; aucun nouveau test d’exécution HA.
 
 ## Tag 10.0.0 revérifié · 16/12/2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les **69 pages Markdown** du tag immuable [`v10.0.0` / `25e1f32`](https://github.com/Lint-Free-Technology/uix/tree/v10.0.0/docs/source) sont présentes. Par rapport à l’aperçu documenté `a36e175`, **62 pages ont un contenu identique** ; sept diffèrent par les indications de disponibilité, le temps relatif ou les liens Alert. La page Alert supplémentaire reste un aperçu. Les empreintes sources ont été comparées à Git en tenant compte de LF/CRLF ; les médias sont inchangés entre ces révisions.
 
@@ -35,9 +50,15 @@ Ajout d’une [liste de migration](./index#upgrade-10-0-0), des droits administr
 
 ## Version de sécurité 10.0.0 et aperçu · 15/12/2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les notifications canoniques `06260ef`, `1e55b01`, `4fd07ef` et `335a7cd` sont intégrées. La base stable est **UIX 10.0.0**, `master 1e55b01` ; l’aperçu distinct est comparé jusqu’à **10.1.0-beta.0**, `dev a36e175`. Les **70** pages sources sont couvertes : 69 pages stables et la nouvelle page Alert. Les changements concernent la sécurité YAML, `!uix_param`, `secure_locks`, les tentatives sur le backend et les limites des journaux du navigateur. Le temps relatif et Alert nécessitent l’aperçu. Toutes les pages UIX affichent un bandeau de sécurité localisé. EN est synchronisé et DE/FR ont fait l’objet d’une révision éditoriale. Il ne s’agit pas d’un test d’exécution Home Assistant.
 
 ## Version stable UIX 9.2.0 · 3 décembre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Base : [UIX 9.2.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.2.0), publiée le 02/12/2026, révision `2f85e9c`. **Home Assistant 2026.12.0 minimum.** Les 69 pages canoniques, la navigation, les images et les exemples sont identiques à `ea3370d` ; le merge `8fe0b43` est également couvert.
 
@@ -45,11 +66,17 @@ Accueil, démarrage rapide, pied de page, provenance et métadonnées indiquent 
 
 ## Comparaison 6a2bad2 / 675a633
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Le **27.11.2026**, comparaison des **69** pages canoniques jusqu'à [6a2bad250e1a](https://github.com/Lint-Free-Technology/uix/commit/6a2bad250e1af75b058353a22371154df23474c8). Nouvelles pages : [Configuration](./forge/sparks/config), [Entities](./forge/sparks/entities), [Home Summary](./forge/sparks/home-summary), disponibles à partir de **9.2.0-beta.3**, avec stratégies, inspecteurs, navigation et cinq images. L'allemand propose les guides complets ; le français des synthèses avec les 30 blocs de code originaux inchangés. L'anglais est synchronisé.
 
 Les ajouts Toast (`supportingText`, icônes, `keepOpen`) et le script de notification Lock avec `$uix.*` sont également pris en compte. [Comparaison des sources](/projects/uix/source-audit-20261127.json). Base stable **9.1.0** ; pas de nouvel essai d'exécution HA.
 
 ## Complément 9528baa — actions de verrou et données d’exécution
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Le 23 novembre 2026, les **66** pages canoniques ont été comparées à [`dev 9528baaee9ce`](https://github.com/Lint-Free-Technology/uix/commit/9528baaee9cedc2cfb862cda2d6391b8a1fc647c) : `broker/directives.md`, `extras/uix-actions.md` et `forge/sparks/lock.md` changent ; 63 pages sont identiques. Les traductions allemande et française remplacent les événements par les actions HA classiques `retry_action` / `failed_action`, avec ordre d’exécution et indication de migration. Le miroir anglais est actualisé. Les substitutions récursives à type conservé avec valeurs exactes `$uix.*` et l’exemple complet de script Notify sont documentés ; le YAML et Jinja de cet exemple restent inchangés. [Comparaison des sources](/projects/uix/source-audit-20261123-9528baa.json). Développement **9.2.0-beta.1**, base stable **9.1.0** ; aucun nouveau test d’exécution HA.
 
@@ -57,9 +84,15 @@ Les sections suivantes sont historiques. Leurs exemples `retry_event` / `failed_
 
 ## Complément 105c514 — notification HA des tentatives incorrectes
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Comparaison du 23 novembre 2026 avec [`dev 105c5145a158`](https://github.com/Lint-Free-Technology/uix/commit/105c5145a158e18be9934e1c7553633ed5c5f1fe) : seule `forge/sparks/lock.md` change parmi les 66 pages canoniques ; 65 sont identiques. DE/EN/FR contiennent l’automatisation complète avec `persistent_notification.create`, le déclencheur visuel et les références HA. Le YAML et Jinja restent identiques à la source. L’ordre `retry_event` puis `failed_event`, le risque d’alerte double au dernier essai et les données facultatives du navigateur sont expliqués. [Comparaison des sources](/projects/uix/source-audit-20261123-105c514.json). Aucun nouveau test d’exécution HA ; base stable et branche de développement restent distinguées. Les sections suivantes décrivent les comparaisons précédentes.
 
 ## Comparaison canonique — 23 novembre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les 66 pages anglaises ont été comparées à [`dev 6597c4def884`](https://github.com/Lint-Free-Technology/uix/commit/6597c4def884f1595a6c3ffcbd337b1579f3fd80). Depuis `fb36536`, seuls `broker/directives.md`, `extras/uix-actions.md` et `forge/sparks/lock.md` changent ; 63 pages sont identiques. DE et FR intègrent les deux événements : `retry_event` après chaque code incorrect, puis aussi `failed_event` au seuil `max_retries`. Les données `user`, `retry_count`, `browser`, l’identifiant facultatif `browser_id` et le compteur au seuil sont documentés. Le nouvel exemple YAML est conservé sans modification.
 
@@ -67,11 +100,17 @@ Les pages anglaises sont produites depuis la source figée, en conservant les co
 
 ## Vérification rédactionnelle du contenu
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les traductions sont aussi lues face à la référence enregistrée : sens, prérequis, valeurs par défaut et limites sont comparés ; les contradictions trouvées sont corrigées. « Contenu vérifié » ne vaut que pour le texte enregistré. Modifier la référence ou la traduction exige une nouvelle vérification. Consultez le [statut actuel par page](/fr/documentation-status) et les [évaluations avec empreintes](/documentation-semantic-review.json).
 
 Les corrections des exemples complémentaires, notamment `dissolve_target`, et les rectifications rédactionnelles de la source anglaise sont signalées explicitement. La source canonique originale reste enregistrée séparément. Il ne s'agit ni d'une certification linguistique indépendante ni d'un nouveau test d'exécution HA. Les rapports anciens ci-dessous décrivent leur portée historique.
 
 ## Comparaison canonique et points ouverts — 20 novembre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 La version stable est désormais [UIX 9.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v9.1.0), révision publiée `ca36726`. Les **66** pages canoniques ont été comparées à [`dev fb36536`](https://github.com/Lint-Free-Technology/uix/commit/fb36536e5836d595637fbf3bc253d5fc0d3ed8d6), dont la documentation est identique à celle de la version publiée. Depuis `3e330667`, **quatre pages ont changé et 62 sont inchangées**. Navigation, médias et exemples de code sont inchangés.
 
@@ -85,6 +124,9 @@ Les deux points anglais ouverts sur la [page d’état documentaire](/fr/documen
 
 ## Comparaison complète des sources — 19 novembre 2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les **66** pages Markdown canoniques ont été comparées à [`dev 3e330667`](https://github.com/Lint-Free-Technology/uix/commit/3e330667ff27cedcbb84a1f4d370a35b809d2702). Depuis `df5f4d6`, **trois pages ont changé et 63 sont inchangées**. Aucune page n'a été ajoutée ou supprimée ; la navigation et les médias canoniques sont inchangés.
 
 - `26494fc0d752` : le verrou est attaché à la surface rendue de `hui-badge`. Valeur par défaut : `left: 24px`, sans décalage vertical. Un `icon_position` explicite remplace entièrement ce réglage. L'exemple canonique et le tableau sont intégrés en DE/FR.
@@ -97,15 +139,24 @@ Les vérifications portent sur les sources, identifiants techniques, exemples, m
 
 ## Mise à jour canonique · 2026-11-12
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 La révision [df5f4d6](https://github.com/Lint-Free-Technology/uix/commit/df5f4d67ecbd36c37fca96f4bb2df5d0e14dc16c) retire les valeurs par défaut des éléments et précise la version minimale pour l’ouverture dans un nouvel onglet sur ordinateur.
 
 ## Revue du 9 novembre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les [contextes UIX](./concepts/context) expliquent l’héritage, la priorité de la configuration directe, les règles de nom d’entité et le débogage. Les guides sur les concepts et les thèmes renvoient vers cette page. La revue couvre **67** pages canoniques jusqu’à **9.1.0-beta.2**.
 
 [602a017](https://github.com/Lint-Free-Technology/uix/commit/602a017124bf52d370c800080065bf9d13783891) · [509b2c2](https://github.com/Lint-Free-Technology/uix/commit/509b2c2475ce6b574876a8353f88aedf87e7b2e3)
 
 ## Revue du 8 novembre 2026 : valeurs par défaut des éléments
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les notifications [0c09117](https://github.com/Lint-Free-Technology/uix/commit/0c09117ef5af41c0eeb81831e13183bfb7f3d6a0) et [e28976f](https://github.com/Lint-Free-Technology/uix/commit/e28976f96db019e009c4c604e80c0885c1b3ea67) sont intégrées. L’arbre complet archivé `dev e28976f` comprend **66** pages Markdown canoniques. Depuis `e7b5bdd`, Valeurs par défaut de configuration des éléments est nouvelle et le guide des raccourcis de barre latérale supprime un avis d’aperçu. Les 64 autres pages et les médias sont inchangés ; la nouvelle entrée de navigation est ajoutée.
 
@@ -115,6 +166,9 @@ DE/FR comprennent le guide complet : configuration par formulaire ou YAML, entit
 
 ## Revue du 7 novembre 2026 : onglets de bureau dans l’aperçu 9.1.0-beta.0
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Notifications vérifiées : [1d53592](https://github.com/Lint-Free-Technology/uix/commit/1d53592b241ec8666b34d67056671bb37d1c2a1f) / [e7b5bdd](https://github.com/Lint-Free-Technology/uix/commit/e7b5bdd811a53960e9559c53a354c7855c537286). L’arbre source complet archivé de `dev` comprend **65** pages Markdown canoniques. Seule [Raccourcis personnalisés de barre latérale](./extras/custom-sidebar-panels) a changé de contenu depuis `f63ebbd` ; 64 pages, la navigation et les médias sont inchangés. La comparaison tient compte des différences de fins de ligne.
 
 **Open in new tab (desktop only)** concerne les chemins HA internes dans un navigateur de bureau. Companion conserve la navigation interne ; les URL de sites web n’utilisent pas cette option. Si le navigateur bloque le nouvel onglet, le chemin HA s’ouvre dans l’onglet courant. Ce comportement est explicitement documenté **à partir de 9.1.0-beta.0**. **9.0.0 / HA 2026.11.0 minimum** reste la base stable ; l’aperçu n’est pas présenté comme une version stable.
@@ -123,6 +177,9 @@ EN est synchronisé avec la page source modifiée ; DE/FR et leurs vues d’ense
 
 
 ## Vérification du 5 novembre 2026 avec UIX 9.0.0
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les **65** pages sources canoniques ont été comparées à [`master f63ebbd`](https://github.com/Lint-Free-Technology/uix/commit/f63ebbdda5294fe0b9d31d89d4942496ebe55722). Depuis notre référence `e4a1caa`, **huit pages ont changé** et 57 sont identiques. `dev ef414d9` contient la même documentation, y compris la navigation et les médias. Les notifications `fa4a427`, `5c253f9`, `4768bff`, `f63ebbd` et `99293d1` sont couvertes. Aucune autre différence documentaire n’a été trouvée sur les branches actuelles.
 
@@ -136,6 +193,9 @@ La documentation précédente et les sources originales ont été sauvegardées.
 
 ## Revue du 2 novembre 2026 : aperçu 9.0.0-beta.8
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les notifications `f769f06`, `2782a71`, `1f69b99` et `e4a1caa` ont été vérifiées jusqu’à la [révision canonique e4a1caa](https://github.com/Lint-Free-Technology/uix/commit/e4a1caa6437f88282cfe04d768d3c11df387fc42). La comparaison des **65** pages a identifié trois pages modifiées et une page déplacée. EN est synchronisé ; DE/FR couvrent les changements.
 
 - [Délai des popovers](./extras/uix-actions#popover), depuis **beta.7** : millisecondes, plage `0`–`2147483647`, minuteur individuel non réinitialisé par les interactions, aucune action du pied de page ni soumission de formulaire à l’expiration.
@@ -146,6 +206,9 @@ Les notifications `f769f06`, `2782a71`, `1f69b99` et `e4a1caa` ont été vérifi
 Sources précédentes sauvegardées. Vérification des sources, identifiants, exemples de code, compilation et liens ; aucun test d’exécution HA.
 
 ## Revue du 31 octobre 2026 : 65 pages sources, aperçu 9.0.0-beta.6
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les révisions signalées [`964f440`](https://github.com/Lint-Free-Technology/uix/commit/964f4402b6f263a5deac53327b825a85cb3e3e72), [`e6fb84d`](https://github.com/Lint-Free-Technology/uix/commit/e6fb84dd715ea4bac9a330357705897ea8d44690) et [`25aec39`](https://github.com/Lint-Free-Technology/uix/commit/25aec397f873e566c2ead0201d819595854405ab) ont été comparées au précédent état vérifié. Le nouvel arbre source comprend **65** pages Markdown ; EN a été synchronisé et DE/FR ont été complétées pour les changements effectifs.
 
@@ -159,6 +222,9 @@ Sauvegarde effectuée avant modification. Vérification des sources, de la couve
 
 ## Revue du contenu du 27 octobre 2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les points restants de l’inventaire DE/EN/FR ont reçu une [évaluation individuelle](/documentation-review.json). L’aperçu anglais canonique est conservé. Deux paragraphes contradictoires sur le cache ont été corrigés d’après l’implémentation : `clear-cache` conserve `localStorage` et l’identifiant Browser Mod. Le relevé des sources et du code indique explicitement ces corrections rédactionnelles.
 
 Dix-huit pages françaises contiennent 199 configurations complémentaires issues des exemples allemands, avec des titres français et des valeurs techniques inchangées. Les explications manquantes sur les thèmes, Foundries, chemins DOM et surcharges par navigateur ont été ajoutées ; un paragraphe de thème encore anglais a été traduit. Les versions historiques et structures rédactionnelles différentes sont classées comme différences examinées. Base stable et aperçu canonique restent distincts. Cette revue documentaire n’est pas un nouveau test d’exécution Home Assistant.
@@ -166,6 +232,9 @@ Dix-huit pages françaises contiennent 199 configurations complémentaires issue
 Cette documentation française est maintenue à partir de la documentation UIX canonique en anglais. Les pages principales, le démarrage rapide et les aperçus de UIX Styling, Forge, Broker et Extras sont déjà disponibles en français. La section complète **UIX Broker** est également disponible en français.
 
 ## Vérification du contenu du 26 octobre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les **64 pages canoniques** ont été vérifiées à nouveau avec la [source anglaise `26e54e6`](https://github.com/Lint-Free-Technology/uix/tree/26e54e6d4973231a393933e6479ed1b03cc86cd3/docs/source). La branche `dev` n’a pas changé depuis la revue précédente ; le site original indique toujours **9.0.0-beta.2**. La base stable reste **8.4.0**.
 
@@ -178,6 +247,9 @@ DE/FR restent des traductions rédactionnelles, parfois plus compactes. Cette v�
 
 ## Revue complète du 22 octobre 2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les **64 pages Markdown canoniques** ont été comparées à la [révision anglaise figée `26e54e6`](https://github.com/Lint-Free-Technology/uix/tree/26e54e6d4973231a393933e6479ed1b03cc86cd3/docs/source). Depuis `e2e0701`, seules la référence Forge, les Foundries et l’aperçu Forge ont changé ; les 61 autres sources sont identiques. La version stable reste **8.4.0** ; l’aperçu vérifié est **9.0.0-beta.2**.
 
 - **EN :** les 64 pages reprennent désormais tout le contenu anglais original plutôt que des espaces réservés. Encadrés, ancres, liens et médias sont adaptés au site, avec attribution CC BY 4.0. Le [manifeste](/projects/uix/canonical-review.json) conserve les empreintes des sources et sorties ; les blocs de code sont comparés après normalisation de l’indentation externe, des espaces en fin de ligne et des fins de ligne.
@@ -189,11 +261,17 @@ Cette revue porte sur les sources, le contenu et la documentation. Les traductio
 
 ## Comparaison Forge du 22 octobre 2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 La [modification canonique `1badf70befb9`](https://github.com/Lint-Free-Technology/uix/commit/1badf70befb9c9d3d7b06c0eced75af7d552aff1) sur `dev` ajoute la disponibilité de l’éditeur visuel Forge dès **9.0.0-beta.2**. La section correspondante manquait sur nos pages. Un résumé comparé à la source est désormais disponible en **DE/EN/FR** : Native, Forge, Element, Foundry et Export, ainsi que `element_base`/`element`, ancrages de type, null/désactivation et limites YAML.
 
 La page Forge anglaise n’est plus un emplacement réservé pour cette section. La référence canonique complète reste liée. Il ne s’agit pas d’une nouvelle traduction intégrale de toutes les pages UIX ni de tous les changements de `dev`. Base stable, métadonnées et pied de page restent inchangés ; la comparaison générale antérieure jusqu’à 9.0.0-beta.0 est distincte de cette comparaison ciblée. Modification documentaire sans installation HA ni test d’exécution.
 
 ## Comparaison du 9 octobre 2026 : base stable 8.4.0, aperçu 9.0.0-beta.0
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les notifications canoniques `2db023d236c9`, `c800e607f23d`, `9b5858f57678` et `22f8d93f0131` ont été comparées aux pages allemandes et françaises. La branche `dev` vérifiée est [`e2e0701`](https://github.com/Lint-Free-Technology/uix/commit/e2e070193b3f77b251dcfe05104a4d791a8e9a03), version **9.0.0-beta.0**. La version stable de l'original sur `master` reste **8.4.0** ; les liens de publication, le pied de page et les métadonnées stables restent associés à cette version.
 
@@ -203,6 +281,9 @@ Les notifications canoniques `2db023d236c9`, `c800e607f23d`, `9b5858f57678` et `
 - Animation originale `forge-auto-entities.gif` de `9b5858f57678` synchronisée pour DE/FR. La `source_revision` stable reste inchangée ; la version, la branche et la révision d'aperçu sont enregistrées séparément.
 
 ## Version actuelle : UIX 8.4.0
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 - Comparaison le **8 octobre 2026** avec la version stable [`v8.4.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v8.4.0) du 7 octobre 2026, révision [`71b8ccd`](https://github.com/Lint-Free-Technology/uix/commit/71b8ccd38202257c070ae9970a7aac12a68a6389).
 - **Home Assistant 2026.10.0 ou ultérieur est requis.**
@@ -215,9 +296,15 @@ Les notifications canoniques `2db023d236c9`, `c800e607f23d`, `9b5858f57678` et `
 
 ## Référence canonique
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 La [documentation UIX anglaise](https://uix.lf.technology/) reste la référence pour la syntaxe, le comportement lié à une version et les nouveaux changements. Certaines pages détaillées peuvent encore nécessiter une vérification éditoriale.
 
 ## Vérification du 24 septembre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 La traduction française a été vérifiée avec la version stable UIX `8.3.1` du 22 septembre 2026, révision [`add5557`](https://github.com/Lint-Free-Technology/uix/commit/add5557c0ee13a98c9fe249bed06d215606f2507). Cette vérification inclut également les révisions documentaires [`a43f3e2`](https://github.com/Lint-Free-Technology/uix/commit/a43f3e2bf03edb808c0ea8d83af426d06626181e), [`8711f1e`](https://github.com/Lint-Free-Technology/uix/commit/8711f1eb4a2a479a2a43d748c0b26f94b040e87a) et [`8c6fb83`](https://github.com/Lint-Free-Technology/uix/commit/8c6fb830d75477b30f035323161bac8d41599a78).
 
@@ -232,17 +319,29 @@ Selon la documentation canonique, le style des frames d'applications de même or
 
 ## Mise à jour du 30 septembre 2026
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 Les pages françaises sur les [entités](./using/entities) et les [images](./using/images) ont été comparées à la révision documentaire canonique [`7d7c95a`](https://github.com/Lint-Free-Technology/uix/commit/7d7c95acb449c1222d8a338e3d9423f91ff0f2a2). Les parts CSS pour les marqueurs de carte depuis Home Assistant 2026.10.0, `hui-map-overview` et la restriction aux surcharges propres à une entité ont été ajoutées. La base stable reste UIX `8.3.1` ; le pied de page indique également les changements documentaires vérifiés jusqu’à UIX `8.4.0-beta.3`.
 
 ## Mise à jour de Broker du 5 octobre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les pages [Directives](./broker/directives#regles-de-la-directive) et [Règles](./broker/rules#formulaire-compact-de-donnees-capturees) ont été comparées aux changements de référence [`105b8cd`](https://github.com/Lint-Free-Technology/uix/commit/105b8cd446ea082553be627530efe8a752d57dec) et [`04d8e14`](https://github.com/Lint-Free-Technology/uix/commit/04d8e14b006f24e795997c68191f9fde3652bd22). Les références aux résultats `@<directive-id>`, l’exemple YAML inchangé et la disponibilité à partir de UIX `8.4.0-beta.9` ont été ajoutés. Ces références sont réservées aux règles de directive. Les pages allemandes correspondantes ont également été mises à jour ; la base stable reste UIX `8.3.1`.
 
 ## Prochaine étape
 
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
+
 La documentation française sera révisée au fil des prochaines modifications de la documentation canonique.
 
 ## Vérification du 8 octobre 2026
+
+> **Vérification historique.** Les versions citées dans cette section correspondent à la date de vérification indiquée. Version stable actuelle : **UIX 10.1.0**.
+
 
 Les changements de la documentation anglaise à la révision [`c70d1275f1fb`](https://github.com/Lint-Free-Technology/uix/commit/c70d1275f1fb08514291feb4c9181a748408b798), branche `master`, ont été comparés aux versions allemande et française.
 

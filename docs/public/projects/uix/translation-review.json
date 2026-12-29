@@ -140,9 +140,9 @@
       "path": "concepts/context.md",
       "source_sha256": "d79451d755260833c3c6b6d607f90c228ba1a139bb7f0121f18913fa36f329c7",
       "table_identifiers": [],
-      "de_sha256": "4de9c533a41bb057a2e1954871381616bee5372ac06a5af149a504d74c93b082",
+      "de_sha256": "a85a0574eded4c0cc75fe56a73600761ddddbbfed3a6be7bd177f7b7b2b23f0e",
       "de_example_blocks": 12,
-      "fr_sha256": "7b23a26dbf5edd843280d6ed97442ca9ffbc1403da23858823f18ee7ec57fa3d",
+      "fr_sha256": "b293f80a694a1056f343dc60ffc0a35f7e0380813c36a18d731e22215c125169",
       "fr_example_blocks": 12
     },
     {
@@ -456,9 +456,9 @@
         "type",
         "vertical"
       ],
-      "de_sha256": "53b3a552a58fa39ebfd8ce5c4e4b6a6e385975303bc34addee0970c2902f83ec",
+      "de_sha256": "22a5f31c4688dbc4473c8f3dfa5186d05dcd01255e7a8b3109d3ec8ed1076810",
       "de_example_blocks": 3,
-      "fr_sha256": "bc2e998ea347a1ebe7ba5ab709522830a3e623d27f45eb2b8220b3ff0b5662a4",
+      "fr_sha256": "c4dc686d80ec7213f946940fcca321957382246a4d39a785a1c3efffc05ab761",
       "fr_example_blocks": 3
     },
     {
@@ -1080,9 +1080,9 @@
       "path": "index.md",
       "source_sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30",
       "table_identifiers": [],
-      "de_sha256": "d83707aa227e5a69d2ff8ec557fbeadb3204e5cd1b9dd6fee8d9143138016d88",
+      "de_sha256": "9a8bb798c388377ea181abb671b12fa44a154f2f524c834a3d3a86b3f2d6e73f",
       "de_example_blocks": 0,
-      "fr_sha256": "afd8ac5a06e92b674e2d6d8356a730eb58793d6663ad239d5f11b582e4ae9896",
+      "fr_sha256": "dccc2762b5fdf56553d972c739b25f801d724af4f01a98dc81ca26f9f244bd52",
       "fr_example_blocks": 0
     },
     {
@@ -1205,9 +1205,9 @@
         "family",
         "source"
       ],
-      "de_sha256": "641f793462ae7dcb5f4c208dc98e1b5280d89e787c7febc4171ac197324d628e",
+      "de_sha256": "90a32adc66d9a23d7ac7fba4b523c0c74ae927fb740c0f87a038a2f6d87ceafe",
       "de_example_blocks": 21,
-      "fr_sha256": "52d9d978979bb336de7d1460956ba3666c04f92ab42cee27c074c939200832ff",
+      "fr_sha256": "174fc0e43708df439957f38d79f4c974497b5d422c2bdbaf9cff76f171d0e4ce",
       "fr_example_blocks": 34
     },
     {

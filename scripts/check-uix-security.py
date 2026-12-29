@@ -24,9 +24,9 @@ assert all(row['canonical_export_sha256'] == entries[row['path']]['sha256'] for 
 assert audit['fenced_examples_preserved_in_all_210_locale_pages'] is True
 count = 0
 for locale, prefix, title in [
-    ('de', 'projects/uix', 'UIX-Sicherheitsupdate'),
-    ('en', 'en/projects/uix', 'UIX security update'),
-    ('fr', 'fr/projects/uix', 'Mise à jour de sécurité UIX'),
+    ('de', 'projects/uix', 'Aktuelle stabile Version: UIX 10.1.0'),
+    ('en', 'en/projects/uix', 'Current stable version: UIX 10.1.0'),
+    ('fr', 'fr/projects/uix', 'Version stable actuelle : UIX 10.1.0'),
 ]:
     home = (DOCS / prefix / 'index.md').read_text(encoding='utf-8')
     assert '{#upgrade-10-0-0}' in home and 'GHSA-x6wc-cq9w-jrmq' in home, (locale, 'release checklist missing')

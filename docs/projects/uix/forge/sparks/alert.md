@@ -6,8 +6,10 @@ description: Alarmkarten und Badges mit wählbaren Zuständen, Namen, Icons und 
 
 # Alert Spark
 
-::: info Stabil seit 10.1.0 (eingeführt in 10.1.0-beta.0)
+::: info Aktuell stabil: UIX 10.1.0
 Dieser Spark ist in der stabilen **UIX 10.1.0** enthalten.
+
+**Historische Einführung:** **10.1.0-beta.0**.
 :::
 
 Der `alert`-Spark erzeugt eine Alarmkarte oder ein Badge mit nativen Tile-/Badge-Komponenten. Verwende eine leere Forge-Karte oder ein leeres Forge-Badge, ohne `element`. Unterstützt werden Entitäten aller Domains, wählbare Alarmzustände, Namen, Icons, Farben, Aktionen und ein optionaler Puls. Eine Bedingung `active` ist auch ohne Entität möglich.

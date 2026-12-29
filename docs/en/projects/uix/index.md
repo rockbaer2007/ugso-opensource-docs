@@ -29,7 +29,9 @@ Go to [Quick Start](./quick-start.md) for installation instructions and a short 
 - [Using UIX Forge](./forge/index.md)
 - [FAQ](/en/projects/uix/faq)
 
-## Upgrade to 10.0.0 {#upgrade-10-0-0}
+## Historical security migration: 10.0.0 {#upgrade-10-0-0}
+
+**Current stable version: UIX 10.1.0.** The following checklist documents security changes introduced in 10.0.0; it remains relevant when upgrading from older versions.
 
 The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) addresses the problems described in the [security advisory](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq). Before upgrading:
 

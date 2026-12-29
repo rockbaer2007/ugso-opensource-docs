@@ -360,8 +360,8 @@ UIX lance les téléchargements sans retarder les styles et n'enregistre qu'une 
 
 ## Sources multimédias {#media-sources}
 
-::: info Stable depuis 10.1.0 (introduit dans 10.1.0-beta.1)
-Les sources multimédias sont incluses dans la version stable **10.1.0** ; introduites dans **10.1.0-beta.1**.
+::: info Version stable actuelle : UIX 10.1.0
+Les sources multimédias sont incluses dans la version stable actuelle **10.1.0**. **Introduction historique :** **10.1.0-beta.1**.
 :::
 
 Utilisez `uix-media-source` pour résoudre des sources multimédias Home Assistant nommées en variables CSS. La valeur externe est une chaîne YAML contenant une table de correspondance. Chaque entrée est un identifiant de source, un modèle qui en renvoie un, ou une correspondance avec `template` et un intervalle `refresh` facultatif.

@@ -13070,8 +13070,8 @@
         "de": {
           "path": "projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "4de9c533a41bb057a2e1954871381616bee5372ac06a5af149a504d74c93b082",
-          "words": 761,
+          "sha256": "a85a0574eded4c0cc75fe56a73600761ddddbbfed3a6be7bd177f7b7b2b23f0e",
+          "words": 762,
           "headings": 12,
           "examples": 12,
           "versions": [
@@ -13084,8 +13084,8 @@
         "en": {
           "path": "en/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "c7a7d89e37abac48cd67020a65aba06471d98442c30cc02ea12492aed94eb679",
-          "words": 867,
+          "sha256": "5c5574451085427674de15bd6888ea84465c03ef2baa92fdfd074a00f183ecd0",
+          "words": 875,
           "headings": 12,
           "examples": 12,
           "versions": [
@@ -13116,8 +13116,8 @@
         "fr": {
           "path": "fr/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "7b23a26dbf5edd843280d6ed97442ca9ffbc1403da23858823f18ee7ec57fa3d",
-          "words": 921,
+          "sha256": "b293f80a694a1056f343dc60ffc0a35f7e0380813c36a18d731e22215c125169",
+          "words": 922,
           "headings": 12,
           "examples": 12,
           "versions": [
@@ -15227,8 +15227,8 @@
         "de": {
           "path": "projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "53b3a552a58fa39ebfd8ce5c4e4b6a6e385975303bc34addee0970c2902f83ec",
-          "words": 492,
+          "sha256": "22a5f31c4688dbc4473c8f3dfa5186d05dcd01255e7a8b3109d3ec8ed1076810",
+          "words": 493,
           "headings": 3,
           "examples": 3,
           "versions": [
@@ -15241,8 +15241,8 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "0f052b02a94df84d2f03fd90eddd0df7ae2f64aa09b3f1572f55f8af22cbbb4c",
-          "words": 632,
+          "sha256": "a4ca7e1af3ef1a4600fa2b20e36d64af86c2cd1e6221921e166054e59245900c",
+          "words": 641,
           "headings": 2,
           "examples": 3,
           "versions": [
@@ -15273,8 +15273,8 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "bc2e998ea347a1ebe7ba5ab709522830a3e623d27f45eb2b8220b3ff0b5662a4",
-          "words": 560,
+          "sha256": "c4dc686d80ec7213f946940fcca321957382246a4d39a785a1c3efffc05ab761",
+          "words": 562,
           "headings": 3,
           "examples": 3,
           "versions": [
@@ -17034,8 +17034,8 @@
         "de": {
           "path": "projects/uix/index.md",
           "status": "content-present",
-          "sha256": "d83707aa227e5a69d2ff8ec557fbeadb3204e5cd1b9dd6fee8d9143138016d88",
-          "words": 890,
+          "sha256": "9a8bb798c388377ea181abb671b12fa44a154f2f524c834a3d3a86b3f2d6e73f",
+          "words": 918,
           "headings": 6,
           "examples": 0,
           "versions": [
@@ -17048,8 +17048,8 @@
         "en": {
           "path": "en/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "ea1a5ebc20566af2f967431ca998e9df51c22deba00d22f1488a4fb329e7a94c",
-          "words": 608,
+          "sha256": "66284aa4e7406604f7902288c80979a2b905908dc908a8de3c77a706008e8c56",
+          "words": 635,
           "headings": 5,
           "examples": 0,
           "versions": [
@@ -17079,8 +17079,8 @@
         "fr": {
           "path": "fr/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "afd8ac5a06e92b674e2d6d8356a730eb58793d6663ad239d5f11b582e4ae9896",
-          "words": 929,
+          "sha256": "dccc2762b5fdf56553d972c739b25f801d724af4f01a98dc81ca26f9f244bd52",
+          "words": 963,
           "headings": 6,
           "examples": 0,
           "versions": [
@@ -17273,8 +17273,8 @@
         "de": {
           "path": "projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "d7582e31847e2acfcaac9c16e00770f39a6df3f14f069540248238c59a5ebcf1",
-          "words": 5399,
+          "sha256": "b8d83684fac82d50c204abf43c593380a5e10509e2d7a94aca7933ef9cb7ac0d",
+          "words": 6011,
           "headings": 38,
           "examples": 0,
           "versions": [
@@ -17319,8 +17319,8 @@
         "en": {
           "path": "en/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "1ad7caa4acf804515c38e6106c339bf477724bd07355dafd45780f2f54105644",
-          "words": 3522,
+          "sha256": "6c8b4c3ef2de815650b2d46ed4b7d390ced4873bce19e21a0ca8765c36a55137",
+          "words": 3940,
           "headings": 24,
           "examples": 0,
           "versions": [
@@ -17383,8 +17383,8 @@
         "fr": {
           "path": "fr/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "f55037dc22573759141a17ac918deddd67a41c54c4f60a18476cb4674c23d4c7",
-          "words": 5638,
+          "sha256": "12d485e3867a93cbe5148ac97ebfe8db3f36b89cde114646939aeba5c5eb73f1",
+          "words": 6364,
           "headings": 35,
           "examples": 0,
           "versions": [
@@ -18337,8 +18337,8 @@
         "de": {
           "path": "projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "641f793462ae7dcb5f4c208dc98e1b5280d89e787c7febc4171ac197324d628e",
-          "words": 1762,
+          "sha256": "90a32adc66d9a23d7ac7fba4b523c0c74ae927fb740c0f87a038a2f6d87ceafe",
+          "words": 1757,
           "headings": 14,
           "examples": 21,
           "versions": [
@@ -18351,8 +18351,8 @@
         "en": {
           "path": "en/projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "3c91db957091352aad2161695c38c350166d71c05c71090f2faf73d054b6332e",
-          "words": 1979,
+          "sha256": "e25a6d664d532b8269a4bb36d559f1c717e07a5a677e73b1a1be7de40151c696",
+          "words": 1988,
           "headings": 13,
           "examples": 21,
           "versions": [
@@ -18382,8 +18382,8 @@
         "fr": {
           "path": "fr/projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "52d9d978979bb336de7d1460956ba3666c04f92ab42cee27c074c939200832ff",
-          "words": 2284,
+          "sha256": "174fc0e43708df439957f38d79f4c974497b5d422c2bdbaf9cff76f171d0e4ce",
+          "words": 2280,
           "headings": 28,
           "examples": 34,
           "versions": [

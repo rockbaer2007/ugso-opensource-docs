@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vitepress'
+import uixMetadata from '../../public/projects/uix/uix-docs.json'
 
 const route = useRoute()
 const visible = computed(() => /^\/(?:(?:en|fr)\/)?projects\/uix(?:\/|$)/.test(route.path))
 const copy = computed(() => route.path.startsWith('/en/')
-  ? { title: 'UIX security update', text: 'Upgrade to UIX 10.0.0 or later. Back up first and review the required configuration changes.', link: 'Release notes and migration' }
+  ? { title: `Current stable version: UIX ${uixMetadata.stable_version}`, text: 'Older release and beta numbers below describe historical changes or feature introductions. The security changes introduced in 10.0.0 still apply: back up and review the migration guidance before upgrading.', link: 'Historical security release 10.0.0 and migration' }
   : route.path.startsWith('/fr/')
-    ? { title: 'Mise à jour de sécurité UIX', text: 'Passez à UIX 10.0.0 ou une version ultérieure. Effectuez une sauvegarde et vérifiez les modifications de configuration nécessaires.', link: 'Notes de version et migration' }
-    : { title: 'UIX-Sicherheitsupdate', text: 'Bitte auf UIX 10.0.0 oder neuer aktualisieren. Vorher sichern und die notwendigen Konfigurationsänderungen prüfen.', link: 'Versionshinweise und Migration' })
+    ? { title: `Version stable actuelle : UIX ${uixMetadata.stable_version}`, text: 'Les anciens numéros de version et de bêta ci-dessous indiquent des changements historiques ou l’introduction de fonctions. Les changements de sécurité introduits en 10.0.0 restent applicables : sauvegardez et consultez les conseils de migration avant la mise à jour.', link: 'Version de sécurité historique 10.0.0 et migration' }
+    : { title: `Aktuelle stabile Version: UIX ${uixMetadata.stable_version}`, text: 'Ältere Release- und Beta-Nummern unten bezeichnen historische Änderungen oder die Einführung von Funktionen. Die Sicherheitsänderungen aus 10.0.0 gelten weiterhin: Vor einem Update sichern und die Migrationshinweise beachten.', link: 'Historisches Sicherheitsrelease 10.0.0 und Migration' })
 </script>
 
 <template>

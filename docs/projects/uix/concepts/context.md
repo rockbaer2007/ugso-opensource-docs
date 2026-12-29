@@ -19,7 +19,7 @@ Ein Kontext gilt auch unterhalb seines Hosts. Der Kontext einer Ansicht erreicht
 ## Kontext für relative Zeit {#relative-time-context}
 
 ::: info Stabil seit 10.1.0
-In der stabilen **10.1.0** enthalten; eingeführt in **10.1.0-beta.0**.
+In der aktuellen stabilen **10.1.0** enthalten. **Historische Einführung:** **10.1.0-beta.0**.
 :::
 
 `relative_time` ändert die Darstellungsform relativer Zeitangaben. Dieses Ansichts-Theme fordert kurze statt standardmäßig langer Angaben für Karten, Zeilen und Badges an:

@@ -25,9 +25,22 @@ SOURCE_BRANCH = 'master'
 def release_guidance(text, relative):
     """Local, prose-only supplement from the frozen v10.0.0 release notes."""
     path = relative.as_posix()
+    introductions = {
+        'concepts/context.md': 'Relative-time context available in 10.1.0-beta.0',
+        'forge/sparks/alert.md': 'Alert spark available in 10.1.0-beta.0',
+        'using/themes.md': 'Media sources available in 10.1.0-beta.1',
+    }
+    if path in introductions:
+        old = introductions[path]
+        assert text.count(old) == 1, f'Availability notice needs review: {path}'
+        version = old.rsplit(' ', 1)[1]
+        text = text.replace(old, '**Current stable version: UIX 10.1.0.** This feature is included. '
+                            '**Historical introduction:** ' + version + '.')
     if path == 'index.md':
         text += '''
-## Upgrade to 10.0.0 {#upgrade-10-0-0}
+## Historical security migration: 10.0.0 {#upgrade-10-0-0}
+
+**Current stable version: UIX 10.1.0.** The following checklist documents security changes introduced in 10.0.0; it remains relevant when upgrading from older versions.
 
 The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) addresses the problems described in the [security advisory](https://github.com/Lint-Free-Technology/uix/security/advisories/GHSA-x6wc-cq9w-jrmq). Before upgrading:
 

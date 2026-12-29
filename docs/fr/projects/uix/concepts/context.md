@@ -19,7 +19,7 @@ Un contexte s’applique aussi aux descendants de son hôte. Le contexte d’une
 ## Contexte du temps relatif {#relative-time-context}
 
 ::: info Stable depuis 10.1.0
-Inclus dans la version stable **10.1.0** ; introduit dans **10.1.0-beta.0**.
+Inclus dans la version stable actuelle **10.1.0**. **Introduction historique :** **10.1.0-beta.0**.
 :::
 
 `relative_time` modifie le style des horodatages relatifs. Ce thème de vue demande le format court plutôt que le format long par défaut pour les cartes, lignes et badges :

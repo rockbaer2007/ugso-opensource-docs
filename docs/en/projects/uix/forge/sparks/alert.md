@@ -8,7 +8,7 @@ icon: material/alert-circle-outline
 # Alert spark
 
 ::: info
-Alert spark available in 10.1.0-beta.0
+**Current stable version: UIX 10.1.0.** This feature is included. **Historical introduction:** 10.1.0-beta.0.
 
 :::
 

@@ -345,8 +345,8 @@ UIX lädt Schriften, ohne die Styles aufzuhalten, und registriert identische Ein
 
 ## Medienquellen {#media-sources}
 
-::: info Stabil seit 10.1.0 (eingeführt in 10.1.0-beta.1)
-Medienquellen sind in der stabilen **10.1.0** enthalten; eingeführt in **10.1.0-beta.1**.
+::: info Aktuell stabil: UIX 10.1.0
+Medienquellen sind in der aktuellen stabilen **10.1.0** enthalten. **Historische Einführung:** **10.1.0-beta.1**.
 :::
 
 Mit `uix-media-source` werden benannte Home-Assistant-Medienquellen als CSS-Variablen bereitgestellt. Der äußere Wert ist eine YAML-Zeichenfolge mit einer Zuordnung. Jeder Eintrag enthält eine Medienquellen-ID, ein Template, das eine solche ID liefert, oder eine Zuordnung mit `template` und optionalem Aktualisierungsintervall `refresh`.

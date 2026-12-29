@@ -19,7 +19,7 @@ Contexts apply below their host, so a view context reaches its cards and rows. A
 ## Relative-time context
 
 ::: info
-Relative-time context available in 10.1.0-beta.0
+**Current stable version: UIX 10.1.0.** This feature is included. **Historical introduction:** 10.1.0-beta.0.
 
 :::
 

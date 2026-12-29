@@ -148,7 +148,7 @@
     {
       "path": "concepts/context.md",
       "sha256": "d79451d755260833c3c6b6d607f90c228ba1a139bb7f0121f18913fa36f329c7",
-      "english_sha256": "c7a7d89e37abac48cd67020a65aba06471d98442c30cc02ea12492aed94eb679",
+      "english_sha256": "5c5574451085427674de15bd6888ea84465c03ef2baa92fdfd074a00f183ecd0",
       "code_sha256": [
         "25f79f3482bd4d335e5b7fe020b4f27f5e102aa1dd31129a8ded351370ad387a",
         "6c026ea3608be9d6e2b69fa53305562314be8a8d9886978b419c85af60a7019e",
@@ -458,7 +458,7 @@
     {
       "path": "forge/sparks/alert.md",
       "sha256": "809a4bedd90394263cba40d5c34c5fd36ba75102607107fab7e9630e2f340220",
-      "english_sha256": "0f052b02a94df84d2f03fd90eddd0df7ae2f64aa09b3f1572f55f8af22cbbb4c",
+      "english_sha256": "a4ca7e1af3ef1a4600fa2b20e36d64af86c2cd1e6221921e166054e59245900c",
       "code_sha256": [
         "b5b3ba8011d8e9252566f143d4cdb7f2b6567a0745e1e47ff8904d9d7471bee7",
         "a911eb97817d22ceb824e406d1762638bc7309362e179c9234745000856f1407",
@@ -766,7 +766,7 @@
     {
       "path": "index.md",
       "sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30",
-      "english_sha256": "ea1a5ebc20566af2f967431ca998e9df51c22deba00d22f1488a4fb329e7a94c",
+      "english_sha256": "66284aa4e7406604f7902288c80979a2b905908dc908a8de3c77a706008e8c56",
       "code_sha256": []
     },
     {
@@ -897,7 +897,7 @@
     {
       "path": "using/themes.md",
       "sha256": "48b069f64d9571b11fca9b80ed135d7123d54bc5a4afa15629ecacefe959f1f1",
-      "english_sha256": "3c91db957091352aad2161695c38c350166d71c05c71090f2faf73d054b6332e",
+      "english_sha256": "e25a6d664d532b8269a4bb36d559f1c717e07a5a677e73b1a1be7de40151c696",
       "code_sha256": [
         "82e7686ce6106593782c69742bd8098325ae0cafbb7e0947e6daf6092caaa0d2",
         "2f6e81d56c716ab8d6c5fceb7e55f8f2572a42789b828d271b15152282b7bbc7",

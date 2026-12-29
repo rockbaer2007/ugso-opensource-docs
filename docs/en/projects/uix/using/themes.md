@@ -373,7 +373,7 @@ UIX starts loading fonts without waiting to apply styles. Identical entries are 
 ## Media sources
 
 ::: info
-Media sources available in 10.1.0-beta.1
+**Current stable version: UIX 10.1.0.** This feature is included. **Historical introduction:** 10.1.0-beta.1.
 
 :::
 

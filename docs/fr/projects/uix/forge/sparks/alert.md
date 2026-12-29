@@ -6,8 +6,10 @@ description: Cartes et badges d’alerte avec états, noms, icônes et couleurs 
 
 # Spark Alert
 
-::: info Stable depuis 10.1.0 (introduit dans 10.1.0-beta.0)
+::: info Version stable actuelle : UIX 10.1.0
 Ce spark est inclus dans la version stable **UIX 10.1.0**.
+
+**Introduction historique :** **10.1.0-beta.0**.
 :::
 
 Le spark `alert` crée une carte ou un badge d’alerte avec les composants natifs Tile/Badge. Utilisez une carte ou un badge Forge vide, sans `element`. Il accepte les entités de tous les domaines, des états d’alerte configurables, noms, icônes, couleurs, actions et une pulsation facultative. Une condition `active` est également possible sans entité.
