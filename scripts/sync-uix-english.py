@@ -16,10 +16,10 @@ import sys
 import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = 'cd575278a135f228e2974b498233967023137d17'
-REVIEWED_AT = '2026-12-24'
-SOURCE_VERSION = '10.1.0-beta.8'
-SOURCE_BRANCH = 'dev'
+REVISION = '519932d1c0d7f90a870f90e78cd2e4c42b28b921'
+REVIEWED_AT = '2026-12-29'
+SOURCE_VERSION = '10.1.0'
+SOURCE_BRANCH = 'master'
 
 
 def release_guidance(text, relative):
@@ -38,10 +38,10 @@ The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releas
 5. Move private codes to [`secure_locks`](./forge/sparks/lock#define-secure-locks), where `!secret` is supported. Frontend `locks` and [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) do not keep values secret. Review potentially exposed credentials and change them where appropriate.
 6. **Restart Home Assistant**, reload changed UIX configuration and check dashboards/locks with the intended administrator and non-administrator accounts. UIX locks do not replace HA permissions.
 
-Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert and relative-time context remain preview features from 10.1.0-beta.0**, not stable 10.0.0 features.
+Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert, relative-time context, media sources and marketplace styling are included in stable UIX 10.1.0.** Earlier beta availability notices identify when each feature was introduced.
 '''
     elif path == 'quick-start.md':
-        text += '\nEditorial release guidance (16 December 2026): use stable **UIX 10.0.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.\n'
+        text += '\nEditorial release guidance (29 December 2026): use stable **UIX 10.1.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.\n'
     elif path in {'forge/foundries.md', 'broker/broker.md'}:
         text += '\n::: warning Administrator access from 10.0.0\nFoundry and Broker management commands require Home Assistant administrator access. Dashboard users still receive the configuration needed for display. Restricting management does not keep values sent to browsers secret. See the [upgrade checklist](../index#upgrade-10-0-0). This is an editorial supplement from the release notes.\n:::\n'
     return text
@@ -66,7 +66,7 @@ def reviewed_corrections(text, raw, relative):
         'forge/sparks/more-info.md': '6e157b4563e761900f14f0d013f483fbeb0d2b040008c050a1eb806622ad738c',
         'extras/frontend-states-throttling.md': 'bd12e71948743dd03086bd30dddebb223b34ea619548d3ed87d52a85b3d4a00b',
         'forge/sparks/button.md': '3e7eff524e19c14bed60b7c7ab8dfaad080faa638b2e15f1d760be1535d3268b',
-        'using/templates.md': '56ec8aa9e20be2daa52210fcc0aa16a3da9f8b546dcb139fa4aba9a0bcd4f05c',
+        'using/templates.md': '74256620c247bd9bbdd897d6c98db7eb217f9ef8e92e9508536bc978782e5346',
     }
     if path not in expected_sources:
         return text
@@ -212,7 +212,7 @@ def convert(text, relative, source_files):
     }
     for heading,anchor in aliases.get(relative.as_posix(),{}).items():
         text=re.sub(r'(?m)^(#{2,6} '+re.escape(heading)+r'[^\n]*)$',lambda m:'<a id="'+anchor+'"></a>\n'+m[1],text)
-    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
+    notice = '\n> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `'+SOURCE_BRANCH+'` / **'+SOURCE_VERSION+'**, revision ['+REVISION[:7]+'](https://github.com/Lint-Free-Technology/uix/commit/'+REVISION+'), reviewed '+REVIEWED_AT+'. Stable baseline on this site: **10.1.0**. Requires Home Assistant 2026.12.0 or later. Earlier beta availability notices describe introduction dates; these features are now stable. Markup adapted; the [original documentation](https://uix.lf.technology/) remains authoritative.\n\n'
     if text.startswith('---\n'):
         end=text.index('\n---',4)+4
         text=text[:end]+'\n'+notice+text[end:].lstrip('\n')

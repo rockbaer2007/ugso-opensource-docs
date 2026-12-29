@@ -2,7 +2,7 @@
 description: Définir un comportement structuré pour certaines zones de l’interface Home Assistant avec les contextes UIX.
 ---
 
-> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/concepts/context.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/concepts/context.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
 
 # Contextes UIX
 
@@ -18,8 +18,8 @@ Un contexte s’applique aussi aux descendants de son hôte. Le contexte d’une
 
 ## Contexte du temps relatif {#relative-time-context}
 
-::: info Aperçu
-Disponible à partir de **10.1.0-beta.0**, pas dans la version stable 10.0.0.
+::: info Stable depuis 10.1.0
+Inclus dans la version stable **10.1.0** ; introduit dans **10.1.0-beta.0**.
 :::
 
 `relative_time` modifie le style des horodatages relatifs. Ce thème de vue demande le format court plutôt que le format long par défaut pour les cartes, lignes et badges :

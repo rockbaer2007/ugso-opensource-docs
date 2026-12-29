@@ -2,6 +2,8 @@
 title: Désactiver la variable de modèle hash et ses mises à jour
 description: Découvrez comment désactiver les mises à jour de la variable hash et quand utiliser cette option de performance.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/extras/hash-template-variable-updates.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Désactiver la variable de modèle hash et ses mises à jour
 
 Par défaut, UIX expose `hash` comme variable de modèle et met à jour les modèles lorsque le fragment d'URL (`#...`) change. Cette option désactive ce comportement pour éviter les nouvelles liaisons et mises à jour Forge déclenchées par le hash.

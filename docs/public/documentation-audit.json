@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-20",
+  "reviewed_at": "2026-12-29",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
   "source_pages": 264,
@@ -18,7 +18,7 @@
       "content-present": 264,
       "existing_pages": 264,
       "unmatched_pages": 0,
-      "review_signals": 70,
+      "review_signals": 55,
       "reviewed_findings": 74,
       "technically_compared": 192,
       "content_reviewed": 260,
@@ -12404,13 +12404,13 @@
         "de": {
           "path": "projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "bccb84afd92e0c3ae32cb9edf5c65d94bd4a93f5dabaa523bcb469879d7780e1",
-          "words": 920,
+          "sha256": "77c5f8d0375182a9f7756d0392c730517035e39f2428c9c406039cba5b99a335",
+          "words": 914,
           "headings": 7,
           "examples": 6,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": []
@@ -12418,13 +12418,13 @@
         "en": {
           "path": "en/projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "07e7f7f34f841b607d1da0cd8192220144a59ee41a27d7f781110aacabd44f03",
-          "words": 1067,
+          "sha256": "970cd6503200666d4752c263dcb0925813cd111808ba6b8b7bd263836e21be2c",
+          "words": 1063,
           "headings": 7,
           "examples": 6,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12449,13 +12449,13 @@
         "fr": {
           "path": "fr/projects/uix/broker/broker.md",
           "status": "content-present",
-          "sha256": "729c7f90bb35790c642839f0632e8006c6de119feda95c25dc5904f664008c5b",
-          "words": 1237,
+          "sha256": "2a1d5c6dc8c0c97a478830f68cd4ed7ae81247464c629344e3652b83a93ba820",
+          "words": 1231,
           "headings": 7,
           "examples": 6,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12485,13 +12485,12 @@
         "de": {
           "path": "projects/uix/broker/directives.md",
           "status": "content-present",
-          "sha256": "24e79b0245a5fad2dc81a241805fd6989bd800cc19b3589b822e770dfa6bfd54",
-          "words": 3326,
+          "sha256": "a51c2db5d3d57288b935e198b1f55f2ffaffd08e171938ffecf7998fe79ae95c",
+          "words": 3320,
           "headings": 26,
           "examples": 43,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0",
             "8.3.0-beta.3",
             "8.3.0-beta.5"
@@ -12501,14 +12500,12 @@
         "en": {
           "path": "en/projects/uix/broker/directives.md",
           "status": "content-present",
-          "sha256": "e03a34d6d817953bab4567ff44e5c8c76e8f6634d7bf12d64aa2cd416963c5cc",
-          "words": 4207,
+          "sha256": "02877ae29ab621510c4a57b0b3ec8cf68b07e0396b241a1aa9808b3dacfe0d56",
+          "words": 4203,
           "headings": 20,
           "examples": 42,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12517,9 +12514,7 @@
               "8.3.0-beta.3",
               "8.3.0-beta.5"
             ],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -12538,13 +12533,12 @@
         "fr": {
           "path": "fr/projects/uix/broker/directives.md",
           "status": "content-present",
-          "sha256": "9f2e0e71b87998c2908e89a58d40b1457e5a268d1fb2fff36d968bf61d72d52d",
-          "words": 3966,
+          "sha256": "6c6954c9ce54fdaad4119f88a39f250f2d3d32278df5cb75c0052ac913a87a98",
+          "words": 3960,
           "headings": 26,
           "examples": 43,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0",
             "8.3.0-beta.3"
           ],
@@ -12577,11 +12571,13 @@
         "de": {
           "path": "projects/uix/broker/examples.md",
           "status": "content-present",
-          "sha256": "097e9c74325cfac4a023fb7bc3556227762a2c62cd8e3dbaf2d67956d8478755",
-          "words": 926,
+          "sha256": "5ad581a19453a12d152c4de4741a925c5f4f102067db376ccf7530c8973aeb80",
+          "words": 982,
           "headings": 10,
           "examples": 10,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": []
@@ -12589,13 +12585,12 @@
         "en": {
           "path": "en/projects/uix/broker/examples.md",
           "status": "content-present",
-          "sha256": "2f316d701c7ee1e9abf789444c4c9492069e17d8d59a74a3246c951f66c9b879",
-          "words": 955,
+          "sha256": "d4cd01ec045dadcb94d6bb862a671b3d9975cd922c4ddb0504922e5ed06c4bae",
+          "words": 951,
           "headings": 6,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12603,11 +12598,7 @@
             "versions_only_in_de": [
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -12626,11 +12617,14 @@
         "fr": {
           "path": "fr/projects/uix/broker/examples.md",
           "status": "content-present",
-          "sha256": "1fd0920efea4236bd18ccc3bc0f7f662d2b33a2b444ed605011d0fab460b0ed0",
-          "words": 1854,
+          "sha256": "1850f8df3f15549886197ce8cf41709665d92639b5e2afdb04a63d924c0b5403",
+          "words": 1910,
           "headings": 11,
           "examples": 10,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -12660,11 +12654,13 @@
         "de": {
           "path": "projects/uix/broker/index.md",
           "status": "content-present",
-          "sha256": "229f9b710004cdba79778873c3965daf255d42b21090ddc8955836d72d233f75",
-          "words": 216,
+          "sha256": "d998ca2ef0e101e68c693993450ab174af3e6671ca4e2e5d1e1836d9be2a7acd",
+          "words": 272,
           "headings": 2,
           "examples": 2,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": []
@@ -12672,13 +12668,12 @@
         "en": {
           "path": "en/projects/uix/broker/index.md",
           "status": "content-present",
-          "sha256": "7dbd945fee0bfd68be71a3f0f2329285f780fa84976920e919eab4decb90be33",
-          "words": 331,
+          "sha256": "512479b76fbe8b91ed20525a9ed181daf50db974902f17c5b3fb6e140d4045a1",
+          "words": 327,
           "headings": 2,
           "examples": 2,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12686,11 +12681,7 @@
             "versions_only_in_de": [
               "9.0.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -12709,11 +12700,14 @@
         "fr": {
           "path": "fr/projects/uix/broker/index.md",
           "status": "content-present",
-          "sha256": "cf70195a190406e26cfc92a0b8af889010a8f65693e0ef515c322927b7f24b45",
-          "words": 266,
+          "sha256": "8affeb146ae864a8b2e5c3b7272be1b326f25eae8dfe8ca707732879c86df30a",
+          "words": 322,
           "headings": 2,
           "examples": 2,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -12743,11 +12737,13 @@
         "de": {
           "path": "projects/uix/broker/interaction-anchors.md",
           "status": "content-present",
-          "sha256": "ac81410047813f76e35af9d014b962c80eaaafaadba38604b5b08ef7deb12c01",
-          "words": 343,
+          "sha256": "c6fab13fc9cefe2a995b14c9bfa82cda112409c124eba088863f3af7e533a96e",
+          "words": 400,
           "headings": 10,
           "examples": 8,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": []
@@ -12755,13 +12751,12 @@
         "en": {
           "path": "en/projects/uix/broker/interaction-anchors.md",
           "status": "content-present",
-          "sha256": "f2a922237e0aaf881e8d575cee584fdcb836b90bdeabd2ef7b2bf1409e18e6c4",
-          "words": 532,
+          "sha256": "4debbf90fa4eff32fd5ae74c0eeefc3131cd5fd41bb365158640aef01a366f2c",
+          "words": 528,
           "headings": 10,
           "examples": 8,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12769,11 +12764,7 @@
             "versions_only_in_de": [
               "9.0.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -12792,11 +12783,14 @@
         "fr": {
           "path": "fr/projects/uix/broker/interaction-anchors.md",
           "status": "content-present",
-          "sha256": "f0db17bb84287a760d75979238ff4ae363e3eb4411b8dc421ff2d023dcd08d4f",
-          "words": 530,
+          "sha256": "f9e037eab4d3c15904d790119d3b3b61bd2b1aa83e1343daf8284e8930a5955f",
+          "words": 587,
           "headings": 10,
           "examples": 8,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -12826,11 +12820,13 @@
         "de": {
           "path": "projects/uix/broker/realms.md",
           "status": "content-present",
-          "sha256": "bb540671907b202280d2deb2d13e4db09f6d9375975ee854932f5976b8949268",
-          "words": 816,
+          "sha256": "e5c04a83568de6b2ff4a056837401e1d1905aa68b1f58e25bec6ec8c1c3bb654",
+          "words": 872,
           "headings": 9,
           "examples": 5,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": []
@@ -12838,13 +12834,12 @@
         "en": {
           "path": "en/projects/uix/broker/realms.md",
           "status": "content-present",
-          "sha256": "db255a0fcd78a46f7c7f778df39da272f778a43586bac50bf60558bb8604f68c",
-          "words": 1048,
+          "sha256": "59eee6c5ec80a86a8f6d472e8a3646736d43d989d9dfd8ab0a5b948dc59a9bd0",
+          "words": 1044,
           "headings": 8,
           "examples": 5,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12852,11 +12847,7 @@
             "versions_only_in_de": [
               "9.0.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -12875,11 +12866,14 @@
         "fr": {
           "path": "fr/projects/uix/broker/realms.md",
           "status": "content-present",
-          "sha256": "3b7d95ff4e05c1401a101b0a1ff3f70b3780db8f99f6459b905935153e5302de",
-          "words": 1086,
+          "sha256": "3fb687be6b47f520f5cc684e630df252e4f28e4d6a9195d190d12a10872ad6d0",
+          "words": 1142,
           "headings": 8,
           "examples": 5,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -12909,11 +12903,13 @@
         "de": {
           "path": "projects/uix/broker/rules.md",
           "status": "content-present",
-          "sha256": "25c6b48eff8acee52e149676162e6de16d2f8ad95f105063fcfcf75a27154c6d",
-          "words": 823,
+          "sha256": "e949328705222866695e7fdb9cac830e50ff8c09a6f8d5b2efdc1b115389f2f9",
+          "words": 879,
           "headings": 11,
           "examples": 14,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.3.0-beta.1",
             "8.4.0-beta.9",
             "9.0.0"
@@ -12923,13 +12919,12 @@
         "en": {
           "path": "en/projects/uix/broker/rules.md",
           "status": "content-present",
-          "sha256": "269425b91ed4ba4e717a205f03cc827f5a41390bc1e9270e88f3ee8b32e01acd",
-          "words": 1078,
+          "sha256": "b2c4cb751a38e268b243688074785ac8fe8579c76146980f474ef4c933cd8bad",
+          "words": 1074,
           "headings": 11,
           "examples": 12,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -12939,11 +12934,7 @@
               "8.4.0-beta.9",
               "9.0.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -12962,11 +12953,13 @@
         "fr": {
           "path": "fr/projects/uix/broker/rules.md",
           "status": "content-present",
-          "sha256": "678b810dc44f780fc90c8ca4555af56345031c1860d1c56b7eaf1ce5547c4715",
-          "words": 1328,
+          "sha256": "e9fc40f9a2413c0643e6353fd902dc78bc7932815b4f618dc5ff8f7e46caf865",
+          "words": 1384,
           "headings": 16,
           "examples": 16,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.3.0-beta.1",
             "8.4.0-beta.9"
           ],
@@ -12999,33 +12992,31 @@
         "de": {
           "path": "projects/uix/concepts/application.md",
           "status": "content-present",
-          "sha256": "4b1ab46d5c13ea92d41a7b247267c00a98942d9f7c0cb618671194da307135e5",
-          "words": 409,
+          "sha256": "f572db3794581f83c4b86c49b044f48b7cab4eca48ec836c494f79d861853603",
+          "words": 465,
           "headings": 5,
           "examples": 6,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/concepts/application.md",
           "status": "content-present",
-          "sha256": "17692b249ff836d795bd5a68d6eb487a000ceddbeeff93b776634d9de441d304",
-          "words": 588,
+          "sha256": "5de3cbc435018ed47b2e61dc898dac4d291f48469420f97bb2476ae7be7d28c8",
+          "words": 584,
           "headings": 4,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -13044,11 +13035,14 @@
         "fr": {
           "path": "fr/projects/uix/concepts/application.md",
           "status": "content-present",
-          "sha256": "b0b4e303da5581a359bd20c7947f261e5a97821b49f4b20fb63184cfb79094c3",
-          "words": 559,
+          "sha256": "31c416fc1527fce4dba7eb25d248ab7e27099dbc0f8fcbd6860d63bfb7699e3b",
+          "words": 615,
           "headings": 4,
           "examples": 6,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13076,12 +13070,12 @@
         "de": {
           "path": "projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "82307cf722866d95889f5a7cce0658684b357f96ec87a2d10f0700e3fb6e5899",
-          "words": 763,
+          "sha256": "4de9c533a41bb057a2e1954871381616bee5372ac06a5af149a504d74c93b082",
+          "words": 761,
           "headings": 12,
           "examples": 12,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -13090,12 +13084,12 @@
         "en": {
           "path": "en/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "2cd6507bce3cd99cf5037a2f10035a9a6c5dcdc0e5668a2201af493a537a62e4",
-          "words": 871,
+          "sha256": "c7a7d89e37abac48cd67020a65aba06471d98442c30cc02ea12492aed94eb679",
+          "words": 867,
           "headings": 12,
           "examples": 12,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -13122,12 +13116,12 @@
         "fr": {
           "path": "fr/projects/uix/concepts/context.md",
           "status": "content-present",
-          "sha256": "859b1803165f5b030e63c4963811b278afefbf758e3ba50eb3b75ca6420b4753",
-          "words": 925,
+          "sha256": "7b23a26dbf5edd843280d6ed97442ca9ffbc1403da23858823f18ee7ec57fa3d",
+          "words": 921,
           "headings": 12,
           "examples": 12,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -13159,11 +13153,13 @@
         "de": {
           "path": "projects/uix/concepts/dom.md",
           "status": "content-present",
-          "sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
-          "words": 1724,
+          "sha256": "757a0178764330a760d80863606f8369759c1f5d2576a91958d3281b43d628d2",
+          "words": 1780,
           "headings": 16,
           "examples": 29,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": []
@@ -13171,13 +13167,12 @@
         "en": {
           "path": "en/projects/uix/concepts/dom.md",
           "status": "content-present",
-          "sha256": "f1133c83ca3a5b5d55f8fd6d42a98215fed9163a5f9563d807cf8c7b45cfd2b1",
-          "words": 2541,
+          "sha256": "5726e9429d6740007e41a3d813edc1e769115464f97ffa68eef1d2caaff352bc",
+          "words": 2537,
           "headings": 12,
           "examples": 31,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -13185,11 +13180,7 @@
             "versions_only_in_de": [
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -13208,11 +13199,13 @@
         "fr": {
           "path": "fr/projects/uix/concepts/dom.md",
           "status": "content-present",
-          "sha256": "565ddf605d4cbf7cd55d93529bad2c2075ff811e6b948872bda3f3fd5c0bc12e",
-          "words": 2746,
+          "sha256": "d3ae5819b89072fd018a6085d2e3570c70e625714002b0c6c9b03c405db638f2",
+          "words": 2802,
           "headings": 31,
           "examples": 46,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": [],
@@ -13248,33 +13241,31 @@
         "de": {
           "path": "projects/uix/concepts/index.md",
           "status": "content-present",
-          "sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
-          "words": 54,
+          "sha256": "9cf0276cbe45f7f3f9de25713928268294fc72961fa140ab859ac3cfdcf56c1a",
+          "words": 110,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/concepts/index.md",
           "status": "content-present",
-          "sha256": "80e32375a4a70f2e30a2e6b5c5fd5b1b64120cda601711ae39ba7c4d2cc15399",
-          "words": 165,
+          "sha256": "e67202dd5d659dbf024d700ea4472044f267f1a8c743ce48daaa27255fe83391",
+          "words": 161,
           "headings": 2,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -13293,11 +13284,14 @@
         "fr": {
           "path": "fr/projects/uix/concepts/index.md",
           "status": "content-present",
-          "sha256": "21bb92346bbd9a3756b9194a117df2634e403cc4a8e0b972d5a2182890d73f60",
-          "words": 99,
+          "sha256": "39c9c2b90ee26b813138f0b888193eb14cdf3e11984d4802ef88681b63a8d23f",
+          "words": 155,
           "headings": 2,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13326,11 +13320,13 @@
         "de": {
           "path": "projects/uix/contributing.md",
           "status": "content-present",
-          "sha256": "863123c45a9e1ae5562993ccdffa6d97ac8742e50dc9d01b2f066ca232772d92",
-          "words": 1351,
+          "sha256": "d4f05007fef464f0804efa9518dce859ce0b7b0e64edf8e06c29247e1ffe391c",
+          "words": 1406,
           "headings": 16,
           "examples": 6,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.3.0",
             "8.3.0-beta.1",
             "9.0.0-mydev.1"
@@ -13340,13 +13336,12 @@
         "en": {
           "path": "en/projects/uix/contributing.md",
           "status": "content-present",
-          "sha256": "b14ab043095db263ff9b6b22fc7f8066cd3aa410f809fc4f6c6b85bb76dc8948",
-          "words": 1835,
+          "sha256": "6f7331457c68ac695bee3e02ef59f1f19f471892e61167c4564417c604af793d",
+          "words": 1831,
           "headings": 11,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "5.0.1-mydev.1",
             "8.3.0",
@@ -13358,9 +13353,6 @@
               "9.0.0-mydev.1"
             ],
             "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0",
               "5.0.1-mydev.1"
             ],
             "fewer_examples": false,
@@ -13381,11 +13373,13 @@
         "fr": {
           "path": "fr/projects/uix/contributing.md",
           "status": "content-present",
-          "sha256": "c2b2daa5c204c9eb8f4d2c694609438018dd13e2f33581de581d94658f1837cd",
-          "words": 2132,
+          "sha256": "9398637407a26c33246b8cc9f12961df40472886d593aa266c47500233eddec0",
+          "words": 2187,
           "headings": 12,
           "examples": 6,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "5.0.1-mydev.1",
             "8.3.0",
             "8.3.0-beta.1",
@@ -13420,33 +13414,31 @@
         "de": {
           "path": "projects/uix/debugging/cache.md",
           "status": "content-present",
-          "sha256": "d1d50ace07e6941040ca56b1e550e56f350dc6674ca3a460be72f819b0686bf5",
-          "words": 148,
+          "sha256": "db3849a28466590fa54d76181d99ff1cfe74f5c3fec5a44e90d1a93480aeed24",
+          "words": 204,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/debugging/cache.md",
           "status": "content-present",
-          "sha256": "883b181bd2e2f1a4bf88bd46051f51bca765cb6bde164938d2875562cf0d260d",
-          "words": 217,
+          "sha256": "31a81f19488384b54c01f656576867368a483c48b2e21a5572cd68e4b3233e67",
+          "words": 213,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -13465,11 +13457,14 @@
         "fr": {
           "path": "fr/projects/uix/debugging/cache.md",
           "status": "content-present",
-          "sha256": "6f251ac69000254db49f947fac23f7d935b59e9357cb1bc9a2538197c4f0f5da",
-          "words": 201,
+          "sha256": "1a6895ebc8581acfe732638aa4ae76708d01c50779ee2ebd8b10741e23f7a320",
+          "words": 257,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13497,33 +13492,31 @@
         "de": {
           "path": "projects/uix/debugging/cards.md",
           "status": "content-present",
-          "sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
-          "words": 406,
+          "sha256": "efdabd535d09270aaea663b6b4fd69e64a58b799ccc239c68c7e4bba67093523",
+          "words": 462,
           "headings": 2,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/debugging/cards.md",
           "status": "content-present",
-          "sha256": "1ff18eaf3adabbc4000323a2a33328d3fd268cdf6359c20578dd27886f018209",
-          "words": 555,
+          "sha256": "070542691f4bcbef2dba48f889fac6a282b3c1be9b7e00530890e77185dbb9dc",
+          "words": 551,
           "headings": 2,
           "examples": 4,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -13542,11 +13535,14 @@
         "fr": {
           "path": "fr/projects/uix/debugging/cards.md",
           "status": "content-present",
-          "sha256": "3841f3320bd1a051bb3bf82474456ef82359330fb10b56b43d21c86818fbc9f7",
-          "words": 419,
+          "sha256": "0ed209e41fc6e8422ae7f872568c06a9bf737713eab148a278ff5002f045b67a",
+          "words": 475,
           "headings": 3,
           "examples": 5,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13575,13 +13571,12 @@
         "de": {
           "path": "projects/uix/debugging/index.md",
           "status": "content-present",
-          "sha256": "ed54e93ff049eeaa9e28569eea7cbd895b1deeec7b27da00f59a0a1c7ee3777c",
-          "words": 215,
+          "sha256": "0fd67a97803c6ca8f99c999ca264257403b29fde6395a808065e9fe0c3fbf66b",
+          "words": 209,
           "headings": 2,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": []
@@ -13589,13 +13584,12 @@
         "en": {
           "path": "en/projects/uix/debugging/index.md",
           "status": "content-present",
-          "sha256": "3c430264a5f1640a929fb9ed4f04055ecc836af6b10c33155074ffad7d1c4bbc",
-          "words": 243,
+          "sha256": "c871a513d708f174e3950d9de910298fb7ec04338833fdba6d7fdd0b46d1c8db",
+          "words": 239,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -13620,13 +13614,12 @@
         "fr": {
           "path": "fr/projects/uix/debugging/index.md",
           "status": "content-present",
-          "sha256": "78a2b4d30c556b9a32fab2995b2c40a2b1fce8f42548e1e94f8eaebfe252089e",
-          "words": 255,
+          "sha256": "fa67b959a7455b5dc9256d9657a9c6e77e0b97f7139a855dfce45174edd67d8c",
+          "words": 249,
           "headings": 2,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -13657,33 +13650,31 @@
         "de": {
           "path": "projects/uix/debugging/templates.md",
           "status": "content-present",
-          "sha256": "88f722aa0105346ef57bcc980f443295536770d4e7f1eb0082423bb43207ed95",
-          "words": 139,
+          "sha256": "138430951ca6a2e82379392d34eb151267f565fb96cadeb63760bcb8ff7ca3f9",
+          "words": 195,
           "headings": 4,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/debugging/templates.md",
           "status": "content-present",
-          "sha256": "37863d0d0c37c268e3269602160b23ae62d6532353597f8b50606688d1b3f6dc",
-          "words": 167,
+          "sha256": "52eb821d0a357f0f3151dc123bca08867a35810693e58fe8a0bcbc91860fb87a",
+          "words": 163,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -13702,11 +13693,14 @@
         "fr": {
           "path": "fr/projects/uix/debugging/templates.md",
           "status": "content-present",
-          "sha256": "5b042fa284db9c681ba8c3c7e1fa707a70dfb18a1f9d3890492207716fcfd1e5",
-          "words": 240,
+          "sha256": "84c72b5929856e37cfbca233e795b087f779f3ce26eddbda5ef4d388f390f5b1",
+          "words": 296,
           "headings": 4,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13734,33 +13728,31 @@
         "de": {
           "path": "projects/uix/developers/cards.md",
           "status": "content-present",
-          "sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
-          "words": 256,
+          "sha256": "acb328e7b9c0ec8f4960dc5f895d3ab200ba00a9a836e2bce5a8c70c9312b114",
+          "words": 312,
           "headings": 2,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/developers/cards.md",
           "status": "content-present",
-          "sha256": "f08e9bacf72e6913c598117593e902e69dd4e069c05b3e8804faab8e903b6cc5",
-          "words": 378,
+          "sha256": "325de59162fc90ec5218cc835391441647369a7bf2956f01a9bb7fa9bf124248",
+          "words": 374,
           "headings": 2,
           "examples": 4,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -13779,11 +13771,14 @@
         "fr": {
           "path": "fr/projects/uix/developers/cards.md",
           "status": "content-present",
-          "sha256": "c84be8f7648803c36dc90db8b9faf889492245a0d0146887079c7c99bdc669d6",
-          "words": 271,
+          "sha256": "a19db450b9334a68d515b1d6e6ed60b92dfe42d51ac2effea0de2df869bfafee",
+          "words": 327,
           "headings": 2,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13812,33 +13807,31 @@
         "de": {
           "path": "projects/uix/developers/index.md",
           "status": "content-present",
-          "sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
-          "words": 45,
+          "sha256": "2ce52bc7601bdf31c0faf2e1eb7fc902247890b9bae1e3e155a2c8f077315b98",
+          "words": 101,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/developers/index.md",
           "status": "content-present",
-          "sha256": "04a0793ebf1a0b6d61613a603968227a4e653f2d21eb458e74849143e814f75f",
-          "words": 126,
+          "sha256": "2fe47840cab68456cc86dc3efc459f9060a29704462ba0362a797980ff61e916",
+          "words": 122,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -13857,11 +13850,14 @@
         "fr": {
           "path": "fr/projects/uix/developers/index.md",
           "status": "content-present",
-          "sha256": "7f6da8bb995ef15fb8e0bf3ad5f6652404b352e364ef6af32b58dfd38aeb0cb2",
-          "words": 52,
+          "sha256": "4474ba46464936daf27f0a7ef1e38d5aff3d5777ec984ba3a6bedb0ca7e72515",
+          "words": 108,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13890,33 +13886,31 @@
         "de": {
           "path": "projects/uix/developers/themes.md",
           "status": "content-present",
-          "sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
-          "words": 90,
+          "sha256": "acfcb0a790bd3abf3899eff4a42e3bd31751abd653cfb8218ac3fa43feab6d01",
+          "words": 146,
           "headings": 3,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/developers/themes.md",
           "status": "content-present",
-          "sha256": "ac0101f40352b9b97c3c352b3c4305634e97a897ef11e5fa1def77b528eb4274",
-          "words": 186,
+          "sha256": "2eaff443364e88e146ae79da68b3a0b3c8a98d330a8d92ea8ac74834ada97fbd",
+          "words": 182,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -13935,11 +13929,14 @@
         "fr": {
           "path": "fr/projects/uix/developers/themes.md",
           "status": "content-present",
-          "sha256": "6a2f22415d006e6febda62c57692cced4a7cbb864931125dcf30c652abc19b23",
-          "words": 191,
+          "sha256": "8787b9dade8b1b1e8edc1bfc0ddf38ce08a341792808b79ea6b503c066b12a82",
+          "words": 247,
           "headings": 4,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -13973,11 +13970,13 @@
         "de": {
           "path": "projects/uix/extras/always-patch-ha-card.md",
           "status": "content-present",
-          "sha256": "2511ebb270f1d7a88a0674c9de258ae43f8f155e9abd9191efddf074d2dd7be4",
-          "words": 177,
+          "sha256": "db0d01da6d24deb9d5605f431db80655770cb94f902b7333f8644996ef9f7ee7",
+          "words": 236,
           "headings": 3,
           "examples": 0,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.2.0-beta.1"
           ],
           "unresolved_local_references": []
@@ -13985,13 +13984,12 @@
         "en": {
           "path": "en/projects/uix/extras/always-patch-ha-card.md",
           "status": "content-present",
-          "sha256": "ac66eda71ed50653903d211150904e34dad55303420f1ccfa8ae130b9cf649be",
-          "words": 274,
+          "sha256": "77b4965b07065cea110802a7eb85e2b5d5f992b852e703d2be219ba074ca8945",
+          "words": 270,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -13999,11 +13997,7 @@
             "versions_only_in_de": [
               "8.2.0-beta.1"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -14022,11 +14016,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/always-patch-ha-card.md",
           "status": "content-present",
-          "sha256": "138f9ee3c77e98adcf5bf10926afcd12f2a88deb00d63a42cf52cfe8804f7098",
-          "words": 189,
+          "sha256": "c5640f5f103e8fc4b6a1b00b692b2eec615bc7a83f469de2470569615e559001",
+          "words": 248,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -14056,11 +14053,12 @@
         "de": {
           "path": "projects/uix/extras/custom-sidebar-panels.md",
           "status": "content-present",
-          "sha256": "cf8ebbae9cee8940e9d2745f02c3b1b8e4509a5bdbf65b343d379d8d5ba16cc9",
-          "words": 398,
+          "sha256": "a9b6b731db100b911c6ee3158d028271ffec39e79831ee820872876a8c1ee4b6",
+          "words": 456,
           "headings": 1,
           "examples": 0,
           "versions": [
+            "10.1.0",
             "2026.12.0",
             "9.1.0",
             "9.2.0"
@@ -14070,13 +14068,12 @@
         "en": {
           "path": "en/projects/uix/extras/custom-sidebar-panels.md",
           "status": "content-present",
-          "sha256": "1144d9bced655aaea8a359702ace7fb560c6b630e08683102672df49942abe3d",
-          "words": 419,
+          "sha256": "48c77a675fb2a95a448192e2599c7ed208c26e8495acac203e279ef844d3e27a",
+          "words": 415,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -14085,10 +14082,7 @@
               "9.1.0",
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -14108,11 +14102,12 @@
         "fr": {
           "path": "fr/projects/uix/extras/custom-sidebar-panels.md",
           "status": "content-present",
-          "sha256": "e3aca79fa46689787f407cdd74daf0465fb53e2a188f64472dbf281166ac8e22",
-          "words": 457,
+          "sha256": "955849e62a4359a81a9f07991e578b0203166a61f320abcd93d4ee907405fa70",
+          "words": 515,
           "headings": 1,
           "examples": 0,
           "versions": [
+            "10.1.0",
             "2026.12.0",
             "9.1.0",
             "9.2.0"
@@ -14145,33 +14140,31 @@
         "de": {
           "path": "projects/uix/extras/dialog-styling-delay.md",
           "status": "content-present",
-          "sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
-          "words": 525,
+          "sha256": "4202c0a79026c446c834e781a4a5b470490c2bc4636867cb3616107e164e2692",
+          "words": 583,
           "headings": 16,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/dialog-styling-delay.md",
           "status": "content-present",
-          "sha256": "59930e5acae740e70ce2d9a96d2287e0ac862068c7b821219ed89f944728f9d2",
-          "words": 629,
+          "sha256": "2ac16e1d5305984e00601e22af6d46db1d6641bc15f322fe67814a59dc22d2b3",
+          "words": 625,
           "headings": 11,
           "examples": 4,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -14190,11 +14183,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/dialog-styling-delay.md",
           "status": "content-present",
-          "sha256": "08b2a7224d3ef66f21b31d6e1a60df0ea1515f2f0e62ff81f51c510474edf58a",
-          "words": 768,
+          "sha256": "0dc563bd500fa566ed494eb6b4579c56b7ac8f11745e9f394b3ee32050855cfd",
+          "words": 826,
           "headings": 21,
           "examples": 8,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14228,33 +14224,31 @@
         "de": {
           "path": "projects/uix/extras/disable-entity-picture-image-override.md",
           "status": "content-present",
-          "sha256": "c3c38f972956669cd6ea8b07ae8b611af87bfecd3bd8f467fd7b173fd41709be",
-          "words": 154,
+          "sha256": "332c37aaf8827ced5888b781f9d70e3b2627ce258124f0c2316a444dc3bca5d5",
+          "words": 214,
           "headings": 4,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/disable-entity-picture-image-override.md",
           "status": "content-present",
-          "sha256": "0413920d87b89e1b426d7e3e5974c33aa02676b83d8a7371fd7c71b10db0dbf9",
-          "words": 266,
+          "sha256": "d355867cffd98275d61d8c9a3d20f819909117457885b2dfd1acdea9ba2783b5",
+          "words": 262,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -14273,11 +14267,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/disable-entity-picture-image-override.md",
           "status": "content-present",
-          "sha256": "cfcb297240deae0719d5217a3abfa935d1dad2b39272ead64f0702c37136af02",
-          "words": 175,
+          "sha256": "f30f0e2e10433d797550fbf3659e18e5b436546468671e3bf70f80e02bdecd1f",
+          "words": 235,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14305,33 +14302,31 @@
         "de": {
           "path": "projects/uix/extras/disable-icon-styling.md",
           "status": "content-present",
-          "sha256": "cde67ad767edbaea46806437a283121eab6cd690a8bc8e98d046fe60dff793df",
-          "words": 160,
+          "sha256": "a6deaf587451b96ae68dbbbc66f9fa124909ddd9b022d173276129850c029346",
+          "words": 218,
           "headings": 4,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/disable-icon-styling.md",
           "status": "content-present",
-          "sha256": "7371f748b263012a5099d5ff6311b2a326a5d4fdf62870b20946251a39d8fc3e",
-          "words": 266,
+          "sha256": "5beb6c63b2fb7c5fd4c545d584f8ac1e015472a7eecd344ab309dd4c25a42c71",
+          "words": 262,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -14350,11 +14345,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/disable-icon-styling.md",
           "status": "content-present",
-          "sha256": "fab4b421845df50d535414d5f25470f1d6c3a6193aa70d125d4f88931db93f40",
-          "words": 238,
+          "sha256": "60953d1e5535a7ce1db97625b258089ce7f910f259b3e904e91a74e806b13e0d",
+          "words": 296,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14382,33 +14380,31 @@
         "de": {
           "path": "projects/uix/extras/frontend-states-throttling.md",
           "status": "content-present",
-          "sha256": "b764548bb404ede6defd8ad00af703665bcecaff52a0e0e40d0a075fe2395d83",
-          "words": 650,
+          "sha256": "63f3135f4c29a5d44d5c32953e27f36542f06bfba22e358e335c2f7e27946269",
+          "words": 708,
           "headings": 22,
           "examples": 6,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/frontend-states-throttling.md",
           "status": "content-present",
-          "sha256": "fa2e0bd9a70da5bb2809c3d70c3d283c28f4c0f6c9ec13fc317cbd633510c28a",
-          "words": 836,
+          "sha256": "959f4d05be26afc40a534afb7232ee2132a6320c6df614507b2a0f0d148c2245",
+          "words": 832,
           "headings": 12,
           "examples": 4,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -14427,11 +14423,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/frontend-states-throttling.md",
           "status": "content-present",
-          "sha256": "62886a172237d863190f3981bc12ccbeb420199fbebbc8f9bfc1c1b17f9225a1",
-          "words": 939,
+          "sha256": "efcac682d95cf8f65a8b2024b1d9c17f5d8a4584c3dd9a4751a05d351241718a",
+          "words": 997,
           "headings": 19,
           "examples": 7,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14459,33 +14458,31 @@
         "de": {
           "path": "projects/uix/extras/hash-template-variable-updates.md",
           "status": "content-present",
-          "sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
-          "words": 119,
+          "sha256": "8f425c9e392e09e4a47bdd1ac54208925d019c8b7d2747e2e6fe404a8b981278",
+          "words": 178,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/hash-template-variable-updates.md",
           "status": "content-present",
-          "sha256": "5cf7283da8f9dbeaf713ada97087354c8171da5e7b8e3be071f5cd2e7560fde0",
-          "words": 297,
+          "sha256": "0b56bd680437291f27a855d00b867ced647aaa437002c6cb06c7e0f366ffcd14",
+          "words": 293,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -14504,11 +14501,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/hash-template-variable-updates.md",
           "status": "content-present",
-          "sha256": "6c7cb94f69209ba24bbebe530a5e1e84b1ea2224e2631036d4dda17c0ebb7da5",
-          "words": 241,
+          "sha256": "432da25a257f5ed74f03bc55295e7db6766c637245115e46d8e34def5851280c",
+          "words": 300,
           "headings": 3,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14537,33 +14537,31 @@
         "de": {
           "path": "projects/uix/extras/index.md",
           "status": "content-present",
-          "sha256": "7f3146dc75724966fbc62bf433f629c915c09fcc95aefbaa42a1f767234d41d3",
-          "words": 78,
+          "sha256": "5e307425aa570675e04cfd50d0d878730fe20681745434294aefda99ef0ed406",
+          "words": 134,
           "headings": 2,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/extras/index.md",
           "status": "content-present",
-          "sha256": "936e27c9635edbbde9c3a9c768f68eeb3e0696224ab5016318b0f41a309dfa41",
-          "words": 181,
+          "sha256": "a00d3140343cb634c6781b68a15e982b3f836511819078019f3f15663e623386",
+          "words": 177,
           "headings": 0,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -14582,11 +14580,14 @@
         "fr": {
           "path": "fr/projects/uix/extras/index.md",
           "status": "content-present",
-          "sha256": "4d73e184debafd7ec6c6b9b28d6b5335c59d196996a186f7bdbba3fe4caf368d",
-          "words": 111,
+          "sha256": "83b6b136e608504e51ff788b509cab86d7d23f9201e4b392c05c61ee4d3137ca",
+          "words": 167,
           "headings": 0,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -14685,11 +14686,13 @@
         "de": {
           "path": "projects/uix/extras/style-frame-panels.md",
           "status": "content-present",
-          "sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
-          "words": 393,
+          "sha256": "ab8861cfae38a65b61b26f6b75574a407664666214331fcc01db5910ac7b5284",
+          "words": 451,
           "headings": 3,
           "examples": 0,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": []
@@ -14697,24 +14700,19 @@
         "en": {
           "path": "en/projects/uix/extras/style-frame-panels.md",
           "status": "content-present",
-          "sha256": "fcef4f734956b456ce72572764f95c98f4fea8cc08ad25ae9727bd335526e832",
-          "words": 495,
+          "sha256": "bec492563c44208f2e39cdf3534c57a4e1e397d8cf7377c0a6c9a23dc4fb43fb",
+          "words": 491,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -14733,11 +14731,13 @@
         "fr": {
           "path": "fr/projects/uix/extras/style-frame-panels.md",
           "status": "content-present",
-          "sha256": "aca40bd087a9174da07d4c30d23a358cc9a6f238ea838ea43077fbb83a86e582",
-          "words": 483,
+          "sha256": "a8db5192866ddbf41a1642fb6f280c05dd251ed0fc40b158653750113b10a7e3",
+          "words": 541,
           "headings": 3,
           "examples": 0,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.0.0"
           ],
           "unresolved_local_references": [],
@@ -14768,13 +14768,12 @@
         "de": {
           "path": "projects/uix/extras/uix-actions.md",
           "status": "content-present",
-          "sha256": "c5445aa0573d764c080c149c8088f2ef68bf7d2b873c39d58b470d18227f665a",
-          "words": 1046,
+          "sha256": "184e902107114b9ed417c20831346d65b73d671b53d9ac618281bbdc09436f88",
+          "words": 1040,
           "headings": 10,
           "examples": 11,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.11.0",
             "2026.12.0",
             "9.0.0",
@@ -14785,13 +14784,12 @@
         "en": {
           "path": "en/projects/uix/extras/uix-actions.md",
           "status": "content-present",
-          "sha256": "6a8829c1dae577064fab804b88cd8d522046750c32fb422e2227e6d23892fd73",
-          "words": 1419,
+          "sha256": "10ec05e48a2e40a8bcc758406762e1a853b1a706292e809ba664bea34f2d0da3",
+          "words": 1415,
           "headings": 10,
           "examples": 10,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -14820,13 +14818,12 @@
         "fr": {
           "path": "fr/projects/uix/extras/uix-actions.md",
           "status": "content-present",
-          "sha256": "08b68c0315c5063562053a7bd8c2bb4177826d6d0a6028c31193d36caa42f698",
-          "words": 1352,
+          "sha256": "abe4fbcf5d6234a6ce79b19ac4bc5127ae461ac4b9be14281802078c16dd43f2",
+          "words": 1346,
           "headings": 10,
           "examples": 11,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.11.0",
             "2026.12.0",
             "9.0.0",
@@ -14859,11 +14856,13 @@
         "de": {
           "path": "projects/uix/faq.md",
           "status": "content-present",
-          "sha256": "24c6030afdb3e436c9fe2d31afdf2ca72ebdae82bad78ee24f17fd15c7efe293",
-          "words": 839,
+          "sha256": "39b930f000f544faeab8e45937bf3169fd78ea725cba48da27c8d56218ab9b0a",
+          "words": 894,
           "headings": 11,
           "examples": 0,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "2026.3.0",
             "2026.8.0",
             "4.2.1",
@@ -14874,13 +14873,12 @@
         "en": {
           "path": "en/projects/uix/faq.md",
           "status": "content-present",
-          "sha256": "b210e20d8f0cb7e212dcdc7e1c211f2e82687148e19487305dbb391cfcfe1fbb",
-          "words": 1124,
+          "sha256": "3b15b70f212a91ac5e4b0e32cca3c7519222a957cc3db1b1d3a93eb616464cc2",
+          "words": 1120,
           "headings": 11,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "2026.3.0",
             "2026.8.0",
@@ -14894,9 +14892,6 @@
               "9.0.0"
             ],
             "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0",
               "8.0.1",
               "8.1.0"
             ],
@@ -14918,11 +14913,13 @@
         "fr": {
           "path": "fr/projects/uix/faq.md",
           "status": "content-present",
-          "sha256": "d7629b3617563edb1e088790ab1ce3a8d1a015aeda4abe6e51f924d6e07e19de",
-          "words": 1105,
+          "sha256": "78aba6c9aaeb6e28a67d27c16d9f795329f3f8a963c5dd8e1e1108793d234f51",
+          "words": 1160,
           "headings": 11,
           "examples": 0,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "2026.3.0",
             "2026.8.0",
             "4.2.1",
@@ -14960,13 +14957,12 @@
         "de": {
           "path": "projects/uix/forge/forge.md",
           "status": "content-present",
-          "sha256": "a601d5401228734fa1a429e363b145d096b1d2a90fbde5c49f933a18327006e3",
-          "words": 4300,
+          "sha256": "b6cfcd55dd3b5255662f3dff82d124fed29458f4a9720de312ddfc285d728599",
+          "words": 4294,
           "headings": 57,
           "examples": 43,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0",
             "9.0.0",
             "9.2.0"
@@ -14976,14 +14972,12 @@
         "en": {
           "path": "en/projects/uix/forge/forge.md",
           "status": "content-present",
-          "sha256": "2cc04883e2dc3afd796db56240ea235f884ad635cb9aaeb485b17342cf908a6f",
-          "words": 7895,
+          "sha256": "91ea830660375f7fa1a1af8237a9dbebd01b92e61d86aa4f1c10a22096dd5d7d",
+          "words": 7891,
           "headings": 44,
           "examples": 40,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -14992,9 +14986,7 @@
               "9.0.0",
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -15013,13 +15005,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/forge.md",
           "status": "content-present",
-          "sha256": "df9b96671b23fbc80faac231686b1acbd7b6485cd3b49e6935794b0cb3aff075",
-          "words": 6692,
+          "sha256": "6a882414c0423756c2dbd94d8683a52754fe096df70b62a30d180a69cac8b4e3",
+          "words": 6686,
           "headings": 85,
           "examples": 78,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0",
             "9.0.0",
             "9.2.0"
@@ -15057,13 +15048,13 @@
         "de": {
           "path": "projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "8ff86601f8b32bf5d4c67bd89ed98031db7253d11b97f259e45802f12f1f6d03",
-          "words": 1410,
+          "sha256": "4cd0b441dd212fd9e75c4cbf84e4dcb87896aa8434c5a34d69c78bc418c3950c",
+          "words": 1404,
           "headings": 39,
           "examples": 24,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.0.0",
             "9.2.0"
@@ -15073,13 +15064,13 @@
         "en": {
           "path": "en/projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "18c666f94a4b21c8a933050f6c9691f60349f428822952bac632bd8299c7cbf9",
-          "words": 2087,
+          "sha256": "93c417149acd7ca3817bdea9fa94adf0573336ed3844ed9140eb5e9011ebb09d",
+          "words": 2083,
           "headings": 29,
           "examples": 24,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15107,13 +15098,13 @@
         "fr": {
           "path": "fr/projects/uix/forge/foundries.md",
           "status": "content-present",
-          "sha256": "2050b0bda10b4b1b925f3bc7f1c70b2732a6e8c58ec435859852f986698e9595",
-          "words": 2322,
+          "sha256": "09816d13a05729a7e709401a70efdb30f9ad8cdc0a5ea0b8707ff687c1d23521",
+          "words": 2316,
           "headings": 43,
           "examples": 35,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.0.0",
             "9.0.0-beta.0",
@@ -15148,13 +15139,12 @@
         "de": {
           "path": "projects/uix/forge/index.md",
           "status": "content-present",
-          "sha256": "914e9cd8c2cb664ec9143f7a1cd577903b92fc6a2e397c348c3f010706b32d77",
-          "words": 591,
+          "sha256": "ce02853d6e7298ad37598e83c363016f8f42d4976bc416b216500d0d576dc116",
+          "words": 583,
           "headings": 4,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.0.0",
             "9.0.0-beta.0",
@@ -15165,13 +15155,12 @@
         "en": {
           "path": "en/projects/uix/forge/index.md",
           "status": "content-present",
-          "sha256": "743fa74a934cc6b400acb83726ffebfe67a20eb30df93ddc420cc5626bc3574b",
-          "words": 800,
+          "sha256": "ec226a747c239797a088a00a83ddf351e899d098aa96cd156e1bcb8a15676205",
+          "words": 796,
           "headings": 2,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15200,22 +15189,20 @@
         "fr": {
           "path": "fr/projects/uix/forge/index.md",
           "status": "content-present",
-          "sha256": "87b4115e72418f3604b94807433dd781261f576f35c452b46864f6aeb3001ed3",
-          "words": 702,
+          "sha256": "039d34caaffd279cac44480bc33870b8f068a5a7b510a014f85f6e0682dd208f",
+          "words": 757,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
+            "2026.12.0",
             "9.0.0",
             "9.0.0-beta.0",
             "9.2.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [
-              "2026.12.0"
-            ],
+            "versions_only_in_de": [],
             "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
@@ -15240,12 +15227,12 @@
         "de": {
           "path": "projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "25599d7c7e16fa0b9f3f8a3196a2f002f00ad3db99f0d9c87ab8e334950709b8",
-          "words": 494,
+          "sha256": "53b3a552a58fa39ebfd8ce5c4e4b6a6e385975303bc34addee0970c2902f83ec",
+          "words": 492,
           "headings": 3,
           "examples": 3,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -15254,12 +15241,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "780aadfec3759297a06759dc996b5751c4b00c2148a6495b4bda6ab1146935a2",
-          "words": 636,
+          "sha256": "0f052b02a94df84d2f03fd90eddd0df7ae2f64aa09b3f1572f55f8af22cbbb4c",
+          "words": 632,
           "headings": 2,
           "examples": 3,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -15286,12 +15273,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/alert.md",
           "status": "content-present",
-          "sha256": "99c558af613f2239501f1935b09cb4e9f4cbb38011e2b2934412e230295b83be",
-          "words": 563,
+          "sha256": "bc2e998ea347a1ebe7ba5ab709522830a3e623d27f45eb2b8220b3ff0b5662a4",
+          "words": 560,
           "headings": 3,
           "examples": 3,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "2026.12.0"
           ],
@@ -15323,33 +15310,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/attribute.md",
           "status": "content-present",
-          "sha256": "108c2c0c9ac1520b19e893f5125dbc485575616aeb2de6e85025cc4533113f94",
-          "words": 205,
+          "sha256": "5ea9349aa23ca709a68514cf35698aa40d32451cb149321a0fe9c575f2324ca3",
+          "words": 262,
           "headings": 7,
           "examples": 3,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/attribute.md",
           "status": "content-present",
-          "sha256": "65a0dd82ca01b402bbf3527717421603ad46715dfe163f6773f3355a8ee9b1e0",
-          "words": 428,
+          "sha256": "6dda3efaa5e0c79c0fb5086ef90e316fb6e7548f50557c1b6acecd507193525b",
+          "words": 424,
           "headings": 6,
           "examples": 3,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -15368,11 +15353,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/attribute.md",
           "status": "content-present",
-          "sha256": "dc331358453f39de3e828b27446401c7c6ac5b5f0ea3d34414e8573852ab1675",
-          "words": 353,
+          "sha256": "b4f04dcde26390c77be69263e386e011a9360ba3184b4fef2c16e305857bf02f",
+          "words": 410,
           "headings": 6,
           "examples": 3,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -15400,33 +15388,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/background.md",
           "status": "content-present",
-          "sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
-          "words": 1048,
+          "sha256": "1f0bb8d0b22c18fb203f63886f853f0159d6e2f8e909825ef92dfa8f04fea7e6",
+          "words": 1105,
           "headings": 29,
           "examples": 23,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/background.md",
           "status": "content-present",
-          "sha256": "e08aaf63a3d95a53792e889aaf86f50d4f943b2b3d862f55261ef49fbeb5e85e",
-          "words": 2005,
+          "sha256": "dfbaf2b950e4e290981fdcb921e3e2211939c7dc34bc2e4c0e1d1a6e08f589dd",
+          "words": 2001,
           "headings": 24,
           "examples": 16,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -15445,11 +15431,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/background.md",
           "status": "content-present",
-          "sha256": "83d8708b2cdcfc1ac8cbf37f818121dbe01bfe778a3198d8a46e2b0efac5ae7e",
-          "words": 2301,
+          "sha256": "76eeeca929bcc0cee3747ac59ed75108cfc9612f42d4dd34e3b9370c4d439725",
+          "words": 2358,
           "headings": 48,
           "examples": 39,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -15483,11 +15472,13 @@
         "de": {
           "path": "projects/uix/forge/sparks/badge.md",
           "status": "content-present",
-          "sha256": "d4d488746f16bea0afd6c688cb0f9972a7577898c40da0ab2c1d931c8428b772",
-          "words": 979,
+          "sha256": "77af5b1292e9478f76ab982a0b93c880ef86ac09ea66cdfd2c04fb3a5c721a1a",
+          "words": 1036,
           "headings": 12,
           "examples": 7,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": []
@@ -15495,13 +15486,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/badge.md",
           "status": "content-present",
-          "sha256": "e14a8b2307596b1db8f24dca2e933c29ebabfc97579431f457167c4d237c0102",
-          "words": 1798,
+          "sha256": "275f013957e58112f9d344e2794b199a4899b40eb785cb7012639141e8f49d2b",
+          "words": 1794,
           "headings": 12,
           "examples": 7,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15509,11 +15499,7 @@
             "versions_only_in_de": [
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -15532,11 +15518,13 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/badge.md",
           "status": "content-present",
-          "sha256": "726e74b6eed20fec8cf36ee5105b8e40096674bb39b386024c47839dc157e50c",
-          "words": 1106,
+          "sha256": "53deb122a84ada053594061c8b92eb4ac5f6363f0ecb053028d67a164f792117",
+          "words": 1163,
           "headings": 12,
           "examples": 7,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": [],
@@ -15567,11 +15555,13 @@
         "de": {
           "path": "projects/uix/forge/sparks/button.md",
           "status": "content-present",
-          "sha256": "e7b3c7b00c9951351861676ef6fde3d658b257c768e83a4fa7523b90312fed4f",
-          "words": 727,
+          "sha256": "1e7e4142abb0928267b92e07df7a2b2d2e94ba6cb7da302d4e8a1c9a9185828a",
+          "words": 784,
           "headings": 8,
           "examples": 7,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.2.0"
           ],
           "unresolved_local_references": []
@@ -15579,13 +15569,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/button.md",
           "status": "content-present",
-          "sha256": "c3b8bc3cdd59cec4774179af14b7bfcbf92765952004a3869f2b3ab878d91f15",
-          "words": 1358,
+          "sha256": "e8eb35ecdbbe1c67d74e2ae3b5d25563374cba4d490442a16c0d56d0c9e941ff",
+          "words": 1354,
           "headings": 7,
           "examples": 7,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15593,11 +15582,7 @@
             "versions_only_in_de": [
               "8.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -15616,11 +15601,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/button.md",
           "status": "content-present",
-          "sha256": "ae2f8bb7b440065daf250f89f966ad8d9c7984b7ca96d1ce491a40d8df9029ea",
-          "words": 1312,
+          "sha256": "bcdec227cc2d380112a75a5dbbe43047d35ea7f84ec65308affd74e49bada41a",
+          "words": 1369,
           "headings": 7,
           "examples": 7,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
@@ -15650,13 +15638,12 @@
         "de": {
           "path": "projects/uix/forge/sparks/config.md",
           "status": "content-present",
-          "sha256": "98b1e4bf62a36c313aaa67697568189fe549f7900cf876eac3a4acbe8dc9dcff",
-          "words": 2031,
+          "sha256": "636d8238a468294f5093bb589e72505cfa7e07038a1447c1310922741968bdf3",
+          "words": 2025,
           "headings": 17,
           "examples": 15,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -15665,13 +15652,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/config.md",
           "status": "content-present",
-          "sha256": "cee1acce55f5fa814906fef38750fd9f31ab7966860213c112c825ba12ab4a37",
-          "words": 2281,
+          "sha256": "749ffdbad589fae75c592716655502caf8aff1e2d4715aaa2abddda3c108beae",
+          "words": 2277,
           "headings": 17,
           "examples": 15,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15693,13 +15679,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/config.md",
           "status": "content-present",
-          "sha256": "dd82b62ad6daf4ecddc72f046b65eb472e1541c6f60aa4683895e51d7517b33d",
-          "words": 1551,
+          "sha256": "b649e00760af25b57023c1691430ecac0c0f5476aeb102e6095e4644b505a846",
+          "words": 1545,
           "headings": 17,
           "examples": 15,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -15725,13 +15710,12 @@
         "de": {
           "path": "projects/uix/forge/sparks/entities.md",
           "status": "content-present",
-          "sha256": "f9c95879e2bba3028acc03ada8695bc5d5537f804bd5247d211f09c4f2937370",
-          "words": 1113,
+          "sha256": "89763f016b0b5fa8158de021ded5c21d41223b712cbb9e7e3ae4d531d8dc535f",
+          "words": 1107,
           "headings": 14,
           "examples": 12,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -15740,13 +15724,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/entities.md",
           "status": "content-present",
-          "sha256": "ede12e7b5327b178ccef8662ec17ed96b2d6208b3a3b84ed529289b3844445f9",
-          "words": 1300,
+          "sha256": "99f7bd75c3a45937e49cad8e1bf5e6ea8f9db5c62919fd96a1dbbbb0c7505819",
+          "words": 1296,
           "headings": 14,
           "examples": 12,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15768,13 +15751,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/entities.md",
           "status": "content-present",
-          "sha256": "cb4641de8adb216b77cd59448c269c3ca66dab64a84bcd6d65b7c67dcef91603",
-          "words": 909,
+          "sha256": "38cfb276ec3017433112572ce01f2edf27d97c5974d571b0bc520d13459689e2",
+          "words": 903,
           "headings": 14,
           "examples": 12,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -15800,33 +15782,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/event.md",
           "status": "content-present",
-          "sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
-          "words": 522,
+          "sha256": "93095a3b64084ccbc51c6b39dd986a51fd2f9d98dba5bace41e4ecf536e5b795",
+          "words": 579,
           "headings": 20,
           "examples": 18,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/event.md",
           "status": "content-present",
-          "sha256": "a4da10dc80d8bd0fa01a84d2beea3d651eb278587984dfbcaf71b175cf36d404",
-          "words": 733,
+          "sha256": "c92c74e60d23022d52ad46524b911f2a4d9be6c72c607d4f8ba8c45ccd4f83c0",
+          "words": 729,
           "headings": 10,
           "examples": 14,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -15845,11 +15825,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/event.md",
           "status": "content-present",
-          "sha256": "257bfe0749d1b7466dfec6cfdc5c687853a509e3af522858813b1827bbb292cd",
-          "words": 950,
+          "sha256": "d24c0b625b642656c7637c9495279d89aff8c1db02e7fd381254e9e6f059f792",
+          "words": 1007,
           "headings": 28,
           "examples": 32,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -15883,11 +15866,13 @@
         "de": {
           "path": "projects/uix/forge/sparks/form.md",
           "status": "content-present",
-          "sha256": "2c4ba363fe1d3f26bacb3cd5c93eb51cf260446eadec77f5c2c7e91462bb73d0",
-          "words": 1051,
+          "sha256": "787f73d886c91e64fbb8f5da115f43082d8299c49c938a09fe46f4264f236787",
+          "words": 1108,
           "headings": 14,
           "examples": 9,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": []
@@ -15895,13 +15880,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/form.md",
           "status": "content-present",
-          "sha256": "2bc0f3de9672a4f064befd5f0837203cc1ab5376e2310e2cea2accb79c6fcbd1",
-          "words": 1392,
+          "sha256": "1db28e0d875036a5258ea9cec29286e2b06df13bcee052c34f8deee1e69bd60c",
+          "words": 1388,
           "headings": 14,
           "examples": 9,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -15909,11 +15893,7 @@
             "versions_only_in_de": [
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -15932,11 +15912,13 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/form.md",
           "status": "content-present",
-          "sha256": "7fc31f68556225efc6bb68fe2993c3f151d3aff256010fa9a2f375d6ae81248b",
-          "words": 1221,
+          "sha256": "f566a2aeb926d74bd674ff2e75043a05f2a5aaaff4d207345b6391ae72dc6410",
+          "words": 1278,
           "headings": 14,
           "examples": 9,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "9.2.0"
           ],
           "unresolved_local_references": [],
@@ -15967,33 +15949,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/grid.md",
           "status": "content-present",
-          "sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
-          "words": 634,
+          "sha256": "a63ea3dedb3386c008867aff0df09f2ed863b80c1c51d8d1a825f399fecf71b5",
+          "words": 691,
           "headings": 16,
           "examples": 11,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/grid.md",
           "status": "content-present",
-          "sha256": "5b2e398d8a8da80a67aeccda0413cf576149f63522158e6612c0010f5ab496d5",
-          "words": 991,
+          "sha256": "ee9f1368655803e8072ac6bc1b0c3a811104dcdb74deb5fdd57ddd484e8519cb",
+          "words": 987,
           "headings": 6,
           "examples": 7,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16012,11 +15992,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/grid.md",
           "status": "content-present",
-          "sha256": "398b3c0178b84a353f8336073362409036c4a3b6b2d771cd9e7b09acba7b4968",
-          "words": 1143,
+          "sha256": "c1afe574ac750367178782d0b5428a8a67784138e076d1e354763e98c11527dd",
+          "words": 1200,
           "headings": 18,
           "examples": 18,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16050,13 +16033,12 @@
         "de": {
           "path": "projects/uix/forge/sparks/home-summary.md",
           "status": "content-present",
-          "sha256": "865844ce98a3c8b0979a2da5b2c37430550976f6a70a4ef586ec4c93632d90b0",
-          "words": 512,
+          "sha256": "7560dd65c235df35b278b549877d0fd89b5a0f59b3579caf8d500caf702c7344",
+          "words": 506,
           "headings": 6,
           "examples": 3,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -16065,13 +16047,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/home-summary.md",
           "status": "content-present",
-          "sha256": "6b9f064e4f9d60cea2d4ce5f113f986666923dc6273b0509f334c0b738fcbb9c",
-          "words": 502,
+          "sha256": "0a9f20a202ef372950fdc4ac9ee3604cad4eae1f75eb4160d9297577de85ecc5",
+          "words": 498,
           "headings": 6,
           "examples": 3,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -16093,13 +16074,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/home-summary.md",
           "status": "content-present",
-          "sha256": "75bdb4b5ed3be7ac689f8859faf1ce3594b3d1ef19be08ced5198f2dd20db516",
-          "words": 468,
+          "sha256": "32060f2268dcb5f81d43c9564e8f908c55a015ab8a16f07ec0fca74f427f2e84",
+          "words": 462,
           "headings": 6,
           "examples": 3,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -16125,13 +16105,12 @@
         "de": {
           "path": "projects/uix/forge/sparks/index.md",
           "status": "content-present",
-          "sha256": "8c2e26f432bf6104fd8db934040c13b8351f8b6123d2abdfe13077d4298705a8",
-          "words": 235,
+          "sha256": "836f86e8c3759fd1786dce3fe88210fea36612013c718d657a190a96e0c875f3",
+          "words": 227,
           "headings": 3,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -16140,13 +16119,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/index.md",
           "status": "content-present",
-          "sha256": "e26c759595ded1f81a30baf6b20a7081754949df0e0b91d50f4309c619cd87a1",
-          "words": 560,
+          "sha256": "58d2089d6809883501737c947d542d04d07ea65089f2424f93cccba8290969f5",
+          "words": 556,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -16173,13 +16151,12 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/index.md",
           "status": "content-present",
-          "sha256": "e26b34fcc3fe586b6a92b89f40ddd2247948a5fa9149f8456eeaa5726578159f",
-          "words": 492,
+          "sha256": "0c9e534d1e4064c79d5a41309b888191fcb5b2b2b3ada382b4cd6a1aef1da4c8",
+          "words": 485,
           "headings": 2,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "9.2.0"
           ],
@@ -16210,14 +16187,14 @@
         "de": {
           "path": "projects/uix/forge/sparks/lock.md",
           "status": "content-present",
-          "sha256": "b1ed96c7f21135707529fc1ae93ee0099ea7d50b8a2c9c9190013dff3d4eb5fd",
-          "words": 1511,
+          "sha256": "b3104a622cd1f8f83e08e3481b2146661b869d2b5d75581acd37116c7e492009",
+          "words": 1505,
           "headings": 13,
           "examples": 10,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.2",
-            "10.1.0-beta.8",
             "2026.12.0"
           ],
           "unresolved_local_references": []
@@ -16225,23 +16202,21 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/lock.md",
           "status": "content-present",
-          "sha256": "3b369bf760874e30f0f4d2af111d9b3b631c4976de673c6ddcdf3e37b3ab289d",
-          "words": 2215,
+          "sha256": "42164971e4d1d45a66c454ec3f3c242414e9de6b880494d2efba614fa36b2260",
+          "words": 2161,
           "headings": 15,
           "examples": 10,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.2",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0"
+            "versions_only_in_de": [
+              "10.0.0",
+              "10.1.0-beta.2"
             ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -16260,14 +16235,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/lock.md",
           "status": "content-present",
-          "sha256": "c28666557e2481be3222bb38448dd20472cb6d1bce92a9cff3e5ad6e76bc73ba",
-          "words": 1944,
+          "sha256": "b94e466fb0dbeae6e7e2bb4991ffe0654d4f3c9eca0e2d108bc9d30e5c192db2",
+          "words": 1938,
           "headings": 13,
           "examples": 10,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.2",
-            "10.1.0-beta.8",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -16298,11 +16273,13 @@
         "de": {
           "path": "projects/uix/forge/sparks/map.md",
           "status": "content-present",
-          "sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
-          "words": 1399,
+          "sha256": "27c8de1dfa6497fd68c50b94509a6f0cb51a06cfe660d85d413d4a6fdea8393b",
+          "words": 1456,
           "headings": 28,
           "examples": 14,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "2026.9.0",
             "8.3.1"
           ],
@@ -16311,13 +16288,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/map.md",
           "status": "content-present",
-          "sha256": "9e6ffa25a01a507ad296ced594ce478e09f1fb805221528b5030da0b50caf37f",
-          "words": 2489,
+          "sha256": "64f2fd3ff66ed72c8a4b4a51ec422c2f5f69694b8655968079e2a443463c626d",
+          "words": 2485,
           "headings": 18,
           "examples": 9,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -16326,11 +16302,7 @@
               "2026.9.0",
               "8.3.1"
             ],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16349,11 +16321,13 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/map.md",
           "status": "content-present",
-          "sha256": "5a295fa7561a824b21021fac877660906669fe042d42de9d64c8a984ddd1c023",
-          "words": 2891,
+          "sha256": "78aeb99f192436318576ee41898a73ab854b8d99501513d7f19d150a37ff1440",
+          "words": 2948,
           "headings": 33,
           "examples": 23,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "2026.9.0",
             "8.3.1"
           ],
@@ -16390,33 +16364,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/more-info.md",
           "status": "content-present",
-          "sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
-          "words": 705,
+          "sha256": "9de484d9d47d4d3882d0d6ae8d9217e0d2cbeaf9a4bd35f82b51e9b250f0cb5e",
+          "words": 763,
           "headings": 18,
           "examples": 9,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/more-info.md",
           "status": "content-present",
-          "sha256": "defb7415c542fcc5e605a44e95b2e10506eb576db7cd59dd53b2473d4387aef1",
-          "words": 1260,
+          "sha256": "95919cad26bc32ca31c254cc51be1cb81e1124444c49b520521fa51fd13c7c28",
+          "words": 1256,
           "headings": 12,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16435,11 +16407,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/more-info.md",
           "status": "content-present",
-          "sha256": "bd9442b1039cefffcddd228568c9690e30669dbe03a01bc2c6c9414d5df92385",
-          "words": 1354,
+          "sha256": "9b675bea841d3a43c7ce5b86ca328a4deccc06b744af67a82be5dbd598963a20",
+          "words": 1412,
           "headings": 22,
           "examples": 15,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16473,33 +16448,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/overlay-icon.md",
           "status": "content-present",
-          "sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
-          "words": 736,
+          "sha256": "c2c83cd824bf6dcd6eef6a532e118dcb81b9f92a13814b382d7f4019abfe4ffd",
+          "words": 794,
           "headings": 17,
           "examples": 12,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/overlay-icon.md",
           "status": "content-present",
-          "sha256": "bde0f54cc7e6ba5a1e2e1a71fe4a19357170beb4d68a86a1d75585d6b16200d1",
-          "words": 1205,
+          "sha256": "28beda8db0a4b73992ba81b4365195b3040ff7e6d30932694bc22c832ae0e77c",
+          "words": 1201,
           "headings": 12,
           "examples": 7,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16518,11 +16491,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/overlay-icon.md",
           "status": "content-present",
-          "sha256": "7b318b580821421483170b429629e42c970bc58c261ea52754582ef91a6393e9",
-          "words": 1285,
+          "sha256": "7e93488e214fca60ca3e130967587027b5a199563d88143e927c493dbfccefaa",
+          "words": 1343,
           "headings": 25,
           "examples": 19,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16556,33 +16532,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/search.md",
           "status": "content-present",
-          "sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
-          "words": 374,
+          "sha256": "3110e2a7c518f5285df907b839d5a9459bc9cedc7b1d8779b38da34e908ce4e6",
+          "words": 431,
           "headings": 16,
           "examples": 10,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/search.md",
           "status": "content-present",
-          "sha256": "2947479ec217abfed4d4e31a74c84251ba53202249b7f846ea02b48f2adb8bc9",
-          "words": 714,
+          "sha256": "68b936e9051475a6a44c247a4cd241eb3069ebe6fcfa20b03e4a1086bb4ce71d",
+          "words": 710,
           "headings": 9,
           "examples": 5,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16601,11 +16575,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/search.md",
           "status": "content-present",
-          "sha256": "28ccedaee04537ab5e6be9ab311ba8be4bb50b700ae09fa522d5d306fcdf6e15",
-          "words": 880,
+          "sha256": "2174c994715e502c66dd50b46e89c7bd522a95e1cf6f0f5b4ee50a41b028a93c",
+          "words": 937,
           "headings": 21,
           "examples": 15,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16639,33 +16616,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/state-badge.md",
           "status": "content-present",
-          "sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
-          "words": 414,
+          "sha256": "7647e865dea0b45148a31ea943e29aea026b9149dc9723003546acba479ba94c",
+          "words": 472,
           "headings": 12,
           "examples": 8,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/state-badge.md",
           "status": "content-present",
-          "sha256": "237aa3e583ce220f3f41ac253afc3281e87280c17077a4ed419166ece5794d40",
-          "words": 970,
+          "sha256": "b1a21423510d098e760b59a3980680d0e316df13320bbe71a559c774a88afe4d",
+          "words": 966,
           "headings": 4,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16684,11 +16659,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/state-badge.md",
           "status": "content-present",
-          "sha256": "328733374dd77626d87587f7dc29eef98f035cd61b5021162aa1a54af43947e4",
-          "words": 1034,
+          "sha256": "a18b4d54360da182635d05c88022e866c69571a936ee2d743a26da9b097d5154",
+          "words": 1092,
           "headings": 13,
           "examples": 14,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16722,33 +16700,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/theme.md",
           "status": "content-present",
-          "sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
-          "words": 214,
+          "sha256": "87cf18b8bc92477f6956c8477fc5a4bc847f835facbc08eb40708ee9c0284b74",
+          "words": 271,
           "headings": 4,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/theme.md",
           "status": "content-present",
-          "sha256": "176f6c605fb33f6ec7f90110d541e4e4d261cb0da423c5c846f6f998490a722f",
-          "words": 353,
+          "sha256": "651e2bd49e886d16c09e092c85c4952b7f9e0bd7c8671b4f56b9074b0575f161",
+          "words": 349,
           "headings": 4,
           "examples": 4,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -16767,11 +16743,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/theme.md",
           "status": "content-present",
-          "sha256": "f15064442cb66579e48363855f34569bed8ac9b6cd9efdbad61e2b2ccc5c0c42",
-          "words": 328,
+          "sha256": "9af945828a1aeb1da9e5080d3adffa2608fec44888bbac68fba6bc4a13059173",
+          "words": 385,
           "headings": 4,
           "examples": 4,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16800,33 +16779,31 @@
         "de": {
           "path": "projects/uix/forge/sparks/tile-icon.md",
           "status": "content-present",
-          "sha256": "b2adcabe38edca24f93a860c3511adc087f3f24b2e36babd0ce2ba88698a074c",
-          "words": 490,
+          "sha256": "e5c48373b96ebf1d1aa63d0f6bd6463edade19be1cf55a573db3794ad60f3c2a",
+          "words": 548,
           "headings": 10,
           "examples": 7,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/forge/sparks/tile-icon.md",
           "status": "content-present",
-          "sha256": "55c44bd29e9770169ee5f01522a1d6b5e53eb83e70892f8ef837e90cec54b2bd",
-          "words": 1027,
+          "sha256": "597c23d4104aa36b4e3bc6dd8efcc6e3e60f300980a5f84463f0996f5991eca8",
+          "words": 1023,
           "headings": 5,
           "examples": 7,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -16845,11 +16822,14 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/tile-icon.md",
           "status": "content-present",
-          "sha256": "6ec5690ea6834516b92db09e0884b95b91b5abfd19192845aa3ec489a9a4b567",
-          "words": 996,
+          "sha256": "2d044af5d66e4858303f899592cd12b7e9e85dfadc441dd486585d0201df0704",
+          "words": 1054,
           "headings": 5,
           "examples": 7,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -16877,11 +16857,13 @@
         "de": {
           "path": "projects/uix/forge/sparks/tooltip.md",
           "status": "content-present",
-          "sha256": "5023903c26015d09749f5c86981edcc5ab973f1458d739d8f2ab5a3703405b45",
-          "words": 739,
+          "sha256": "832e8c029495a79f7c88dab4a732e41631dece6dce2ffba93948fac7955d86c6",
+          "words": 796,
           "headings": 8,
           "examples": 6,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.2.0",
             "8.3.0-beta.6",
             "8.3.0-beta.8",
@@ -16892,13 +16874,12 @@
         "en": {
           "path": "en/projects/uix/forge/sparks/tooltip.md",
           "status": "content-present",
-          "sha256": "b817666f959c2e15a8909fa8719542562fbc780cd56ade08af29dec38938445d",
-          "words": 1102,
+          "sha256": "6fbd7096b6ba9bde99041bf307c4c0dbe9ce5e8d497f3af2bdc11611d5877683",
+          "words": 1098,
           "headings": 8,
           "examples": 6,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "8.3.0"
           ],
@@ -16911,9 +16892,6 @@
               "9.0.0"
             ],
             "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0",
               "8.3.0"
             ],
             "fewer_examples": false,
@@ -16934,11 +16912,13 @@
         "fr": {
           "path": "fr/projects/uix/forge/sparks/tooltip.md",
           "status": "content-present",
-          "sha256": "c1dfdd4d975be0d45a483b07169df102f37e9b41d5c06f8b38e2adf45d03db4d",
-          "words": 1132,
+          "sha256": "c986af102f8e5ec77ff77f1cf4e0a7ab18c3dfa7beeee8ddfa05a3d48b2f4443",
+          "words": 1189,
           "headings": 10,
           "examples": 6,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.2.0",
             "8.3.0-beta.6",
             "8.3.0-beta.8",
@@ -16975,33 +16955,31 @@
         "de": {
           "path": "projects/uix/guides.md",
           "status": "content-present",
-          "sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
-          "words": 27,
+          "sha256": "bf6442f0a6fb170a07ea687ae2754e03942f00f7f810e1a137d924cc7d79391e",
+          "words": 82,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/guides.md",
           "status": "content-present",
-          "sha256": "1920a4a013321e205ea8c626ad20fde8b38d44c682c2729c89acf23e43ab5ec4",
-          "words": 149,
+          "sha256": "8d8bf0c3e539217c34a5cf46b53f6c7e902bfdc8f1794a04e14489e2c27114f8",
+          "words": 145,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17020,11 +16998,14 @@
         "fr": {
           "path": "fr/projects/uix/guides.md",
           "status": "content-present",
-          "sha256": "ca3df618761d9f3ba5424f40f3869dd2a4579b92a2195d21d415de8406a8fe8c",
-          "words": 52,
+          "sha256": "2f0119d9799aaa3925dbf09e522020c45948c3206b7f0a789e8933263a868331",
+          "words": 107,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -17053,13 +17034,13 @@
         "de": {
           "path": "projects/uix/index.md",
           "status": "content-present",
-          "sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
-          "words": 864,
+          "sha256": "d83707aa227e5a69d2ff8ec557fbeadb3204e5cd1b9dd6fee8d9143138016d88",
+          "words": 890,
           "headings": 6,
           "examples": 0,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": []
@@ -17067,13 +17048,13 @@
         "en": {
           "path": "en/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "99ae041f2fdb2b3abeca28abc63a6118792c040f819681878a305917b040e71b",
-          "words": 605,
+          "sha256": "ea1a5ebc20566af2f967431ca998e9df51c22deba00d22f1488a4fb329e7a94c",
+          "words": 608,
           "headings": 5,
           "examples": 0,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -17098,13 +17079,13 @@
         "fr": {
           "path": "fr/projects/uix/index.md",
           "status": "content-present",
-          "sha256": "2cdf95281533ca0ae5e89d849ac2910f4a27f20c6240e1f36c81cee508890a03",
-          "words": 859,
+          "sha256": "afd8ac5a06e92b674e2d6d8356a730eb58793d6663ad239d5f11b582e4ae9896",
+          "words": 929,
           "headings": 6,
           "examples": 0,
           "versions": [
             "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -17135,33 +17116,31 @@
         "de": {
           "path": "projects/uix/license.md",
           "status": "content-present",
-          "sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
-          "words": 168,
+          "sha256": "2830b6038ca33e778630fe1fdfc659de61501ba9bd73d83f6aa212aac67b77d9",
+          "words": 223,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/license.md",
           "status": "content-present",
-          "sha256": "03dd7cbce1d29328c8cb46c54f3122d5f63bec7f1bb78e884c479cf482728013",
-          "words": 244,
+          "sha256": "f499a195a21f79ac4c6758ab656ec9ad86bc3db8f6962478dc9ca8d7e9d765ef",
+          "words": 240,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17180,11 +17159,14 @@
         "fr": {
           "path": "fr/projects/uix/license.md",
           "status": "content-present",
-          "sha256": "9078f3658e4020073abbc1426f8af67ec7440fbbd8697bb92ae6e9e318e6ecd4",
-          "words": 196,
+          "sha256": "398d5f308b20b460d9fc9cffebcd5b172993456b42094699a5dbd1ec7857660e",
+          "words": 251,
           "headings": 1,
           "examples": 0,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -17213,12 +17195,12 @@
         "de": {
           "path": "projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "c59aef49a2c259d6e1590813637ed7c7fa2d79df4fa4666bdd48cef30d019970",
-          "words": 428,
+          "sha256": "d4c47c8e665400a0b37961ec3b167eb9a5406affdf9027bd60acf8cb43c75c63",
+          "words": 484,
           "headings": 8,
           "examples": 2,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": []
@@ -17226,21 +17208,18 @@
         "en": {
           "path": "en/projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "fb59e8cd75ec6725e5103087ecad22b35ead9d04fc85af856614a899f81f805d",
-          "words": 575,
+          "sha256": "717f137b957816696df4e90d66b1e3ea8d56aab9708f46ea6674c86f4749c43d",
+          "words": 571,
           "headings": 5,
           "examples": 2,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -17259,12 +17238,12 @@
         "fr": {
           "path": "fr/projects/uix/quick-start.md",
           "status": "content-present",
-          "sha256": "a46312ec95ff2a6dc02264a48c2a9933412048e50935980b29514b80ad643d7e",
-          "words": 471,
+          "sha256": "45326ece93d048f59e851ed20a58355f973b137591f782f534500b74f12400ca",
+          "words": 527,
           "headings": 7,
           "examples": 2,
           "versions": [
-            "10.0.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
@@ -17294,12 +17273,13 @@
         "de": {
           "path": "projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "ff3ce5a1f1b98e8f9dde3572cfb29612ac97245b3e33f2f21cedc4a92eab40d9",
-          "words": 5245,
-          "headings": 37,
+          "sha256": "d7582e31847e2acfcaac9c16e00770f39a6df3f14f069540248238c59a5ebcf1",
+          "words": 5399,
+          "headings": 38,
           "examples": 0,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "10.1.0-beta.1",
             "10.1.0-beta.2",
@@ -17339,12 +17319,13 @@
         "en": {
           "path": "en/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "92df27046716abbd740764f141464c4daa10eb937f53d6f93f854b3b0da4d645",
-          "words": 3368,
-          "headings": 23,
+          "sha256": "1ad7caa4acf804515c38e6106c339bf477724bd07355dafd45780f2f54105644",
+          "words": 3522,
+          "headings": 24,
           "examples": 0,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "10.1.0-beta.1",
             "10.1.0-beta.2",
@@ -17402,12 +17383,13 @@
         "fr": {
           "path": "fr/projects/uix/translation-status.md",
           "status": "content-present",
-          "sha256": "0c39b5c462f2b27f35afed601a93a032231b531542067f7c9e117a90a0ad5804",
-          "words": 5467,
-          "headings": 34,
+          "sha256": "f55037dc22573759141a17ac918deddd67a41c54c4f60a18476cb4674c23d4c7",
+          "words": 5638,
+          "headings": 35,
           "examples": 0,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.0",
             "10.1.0-beta.1",
             "10.1.0-beta.2",
@@ -17470,11 +17452,13 @@
         "de": {
           "path": "projects/uix/using/apps.md",
           "status": "content-present",
-          "sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
-          "words": 328,
+          "sha256": "df2de9ea8f80c7217b86801f1fc2bc1bd3ebcfa4e3ee4fa775270a25f77de3bf",
+          "words": 384,
           "headings": 4,
           "examples": 1,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.4.0"
           ],
           "unresolved_local_references": []
@@ -17482,24 +17466,19 @@
         "en": {
           "path": "en/projects/uix/using/apps.md",
           "status": "content-present",
-          "sha256": "c85bede4df9544acb8a5b8815af3b39de7ed1250235079942a223a4818f59e02",
-          "words": 438,
+          "sha256": "1822fa5a795eff2372c283dff1fef63a4334f18ca1405755ac602f0a04764aa3",
+          "words": 434,
           "headings": 4,
           "examples": 1,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0",
             "8.4.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17518,11 +17497,13 @@
         "fr": {
           "path": "fr/projects/uix/using/apps.md",
           "status": "content-present",
-          "sha256": "447f5a8f044a4c04355b66c4d8733d8d0639b5392afbe8cc295db8b3e07ef90f",
-          "words": 393,
+          "sha256": "869c8cbae52045d1fb03ed95d14133540634ccc5b1d4f0d8135f4855dbbf6995",
+          "words": 449,
           "headings": 4,
           "examples": 1,
           "versions": [
+            "10.1.0",
+            "2026.12.0",
             "8.4.0"
           ],
           "unresolved_local_references": [],
@@ -17553,33 +17534,31 @@
         "de": {
           "path": "projects/uix/using/cards.md",
           "status": "content-present",
-          "sha256": "06986eb53e48ffc51cfc3538d1a8d76169a0c3955fcfd0f2e3597c7893004c72",
-          "words": 332,
+          "sha256": "ac432c8b457a0db4594fa15b4f90af89bffee7e28725fa6e458b771ceb961d86",
+          "words": 388,
           "headings": 3,
           "examples": 5,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/cards.md",
           "status": "content-present",
-          "sha256": "859fbb2e2b60a81814e063f7642db1dab86a32b7488e21b7a8fa8b797beec9d4",
-          "words": 430,
+          "sha256": "96bbf3474857b91897e5f06a3022f76326ca88a5ceb94362fc3c67ea140e3230",
+          "words": 426,
           "headings": 2,
           "examples": 5,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -17598,11 +17577,14 @@
         "fr": {
           "path": "fr/projects/uix/using/cards.md",
           "status": "content-present",
-          "sha256": "e1979d7b96bb04336af8835cd05f1b3002349879e41f21c0d4696a4592ea1df2",
-          "words": 355,
+          "sha256": "5d407603ac194f7319bd12ca45947c276baf476d48a4f9a3cc297a4b7db616e9",
+          "words": 411,
           "headings": 2,
           "examples": 5,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -17630,33 +17612,31 @@
         "de": {
           "path": "projects/uix/using/custom-panels.md",
           "status": "content-present",
-          "sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
-          "words": 387,
+          "sha256": "a4bc7db768f4aedb880a840d2996bb74ed86ec6a073eeae38800e52b8ea3afbc",
+          "words": 444,
           "headings": 4,
           "examples": 2,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/custom-panels.md",
           "status": "content-present",
-          "sha256": "1ab6c3da8b1cd92256463883dbcdf4aa754fbe07999a2c8c483c58bbb70fb211",
-          "words": 464,
+          "sha256": "ece84db36b9c9ec453c99738db4e4658d21e8bbcb6509da9a78a6af85760fb33",
+          "words": 460,
           "headings": 4,
           "examples": 2,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17675,11 +17655,14 @@
         "fr": {
           "path": "fr/projects/uix/using/custom-panels.md",
           "status": "content-present",
-          "sha256": "5496609292e00f2cdc30e084496404b2203ef68a31fd8685f7617edc9801ea1a",
-          "words": 443,
+          "sha256": "2aa9a940cc5aeb85f9ed3c77ca1738a26d9150702d202433b498e411f5f21a50",
+          "words": 500,
           "headings": 4,
           "examples": 2,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -17779,36 +17762,33 @@
         "de": {
           "path": "projects/uix/using/entities.md",
           "status": "content-present",
-          "sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
-          "words": 515,
+          "sha256": "c9d2613bdabc1029f0d2a87ffeea095e3f5a345cccfde11498f6aad498ea34ad",
+          "words": 571,
           "headings": 5,
           "examples": 11,
           "versions": [
-            "2026.10.0"
+            "10.1.0",
+            "2026.10.0",
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/entities.md",
           "status": "content-present",
-          "sha256": "7a4710260021bb96a4555db62c078324339b57a4e70a12c0f220a5ef01495012",
-          "words": 575,
+          "sha256": "2570645149e82142fb63efcbb5a02d380eaf7765b4875bcab87012257da9b861",
+          "words": 571,
           "headings": 5,
           "examples": 11,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.10.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17827,12 +17807,14 @@
         "fr": {
           "path": "fr/projects/uix/using/entities.md",
           "status": "content-present",
-          "sha256": "cf36661329b19bd3c4e81a780d7e2e4f56f3e294186c25b56996fb636ce5cc77",
-          "words": 498,
+          "sha256": "c2d9f55ffd9172be199bb357f1b1013af3909fcba1d60af9a876dbb2460c5263",
+          "words": 554,
           "headings": 5,
           "examples": 11,
           "versions": [
-            "2026.10.0"
+            "10.1.0",
+            "2026.10.0",
+            "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -17862,33 +17844,31 @@
         "de": {
           "path": "projects/uix/using/icons.md",
           "status": "content-present",
-          "sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
-          "words": 505,
+          "sha256": "88f39e677e5f13ab51d2843d103e435e64ed58b0cecdf936aee846fb1eabc168",
+          "words": 561,
           "headings": 4,
           "examples": 3,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/icons.md",
           "status": "content-present",
-          "sha256": "378d3dbefe7cfb6778705659e2ca97b310bd1cceb6d4d75f94a56a915c7338e4",
-          "words": 616,
+          "sha256": "7b50a6254647ed1053196f7547c3fda6a7bd5d937624f2ab783bd37091af00a5",
+          "words": 612,
           "headings": 4,
           "examples": 3,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17907,11 +17887,14 @@
         "fr": {
           "path": "fr/projects/uix/using/icons.md",
           "status": "content-present",
-          "sha256": "fad8de069a4fb853eae6a80646f17fc9adcc37f2aa1c2b9831ceb17dafe69513",
-          "words": 514,
+          "sha256": "c5a4583348deb46abb62224df7747325f81ff7b49a2989e43aea0aec67e1b773",
+          "words": 570,
           "headings": 4,
           "examples": 3,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -17940,36 +17923,34 @@
         "de": {
           "path": "projects/uix/using/images.md",
           "status": "content-present",
-          "sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
-          "words": 353,
+          "sha256": "3c229c91514787d5a8adace770c8d9dc3980687af7bbbeb69acbd63eb7cc037a",
+          "words": 409,
           "headings": 3,
           "examples": 2,
           "versions": [
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/images.md",
           "status": "content-present",
-          "sha256": "9d43b2159adaa499b43f0501159c10f2736cba4bfb46246c38072961272249be",
-          "words": 437,
+          "sha256": "08441673357ccb4470ef80ab58695b7e11bb303c2dd6717a1a1bb986406a7afd",
+          "words": 433,
           "headings": 3,
           "examples": 2,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.1",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
+            "versions_only_in_de": [
+              "10.1.0-beta.1"
             ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -17988,12 +17969,14 @@
         "fr": {
           "path": "fr/projects/uix/using/images.md",
           "status": "content-present",
-          "sha256": "924ed3edb6742c5c0e8c8ac4d1af1803885752b701ea991d90e42a91b4fc9019",
-          "words": 415,
+          "sha256": "75bee21412d95e65ac4dfbb675aacc1db71b4182ca64d16fbf1a215f98bdfdc2",
+          "words": 471,
           "headings": 3,
           "examples": 2,
           "versions": [
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -18023,33 +18006,31 @@
         "de": {
           "path": "projects/uix/using/index.md",
           "status": "content-present",
-          "sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
-          "words": 117,
+          "sha256": "9b807b281f91ba9ea095a40842a4fb098ca2c2bfac779ab9921d1cda390bd29e",
+          "words": 173,
           "headings": 3,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/index.md",
           "status": "content-present",
-          "sha256": "017741dc95e115fd82307073224d9c7f1443692e79b4e74153a202aca352299c",
-          "words": 170,
+          "sha256": "7643273cc06f1db2d00f77eae8960f39549d8454d7427f4a3ee7f306ee602179",
+          "words": 166,
           "headings": 1,
           "examples": 0,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": true,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -18068,11 +18049,14 @@
         "fr": {
           "path": "fr/projects/uix/using/index.md",
           "status": "content-present",
-          "sha256": "89fcbbb433970979bfc4632c38206b472d947c847f87519bd6a57e1cd21d0704",
-          "words": 229,
+          "sha256": "38ab2ac1244575679745bfc85ca6f9f725f5590457fb5425de82dbe288520771",
+          "words": 285,
           "headings": 3,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -18106,33 +18090,31 @@
         "de": {
           "path": "projects/uix/using/other.md",
           "status": "content-present",
-          "sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
-          "words": 94,
+          "sha256": "1eaafe8ce67da37208f01fb4725d4bd7efd331e461aae54b8180ffb740d0d22a",
+          "words": 150,
           "headings": 1,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/other.md",
           "status": "content-present",
-          "sha256": "6e0fbd9544729d46eeb86616910a68d60893c2693b5246ec6a26020c31898a61",
-          "words": 182,
+          "sha256": "db6c80547490ad2d8167977321c6cf7545a6de8fdc47a6f505047e962e45c21b",
+          "words": 178,
           "headings": 1,
           "examples": 1,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -18151,11 +18133,14 @@
         "fr": {
           "path": "fr/projects/uix/using/other.md",
           "status": "content-present",
-          "sha256": "317de8aabc96eb99e08b0a197417e3c587f1daecd8d111412d80c804a88408ae",
-          "words": 115,
+          "sha256": "25be86f613bee17245439f0c54c46a7766a5eaf7c8bbf73e4a7585ce50d7fee1",
+          "words": 171,
           "headings": 1,
           "examples": 1,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -18184,33 +18169,31 @@
         "de": {
           "path": "projects/uix/using/section-backgrounds.md",
           "status": "content-present",
-          "sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
-          "words": 162,
+          "sha256": "26a9a59498856a6ddf8ce582e29a4694ba0ef1c83d97915c5e20ccce5ebaef89",
+          "words": 219,
           "headings": 3,
           "examples": 2,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/section-backgrounds.md",
           "status": "content-present",
-          "sha256": "eb0d6cf8186c8ed31bc9b638129f5469037737e492f8ea3185cb5431d8bbaa8b",
-          "words": 350,
+          "sha256": "305ade94704b7502ff26e7b0f0f3a48ff5efb32aca2e12d64ad74eac47a25eb2",
+          "words": 346,
           "headings": 3,
           "examples": 2,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -18229,11 +18212,14 @@
         "fr": {
           "path": "fr/projects/uix/using/section-backgrounds.md",
           "status": "content-present",
-          "sha256": "e92e3d57ed1d471def5c96cccc369ea351b1ffaff9675b5d3ae43dc1dc7ac4ef",
-          "words": 294,
+          "sha256": "84f1038ffddc313425457b5bd35db24b8fea92fa3a8bf223a86ba4e647bf925a",
+          "words": 351,
           "headings": 3,
           "examples": 2,
-          "versions": [],
+          "versions": [
+            "10.1.0",
+            "2026.12.0"
+          ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
@@ -18262,14 +18248,14 @@
         "de": {
           "path": "projects/uix/using/templates.md",
           "status": "content-present",
-          "sha256": "f7443347eff8372fe3713f76dae14c0df0093e3c4bc377fc6d6784c20b884645",
-          "words": 1201,
+          "sha256": "bda13136ee371819821070c52fa992c6f76d3269c98a372d755330638d8df68d",
+          "words": 1195,
           "headings": 11,
           "examples": 13,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.1",
-            "10.1.0-beta.8",
             "2026.12.0",
             "9.2.0"
           ],
@@ -18278,25 +18264,22 @@
         "en": {
           "path": "en/projects/uix/using/templates.md",
           "status": "content-present",
-          "sha256": "bb2249867fec101722f648f6a6d52cf7b655fc2a81dc88a59b71715f35f98f61",
-          "words": 1515,
+          "sha256": "20ddaf9e22727104ff6eb58d92e1836050c515d5b101e98be5dd80f47a108d72",
+          "words": 1511,
           "headings": 11,
           "examples": 14,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.8",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [
+              "10.0.0",
               "10.1.0-beta.1",
               "9.2.0"
             ],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -18315,14 +18298,14 @@
         "fr": {
           "path": "fr/projects/uix/using/templates.md",
           "status": "content-present",
-          "sha256": "1470919046875bfb6db322171f19f13f06405c12d604c52e16e6d6cae8bc2769",
-          "words": 1634,
+          "sha256": "39716f7e0dcff6154710b5a7e8ae8f6abad66a1e51c01e8856b4fd85523d5883",
+          "words": 1628,
           "headings": 11,
           "examples": 14,
           "versions": [
             "10.0.0",
+            "10.1.0",
             "10.1.0-beta.1",
-            "10.1.0-beta.8",
             "2026.12.0",
             "9.2.0"
           ],
@@ -18354,36 +18337,33 @@
         "de": {
           "path": "projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "07d1cf6ecfe0a5583bdb4208ec0d888488e9046e136a9d023ac2fc77f17f8cf3",
-          "words": 1707,
+          "sha256": "641f793462ae7dcb5f4c208dc98e1b5280d89e787c7febc4171ac197324d628e",
+          "words": 1762,
           "headings": 14,
           "examples": 21,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "34642b918f5b44cd5816a8b02df02b925820e28676cb586894def3eece085e45",
-          "words": 1981,
+          "sha256": "3c91db957091352aad2161695c38c350166d71c05c71090f2faf73d054b6332e",
+          "words": 1979,
           "headings": 13,
           "examples": 21,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
+            "10.1.0",
             "10.1.0-beta.1",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
             "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.1.0-beta.0",
-              "2026.12.0"
-            ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": true
@@ -18402,13 +18382,14 @@
         "fr": {
           "path": "fr/projects/uix/using/themes.md",
           "status": "content-present",
-          "sha256": "8568f565585c12eeb7a89049f3e345eb3b8d1d44693c8cd871249c47639deee3",
-          "words": 2232,
+          "sha256": "52d9d978979bb336de7d1460956ba3666c04f92ab42cee27c074c939200832ff",
+          "words": 2284,
           "headings": 28,
           "examples": 34,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
@@ -18443,36 +18424,34 @@
         "de": {
           "path": "projects/uix/using/view-backgrounds.md",
           "status": "content-present",
-          "sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
-          "words": 1094,
+          "sha256": "9af37c15cb47a57817a0100e351a424b771b81b43648baedda67862d9b0dbb32",
+          "words": 1151,
           "headings": 16,
           "examples": 19,
           "versions": [
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": []
         },
         "en": {
           "path": "en/projects/uix/using/view-backgrounds.md",
           "status": "content-present",
-          "sha256": "be7e23523f69efdcb4991347fc72c86157c9c224490570eef505a1028635463b",
-          "words": 1617,
+          "sha256": "753999ef64ab45f6fa2183639cf313a4f962499673cf406e19583555b8b84dca",
+          "words": 1613,
           "headings": 16,
           "examples": 19,
           "versions": [
-            "10.0.0",
-            "10.1.0-beta.0",
-            "10.1.0-beta.1",
+            "10.1.0",
             "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {
-            "versions_only_in_de": [],
-            "versions_only_in_translation": [
-              "10.0.0",
-              "10.1.0-beta.0",
-              "2026.12.0"
+            "versions_only_in_de": [
+              "10.1.0-beta.1"
             ],
+            "versions_only_in_translation": [],
             "fewer_examples": false,
             "substantially_shorter": false,
             "fewer_headings": false
@@ -18491,12 +18470,14 @@
         "fr": {
           "path": "fr/projects/uix/using/view-backgrounds.md",
           "status": "content-present",
-          "sha256": "d347415876c980c6e97b3a36bd7cffd80d5b7c11ad16b051ecf5ca36e3e0bc2b",
-          "words": 1748,
+          "sha256": "241d8f589e01b9f2b6d1bd625980c9adde2b5322b2b0571f201b4de5282bf9ab",
+          "words": 1805,
           "headings": 16,
           "examples": 19,
           "versions": [
-            "10.1.0-beta.1"
+            "10.1.0",
+            "10.1.0-beta.1",
+            "2026.12.0"
           ],
           "unresolved_local_references": [],
           "review_signals": {

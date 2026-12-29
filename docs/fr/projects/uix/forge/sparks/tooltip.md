@@ -2,6 +2,8 @@
 description: Ajoutez des infobulles riches et personnalisées à n'importe quel élément DOM avec le spark Tooltip de UIX Forge.
 icon: material/chat-outline
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/sparks/tooltip.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # :speech_balloon: Spark d'infobulle
 
 Le spark `tooltip` ajoute une infobulle personnalisée à n'importe quel élément d'un élément créé avec [UIX Forge](../index.md). Il utilise le composant Home Assistant `wa-tooltip`, également employé dans l'interface frontend de Home Assistant. Il respecte ainsi son système de design, propose 12 positions et s'affiche au-dessus des autres couches de l'interface grâce à l'API Popover du navigateur.

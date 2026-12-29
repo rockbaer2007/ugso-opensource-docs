@@ -2,9 +2,11 @@
 title: Démarrage rapide
 description: Premiers pas avec UI eXtension pour Home Assistant.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/quick-start.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Démarrage rapide
 
-La base stable est **UIX 10.0.0**, avec **Home Assistant 2026.12.0 ou ultérieur**. Voir la [version 10.0.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0).
+La base stable est **UIX 10.1.0**, avec **Home Assistant 2026.12.0 ou ultérieur**. Voir la [version 10.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0).
 
 Avant la mise à jour, suivre la [liste de migration](./index#upgrade-10-0-0) : la gestion des Foundries et du Broker nécessite désormais les droits administrateur ; vérifier les valeurs privées et les chemins inclus. Redémarrer HA, recharger la configuration UIX modifiée et contrôler le résultat avec les comptes administrateur et non administrateur prévus.
 

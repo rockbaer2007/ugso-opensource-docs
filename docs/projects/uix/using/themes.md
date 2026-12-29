@@ -2,6 +2,8 @@
 title: Themes
 description: UIX Themes verwenden.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/using/themes.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 29.12.2026, `master 519932d`, stabile Version **10.1.0**. Home Assistant ab **2026.12.0**.
+
 # Themes
 
 ## Einstieg
@@ -286,6 +288,7 @@ red-theme:
 - `uix-calendar`
 - `uix-todo`
 - `uix-history`
+- `uix-marketplace`
 - `uix-states-history-charts`
 - `uix-drawer`
 - `uix-view-background`
@@ -342,8 +345,8 @@ UIX lädt Schriften, ohne die Styles aufzuhalten, und registriert identische Ein
 
 ## Medienquellen {#media-sources}
 
-::: info Vorschau ab 10.1.0-beta.1
-Medienquellen sind ab **10.1.0-beta.1** verfügbar, nicht in der stabilen Version 10.0.0.
+::: info Stabil seit 10.1.0 (eingeführt in 10.1.0-beta.1)
+Medienquellen sind in der stabilen **10.1.0** enthalten; eingeführt in **10.1.0-beta.1**.
 :::
 
 Mit `uix-media-source` werden benannte Home-Assistant-Medienquellen als CSS-Variablen bereitgestellt. Der äußere Wert ist eine YAML-Zeichenfolge mit einer Zuordnung. Jeder Eintrag enthält eine Medienquellen-ID, ein Template, das eine solche ID liefert, oder eine Zuordnung mit `template` und optionalem Aktualisierungsintervall `refresh`.
@@ -373,7 +376,7 @@ Die Variablen stehen gewöhnlichem CSS im selben Dokument auch innerhalb von Sha
 
 Templates erhalten die üblichen UIX-Variablen `user`, `browser`, `panel` und `hash`. UIX entfernt beide Variablen, wenn ein Template eine leere oder ungültige Medienquellen-ID liefert oder die Auflösung fehlschlägt. Dadurch greifen CSS-Ersatzwerte. Fehlgeschlagene Auflösungen werden erneut versucht, solange der Eintrag aktiv ist. Bei einem Quellenwechsel wird das bisherige Ergebnis entfernt, bis die neue Quelle aufgelöst ist.
 
-Medienquellen-Templates können Makros aus `uix-macros-yaml` des ausgewählten globalen Themes aufrufen. Der Kommentar <code v-pre>{# uix.debug #}</code> protokolliert ihre Bindung und Aktualisierungen; siehe [Templates](./templates). Diese Ergänzung gehört zum Entwicklungsstand `9153bd7`/`dcf90fc` (Paketmanifest 10.1.0-beta.1), nicht zur stabilen Version 10.0.0.
+Medienquellen-Templates können Makros aus `uix-macros-yaml` des ausgewählten globalen Themes aufrufen. Der Kommentar <code v-pre>{# uix.debug #}</code> protokolliert ihre Bindung und Aktualisierungen; siehe [Templates](./templates). Diese Ergänzung aus `9153bd7`/`dcf90fc` ist in der stabilen **10.1.0** enthalten.
 
 `refresh` akzeptiert eine positive Zeitdauer mit `s`, `m`, `h` oder `d` zwischen einer Sekunde und 24 Tagen. Standard ist `23h`; bei früher ablaufenden Anbieter-URLs ein kürzeres Intervall wählen. Anbieter melden die Ablaufzeit üblicherweise nicht, deshalb garantiert das Intervall keine dauerhaft gültige URL. UIX aktualisiert außerdem bei wiederhergestellter Verbindung oder wenn der Browser-Tab wieder sichtbar wird. Aufgelöste URLs können Zugriff auf private Medien gewähren und dürfen nicht weitergegeben werden.
 

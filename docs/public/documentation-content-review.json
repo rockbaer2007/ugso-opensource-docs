@@ -4586,8 +4586,8 @@
       "target": "en/projects/uix/concepts/context.md",
       "locale": "en",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "82307cf722866d95889f5a7cce0658684b357f96ec87a2d10f0700e3fb6e5899",
-      "target_sha256": "2cd6507bce3cd99cf5037a2f10035a9a6c5dcdc0e5668a2201af493a537a62e4",
+      "source_sha256": "4de9c533a41bb057a2e1954871381616bee5372ac06a5af149a504d74c93b082",
+      "target_sha256": "c7a7d89e37abac48cd67020a65aba06471d98442c30cc02ea12492aed94eb679",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4600,34 +4600,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/concepts/context.md",
       "target": "fr/projects/uix/concepts/context.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "82307cf722866d95889f5a7cce0658684b357f96ec87a2d10f0700e3fb6e5899",
-      "target_sha256": "859b1803165f5b030e63c4963811b278afefbf758e3ba50eb3b75ca6420b4753",
-      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
-      "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
-      "differences": {
-        "missing_inline": [],
-        "missing_external": [],
-        "nonidentical_source_code_blocks": 0
-      },
-      "difference_assessment": [
-        "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
-      ],
-      "corrections": null
-    },
-    {
-      "source": "projects/uix/concepts/dom.md",
-      "target": "fr/projects/uix/concepts/dom.md",
-      "locale": "fr",
-      "reviewed_at": "2026-12-15",
-      "source_sha256": "2f4520cd02e52c78ece1b3d68897c0a5ac112acb304721c2e8ea13ac22e99849",
-      "target_sha256": "565ddf605d4cbf7cd55d93529bad2c2075ff811e6b948872bda3f3fd5c0bc12e",
+      "source_sha256": "4de9c533a41bb057a2e1954871381616bee5372ac06a5af149a504d74c93b082",
+      "target_sha256": "7b23a26dbf5edd843280d6ed97442ca9ffbc1403da23858823f18ee7ec57fa3d",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4639,16 +4622,37 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
+    },
+    {
+      "source": "projects/uix/concepts/dom.md",
+      "target": "fr/projects/uix/concepts/dom.md",
+      "locale": "fr",
+      "reviewed_at": "2026-12-15",
+      "source_sha256": "757a0178764330a760d80863606f8369759c1f5d2576a91958d3281b43d628d2",
+      "target_sha256": "d3ae5819b89072fd018a6085d2e3570c70e625714002b0c6c9b03c405db638f2",
+      "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
+      "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "difference_assessment": [
+        "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
+      ],
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/concepts/index.md",
       "target": "fr/projects/uix/concepts/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "bd6ee9ae8b931208f0f67fb11a24fe3a44e1dd11f705480dad8287b01f0b5039",
-      "target_sha256": "21bb92346bbd9a3756b9194a117df2634e403cc4a8e0b972d5a2182890d73f60",
+      "source_sha256": "9cf0276cbe45f7f3f9de25713928268294fc72961fa140ab859ac3cfdcf56c1a",
+      "target_sha256": "39c9c2b90ee26b813138f0b888193eb14cdf3e11984d4802ef88681b63a8d23f",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4660,16 +4664,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "English introduction, metadata and navigation labels translated into French.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/debugging/cards.md",
       "target": "fr/projects/uix/debugging/cards.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "85030c05302c2915e8e8aa371dfa8ac1423f65277c4ce2a850851e0d47b10846",
-      "target_sha256": "3841f3320bd1a051bb3bf82474456ef82359330fb10b56b43d21c86818fbc9f7",
+      "source_sha256": "efdabd535d09270aaea663b6b4fd69e64a58b799ccc239c68c7e4bba67093523",
+      "target_sha256": "0ed209e41fc6e8422ae7f872568c06a9bf737713eab148a278ff5002f045b67a",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4681,16 +4685,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/debugging/index.md",
       "target": "fr/projects/uix/debugging/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "ed54e93ff049eeaa9e28569eea7cbd895b1deeec7b27da00f59a0a1c7ee3777c",
-      "target_sha256": "78a2b4d30c556b9a32fab2995b2c40a2b1fce8f42548e1e94f8eaebfe252089e",
+      "source_sha256": "0fd67a97803c6ca8f99c999ca264257403b29fde6395a808065e9fe0c3fbf66b",
+      "target_sha256": "fa67b959a7455b5dc9256d9657a9c6e77e0b97f7139a855dfce45174edd67d8c",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4702,16 +4706,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/developers/cards.md",
       "target": "fr/projects/uix/developers/cards.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "30c70617b4eafe397558a3c36ec4f4a35bc3807ad95ce22cec1fd7e3d313c884",
-      "target_sha256": "c84be8f7648803c36dc90db8b9faf889492245a0d0146887079c7c99bdc669d6",
+      "source_sha256": "acb328e7b9c0ec8f4960dc5f895d3ab200ba00a9a836e2bce5a8c70c9312b114",
+      "target_sha256": "a19db450b9334a68d515b1d6e6ed60b92dfe42d51ac2effea0de2df869bfafee",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4723,16 +4727,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "Missing JavaScript comma and closing delimiters corrected; explanatory labels translated.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/developers/index.md",
       "target": "fr/projects/uix/developers/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "48fa30e640780dc167f5e2c1bfa0bd7892e3a27a4a81071d3ef3e5fa172d8598",
-      "target_sha256": "7f6da8bb995ef15fb8e0bf3ad5f6652404b352e364ef6af32b58dfd38aeb0cb2",
+      "source_sha256": "2ce52bc7601bdf31c0faf2e1eb7fc902247890b9bae1e3e155a2c8f077315b98",
+      "target_sha256": "4474ba46464936daf27f0a7ef1e38d5aff3d5777ec984ba3a6bedb0ca7e72515",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4744,16 +4748,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/developers/themes.md",
       "target": "fr/projects/uix/developers/themes.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "b1555002744fe70a6a904639db40afce3565565c27f1b6f951f34239601bfd52",
-      "target_sha256": "6a2f22415d006e6febda62c57692cced4a7cbb864931125dcf30c652abc19b23",
+      "source_sha256": "acfcb0a790bd3abf3899eff4a42e3bd31751abd653cfb8218ac3fa43feab6d01",
+      "target_sha256": "8787b9dade8b1b1e8edc1bfc0ddf38ce08a341792808b79ea6b503c066b12a82",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4764,15 +4768,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/custom-sidebar-panels.md",
       "target": "en/projects/uix/extras/custom-sidebar-panels.md",
       "locale": "en",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "cf8ebbae9cee8940e9d2745f02c3b1b8e4509a5bdbf65b343d379d8d5ba16cc9",
-      "target_sha256": "1144d9bced655aaea8a359702ace7fb560c6b630e08683102672df49942abe3d",
+      "source_sha256": "a9b6b731db100b911c6ee3158d028271ffec39e79831ee820872876a8c1ee4b6",
+      "target_sha256": "48c77a675fb2a95a448192e2599c7ed208c26e8495acac203e279ef844d3e27a",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4788,15 +4794,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/custom-sidebar-panels.md",
       "target": "fr/projects/uix/extras/custom-sidebar-panels.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "cf8ebbae9cee8940e9d2745f02c3b1b8e4509a5bdbf65b343d379d8d5ba16cc9",
-      "target_sha256": "e3aca79fa46689787f407cdd74daf0465fb53e2a188f64472dbf281166ac8e22",
+      "source_sha256": "a9b6b731db100b911c6ee3158d028271ffec39e79831ee820872876a8c1ee4b6",
+      "target_sha256": "955849e62a4359a81a9f07991e578b0203166a61f320abcd93d4ee907405fa70",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4807,15 +4815,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/dialog-styling-delay.md",
       "target": "fr/projects/uix/extras/dialog-styling-delay.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "b536c320e7fe21bcc0464bb55ad4ebd42ca6b45ff96ce3981246c975aa480e50",
-      "target_sha256": "08b2a7224d3ef66f21b31d6e1a60df0ea1515f2f0e62ff81f51c510474edf58a",
+      "source_sha256": "4202c0a79026c446c834e781a4a5b470490c2bc4636867cb3616107e164e2692",
+      "target_sha256": "0dc563bd500fa566ed494eb6b4579c56b7ac8f11745e9f394b3ee32050855cfd",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4830,16 +4840,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/hash-template-variable-updates.md",
       "target": "fr/projects/uix/extras/hash-template-variable-updates.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "fe21e56b8a71d3f5d8519642126e294ca6a21ded0facb6e7e8d12fb685bd2942",
-      "target_sha256": "6c7cb94f69209ba24bbebe530a5e1e84b1ea2224e2631036d4dda17c0ebb7da5",
+      "source_sha256": "8f425c9e392e09e4a47bdd1ac54208925d019c8b7d2747e2e6fe404a8b981278",
+      "target_sha256": "432da25a257f5ed74f03bc55295e7db6766c637245115e46d8e34def5851280c",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4851,8 +4861,8 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/style-custom-panels.md",
@@ -4871,7 +4881,9 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/style-custom-panels.md",
@@ -4890,15 +4902,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/extras/style-frame-panels.md",
       "target": "fr/projects/uix/extras/style-frame-panels.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "c87c2d1f301764300387811d6393421fafafaa57d349781233726236a549be89",
-      "target_sha256": "aca40bd087a9174da07d4c30d23a358cc9a6f238ea838ea43077fbb83a86e582",
+      "source_sha256": "ab8861cfae38a65b61b26f6b75574a407664666214331fcc01db5910ac7b5284",
+      "target_sha256": "a8db5192866ddbf41a1642fb6f280c05dd251ed0fc40b158653750113b10a7e3",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4909,15 +4923,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/forge.md",
       "target": "fr/projects/uix/forge/forge.md",
       "locale": "fr",
       "reviewed_at": "2026-12-24",
-      "source_sha256": "a601d5401228734fa1a429e363b145d096b1d2a90fbde5c49f933a18327006e3",
-      "target_sha256": "df9b96671b23fbc80faac231686b1acbd7b6485cd3b49e6935794b0cb3aff075",
+      "source_sha256": "b6cfcd55dd3b5255662f3dff82d124fed29458f4a9720de312ddfc285d728599",
+      "target_sha256": "6a882414c0423756c2dbd94d8683a52754fe096df70b62a30d180a69cac8b4e3",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4932,16 +4948,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/background.md",
       "target": "fr/projects/uix/forge/sparks/background.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "11f004cfd40d94503c4abfc986fbb3c38a48604c149c43a425a96900666a207e",
-      "target_sha256": "83d8708b2cdcfc1ac8cbf37f818121dbe01bfe778a3198d8a46e2b0efac5ae7e",
+      "source_sha256": "1f0bb8d0b22c18fb203f63886f853f0159d6e2f8e909825ef92dfa8f04fea7e6",
+      "target_sha256": "76eeeca929bcc0cee3747ac59ed75108cfc9612f42d4dd34e3b9370c4d439725",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4958,16 +4974,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/badge.md",
       "target": "fr/projects/uix/forge/sparks/badge.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "d4d488746f16bea0afd6c688cb0f9972a7577898c40da0ab2c1d931c8428b772",
-      "target_sha256": "726e74b6eed20fec8cf36ee5105b8e40096674bb39b386024c47839dc157e50c",
+      "source_sha256": "77af5b1292e9478f76ab982a0b93c880ef86ac09ea66cdfd2c04fb3a5c721a1a",
+      "target_sha256": "53deb122a84ada053594061c8b92eb4ac5f6363f0ecb053028d67a164f792117",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -4979,16 +4995,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/event.md",
       "target": "fr/projects/uix/forge/sparks/event.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "70b735b540f3e6be5fc35395b3943c9f104d52e5a2113217a0aefa4adb7315a0",
-      "target_sha256": "257bfe0749d1b7466dfec6cfdc5c687853a509e3af522858813b1827bbb292cd",
+      "source_sha256": "93095a3b64084ccbc51c6b39dd986a51fd2f9d98dba5bace41e4ecf536e5b795",
+      "target_sha256": "d24c0b625b642656c7637c9495279d89aff8c1db02e7fd381254e9e6f059f792",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5006,16 +5022,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/form.md",
       "target": "fr/projects/uix/forge/sparks/form.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "2c4ba363fe1d3f26bacb3cd5c93eb51cf260446eadec77f5c2c7e91462bb73d0",
-      "target_sha256": "7fc31f68556225efc6bb68fe2993c3f151d3aff256010fa9a2f375d6ae81248b",
+      "source_sha256": "787f73d886c91e64fbb8f5da115f43082d8299c49c938a09fe46f4264f236787",
+      "target_sha256": "f566a2aeb926d74bd674ff2e75043a05f2a5aaaff4d207345b6391ae72dc6410",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5027,16 +5043,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/grid.md",
       "target": "fr/projects/uix/forge/sparks/grid.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "153f93f4d71a4186ab22150ce9abe3227e9fbfc4bd424f404cdc98f960cd4f1d",
-      "target_sha256": "398b3c0178b84a353f8336073362409036c4a3b6b2d771cd9e7b09acba7b4968",
+      "source_sha256": "a63ea3dedb3386c008867aff0df09f2ed863b80c1c51d8d1a825f399fecf71b5",
+      "target_sha256": "c1afe574ac750367178782d0b5428a8a67784138e076d1e354763e98c11527dd",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5050,16 +5066,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/lock.md",
       "target": "fr/projects/uix/forge/sparks/lock.md",
       "locale": "fr",
       "reviewed_at": "2026-12-24",
-      "source_sha256": "b1ed96c7f21135707529fc1ae93ee0099ea7d50b8a2c9c9190013dff3d4eb5fd",
-      "target_sha256": "c28666557e2481be3222bb38448dd20472cb6d1bce92a9cff3e5ad6e76bc73ba",
+      "source_sha256": "b3104a622cd1f8f83e08e3481b2146661b869d2b5d75581acd37116c7e492009",
+      "target_sha256": "b94e466fb0dbeae6e7e2bb4991ffe0654d4f3c9eca0e2d108bc9d30e5c192db2",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Reviewed UIX dev 923e897 lock confirmation console-error wording and non-admin fix notice in DE/EN/FR; unchanged code examples, stable/dev boundary, no new HA runtime claim. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5071,16 +5087,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "active:false fallback clarified to agree with the canonical matching rules; entry heading translated. German reference clarified too.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/map.md",
       "target": "fr/projects/uix/forge/sparks/map.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "75abe08d6d0238124d72f7442c9e5ce2ff77da8f9a39db3836e70249639eb6ad",
-      "target_sha256": "5a295fa7561a824b21021fac877660906669fe042d42de9d64c8a984ddd1c023",
+      "source_sha256": "27c8de1dfa6497fd68c50b94509a6f0cb51a06cfe660d85d413d4a6fdea8393b",
+      "target_sha256": "78aeb99f192436318576ee41898a73ab854b8d99501513d7f19d150a37ff1440",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5094,16 +5110,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "Fixed two MP4 links and published byte-identical canonical media at their stable public URLs.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/more-info.md",
       "target": "fr/projects/uix/forge/sparks/more-info.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "e903e53042c1baf1c008344aef8114f15ea5184bcfd8a38bca2023e99ce2a692",
-      "target_sha256": "bd9442b1039cefffcddd228568c9690e30669dbe03a01bc2c6c9414d5df92385",
+      "source_sha256": "9de484d9d47d4d3882d0d6ae8d9217e0d2cbeaf9a4bd35f82b51e9b250f0cb5e",
+      "target_sha256": "9b675bea841d3a43c7ce5b86ca328a4deccc06b744af67a82be5dbd598963a20",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5115,16 +5131,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/overlay-icon.md",
       "target": "fr/projects/uix/forge/sparks/overlay-icon.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "8e01c9bcb455dc960efdd73c9b7e15fe3e1789cf4cc6a5e0db67178ce6895363",
-      "target_sha256": "7b318b580821421483170b429629e42c970bc58c261ea52754582ef91a6393e9",
+      "source_sha256": "c2c83cd824bf6dcd6eef6a532e118dcb81b9f92a13814b382d7f4019abfe4ffd",
+      "target_sha256": "7e93488e214fca60ca3e130967587027b5a199563d88143e927c493dbfccefaa",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5139,16 +5155,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/search.md",
       "target": "fr/projects/uix/forge/sparks/search.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "e0554cbc6e6310a46c3db4779eced3958f9205681b2e1fdb0aacf818524d3c90",
-      "target_sha256": "28ccedaee04537ab5e6be9ab311ba8be4bb50b700ae09fa522d5d306fcdf6e15",
+      "source_sha256": "3110e2a7c518f5285df907b839d5a9459bc9cedc7b1d8779b38da34e908ce4e6",
+      "target_sha256": "2174c994715e502c66dd50b46e89c7bd522a95e1cf6f0f5b4ee50a41b028a93c",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5160,16 +5176,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/state-badge.md",
       "target": "fr/projects/uix/forge/sparks/state-badge.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "42359ca54df7f11b2163a676b7b430d04d2fdb001173e2eae63deffd9f67257f",
-      "target_sha256": "328733374dd77626d87587f7dc29eef98f035cd61b5021162aa1a54af43947e4",
+      "source_sha256": "7647e865dea0b45148a31ea943e29aea026b9149dc9723003546acba479ba94c",
+      "target_sha256": "a18b4d54360da182635d05c88022e866c69571a936ee2d743a26da9b097d5154",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5181,16 +5197,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/theme.md",
       "target": "fr/projects/uix/forge/sparks/theme.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "4a23d9a03d2f22ed12ea568656f338c3f438e70b1217fa268115f527b28c136a",
-      "target_sha256": "f15064442cb66579e48363855f34569bed8ac9b6cd9efdbad61e2b2ccc5c0c42",
+      "source_sha256": "87cf18b8bc92477f6956c8477fc5a4bc847f835facbc08eb40708ee9c0284b74",
+      "target_sha256": "9af945828a1aeb1da9e5080d3adffa2608fec44888bbac68fba6bc4a13059173",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5202,16 +5218,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/guides.md",
       "target": "fr/projects/uix/guides.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "38a2002d47e11b3eacb743d145066017d79a99ea3df53107ce28aae62f11e203",
-      "target_sha256": "ca3df618761d9f3ba5424f40f3869dd2a4579b92a2195d21d415de8406a8fe8c",
+      "source_sha256": "bf6442f0a6fb170a07ea687ae2754e03942f00f7f810e1a137d924cc7d79391e",
+      "target_sha256": "2f0119d9799aaa3925dbf09e522020c45948c3206b7f0a789e8933263a868331",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5222,15 +5238,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/index.md",
       "target": "fr/projects/uix/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-16",
-      "source_sha256": "0505c51ecf42c2fbf8c20502f61f56ef93b58f77fb768fae80d9cf4743abdded",
-      "target_sha256": "2cdf95281533ca0ae5e89d849ac2910f4a27f20c6240e1f36c81cee508890a03",
+      "source_sha256": "d83707aa227e5a69d2ff8ec557fbeadb3204e5cd1b9dd6fee8d9143138016d88",
+      "target_sha256": "afd8ac5a06e92b674e2d6d8356a730eb58793d6663ad239d5f11b582e4ae9896",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5248,16 +5266,16 @@
         "The new release guidance is aligned across locales; existing intentional editorial differences remain separately assessed."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "2026-12-16 targeted release-tag recheck: all 69 v10.0.0 source pages accounted for against 25e1f32; documented preview retained with explicit boundaries. Reviewed the added upgrade checklist, administrator-only Foundry/Broker management, corrected current-version notices, public/private YAML handling and restart/user-role checks in DE/EN/FR against release notes and canonical security documentation. Existing code examples preserved; no HA runtime claim."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/license.md",
       "target": "fr/projects/uix/license.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "431e335383572bd9bb79bdf0f30f63a71597f7b0570f868c5bddaffdc8b81023",
-      "target_sha256": "9078f3658e4020073abbc1426f8af67ec7440fbbd8697bb92ae6e9e318e6ecd4",
+      "source_sha256": "2830b6038ca33e778630fe1fdfc659de61501ba9bd73d83f6aa212aac67b77d9",
+      "target_sha256": "398d5f308b20b460d9fc9cffebcd5b172993456b42094699a5dbd1ec7857660e",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5272,16 +5290,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/apps.md",
       "target": "fr/projects/uix/using/apps.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "32750c39efe61747d19fc28270297ef716a7cacd1df67de0764f9cbe87e090b9",
-      "target_sha256": "447f5a8f044a4c04355b66c4d8733d8d0639b5392afbe8cc295db8b3e07ef90f",
+      "source_sha256": "df2de9ea8f80c7217b86801f1fc2bc1bd3ebcfa4e3ee4fa775270a25f77de3bf",
+      "target_sha256": "869c8cbae52045d1fb03ed95d14133540634ccc5b1d4f0d8135f4855dbbf6995",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5292,15 +5310,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/custom-panels.md",
       "target": "fr/projects/uix/using/custom-panels.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "f6e0c83f71025d233d1529c9ff7e806fcd7646c6cab0afdd1cb9f496bbe53d8a",
-      "target_sha256": "5496609292e00f2cdc30e084496404b2203ef68a31fd8685f7617edc9801ea1a",
+      "source_sha256": "a4bc7db768f4aedb880a840d2996bb74ed86ec6a073eeae38800e52b8ea3afbc",
+      "target_sha256": "2aa9a940cc5aeb85f9ed3c77ca1738a26d9150702d202433b498e411f5f21a50",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5311,7 +5331,9 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/custom-sidebar-panels.md",
@@ -5330,7 +5352,9 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/custom-sidebar-panels.md",
@@ -5349,15 +5373,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/entities.md",
       "target": "fr/projects/uix/using/entities.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "e0cb8eac6f5361ac55ef831691320d5f28f6487bb4c331c3246f9d226c598924",
-      "target_sha256": "cf36661329b19bd3c4e81a780d7e2e4f56f3e294186c25b56996fb636ce5cc77",
+      "source_sha256": "c9d2613bdabc1029f0d2a87ffeea095e3f5a345cccfde11498f6aad498ea34ad",
+      "target_sha256": "c2d9f55ffd9172be199bb357f1b1013af3909fcba1d60af9a876dbb2460c5263",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5368,15 +5394,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/icons.md",
       "target": "fr/projects/uix/using/icons.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "f3e4eaadb7f457ca92072992c5f42b3fba12e0313c1b3b91282569bd40088f3f",
-      "target_sha256": "fad8de069a4fb853eae6a80646f17fc9adcc37f2aa1c2b9831ceb17dafe69513",
+      "source_sha256": "88f39e677e5f13ab51d2843d103e435e64ed58b0cecdf936aee846fb1eabc168",
+      "target_sha256": "c5a4583348deb46abb62224df7747325f81ff7b49a2989e43aea0aec67e1b773",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5387,15 +5415,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/images.md",
       "target": "fr/projects/uix/using/images.md",
       "locale": "fr",
       "reviewed_at": "2026-12-18",
-      "source_sha256": "7c607a917f09b020bd09377c98c8b50fa4e4af1b39c9cd991142a927c6715c1c",
-      "target_sha256": "924ed3edb6742c5c0e8c8ac4d1af1803885752b701ea991d90e42a91b4fc9019",
+      "source_sha256": "3c229c91514787d5a8adace770c8d9dc3980687af7bbbeb69acbd63eb7cc037a",
+      "target_sha256": "75bee21412d95e65ac4dfbb675aacc1db71b4182ca64d16fbf1a215f98bdfdc2",
       "assessment": "Compared UIX dev revisions 92154b2 and 188a8c0 against all three translated pages. Media-source lifecycle, refresh limits, private-URL warning, URL versus CSS url() examples and background layers aligned. Explicit beta.1 availability; stable 10.0.0 guidance retained. No HA runtime test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5406,15 +5436,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/index.md",
       "target": "fr/projects/uix/using/index.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "8da5e47a10bf5606ccde757ef36db73960c6e317a3abe4d3fdeb0d5f82895fda",
-      "target_sha256": "89fcbbb433970979bfc4632c38206b472d947c847f87519bd6a57e1cd21d0704",
+      "source_sha256": "9b807b281f91ba9ea095a40842a4fb098ca2c2bfac779ab9921d1cda390bd29e",
+      "target_sha256": "38ab2ac1244575679745bfc85ca6f9f725f5590457fb5425de82dbe288520771",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5426,16 +5458,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/other.md",
       "target": "fr/projects/uix/using/other.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "af08e3003342179b6ec3cdd6c80baee8ae79affaac37667fcb3cdd6aaf12fb66",
-      "target_sha256": "317de8aabc96eb99e08b0a197417e3c587f1daecd8d111412d80c804a88408ae",
+      "source_sha256": "1eaafe8ce67da37208f01fb4725d4bd7efd331e461aae54b8180ffb740d0d22a",
+      "target_sha256": "25be86f613bee17245439f0c54c46a7766a5eaf7c8bbf73e4a7585ce50d7fee1",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5447,16 +5479,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": null,
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/section-backgrounds.md",
       "target": "fr/projects/uix/using/section-backgrounds.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "f369ae8571c9a477b9010d341da49db68201b55b7bb56ef4b2aa45ac1ccd7aad",
-      "target_sha256": "e92e3d57ed1d471def5c96cccc369ea351b1ffaff9675b5d3ae43dc1dc7ac4ef",
+      "source_sha256": "26a9a59498856a6ddf8ce582e29a4694ba0ef1c83d97915c5e20ccce5ebaef89",
+      "target_sha256": "84f1038ffddc313425457b5bd35db24b8fea92fa3a8bf223a86ba4e647bf925a",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5469,15 +5501,17 @@
       "difference_assessment": [
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
-      "corrections": null
+      "corrections": null,
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/templates.md",
       "target": "fr/projects/uix/using/templates.md",
       "locale": "fr",
       "reviewed_at": "2026-12-24",
-      "source_sha256": "f7443347eff8372fe3713f76dae14c0df0093e3c4bc377fc6d6784c20b884645",
-      "target_sha256": "1470919046875bfb6db322171f19f13f06405c12d604c52e16e6d6cae8bc2769",
+      "source_sha256": "bda13136ee371819821070c52fa992c6f76d3269c98a372d755330638d8df68d",
+      "target_sha256": "39716f7e0dcff6154710b5a7e8ae8f6abad66a1e51c01e8856b4fd85523d5883",
       "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test. Reviewed UIX dev cd57527 lock overlay default 3, stacking context and one-shot numeric-format normalization in DE/EN/FR; unchanged code examples, stable/dev boundary preserved.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5491,16 +5525,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "English macro table, parameter descriptions, dependency explanation and billet interpolation prose translated; keys and examples retained.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/themes.md",
       "target": "fr/projects/uix/using/themes.md",
       "locale": "fr",
       "reviewed_at": "2026-12-20",
-      "source_sha256": "07d1cf6ecfe0a5583bdb4208ec0d888488e9046e136a9d023ac2fc77f17f8cf3",
-      "target_sha256": "8568f565585c12eeb7a89049f3e345eb3b8d1d44693c8cd871249c47639deee3",
+      "source_sha256": "641f793462ae7dcb5f4c208dc98e1b5280d89e787c7febc4171ac197324d628e",
+      "target_sha256": "52d9d978979bb336de7d1460956ba3666c04f92ab42cee27c074c939200832ff",
       "assessment": "Reviewed UIX dev 9153bd7/dcf90fc: media-source theme macros/debug, immediate unsubscribe, shared-subscription retry (5 seconds to 1 minute); unchanged technical examples. Stable 10.0.0 retained; manifest beta.1 is not a release guarantee. No new HA runtime test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5512,16 +5546,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "English theme-variable precedence, CSS class and macro-scope explanations translated.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/using/view-backgrounds.md",
       "target": "fr/projects/uix/using/view-backgrounds.md",
       "locale": "fr",
       "reviewed_at": "2026-12-18",
-      "source_sha256": "5acf6cc1fa806eba14b3e53f7d9f06b15b1611113af68f453dbed3e5f1c6de6e",
-      "target_sha256": "d347415876c980c6e97b3a36bd7cffd80d5b7c11ad16b051ecf5ca36e3e0bc2b",
+      "source_sha256": "9af37c15cb47a57817a0100e351a424b771b81b43648baedda67862d9b0dbb32",
+      "target_sha256": "241d8f589e01b9f2b6d1bd625980c9adde2b5322b2b0571f201b4de5282bf9ab",
       "assessment": "Compared UIX dev revisions 92154b2 and 188a8c0 against all three translated pages. Media-source lifecycle, refresh limits, private-URL warning, URL versus CSS url() examples and background layers aligned. Explicit beta.1 availability; stable 10.0.0 guidance retained. No HA runtime test.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -5533,8 +5567,8 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "English camera/background tables, zoom/pan explanations and labels translated; CSS identifiers, defaults and examples retained.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/ultimate-timer/beispiele.md",
@@ -7745,8 +7779,8 @@
       "target": "en/projects/uix/forge/sparks/alert.md",
       "locale": "en",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "25599d7c7e16fa0b9f3f8a3196a2f002f00ad3db99f0d9c87ab8e334950709b8",
-      "target_sha256": "780aadfec3759297a06759dc996b5751c4b00c2148a6495b4bda6ab1146935a2",
+      "source_sha256": "53b3a552a58fa39ebfd8ce5c4e4b6a6e385975303bc34addee0970c2902f83ec",
+      "target_sha256": "0f052b02a94df84d2f03fd90eddd0df7ae2f64aa09b3f1572f55f8af22cbbb4c",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -7758,16 +7792,16 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "active:false fallback clarified to agree with the canonical matching rules; entry heading translated. German reference clarified too.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/uix/forge/sparks/alert.md",
       "target": "fr/projects/uix/forge/sparks/alert.md",
       "locale": "fr",
       "reviewed_at": "2026-12-15",
-      "source_sha256": "25599d7c7e16fa0b9f3f8a3196a2f002f00ad3db99f0d9c87ab8e334950709b8",
-      "target_sha256": "99c558af613f2239501f1935b09cb4e9f4cbb38011e2b2934412e230295b83be",
+      "source_sha256": "53b3a552a58fa39ebfd8ce5c4e4b6a6e385975303bc34addee0970c2902f83ec",
+      "target_sha256": "bc2e998ea347a1ebe7ba5ab709522830a3e623d27f45eb2b8220b3ff0b5662a4",
       "assessment": "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim.",
       "language_scope": "Automatic paragraph and shorter-line language screening; flagged prose reviewed and corrected. Not a complete linguistic or sentence-by-sentence semantic review.",
       "differences": {
@@ -7779,8 +7813,8 @@
         "Compared canonical security release 10.0.0 (master 1e55b01) and labelled dev 10.1.0-beta.0 (a36e175). Reviewed YAML include boundaries, blocked secret/environment values, public parameters, private secure-lock migration, backend retry context, log limits, stable notices and preview separation. Lock and Alert examples are verbatim canonical code; other DE/FR pages retain editorial summaries and additional public examples. Existing unrelated source-bound corrections and historical review entries are preserved. Documentation-only; no HA runtime claim. Structural differences are intentional editorial coverage, not sentence-for-sentence identity."
       ],
       "corrections": "active:false fallback clarified to agree with the canonical matching rules; entry heading translated. German reference clarified too.",
-      "revalidated_at": "2026-11-20",
-      "revalidation_note": "Revalidated during complete editorial content comparison; see documentation-semantic-review.json."
+      "revalidated_at": "2026-12-29",
+      "revalidation_note": "2026-12-29 targeted revalidation against master 519932d and stable v10.1.0: all 70 canonical pages compared; only uix-marketplace was added since cd57527. Current attribution, stable availability, release metadata and footer updated in DE/EN/FR. All existing fenced examples preserved. Earlier assessments retained as history; this revalidation is not a new linguistic certification or HA runtime test."
     },
     {
       "source": "projects/logic-studio/user-guide/templates.md",

@@ -1,0 +1,369 @@
+{
+  "reviewed_at": "2026-12-29",
+  "revision": "519932d1c0d7f90a870f90e78cd2e4c42b28b921",
+  "branch": "master",
+  "release": "v10.1.0",
+  "release_revision": "eeed5e18284c4211a6792414b0e6f76eb9475bcd",
+  "previous_review_revision": "cd575278a135f228e2974b498233967023137d17",
+  "changed_since_previous_review": [
+    "using/themes.md"
+  ],
+  "unchanged_pages": 69,
+  "pages": [
+    {
+      "path": "broker/broker.md",
+      "sha256": "7e68467f7de1b895c4bc35a134082e1450da50b37ef6b6ff8da29ff8f9c90164",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/directives.md",
+      "sha256": "2ea9e17b84d6cb9eae6b95799108d94bcf1c5b64a65be0f46c68c94ee145e4e3",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/examples.md",
+      "sha256": "01f4c08762b229e64459eb473b2f257af35365d9addf3ec3fb4476c0909b255e",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/index.md",
+      "sha256": "e1923d3842eb2fa4c0d30c536ab327ac9dff7678c8f7d86c2452db2907b84cfa",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/interaction-anchors.md",
+      "sha256": "45ea3f4f5d7175c124663cd97a4ce0d4850b49757c92c7b1ad4315d20b3c2a62",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/realms.md",
+      "sha256": "68f97b56d23dc4d5b860ed5707862868aa5bf99e002e9e80aadc3835c0e6099f",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "broker/rules.md",
+      "sha256": "5ba15c90733229c2d4fd6d8cc6f7732223e5925222eaf9f42219d50605a693ba",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "concepts/application.md",
+      "sha256": "24be57e32f05eed9eafede271b99958f51dd94d3435666a2ba5a79f24c7f242a",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "concepts/context.md",
+      "sha256": "9a90639d3d9aaa8f0821a88e763b880965dfa82ac0321a646a8efae813b6a3c7",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "concepts/dom.md",
+      "sha256": "295687e3cadbcb7a05e9b4a165b608f992e389db73ad0a015afcc14a9bb95156",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "concepts/index.md",
+      "sha256": "937c3655b68cb323270ea157489b5bf9258e631340f4f64f43aa6743c899c87b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "contributing.md",
+      "sha256": "150e6f1510ed5365a110a78074c71c1c06cd843fad397e2125bd6c1ce8760864",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "debugging/cache.md",
+      "sha256": "2c0b0e35f636cce54c1e32c35cc446968af288096494f6a374094748617f364a",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "debugging/cards.md",
+      "sha256": "9ecd3f31c860c48ba4df124df763e905f956954cb53fc4e5c1dbca2197b9ab25",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "debugging/index.md",
+      "sha256": "a3215ab4782945e08d3218b01ab292bf16c5074b4cb018c8951fb367bff7af32",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "debugging/templates.md",
+      "sha256": "6a952a6baf988706150643862aa36c5e50ccf9280a38672a9ecf308422ad953e",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "developers/cards.md",
+      "sha256": "b015e562376a5bb3b6c437b48d2b0a1c461419490667859b1c2bad9963806d1d",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "developers/index.md",
+      "sha256": "79fa211c889c316d7cb435a761bb4e76b23537e81328e511887f02b994cd088e",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "developers/themes.md",
+      "sha256": "5e789e99c37748da9263f6cedb0a3acd578526f0357a75f0e61fa6f1d4615f08",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/always-patch-ha-card.md",
+      "sha256": "ba4f021473c9f6d9d56b183c1873c966235ca39b2072a2df5bc6b7784a405e5c",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/custom-sidebar-panels.md",
+      "sha256": "6f5f3e8d23fecced06d5adab4e96bba1c58e3c439bad0f78d4b0da4def3c57dc",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/dialog-styling-delay.md",
+      "sha256": "4bbe17331d513ce9a9f49cb527934b444d42dbf778bb788f92e93cf47741679d",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/disable-entity-picture-image-override.md",
+      "sha256": "cbbf53085b6d1349ac1146b8edb4f10f640111bf7c6f11b530fdb5d12de89528",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/disable-icon-styling.md",
+      "sha256": "57d81e3b8ac8256cfb91af3e1fdfcded5364cef57d09ccdda67e97c330eb6fb5",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/frontend-states-throttling.md",
+      "sha256": "bd12e71948743dd03086bd30dddebb223b34ea619548d3ed87d52a85b3d4a00b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/hash-template-variable-updates.md",
+      "sha256": "3729c790621fd67e716220c2103e4db85ee67f10275e4a9a3cd2f6e5e69c7903",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/index.md",
+      "sha256": "c8eb846c6b3b77daf3e2dbc74934c67a4a232d9b80b2fd671e6cf766d186b9f3",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/style-frame-panels.md",
+      "sha256": "a7965d795649bcf317f0ac7a77f7c2e903d7811f100b639c30c3d6ba1230a6ff",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "extras/uix-actions.md",
+      "sha256": "ac56aa9fdd21a89697490ada02bc936db7be5ed69a5d252e2a7c03a6f2cd87e7",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "faq.md",
+      "sha256": "b32c34ae11c9722a63a3740c9347dba3a72cda5ddd37e9f367afe1f7f6f0f84f",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/forge.md",
+      "sha256": "202cb548ca16f5c1168ea108db94dcf689967f9c52030e824751ddd0f09a7237",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/foundries.md",
+      "sha256": "a7f292cbe98bfe2e8c73615ae3d6a25574f621e190d20b65eecc2f9786aaf027",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/index.md",
+      "sha256": "1e1aa3811e4fb145e7ab7bf97d6e2511753da0e0701aa67460d1c3746458a8c5",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/alert.md",
+      "sha256": "f1a53ddb15b94fe5195194a6267fd387713ed789b8800610762a6407fb5fba11",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/attribute.md",
+      "sha256": "68e6b5e4963331db637466fe4761ae7a4068f322cbcdd4b17788a77867fc9322",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/background.md",
+      "sha256": "e49d60e0bcba955243fe2fa4d7e21eb7c539b22607738b378f608c84c357e2d2",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/badge.md",
+      "sha256": "02332988637ea92b1dbe0771307122b6b44ed60887b1bde91c5d4965ca1b51a7",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/button.md",
+      "sha256": "3e7eff524e19c14bed60b7c7ab8dfaad080faa638b2e15f1d760be1535d3268b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/config.md",
+      "sha256": "96c0ced6d577ceb09155424b71882983069fc34fc8266213b932b336913ec864",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/entities.md",
+      "sha256": "156f967734b95b0315638fa30c64c978a95134c6399de697022c028580a9a71b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/event.md",
+      "sha256": "0482bb06b2f90cc316a5e7c95c173d7b42dedf7382959ef5db54f4e13d48d866",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/form.md",
+      "sha256": "0caf7c4d18c954bf9c7d9427f0ad54913abfc1b5758decacdd5b49816beb3ea8",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/grid.md",
+      "sha256": "ad3ead5e81d34135f2c02eca4aac0a872eb436eff238f2f5a209e19f02fca96d",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/home-summary.md",
+      "sha256": "d5c1a017f5194855b701dc50257542f7e49266eab7ff4147a9e3ddda08053859",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/index.md",
+      "sha256": "f2ffa30fbf68857c2f96ff475f45ca790c99845adfb417d7dbcf780cca17d823",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/lock.md",
+      "sha256": "0afab419dbcd195513e9c54ba81c585a5a1ca0023f4eac0410ac4ce1a1fa3f38",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/map.md",
+      "sha256": "a52e880b76c50e1425cc778b88d0cb95f7874f575689bb880465456f512abd55",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/more-info.md",
+      "sha256": "6e157b4563e761900f14f0d013f483fbeb0d2b040008c050a1eb806622ad738c",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/overlay-icon.md",
+      "sha256": "3eaeeea7d578592162f4ce5b898c00a1f6ef3aa854b8d79296b35956a9d2c221",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/search.md",
+      "sha256": "bdceaab0a26dc768b6b43e5c7e4d162488b3d9f18f3eca0fbd778f67b78a224c",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/state-badge.md",
+      "sha256": "dd8b0527f0d457131335d7538ccb5e5a02c524848ad13af5a20ef73e68ed0361",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/theme.md",
+      "sha256": "7a7e5bf89538553c753496fd031b2c60c9b135b389b173e4374079c06efa9905",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/tile-icon.md",
+      "sha256": "eaf8210dbf464eca19c3a96113bc5f9812128c2dd5803e6df91cb728dc4376a5",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "forge/sparks/tooltip.md",
+      "sha256": "99270757e5654df38df124323ce90f5d0bbe7ec0de5e2c6256077d6fe033d340",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "guides.md",
+      "sha256": "389b0bd920cbf6878665d733d6fac8691f275ffaba8e64c392fa8def8aabf24b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "index.md",
+      "sha256": "fb3a60fc5f67441b1b931b5e43ddbb0050c5d08e5f3815395c42e2346f9bd94b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "license.md",
+      "sha256": "0530ea25594c73fab23fae399bc74c560f694b1cbacf77e9aaebbbabc2683f07",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "quick-start.md",
+      "sha256": "b9adc178b3c403e8086bab67cffc72dd41d5c32822915dbaf6be567eb49bed66",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/apps.md",
+      "sha256": "a6265560a307cf91b5bd3235ec1504f17d65cc2161ba46bf57bae945436ae334",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/cards.md",
+      "sha256": "03c0d5ca0336e1ca226f033ede2e7c0928b0c9ad3ce759518582836eaf613095",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/custom-panels.md",
+      "sha256": "b06d063a5cead025934f634668fd6d40cf22fd8c2f3658a69c0e79ceb288f28b",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/entities.md",
+      "sha256": "8f206ea5912bcc28824276f05db27f960bfc8c498f38aee3fbec0a93ac34b5c5",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/icons.md",
+      "sha256": "2371a9b147a5c9058110b2a56d7d9ea8dc4e42d7574d96e62dc5a3937180295c",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/images.md",
+      "sha256": "6411a33cfae781180b91e9f83aaf87b3439fc99c4244db860f5c5e4ce2ff1a8d",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/index.md",
+      "sha256": "f32bfbb04523c547e2cad909f397e652fe6e28a07ccf75140a019bfde4e4355c",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/other.md",
+      "sha256": "314d7f3ead4b1786c8972e4992bd5f4c308a259c8910a5d5496a4a70129181d1",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/section-backgrounds.md",
+      "sha256": "f38124de3a357a0c9a0fd13d6d30c49e8078db9f93304d1561108d684bbeaf84",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/templates.md",
+      "sha256": "74256620c247bd9bbdd897d6c98db7eb217f9ef8e92e9508536bc978782e5346",
+      "unchanged_since_previous_review": true
+    },
+    {
+      "path": "using/themes.md",
+      "sha256": "b566871c385a0d4fc5d93ce891512347541dbd77320ab21abb98ec8590c70700",
+      "unchanged_since_previous_review": false
+    },
+    {
+      "path": "using/view-backgrounds.md",
+      "sha256": "2c936d10f9212b5ff0c9251cfe82810fca5134d8654dcea46ecec51aea311d4b",
+      "unchanged_since_previous_review": true
+    }
+  ],
+  "navigation": "Alert is linked in all three locale sidebars and Forge indexes; docs/mkdocs.yml compared.",
+  "scope": "Canonical source coverage and reviewed technical changes, preserved examples and current stable availability notices in DE/EN/FR. No HA/device changes or runtime tests.",
+  "release_docs_identical_normalized_lf": true,
+  "hash_format": "SHA-256 of source bytes normalized to LF; git archive export uses CRLF on this workstation.",
+  "navigation_sha256": "2c1b6b274b3b5a4a86d0bf59e0dfb7507a37d7b678e9739ea1cfd6819d87a21e"
+}

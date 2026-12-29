@@ -2,6 +2,8 @@
 title: Désactiver les surcharges d'image des entités
 description: Découvrez comment désactiver les surcharges d'image des entités et quand utiliser cette option de performance.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/extras/disable-entity-picture-image-override.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Désactiver les surcharges d'image des entités
 
 Par défaut, UIX corrige les badges et marqueurs standard de Home Assistant (`ha-entity-marker`, `ha-tile-icon`, `state-badge`, `ha-user-badge`, `ha-person-badge`) afin de permettre les surcharges d'image personnalisées comme `--uix-image` ou `--uix-image-for-<entity_id>`. Cette option désactive cette correction pour améliorer le rendu sur les appareils peu puissants.

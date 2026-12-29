@@ -2,6 +2,8 @@
 title: Spark Formulaire
 description: Intégrer un formulaire Home Assistant avec actions d’envoi et d’effacement dans UIX Forge.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/sparks/form.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Spark Formulaire
 
 Le spark `form` intègre le composant Home Assistant `<ha-form>` dans un élément Forge. Son `schema` utilise le schéma standard des formulaires Home Assistant : chaque champ possède un `name` unique, éventuellement `label` et `default`, ainsi qu’un `selector` Home Assistant.

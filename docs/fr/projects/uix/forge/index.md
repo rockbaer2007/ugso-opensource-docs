@@ -2,6 +2,8 @@
 title: UIX Forge
 description: Découvrez UIX Forge, un élément personnalisé puissant qui combine modèles, sparks et styles UIX.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/index.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 UIX Forge crée des éléments Home Assistant avec des modèles dans la configuration qu'il contrôle et des extensions grâce aux [Sparks UIX Forge](./sparks/). À partir de **UIX 9.0.0-beta.0**, la [configuration en couches](./forge#layered-configuration) permet de conserver les modèles natifs de l'élément et d'appliquer une surcouche Forge séparée, sans éditeur visuel.
 
 Forge prend en charge les moules `card`, `badge`, `row`, `picture-element`, `section`, `footer` et `card-feature`. Les moules intercontextes permettent d'intégrer un type d'élément dans un autre contexte parent, par exemple une carte utilisée comme ligne dans une carte Entités ; consultez les [moules intercontextes](./forge.md#cross-context-molds). La configuration en couches est disponible pour tous les moules.
@@ -42,8 +44,8 @@ Sparks disponibles :
 - [Formulaire](./sparks/form) — formulaire Home Assistant avec actions facultatives d'envoi et d'effacement.
 
 
-## Aperçu 10.1.0-beta.0
+## Alert depuis UIX 10.1.0
 
-- [Spark Alert](./sparks/alert) crée des cartes et badges d’alerte avec états, couleurs et animation facultative. Non inclus dans la version stable 10.0.0.
+- [Spark Alert](./sparks/alert) crée des cartes et badges d’alerte avec états, couleurs et animation facultative. Inclus dans la version stable **10.1.0**.
 
 Les verrous acceptent les `locks` du frontend et les `secure_locks` privés ; voir [Spark Lock](./sparks/lock).

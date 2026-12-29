@@ -2,6 +2,8 @@
 description: Recherchez des éléments dans le Shadow DOM et modifiez leurs classes, attributs ou textes avec le spark Search de UIX Forge.
 icon: material/magnify
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/sparks/search.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 
 # :mag: Spark de recherche
 

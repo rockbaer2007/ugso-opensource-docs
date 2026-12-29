@@ -1,11 +1,11 @@
 {
-  "revision": "cd575278a135f228e2974b498233967023137d17",
-  "reviewed_at": "2026-12-24",
+  "revision": "519932d1c0d7f90a870f90e78cd2e4c42b28b921",
+  "reviewed_at": "2026-12-29",
   "pages": [
     {
       "path": "broker/broker.md",
       "sha256": "d8f9b36c5a73183fb8117e5417a67b3ef2ea8d0f50a60e33f4bc65435ced7496",
-      "english_sha256": "07e7f7f34f841b607d1da0cd8192220144a59ee41a27d7f781110aacabd44f03",
+      "english_sha256": "970cd6503200666d4752c263dcb0925813cd111808ba6b8b7bd263836e21be2c",
       "code_sha256": [
         "01d284d5fa19ba5c3c9c66637cf1cc3c24582025ca515c418c1b1f3eac142aed",
         "c647f727f595be720df5e26982d54215c76b3a1b5aefb7f03671b0f7094b58d0",
@@ -17,8 +17,8 @@
     },
     {
       "path": "broker/directives.md",
-      "sha256": "2ea9e17b84d6cb9eae6b95799108d94bcf1c5b64a65be0f46c68c94ee145e4e3",
-      "english_sha256": "e03a34d6d817953bab4567ff44e5c8c76e8f6634d7bf12d64aa2cd416963c5cc",
+      "sha256": "5de3b3ec54c98b752a12cebe34b32a01703f3028cc214d3437b146f6e2cedd8e",
+      "english_sha256": "02877ae29ab621510c4a57b0b3ec8cf68b07e0396b241a1aa9808b3dacfe0d56",
       "code_sha256": [
         "849daa475f9b13ee1906f5a2f412223a3249c6825b572ca78795e1e6ee2f70d1",
         "29dfea12863911ffb5b9aea8bb81b08d83f3ad6f8599b500dfd17ea870f32688",
@@ -67,7 +67,7 @@
     {
       "path": "broker/examples.md",
       "sha256": "7d21d9c9e45afec2d1e4f70d2cb07b4a59348b99bee48311d7eea623dfc49f82",
-      "english_sha256": "2f316d701c7ee1e9abf789444c4c9492069e17d8d59a74a3246c951f66c9b879",
+      "english_sha256": "d4cd01ec045dadcb94d6bb862a671b3d9975cd922c4ddb0504922e5ed06c4bae",
       "code_sha256": [
         "357f46df89558e8708a28ffda0c391e1a46054dcb6b13d40211bc5503005d66e",
         "f0a651bac2b78bc48ba6b0aa43b7df568d8bfd7652910eae951690d8ab45ce6f",
@@ -80,7 +80,7 @@
     {
       "path": "broker/index.md",
       "sha256": "d24a33f5935f20333804a11a1a8a9c47778c83bddd202109c01b513011e21e1e",
-      "english_sha256": "7dbd945fee0bfd68be71a3f0f2329285f780fa84976920e919eab4decb90be33",
+      "english_sha256": "512479b76fbe8b91ed20525a9ed181daf50db974902f17c5b3fb6e140d4045a1",
       "code_sha256": [
         "0e5c095e8fac6d0c1ada20803cc4cad026cbef77cf6d2f87df3553e17c9c47f5",
         "d410ee02fb0eaf9f75d0b95c960411849efcd8703b71fb1f1fda03f48bc82a5a"
@@ -89,7 +89,7 @@
     {
       "path": "broker/interaction-anchors.md",
       "sha256": "c05a5eb870c98429c3021f926a25a10614d41266e42e92108d76fa62ae858485",
-      "english_sha256": "f2a922237e0aaf881e8d575cee584fdcb836b90bdeabd2ef7b2bf1409e18e6c4",
+      "english_sha256": "4debbf90fa4eff32fd5ae74c0eeefc3131cd5fd41bb365158640aef01a366f2c",
       "code_sha256": [
         "55c065e86d615c8889d31bcf1bbb8a53d7110ec3dce04380cd8ebd99df05a5e7",
         "1df3f67d933f26278713b350aa60bc53824b0c3a5994ae82dee964f743fb477b",
@@ -104,7 +104,7 @@
     {
       "path": "broker/realms.md",
       "sha256": "0ae6bb55547a00e2e181010d6f49604530aa3aabd353c6bb6508462a35b05bd1",
-      "english_sha256": "db255a0fcd78a46f7c7f778df39da272f778a43586bac50bf60558bb8604f68c",
+      "english_sha256": "59eee6c5ec80a86a8f6d472e8a3646736d43d989d9dfd8ab0a5b948dc59a9bd0",
       "code_sha256": [
         "d43f8715cb7bb3c5ff509d1e993e34801d9e456221093d573f4fc9393fb89cfd",
         "c647f727f595be720df5e26982d54215c76b3a1b5aefb7f03671b0f7094b58d0",
@@ -116,7 +116,7 @@
     {
       "path": "broker/rules.md",
       "sha256": "d6f6b7d2093fe5e1154418f0d229e52319ba1c8e75194094b6a0c7a05a72a69c",
-      "english_sha256": "269425b91ed4ba4e717a205f03cc827f5a41390bc1e9270e88f3ee8b32e01acd",
+      "english_sha256": "b2c4cb751a38e268b243688074785ac8fe8579c76146980f474ef4c933cd8bad",
       "code_sha256": [
         "632c458372f360717eecd75c55be1c18edcd879c3e1c88cd3dbbdb27663b52a3",
         "b8340aebde5fde7a71db9f910d0b34bdf5a5caaf57b6de8f4a92e817d88a9e4f",
@@ -135,7 +135,7 @@
     {
       "path": "concepts/application.md",
       "sha256": "8b97d60b308cae2c60d69ccf8d6bba79cf19ea0d59e74b4c94f528747bef3722",
-      "english_sha256": "17692b249ff836d795bd5a68d6eb487a000ceddbeeff93b776634d9de441d304",
+      "english_sha256": "5de3cbc435018ed47b2e61dc898dac4d291f48469420f97bb2476ae7be7d28c8",
       "code_sha256": [
         "271c4bea7f828896cd168ed94f8a245d43e199b56124cc80da479e8e2c0db812",
         "cd8ff766c1f585eb985a879a9caebac3793576691c99d52fdc87b31cfa75b736",
@@ -148,7 +148,7 @@
     {
       "path": "concepts/context.md",
       "sha256": "d79451d755260833c3c6b6d607f90c228ba1a139bb7f0121f18913fa36f329c7",
-      "english_sha256": "2cd6507bce3cd99cf5037a2f10035a9a6c5dcdc0e5668a2201af493a537a62e4",
+      "english_sha256": "c7a7d89e37abac48cd67020a65aba06471d98442c30cc02ea12492aed94eb679",
       "code_sha256": [
         "25f79f3482bd4d335e5b7fe020b4f27f5e102aa1dd31129a8ded351370ad387a",
         "6c026ea3608be9d6e2b69fa53305562314be8a8d9886978b419c85af60a7019e",
@@ -167,7 +167,7 @@
     {
       "path": "concepts/dom.md",
       "sha256": "d39f1746e11b4f015264aaeb6a73a35c6b511ce3fd51fae727e7f916c5a6b01b",
-      "english_sha256": "f1133c83ca3a5b5d55f8fd6d42a98215fed9163a5f9563d807cf8c7b45cfd2b1",
+      "english_sha256": "5726e9429d6740007e41a3d813edc1e769115464f97ffa68eef1d2caaff352bc",
       "code_sha256": [
         "a70cc3e1bfb48465bf7f92718e55e297a62a4f9d07924e151310de3f0ef7a6b5",
         "e902ba496e62adc2fb07c7c1c583bd3edc970c8fe5d60a9f1ca85fe7094fbc3b",
@@ -205,13 +205,13 @@
     {
       "path": "concepts/index.md",
       "sha256": "7fb098c05095a8fa1fbaf4285058e3668b45173f3be4f14bb25c47946ef20c33",
-      "english_sha256": "80e32375a4a70f2e30a2e6b5c5fd5b1b64120cda601711ae39ba7c4d2cc15399",
+      "english_sha256": "e67202dd5d659dbf024d700ea4472044f267f1a8c743ce48daaa27255fe83391",
       "code_sha256": []
     },
     {
       "path": "contributing.md",
       "sha256": "6e095001fac172685a0d4a832ffcb6f359ef5c363c39b1d6a1baa33b310f1e93",
-      "english_sha256": "b14ab043095db263ff9b6b22fc7f8066cd3aa410f809fc4f6c6b85bb76dc8948",
+      "english_sha256": "6f7331457c68ac695bee3e02ef59f1f19f471892e61167c4564417c604af793d",
       "code_sha256": [
         "35d01aec8241ac5bf49ec681f6bff23deadaf6772fd3d4bdf01a0985aa2c7124",
         "30a6748b780bfb3208d74d5ee68f075d048434880e81deaa59b4cffb16d90b8a",
@@ -224,13 +224,13 @@
     {
       "path": "debugging/cache.md",
       "sha256": "b890d460a55227522d612885a1fe8171d026ea4522bda74c564b0d75f1176514",
-      "english_sha256": "883b181bd2e2f1a4bf88bd46051f51bca765cb6bde164938d2875562cf0d260d",
+      "english_sha256": "31a81f19488384b54c01f656576867368a483c48b2e21a5572cd68e4b3233e67",
       "code_sha256": []
     },
     {
       "path": "debugging/cards.md",
       "sha256": "51d3f0cd8910c80e4c0962dbbdf93a3ff07b980b2917ac68d03fa9972b388abc",
-      "english_sha256": "1ff18eaf3adabbc4000323a2a33328d3fd268cdf6359c20578dd27886f018209",
+      "english_sha256": "070542691f4bcbef2dba48f889fac6a282b3c1be9b7e00530890e77185dbb9dc",
       "code_sha256": [
         "2c99fcbbd6e1ec60b68a33de7abda56116150cab4793bd847496733e90317c83",
         "12d005c3b19f7fd445ad65ac870ceaf653bba96a7d2bb18927eb1152a90fb7ce",
@@ -241,19 +241,19 @@
     {
       "path": "debugging/index.md",
       "sha256": "bc5d8d48d018ab2285f912dbb58376a1c800731fdc476038db4ec1dba48c531c",
-      "english_sha256": "3c430264a5f1640a929fb9ed4f04055ecc836af6b10c33155074ffad7d1c4bbc",
+      "english_sha256": "c871a513d708f174e3950d9de910298fb7ec04338833fdba6d7fdd0b46d1c8db",
       "code_sha256": []
     },
     {
       "path": "debugging/templates.md",
       "sha256": "f614ab2aec44a62ffb8ab77b1b13651f74907818936aed5ae89a949e4515a5f6",
-      "english_sha256": "37863d0d0c37c268e3269602160b23ae62d6532353597f8b50606688d1b3f6dc",
+      "english_sha256": "52eb821d0a357f0f3151dc123bca08867a35810693e58fe8a0bcbc91860fb87a",
       "code_sha256": []
     },
     {
       "path": "developers/cards.md",
       "sha256": "e6744cd93fd936ccff238a6b1a1b6ff3593dd917bdc0d0906d22801ecbb0f770",
-      "english_sha256": "f08e9bacf72e6913c598117593e902e69dd4e069c05b3e8804faab8e903b6cc5",
+      "english_sha256": "325de59162fc90ec5218cc835391441647369a7bf2956f01a9bb7fa9bf124248",
       "code_sha256": [
         "7d1b8f9458930646e187d50a5e8883099bcba272b68ef2929dd5a674dd1b179d",
         "c8e3cf6dfa8b2790b64f28fcb5cf92161ad76c9fcc9d62234e5aa5f64c6a4203",
@@ -267,7 +267,7 @@
         "01be9f892ef2ce3a364ae88d33b3b7c839f7240a07fb4055d0c9dd43435a5875"
       ],
       "code_correction": {
-        "reviewed_at": "2026-12-15",
+        "reviewed_at": "2026-12-29",
         "block": 1,
         "reason": "Missing argument comma and promise-callback delimiters repaired; all remaining code blocks unchanged."
       }
@@ -275,31 +275,31 @@
     {
       "path": "developers/index.md",
       "sha256": "401c20e019a4eae39b8662afd051bd194c40ad11bcc250228fcac9e5479a9132",
-      "english_sha256": "04a0793ebf1a0b6d61613a603968227a4e653f2d21eb458e74849143e814f75f",
+      "english_sha256": "2fe47840cab68456cc86dc3efc459f9060a29704462ba0362a797980ff61e916",
       "code_sha256": []
     },
     {
       "path": "developers/themes.md",
       "sha256": "2eb60e3a74f87e9107315402bf4fe11fa50984d8f41a0cda8f755935ea8f584c",
-      "english_sha256": "ac0101f40352b9b97c3c352b3c4305634e97a897ef11e5fa1def77b528eb4274",
+      "english_sha256": "2eaff443364e88e146ae79da68b3a0b3c8a98d330a8d92ea8ac74834ada97fbd",
       "code_sha256": []
     },
     {
       "path": "extras/always-patch-ha-card.md",
       "sha256": "ba4f8b654bec8d5518fc969a3fa6a79ee4d07c5de3106b4c4789fbfe07c0925a",
-      "english_sha256": "ac66eda71ed50653903d211150904e34dad55303420f1ccfa8ae130b9cf649be",
+      "english_sha256": "77b4965b07065cea110802a7eb85e2b5d5f992b852e703d2be219ba074ca8945",
       "code_sha256": []
     },
     {
       "path": "extras/custom-sidebar-panels.md",
       "sha256": "4237417509eb28adadeaf80244a3346d0a69cbbd427345ccd5e07db2d5e353b0",
-      "english_sha256": "1144d9bced655aaea8a359702ace7fb560c6b630e08683102672df49942abe3d",
+      "english_sha256": "48c77a675fb2a95a448192e2599c7ed208c26e8495acac203e279ef844d3e27a",
       "code_sha256": []
     },
     {
       "path": "extras/dialog-styling-delay.md",
       "sha256": "7e38de64552e564253d4bfdf561574075e069cae93266e1810d5c14cf9d60c60",
-      "english_sha256": "59930e5acae740e70ce2d9a96d2287e0ac862068c7b821219ed89f944728f9d2",
+      "english_sha256": "2ac16e1d5305984e00601e22af6d46db1d6641bc15f322fe67814a59dc22d2b3",
       "code_sha256": [
         "b3ad742c023962035a17b1e47e1bd21bbcf8c585ae63095ab689dab8f5ff2b29",
         "293cfb7052992ede741b4117d43e90ad7e78f0bcf93a96fd2e2b01a8d78c2424",
@@ -310,19 +310,19 @@
     {
       "path": "extras/disable-entity-picture-image-override.md",
       "sha256": "3afb2d2fa4b2ac1853b6c3cfcc16bd2990df5e165b251cebccd1f5260242ad5d",
-      "english_sha256": "0413920d87b89e1b426d7e3e5974c33aa02676b83d8a7371fd7c71b10db0dbf9",
+      "english_sha256": "d355867cffd98275d61d8c9a3d20f819909117457885b2dfd1acdea9ba2783b5",
       "code_sha256": []
     },
     {
       "path": "extras/disable-icon-styling.md",
       "sha256": "9b6e6bf6371e21907c18036f92fc12af50f392eb321f0b495f7bb57cf8f0baec",
-      "english_sha256": "7371f748b263012a5099d5ff6311b2a326a5d4fdf62870b20946251a39d8fc3e",
+      "english_sha256": "5beb6c63b2fb7c5fd4c545d584f8ac1e015472a7eecd344ab309dd4c25a42c71",
       "code_sha256": []
     },
     {
       "path": "extras/frontend-states-throttling.md",
       "sha256": "519f4161fd8b3fcd02100b0cf0d417dc8a5edc8199c5c2832229edade1b70fd9",
-      "english_sha256": "fa2e0bd9a70da5bb2809c3d70c3d283c28f4c0f6c9ec13fc317cbd633510c28a",
+      "english_sha256": "959f4d05be26afc40a534afb7232ee2132a6320c6df614507b2a0f0d148c2245",
       "code_sha256": [
         "0351e4eb88e478f570d71503676c0a709da44283239bb57dd2f97cb8fd8e5aef",
         "ba09150cc4832d75f708bfde22e45d89817ed1c44e38372f2a2ae54cf27f8bbb",
@@ -333,25 +333,25 @@
     {
       "path": "extras/hash-template-variable-updates.md",
       "sha256": "ad5ef301c2098c6c1aa6e2acc07e2efb0312218fc17eaaf68b15f9314f3e4070",
-      "english_sha256": "5cf7283da8f9dbeaf713ada97087354c8171da5e7b8e3be071f5cd2e7560fde0",
+      "english_sha256": "0b56bd680437291f27a855d00b867ced647aaa437002c6cb06c7e0f366ffcd14",
       "code_sha256": []
     },
     {
       "path": "extras/index.md",
       "sha256": "99da04c3e2cdb074b90c097c3cb8d883d28d969ce4b0b809018bb6a4762e1af4",
-      "english_sha256": "936e27c9635edbbde9c3a9c768f68eeb3e0696224ab5016318b0f41a309dfa41",
+      "english_sha256": "a00d3140343cb634c6781b68a15e982b3f836511819078019f3f15663e623386",
       "code_sha256": []
     },
     {
       "path": "extras/style-frame-panels.md",
       "sha256": "97c7f20d5cb41cbd2ebd76c19ac02dc8c02ed5ad413e4bf2d426e6fb09890ee6",
-      "english_sha256": "fcef4f734956b456ce72572764f95c98f4fea8cc08ad25ae9727bd335526e832",
+      "english_sha256": "bec492563c44208f2e39cdf3534c57a4e1e397d8cf7377c0a6c9a23dc4fb43fb",
       "code_sha256": []
     },
     {
       "path": "extras/uix-actions.md",
       "sha256": "c06d48a99b3d2fc8ac60de9437c248142b22d99c1a50aeb3899f4bb0efab91f5",
-      "english_sha256": "6a8829c1dae577064fab804b88cd8d522046750c32fb422e2227e6d23892fd73",
+      "english_sha256": "10ec05e48a2e40a8bcc758406762e1a853b1a706292e809ba664bea34f2d0da3",
       "code_sha256": [
         "6b2bf5f82a82df107c870460dddd46c23e4bb50b658e52afdea1d59958cf8649",
         "d2174050b1834cca9ddb533d9aefe967f70fb600ee7877f59648d6723f70b24d",
@@ -368,13 +368,13 @@
     {
       "path": "faq.md",
       "sha256": "fe1333cf79e3d0c740384559acb6ecea7bd19692b987e3368d11cfe488099f3e",
-      "english_sha256": "b210e20d8f0cb7e212dcdc7e1c211f2e82687148e19487305dbb391cfcfe1fbb",
+      "english_sha256": "3b15b70f212a91ac5e4b0e32cca3c7519222a957cc3db1b1d3a93eb616464cc2",
       "code_sha256": []
     },
     {
       "path": "forge/forge.md",
-      "sha256": "202cb548ca16f5c1168ea108db94dcf689967f9c52030e824751ddd0f09a7237",
-      "english_sha256": "2cc04883e2dc3afd796db56240ea235f884ad635cb9aaeb485b17342cf908a6f",
+      "sha256": "cb16be9d4246a958c91b3a5222df2936df088c5b0a5e0124b4dbf8449f3d2e67",
+      "english_sha256": "91ea830660375f7fa1a1af8237a9dbebd01b92e61d86aa4f1c10a22096dd5d7d",
       "code_sha256": [
         "fbe6fdd91b38514886ce9f637f455d2ba63c24f51e2673616d7a90b3ac97f4ec",
         "ff2e0e4a60e3312b7ca056f11324cf1b2033ef5fe07f3abe2bc2fb3857f0a594",
@@ -421,7 +421,7 @@
     {
       "path": "forge/foundries.md",
       "sha256": "d7df97e7c7237b10ebee98c62970f13ef92f5e91f5ecf2f81b44f3231b39d54f",
-      "english_sha256": "18c666f94a4b21c8a933050f6c9691f60349f428822952bac632bd8299c7cbf9",
+      "english_sha256": "93c417149acd7ca3817bdea9fa94adf0573336ed3844ed9140eb5e9011ebb09d",
       "code_sha256": [
         "1a6b3a90b6f3ba74af8f4590114d459f6bddba1edb315bb8fe107819516f15f8",
         "3380a977d0470db957240673df5dc6e5e62d9ad02325887233189a5fed552bfa",
@@ -452,13 +452,13 @@
     {
       "path": "forge/index.md",
       "sha256": "04534f5aca0f836d44c5a1b8d62184ebdf417ca75985d686724f5cec27aee41b",
-      "english_sha256": "743fa74a934cc6b400acb83726ffebfe67a20eb30df93ddc420cc5626bc3574b",
+      "english_sha256": "ec226a747c239797a088a00a83ddf351e899d098aa96cd156e1bcb8a15676205",
       "code_sha256": []
     },
     {
       "path": "forge/sparks/alert.md",
       "sha256": "809a4bedd90394263cba40d5c34c5fd36ba75102607107fab7e9630e2f340220",
-      "english_sha256": "780aadfec3759297a06759dc996b5751c4b00c2148a6495b4bda6ab1146935a2",
+      "english_sha256": "0f052b02a94df84d2f03fd90eddd0df7ae2f64aa09b3f1572f55f8af22cbbb4c",
       "code_sha256": [
         "b5b3ba8011d8e9252566f143d4cdb7f2b6567a0745e1e47ff8904d9d7471bee7",
         "a911eb97817d22ceb824e406d1762638bc7309362e179c9234745000856f1407",
@@ -468,7 +468,7 @@
     {
       "path": "forge/sparks/attribute.md",
       "sha256": "68911ba0a04728dd593185a34ebf27c0bfcf55857e904a1c2369af12e138a146",
-      "english_sha256": "65a0dd82ca01b402bbf3527717421603ad46715dfe163f6773f3355a8ee9b1e0",
+      "english_sha256": "6dda3efaa5e0c79c0fb5086ef90e316fb6e7548f50557c1b6acecd507193525b",
       "code_sha256": [
         "7f98f6618d0dbf68d59c3254b9c493e29055232332549718957b86a41852b3ba",
         "a1a1616eb75280a18905d6b15f27dc150193fbe50fb49411a99bbab462e3a5ab",
@@ -478,7 +478,7 @@
     {
       "path": "forge/sparks/background.md",
       "sha256": "0b7cd79ddd28f264dd5cc9b2015fbd128fbe7b74e80d5c0f6ca5cd14b487a50e",
-      "english_sha256": "e08aaf63a3d95a53792e889aaf86f50d4f943b2b3d862f55261ef49fbeb5e85e",
+      "english_sha256": "dfbaf2b950e4e290981fdcb921e3e2211939c7dc34bc2e4c0e1d1a6e08f589dd",
       "code_sha256": [
         "eb77eef3abaca91a0b5cadf5b70a2f2612e458cf47a068035cf6d813572a4739",
         "0e734fa5f66305f7e47525dfcde0920db89693396f06ff2ea60919625fc16b3d",
@@ -501,7 +501,7 @@
     {
       "path": "forge/sparks/badge.md",
       "sha256": "6d1ccad22ac27673aa23f0a511ecf9b8e5519e2eabf27f780917cd368300c151",
-      "english_sha256": "e14a8b2307596b1db8f24dca2e933c29ebabfc97579431f457167c4d237c0102",
+      "english_sha256": "275f013957e58112f9d344e2794b199a4899b40eb785cb7012639141e8f49d2b",
       "code_sha256": [
         "cd0c96d494334efe54e154f3244b4e90a4dda0114a18aafdde1ad669e6c0dd03",
         "71b3422435228fe4efcb7db719362130b2edcd1cf307fb18275990e4c41fc4f9",
@@ -515,7 +515,7 @@
     {
       "path": "forge/sparks/button.md",
       "sha256": "67da379e31aea9e3311da204f6f83ef9fdeca72b4e68e6b51b20255820b781b6",
-      "english_sha256": "c3b8bc3cdd59cec4774179af14b7bfcbf92765952004a3869f2b3ab878d91f15",
+      "english_sha256": "e8eb35ecdbbe1c67d74e2ae3b5d25563374cba4d490442a16c0d56d0c9e941ff",
       "code_sha256": [
         "f09c304e4426b7824fee3029642d449c3f3061aeeb7fe426f31520cb962db955",
         "e2722c2d74483a9a8695ce36004a57e73e8c64be0a7ac23db32ce56f4a99d229",
@@ -529,7 +529,7 @@
     {
       "path": "forge/sparks/config.md",
       "sha256": "345cc7509b9570e1d66a932a9f87b94bd7e0da17fd9aaa91a24414d2ab9ae999",
-      "english_sha256": "cee1acce55f5fa814906fef38750fd9f31ab7966860213c112c825ba12ab4a37",
+      "english_sha256": "749ffdbad589fae75c592716655502caf8aff1e2d4715aaa2abddda3c108beae",
       "code_sha256": [
         "922865eb582deb293f1f97bbaec68653a54550dcb70c45fd6dd29430b2b5a07d",
         "c305c5207919a521341076d182133f9ce2e4f16ea21ea2b64ed17fabf29540c6",
@@ -551,7 +551,7 @@
     {
       "path": "forge/sparks/entities.md",
       "sha256": "4c81c9d3788fb7085cf5f54e9b75eed7784d3ed47e458c85191f05f3290104b4",
-      "english_sha256": "ede12e7b5327b178ccef8662ec17ed96b2d6208b3a3b84ed529289b3844445f9",
+      "english_sha256": "99f7bd75c3a45937e49cad8e1bf5e6ea8f9db5c62919fd96a1dbbbb0c7505819",
       "code_sha256": [
         "c40adaefae56619aacacc1ff1d12bcac826a3a8e992d42a993b6ccb1bc9e55fa",
         "68207611db000255f220b5131ccd936f0611207118bdc687a78274e1dd2cb974",
@@ -570,7 +570,7 @@
     {
       "path": "forge/sparks/event.md",
       "sha256": "9a88e9d8e81ce567242c5f20533556eb512929dbf4547ea96d7234e41d9eb9a6",
-      "english_sha256": "a4da10dc80d8bd0fa01a84d2beea3d651eb278587984dfbcaf71b175cf36d404",
+      "english_sha256": "c92c74e60d23022d52ad46524b911f2a4d9be6c72c607d4f8ba8c45ccd4f83c0",
       "code_sha256": [
         "86e796ba7af1536e18540791f99813899f0e8fbdaa11efbb340608cb4bf5ef95",
         "964fd8a7e9c76171afa40e6f82d84740cab087dfd44ea01ca0a52eded804c729",
@@ -591,7 +591,7 @@
     {
       "path": "forge/sparks/form.md",
       "sha256": "f6a3c8c7baeb5fa71574e4c60cc6a47a231b68e20e2bb022c3572d180136975d",
-      "english_sha256": "2bc0f3de9672a4f064befd5f0837203cc1ab5376e2310e2cea2accb79c6fcbd1",
+      "english_sha256": "1db28e0d875036a5258ea9cec29286e2b06df13bcee052c34f8deee1e69bd60c",
       "code_sha256": [
         "9f03ab493be4678c541bc02febc26649d7f09b4772145628708fa1d19f50ed6a",
         "fb4470d62b09e0c6021210d089b5d37a7847600abb9ac5fefdd69ef7d3cbe69e",
@@ -607,7 +607,7 @@
     {
       "path": "forge/sparks/grid.md",
       "sha256": "a30c96d333ac72a406719fc15c9ef93fbe8ebaede79b8ae9ab4a3d84202d2101",
-      "english_sha256": "5b2e398d8a8da80a67aeccda0413cf576149f63522158e6612c0010f5ab496d5",
+      "english_sha256": "ee9f1368655803e8072ac6bc1b0c3a811104dcdb74deb5fdd57ddd484e8519cb",
       "code_sha256": [
         "3238ea2c3ef691f7f2798981bf64976576a311b51dcf623aff4f09198102ff7a",
         "b959cb802beac90235526ca0f2431306ea57f39bd2e0597c717c029454a612e0",
@@ -621,7 +621,7 @@
     {
       "path": "forge/sparks/home-summary.md",
       "sha256": "16e5df0119e517b596f3180c0aeaceeb02a2992036654c006709aeb4ceea28ae",
-      "english_sha256": "6b9f064e4f9d60cea2d4ce5f113f986666923dc6273b0509f334c0b738fcbb9c",
+      "english_sha256": "0a9f20a202ef372950fdc4ac9ee3604cad4eae1f75eb4160d9297577de85ecc5",
       "code_sha256": [
         "dbedaba38c75053a43e4e0ecebab8f880d988e787aaed0e21da44fba5498c879",
         "5535fb210c82043aa4d9dc09589e383c03e7d0ce58bf88e188503aad7f3d3a88",
@@ -631,13 +631,13 @@
     {
       "path": "forge/sparks/index.md",
       "sha256": "a38215f3800a183fa197b22e23aa32e3790c043d7aef61e54a0dfc85bc77130c",
-      "english_sha256": "e26c759595ded1f81a30baf6b20a7081754949df0e0b91d50f4309c619cd87a1",
+      "english_sha256": "58d2089d6809883501737c947d542d04d07ea65089f2424f93cccba8290969f5",
       "code_sha256": []
     },
     {
       "path": "forge/sparks/lock.md",
-      "sha256": "0afab419dbcd195513e9c54ba81c585a5a1ca0023f4eac0410ac4ce1a1fa3f38",
-      "english_sha256": "3b369bf760874e30f0f4d2af111d9b3b631c4976de673c6ddcdf3e37b3ab289d",
+      "sha256": "6824196f92d79cbbb1120a212501876e106956e549ee773df4b00f2e8fc326b3",
+      "english_sha256": "42164971e4d1d45a66c454ec3f3c242414e9de6b880494d2efba614fa36b2260",
       "code_sha256": [
         "81fe28004ba6b59e3dfee462b2793ab9027184a4da54d08240ed513eb18fbc41",
         "134c3bac014cc3ffa561665dd8417d9b1b1a7d9322d6a33d9a02baf00dfdf25f",
@@ -654,7 +654,7 @@
     {
       "path": "forge/sparks/map.md",
       "sha256": "1d0f8e5d06fa39df55867277c7b7c9132a91bb079d46453ff6b5a65f027a81a7",
-      "english_sha256": "9e6ffa25a01a507ad296ced594ce478e09f1fb805221528b5030da0b50caf37f",
+      "english_sha256": "64f2fd3ff66ed72c8a4b4a51ec422c2f5f69694b8655968079e2a443463c626d",
       "code_sha256": [
         "aec7bea8b87ee2d26545661fc4389317ee9843981d0c27e955d8cbc79145b990",
         "35b53d393d009d5403d92bf8f3d0b584690c93a0391e96a3fe492cd0db11145f",
@@ -670,7 +670,7 @@
     {
       "path": "forge/sparks/more-info.md",
       "sha256": "604b16ed340da29d34459882d69fd0577eadf038d62252ef4aaade1831c329f8",
-      "english_sha256": "defb7415c542fcc5e605a44e95b2e10506eb576db7cd59dd53b2473d4387aef1",
+      "english_sha256": "95919cad26bc32ca31c254cc51be1cb81e1124444c49b520521fa51fd13c7c28",
       "code_sha256": [
         "74ad2eafb710ac63fb0a6824677387659423463e85bd1b7bfa8f8b7c438db816",
         "4e99209208cf0dca6de961f261123bae7aabdd0b2a6228c9384f5e66aba9855a",
@@ -683,7 +683,7 @@
     {
       "path": "forge/sparks/overlay-icon.md",
       "sha256": "ea4b4540bf4d2471e085709f1abdfd37f32586a38d180b7357fdeab7a2de8886",
-      "english_sha256": "bde0f54cc7e6ba5a1e2e1a71fe4a19357170beb4d68a86a1d75585d6b16200d1",
+      "english_sha256": "28beda8db0a4b73992ba81b4365195b3040ff7e6d30932694bc22c832ae0e77c",
       "code_sha256": [
         "9ab3f6786aa4e632416430e9045d489df9ea5004c32b7235ea0d1b52ed2d30aa",
         "2fdd3e349e73973674472025183951f953d22c6f6b1dfa7c1ce0aa0921572231",
@@ -697,7 +697,7 @@
     {
       "path": "forge/sparks/search.md",
       "sha256": "558b468bc719b723d8664fc77fed9b16258d45a6ad7b4e2cabc911accec86e6c",
-      "english_sha256": "2947479ec217abfed4d4e31a74c84251ba53202249b7f846ea02b48f2adb8bc9",
+      "english_sha256": "68b936e9051475a6a44c247a4cd241eb3069ebe6fcfa20b03e4a1086bb4ce71d",
       "code_sha256": [
         "a32e9084971ad5bfd8e459b9ec999b0c66b91d55491f9c165652aab8521dd910",
         "d0b1b59e700f357246d01c173d73f9c489f6cbd160b3805fe5e7ddbc80b2b9b2",
@@ -709,7 +709,7 @@
     {
       "path": "forge/sparks/state-badge.md",
       "sha256": "38d805ed52789fe7df7852342cb2c0668699ff23c875f5f56a9ba03034591439",
-      "english_sha256": "237aa3e583ce220f3f41ac253afc3281e87280c17077a4ed419166ece5794d40",
+      "english_sha256": "b1a21423510d098e760b59a3980680d0e316df13320bbe71a559c774a88afe4d",
       "code_sha256": [
         "0ef8d4b1c538888513719caf5c79370ab9d22f0cf82b2c84be76adfc16f33ea8",
         "73f492ca33f9c70e7c7f131840c26cfca852072f02312ce2e751a4df7d2e9873",
@@ -722,7 +722,7 @@
     {
       "path": "forge/sparks/theme.md",
       "sha256": "be34384d2ba8c73e345eebcdf6e30b4347f354267e07bdb6592cc185e0d003cf",
-      "english_sha256": "176f6c605fb33f6ec7f90110d541e4e4d261cb0da423c5c846f6f998490a722f",
+      "english_sha256": "651e2bd49e886d16c09e092c85c4952b7f9e0bd7c8671b4f56b9074b0575f161",
       "code_sha256": [
         "5d59490e499a4bb80e915aa289fe36d449292c7680bae4d2703d936471ca658c",
         "ce6f12b4a8b4b87106bdab1550af6b15b29df05fe66117a36b937d7fc1c2f297",
@@ -733,7 +733,7 @@
     {
       "path": "forge/sparks/tile-icon.md",
       "sha256": "1486bb3a78c218f6377381fe046a8e248c7e59976bc230ad1e74a0ca3b2b524f",
-      "english_sha256": "55c44bd29e9770169ee5f01522a1d6b5e53eb83e70892f8ef837e90cec54b2bd",
+      "english_sha256": "597c23d4104aa36b4e3bc6dd8efcc6e3e60f300980a5f84463f0996f5991eca8",
       "code_sha256": [
         "957f35bc1cbd5725b020836c76d23c038727136451aebf1b697aa1c369910d1c",
         "958eb46f41a019dd99709e837dafd47d0afe1ef562d4e19f6540ff383db0a5ca",
@@ -747,7 +747,7 @@
     {
       "path": "forge/sparks/tooltip.md",
       "sha256": "d35562cbfc2045d9e6afe39d2d224acacbdb897db95bae3d5caa79b278f478a6",
-      "english_sha256": "b817666f959c2e15a8909fa8719542562fbc780cd56ade08af29dec38938445d",
+      "english_sha256": "6fbd7096b6ba9bde99041bf307c4c0dbe9ce5e8d497f3af2bdc11611d5877683",
       "code_sha256": [
         "9243c8cb2dbda3ecfd8a9a8a6a45b96dbcab05d3ea864aecc1e75a5515596ba8",
         "c53769daf31d23b67cd3a1ce902306bec570cf34f0b31f525c2e4eba6fe34763",
@@ -760,25 +760,25 @@
     {
       "path": "guides.md",
       "sha256": "5d6bc38ade1b1177d096a80e45313deb4f2d5217e266c7370749f30e67e7bd5b",
-      "english_sha256": "1920a4a013321e205ea8c626ad20fde8b38d44c682c2729c89acf23e43ab5ec4",
+      "english_sha256": "8d8bf0c3e539217c34a5cf46b53f6c7e902bfdc8f1794a04e14489e2c27114f8",
       "code_sha256": []
     },
     {
       "path": "index.md",
       "sha256": "602465d9e9b2aa6af3e2360d2ef343e88609cf2089c04db29dfa87d95c08ce30",
-      "english_sha256": "99ae041f2fdb2b3abeca28abc63a6118792c040f819681878a305917b040e71b",
+      "english_sha256": "ea1a5ebc20566af2f967431ca998e9df51c22deba00d22f1488a4fb329e7a94c",
       "code_sha256": []
     },
     {
       "path": "license.md",
       "sha256": "14fd13c6d78a723764e4c4e3004eacbd7345467538cf439c2b346ef3c7c0bb50",
-      "english_sha256": "03dd7cbce1d29328c8cb46c54f3122d5f63bec7f1bb78e884c479cf482728013",
+      "english_sha256": "f499a195a21f79ac4c6758ab656ec9ad86bc3db8f6962478dc9ca8d7e9d765ef",
       "code_sha256": []
     },
     {
       "path": "quick-start.md",
       "sha256": "044597020399a57006501934fa13b052ab91855b45848fd06cce18b05097e920",
-      "english_sha256": "fb59e8cd75ec6725e5103087ecad22b35ead9d04fc85af856614a899f81f805d",
+      "english_sha256": "717f137b957816696df4e90d66b1e3ea8d56aab9708f46ea6674c86f4749c43d",
       "code_sha256": [
         "1436dc051be334d769348265b9b1eead430d18e94d0447909983f7c949ba6374",
         "794ff5b4aa4c1db255670815d3626fd5015650d0e314618504920f1588fcb8bd"
@@ -787,7 +787,7 @@
     {
       "path": "using/apps.md",
       "sha256": "623325538837adae42d907eb13a0fdd5a2ba76adac15c7e45c7e479ccb9f2345",
-      "english_sha256": "c85bede4df9544acb8a5b8815af3b39de7ed1250235079942a223a4818f59e02",
+      "english_sha256": "1822fa5a795eff2372c283dff1fef63a4334f18ca1405755ac602f0a04764aa3",
       "code_sha256": [
         "806890eeeba6de9f646bee9ba0801ed43c6377b567d86375a8f88e81823c4102"
       ]
@@ -795,7 +795,7 @@
     {
       "path": "using/cards.md",
       "sha256": "1188135b35f3e3e638af1347a7082cab8c71d842bd8352c78a69b78283b99088",
-      "english_sha256": "859fbb2e2b60a81814e063f7642db1dab86a32b7488e21b7a8fa8b797beec9d4",
+      "english_sha256": "96bbf3474857b91897e5f06a3022f76326ca88a5ceb94362fc3c67ea140e3230",
       "code_sha256": [
         "af883d6f07bf5413883910db21be291dbb4fa22cf4d28477f2abb8b7f3bd1967",
         "07ac0fbecc185244eb3d7bfdb0dd7028c917ab1c1f6c2095782efa71db6a40c5",
@@ -807,7 +807,7 @@
     {
       "path": "using/custom-panels.md",
       "sha256": "aa153a4ababddd7531d11ca092435e5663885a533d6cb33ecda38abf7ac95c10",
-      "english_sha256": "1ab6c3da8b1cd92256463883dbcdf4aa754fbe07999a2c8c483c58bbb70fb211",
+      "english_sha256": "ece84db36b9c9ec453c99738db4e4658d21e8bbcb6509da9a78a6af85760fb33",
       "code_sha256": [
         "e761837c672b13d30c3be1334e936cc40c1c52739ac01eee2fe8cd7c754edb4e",
         "19607cec94297c6377f78ad138e63f98791c9c6e01310a325d75241097fedec4"
@@ -816,7 +816,7 @@
     {
       "path": "using/entities.md",
       "sha256": "a07bc123a46db491c7d44842996c5b4b8f493a10cfe815f2e7e80bef81fd071b",
-      "english_sha256": "7a4710260021bb96a4555db62c078324339b57a4e70a12c0f220a5ef01495012",
+      "english_sha256": "2570645149e82142fb63efcbb5a02d380eaf7765b4875bcab87012257da9b861",
       "code_sha256": [
         "1227df1ac56e36beae2accbe17d2c88063e9ef6a8e0a28054cf778fa0c53eeee",
         "1a66992bf90b5ef057a0c4342fb32e828323aae624da7f2d5e57b418eb13a7d3",
@@ -834,7 +834,7 @@
     {
       "path": "using/icons.md",
       "sha256": "caf62f846e9fe3c4f01f17f6ade457c56753ab1143c45bce1cbe9c9e24d6eb1a",
-      "english_sha256": "378d3dbefe7cfb6778705659e2ca97b310bd1cceb6d4d75f94a56a915c7338e4",
+      "english_sha256": "7b50a6254647ed1053196f7547c3fda6a7bd5d937624f2ab783bd37091af00a5",
       "code_sha256": [
         "53edde2a3d575d1a9e172ece52ac909cfb198bae1505fc8231cdc293b03b835b",
         "24a52bb8e751adacaf4b79a5d22519b57e2eb20e2b6949ff11a333bea8dc1473",
@@ -844,7 +844,7 @@
     {
       "path": "using/images.md",
       "sha256": "c9066e27ace1ba4393c93cee7fcecbd6d144f55a4adc6c1f44103004456c14a9",
-      "english_sha256": "9d43b2159adaa499b43f0501159c10f2736cba4bfb46246c38072961272249be",
+      "english_sha256": "08441673357ccb4470ef80ab58695b7e11bb303c2dd6717a1a1bb986406a7afd",
       "code_sha256": [
         "14201b9b40b1daeda1f5d20bb234f16285f94e947a04aa1f918ae697fb39926e",
         "37656ab2cf04eea5d53fa1689c3a547794b453841c5120b612e6436fae8e600f"
@@ -853,13 +853,13 @@
     {
       "path": "using/index.md",
       "sha256": "9a8e4c4c3c2a1c109f2dfb96cff4f0e65f097dab00b6b15d9867574858437b72",
-      "english_sha256": "017741dc95e115fd82307073224d9c7f1443692e79b4e74153a202aca352299c",
+      "english_sha256": "7643273cc06f1db2d00f77eae8960f39549d8454d7427f4a3ee7f306ee602179",
       "code_sha256": []
     },
     {
       "path": "using/other.md",
       "sha256": "b38516c4d03c00600b6cd5f893723d0d0814b1252aa3df1431a5bb9c5a3d707e",
-      "english_sha256": "6e0fbd9544729d46eeb86616910a68d60893c2693b5246ec6a26020c31898a61",
+      "english_sha256": "db6c80547490ad2d8167977321c6cf7545a6de8fdc47a6f505047e962e45c21b",
       "code_sha256": [
         "0aeeaf78884db06225f23a271f364e7cda94ce46bb3001055308458ad4bade29"
       ]
@@ -867,7 +867,7 @@
     {
       "path": "using/section-backgrounds.md",
       "sha256": "993ae1d580d866a9fb8502ef3faa4382fa604f2e7384ee1936b63b6c155ae16d",
-      "english_sha256": "eb0d6cf8186c8ed31bc9b638129f5469037737e492f8ea3185cb5431d8bbaa8b",
+      "english_sha256": "305ade94704b7502ff26e7b0f0f3a48ff5efb32aca2e12d64ad74eac47a25eb2",
       "code_sha256": [
         "507fe2b3d44ecc6ea4869d7e493d48513a3aae4f63b5b66118bed8b95ac048f5",
         "c18aa0fd97a39ecf5e373e8d4f924fdf3bcbcc414821e0114a93a31b1717b9e7"
@@ -875,8 +875,8 @@
     },
     {
       "path": "using/templates.md",
-      "sha256": "74256620c247bd9bbdd897d6c98db7eb217f9ef8e92e9508536bc978782e5346",
-      "english_sha256": "bb2249867fec101722f648f6a6d52cf7b655fc2a81dc88a59b71715f35f98f61",
+      "sha256": "6d167039c2ff9cd09e1cfcbc94bf4d3b3e2deffeb5e4af3daa8dbf95af6b14bc",
+      "english_sha256": "20ddaf9e22727104ff6eb58d92e1836050c515d5b101e98be5dd80f47a108d72",
       "code_sha256": [
         "b63b6d17ae3974ec391b24def573db10fd2fcdc55ca950bf5fa5a56b7cef95fe",
         "a0f8e6a270e5ef1803d83eb4326730ed642b64fdd9f9fbcaed7cecaf3246055a",
@@ -896,8 +896,8 @@
     },
     {
       "path": "using/themes.md",
-      "sha256": "326c287f55451b0ad6b85ac3d36563702f6fec5128f74b1f1f419164767b9ac0",
-      "english_sha256": "34642b918f5b44cd5816a8b02df02b925820e28676cb586894def3eece085e45",
+      "sha256": "48b069f64d9571b11fca9b80ed135d7123d54bc5a4afa15629ecacefe959f1f1",
+      "english_sha256": "3c91db957091352aad2161695c38c350166d71c05c71090f2faf73d054b6332e",
       "code_sha256": [
         "82e7686ce6106593782c69742bd8098325ae0cafbb7e0947e6daf6092caaa0d2",
         "2f6e81d56c716ab8d6c5fceb7e55f8f2572a42789b828d271b15152282b7bbc7",
@@ -925,7 +925,7 @@
     {
       "path": "using/view-backgrounds.md",
       "sha256": "308968c9a96deb1669f1da90d39ef71f899123dfb8b29c6232f71e2afddac12b",
-      "english_sha256": "be7e23523f69efdcb4991347fc72c86157c9c224490570eef505a1028635463b",
+      "english_sha256": "753999ef64ab45f6fa2183639cf313a4f962499673cf406e19583555b8b84dca",
       "code_sha256": [
         "b068a392a0cfa6643bf070c0d57c97492fb74845918c8b77e4ccbca5dece515d",
         "97a17b843c561c73302999244c2bc5f6827b4649dd1327903c379885ae30d871",
@@ -967,6 +967,6 @@
     "fenced_examples_unchanged": true
   },
   "baseline_revision": "f63ebbdda5294fe0b9d31d89d4942496ebe55722",
-  "source_branch": "dev",
-  "source_version": "10.1.0-beta.8"
+  "source_branch": "master",
+  "source_version": "10.1.0"
 }

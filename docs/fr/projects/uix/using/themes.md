@@ -1,3 +1,5 @@
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/using/themes.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Thèmes
 
 ## Premiers pas
@@ -301,6 +303,7 @@ red-theme:
 - `uix-calendar`
 - `uix-todo`
 - `uix-history`
+- `uix-marketplace`
 - `uix-states-history-charts`
 - `uix-drawer`
 - `uix-view-background`
@@ -357,8 +360,8 @@ UIX lance les téléchargements sans retarder les styles et n'enregistre qu'une 
 
 ## Sources multimédias {#media-sources}
 
-::: info Aperçu à partir de 10.1.0-beta.1
-Les sources multimédias sont disponibles à partir de **10.1.0-beta.1**, pas dans la version stable 10.0.0.
+::: info Stable depuis 10.1.0 (introduit dans 10.1.0-beta.1)
+Les sources multimédias sont incluses dans la version stable **10.1.0** ; introduites dans **10.1.0-beta.1**.
 :::
 
 Utilisez `uix-media-source` pour résoudre des sources multimédias Home Assistant nommées en variables CSS. La valeur externe est une chaîne YAML contenant une table de correspondance. Chaque entrée est un identifiant de source, un modèle qui en renvoie un, ou une correspondance avec `template` et un intervalle `refresh` facultatif.
@@ -388,7 +391,7 @@ Ces variables sont accessibles au CSS ordinaire du même document, y compris dan
 
 Les modèles reçoivent les variables UIX habituelles `user`, `browser`, `panel` et `hash`. UIX supprime les deux variables si le modèle renvoie un identifiant vide ou invalide, ou si la résolution échoue, permettant les valeurs de repli CSS. Il réessaie les résolutions échouées tant que l’entrée est active. Lors d’un changement de source, l’ancien résultat est supprimé jusqu’à la résolution du nouveau.
 
-Les modèles de sources multimédias peuvent appeler les macros de `uix-macros-yaml` du thème global sélectionné. Le commentaire <code v-pre>{# uix.debug #}</code> journalise leur liaison et leurs mises à jour ; voir [Modèles](./templates). Cet ajout décrit les commits de développement `9153bd7`/`dcf90fc` (manifeste 10.1.0-beta.1), pas la version stable 10.0.0.
+Les modèles de sources multimédias peuvent appeler les macros de `uix-macros-yaml` du thème global sélectionné. Le commentaire <code v-pre>{# uix.debug #}</code> journalise leur liaison et leurs mises à jour ; voir [Modèles](./templates). Cet ajout issu de `9153bd7`/`dcf90fc` est inclus dans la version stable **10.1.0**.
 
 `refresh` accepte une durée positive avec le suffixe `s`, `m`, `h` ou `d`, entre une seconde et 24 jours. La valeur par défaut est `23h` ; choisissez un intervalle plus court si les URL du fournisseur expirent plus tôt. Les fournisseurs n’indiquent généralement pas leur expiration ; aucun intervalle ne garantit donc leur validité permanente. UIX actualise aussi lors du rétablissement de la connexion ou lorsque l’onglet redevient visible. Les URL résolues peuvent donner accès à des médias privés : ne les partagez pas.
 

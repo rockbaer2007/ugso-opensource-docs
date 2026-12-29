@@ -6,7 +6,7 @@ aside: false
 
 # Documentation language status
 
-DE / EN / FR · 2026-12-20
+DE / EN / FR · 2026-12-29
 
 All German reference pages now have English and French content. The 128 placeholder pages have been replaced and the 20 missing French pages added.
 
@@ -20,7 +20,7 @@ Every Markdown content page was inventoried, excluding these three generated rep
 | EN | 264 | 0 | 0 | 6 |
 | FR | 264 | 0 | 0 | 1 |
 
-**Technical comparison of 2026-12-20:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
+**Technical comparison of 2026-12-29:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
 
 The additions were created with translation assistance and checked technically against the German source: code, identifiers, tables and images. Fourteen further content gaps were filled with supplementary references while preserving existing pages and links. This is not a complete linguistic certification. Remaining review signals also include intentionally different summaries and historical version mentions.
@@ -190,14 +190,14 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/uix/concepts/application.md](/projects/uix/concepts/application) | [Content reviewed · Difference reviewed](/en/projects/uix/concepts/application) | [Content reviewed · Difference reviewed](/fr/projects/uix/concepts/application) |
 | [projects/uix/concepts/context.md](/projects/uix/concepts/context) | [Content reviewed](/en/projects/uix/concepts/context) | [Content reviewed](/fr/projects/uix/concepts/context) |
 | [projects/uix/concepts/dom.md](/projects/uix/concepts/dom) | [Content reviewed · Difference reviewed](/en/projects/uix/concepts/dom) | [Content reviewed](/fr/projects/uix/concepts/dom) |
-| [projects/uix/concepts/index.md](/projects/uix/concepts/) | [Content reviewed · Difference reviewed](/en/projects/uix/concepts/) | [Content reviewed](/fr/projects/uix/concepts/) |
+| [projects/uix/concepts/index.md](/projects/uix/concepts/) | [Content reviewed](/en/projects/uix/concepts/) | [Content reviewed](/fr/projects/uix/concepts/) |
 | [projects/uix/contributing.md](/projects/uix/contributing) | [Content reviewed · Difference reviewed](/en/projects/uix/contributing) | [Content reviewed · Difference reviewed](/fr/projects/uix/contributing) |
 | [projects/uix/debugging/cache.md](/projects/uix/debugging/cache) | [Content reviewed · Difference reviewed](/en/projects/uix/debugging/cache) | [Content reviewed · Difference reviewed](/fr/projects/uix/debugging/cache) |
-| [projects/uix/debugging/cards.md](/projects/uix/debugging/cards) | [Content reviewed · Difference reviewed](/en/projects/uix/debugging/cards) | [Content reviewed](/fr/projects/uix/debugging/cards) |
+| [projects/uix/debugging/cards.md](/projects/uix/debugging/cards) | [Content reviewed](/en/projects/uix/debugging/cards) | [Content reviewed](/fr/projects/uix/debugging/cards) |
 | [projects/uix/debugging/index.md](/projects/uix/debugging/) | [Content reviewed · Difference reviewed](/en/projects/uix/debugging/) | [Content reviewed](/fr/projects/uix/debugging/) |
 | [projects/uix/debugging/templates.md](/projects/uix/debugging/templates) | [Content reviewed · Difference reviewed](/en/projects/uix/debugging/templates) | [Content reviewed](/fr/projects/uix/debugging/templates) |
-| [projects/uix/developers/cards.md](/projects/uix/developers/cards) | [Content reviewed · Difference reviewed](/en/projects/uix/developers/cards) | [Content reviewed](/fr/projects/uix/developers/cards) |
-| [projects/uix/developers/index.md](/projects/uix/developers/) | [Content reviewed · Difference reviewed](/en/projects/uix/developers/) | [Content reviewed](/fr/projects/uix/developers/) |
+| [projects/uix/developers/cards.md](/projects/uix/developers/cards) | [Content reviewed](/en/projects/uix/developers/cards) | [Content reviewed](/fr/projects/uix/developers/cards) |
+| [projects/uix/developers/index.md](/projects/uix/developers/) | [Content reviewed](/en/projects/uix/developers/) | [Content reviewed](/fr/projects/uix/developers/) |
 | [projects/uix/developers/themes.md](/projects/uix/developers/themes) | [Content reviewed · Difference reviewed](/en/projects/uix/developers/themes) | [Content reviewed](/fr/projects/uix/developers/themes) |
 | [projects/uix/extras/always-patch-ha-card.md](/projects/uix/extras/always-patch-ha-card) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/always-patch-ha-card) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/always-patch-ha-card) |
 | [projects/uix/extras/custom-sidebar-panels.md](/projects/uix/extras/custom-sidebar-panels) | [Content reviewed · Review signals](/en/projects/uix/extras/custom-sidebar-panels) | [Content reviewed](/fr/projects/uix/extras/custom-sidebar-panels) |
@@ -205,10 +205,10 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/uix/extras/disable-entity-picture-image-override.md](/projects/uix/extras/disable-entity-picture-image-override) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/disable-entity-picture-image-override) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/disable-entity-picture-image-override) |
 | [projects/uix/extras/disable-icon-styling.md](/projects/uix/extras/disable-icon-styling) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/disable-icon-styling) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/disable-icon-styling) |
 | [projects/uix/extras/frontend-states-throttling.md](/projects/uix/extras/frontend-states-throttling) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/frontend-states-throttling) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/frontend-states-throttling) |
-| [projects/uix/extras/hash-template-variable-updates.md](/projects/uix/extras/hash-template-variable-updates) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/hash-template-variable-updates) | [Content reviewed](/fr/projects/uix/extras/hash-template-variable-updates) |
+| [projects/uix/extras/hash-template-variable-updates.md](/projects/uix/extras/hash-template-variable-updates) | [Content reviewed](/en/projects/uix/extras/hash-template-variable-updates) | [Content reviewed](/fr/projects/uix/extras/hash-template-variable-updates) |
 | [projects/uix/extras/index.md](/projects/uix/extras/) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/) | [Content reviewed · Difference reviewed](/fr/projects/uix/extras/) |
 | [projects/uix/extras/style-custom-panels.md](/projects/uix/extras/style-custom-panels) | [Content reviewed](/en/projects/uix/extras/style-custom-panels) | [Content reviewed](/fr/projects/uix/extras/style-custom-panels) |
-| [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/style-frame-panels) | [Content reviewed](/fr/projects/uix/extras/style-frame-panels) |
+| [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Content reviewed](/en/projects/uix/extras/style-frame-panels) | [Content reviewed](/fr/projects/uix/extras/style-frame-panels) |
 | [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Content reviewed · Difference reviewed](/en/projects/uix/extras/uix-actions) | [Content reviewed](/fr/projects/uix/extras/uix-actions) |
 | [projects/uix/faq.md](/projects/uix/faq) | [Content reviewed · Difference reviewed](/en/projects/uix/faq) | [Content reviewed · Difference reviewed](/fr/projects/uix/faq) |
 | [projects/uix/forge/forge.md](/projects/uix/forge/forge) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/forge) | [Content reviewed](/fr/projects/uix/forge/forge) |
@@ -232,24 +232,24 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/uix/forge/sparks/overlay-icon.md](/projects/uix/forge/sparks/overlay-icon) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/overlay-icon) | [Content reviewed](/fr/projects/uix/forge/sparks/overlay-icon) |
 | [projects/uix/forge/sparks/search.md](/projects/uix/forge/sparks/search) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/search) | [Content reviewed](/fr/projects/uix/forge/sparks/search) |
 | [projects/uix/forge/sparks/state-badge.md](/projects/uix/forge/sparks/state-badge) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/state-badge) | [Content reviewed](/fr/projects/uix/forge/sparks/state-badge) |
-| [projects/uix/forge/sparks/theme.md](/projects/uix/forge/sparks/theme) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/theme) | [Content reviewed](/fr/projects/uix/forge/sparks/theme) |
+| [projects/uix/forge/sparks/theme.md](/projects/uix/forge/sparks/theme) | [Content reviewed](/en/projects/uix/forge/sparks/theme) | [Content reviewed](/fr/projects/uix/forge/sparks/theme) |
 | [projects/uix/forge/sparks/tile-icon.md](/projects/uix/forge/sparks/tile-icon) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/tile-icon) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/sparks/tile-icon) |
 | [projects/uix/forge/sparks/tooltip.md](/projects/uix/forge/sparks/tooltip) | [Content reviewed · Difference reviewed](/en/projects/uix/forge/sparks/tooltip) | [Content reviewed · Difference reviewed](/fr/projects/uix/forge/sparks/tooltip) |
-| [projects/uix/guides.md](/projects/uix/guides) | [Content reviewed · Difference reviewed](/en/projects/uix/guides) | [Content reviewed](/fr/projects/uix/guides) |
+| [projects/uix/guides.md](/projects/uix/guides) | [Content reviewed](/en/projects/uix/guides) | [Content reviewed](/fr/projects/uix/guides) |
 | [projects/uix/index.md](/projects/uix/) | [Content reviewed · Difference reviewed](/en/projects/uix/) | [Content reviewed](/fr/projects/uix/) |
-| [projects/uix/license.md](/projects/uix/license) | [Content reviewed · Difference reviewed](/en/projects/uix/license) | [Content reviewed](/fr/projects/uix/license) |
+| [projects/uix/license.md](/projects/uix/license) | [Content reviewed](/en/projects/uix/license) | [Content reviewed](/fr/projects/uix/license) |
 | [projects/uix/quick-start.md](/projects/uix/quick-start) | [Content reviewed · Difference reviewed](/en/projects/uix/quick-start) | [Content reviewed · Difference reviewed](/fr/projects/uix/quick-start) |
 | [projects/uix/translation-status.md](/projects/uix/translation-status) | [Content reviewed · Difference reviewed](/en/projects/uix/translation-status) | [Content reviewed · Difference reviewed](/fr/projects/uix/translation-status) |
-| [projects/uix/using/apps.md](/projects/uix/using/apps) | [Content reviewed · Difference reviewed](/en/projects/uix/using/apps) | [Content reviewed](/fr/projects/uix/using/apps) |
+| [projects/uix/using/apps.md](/projects/uix/using/apps) | [Content reviewed](/en/projects/uix/using/apps) | [Content reviewed](/fr/projects/uix/using/apps) |
 | [projects/uix/using/cards.md](/projects/uix/using/cards) | [Content reviewed · Difference reviewed](/en/projects/uix/using/cards) | [Content reviewed · Difference reviewed](/fr/projects/uix/using/cards) |
-| [projects/uix/using/custom-panels.md](/projects/uix/using/custom-panels) | [Content reviewed · Difference reviewed](/en/projects/uix/using/custom-panels) | [Content reviewed](/fr/projects/uix/using/custom-panels) |
+| [projects/uix/using/custom-panels.md](/projects/uix/using/custom-panels) | [Content reviewed](/en/projects/uix/using/custom-panels) | [Content reviewed](/fr/projects/uix/using/custom-panels) |
 | [projects/uix/using/custom-sidebar-panels.md](/projects/uix/using/custom-sidebar-panels) | [Content reviewed](/en/projects/uix/using/custom-sidebar-panels) | [Content reviewed](/fr/projects/uix/using/custom-sidebar-panels) |
-| [projects/uix/using/entities.md](/projects/uix/using/entities) | [Content reviewed · Difference reviewed](/en/projects/uix/using/entities) | [Content reviewed](/fr/projects/uix/using/entities) |
-| [projects/uix/using/icons.md](/projects/uix/using/icons) | [Content reviewed · Difference reviewed](/en/projects/uix/using/icons) | [Content reviewed](/fr/projects/uix/using/icons) |
+| [projects/uix/using/entities.md](/projects/uix/using/entities) | [Content reviewed](/en/projects/uix/using/entities) | [Content reviewed](/fr/projects/uix/using/entities) |
+| [projects/uix/using/icons.md](/projects/uix/using/icons) | [Content reviewed](/en/projects/uix/using/icons) | [Content reviewed](/fr/projects/uix/using/icons) |
 | [projects/uix/using/images.md](/projects/uix/using/images) | [Content reviewed · Difference reviewed](/en/projects/uix/using/images) | [Content reviewed](/fr/projects/uix/using/images) |
 | [projects/uix/using/index.md](/projects/uix/using/) | [Content reviewed · Difference reviewed](/en/projects/uix/using/) | [Content reviewed](/fr/projects/uix/using/) |
-| [projects/uix/using/other.md](/projects/uix/using/other) | [Content reviewed · Difference reviewed](/en/projects/uix/using/other) | [Content reviewed](/fr/projects/uix/using/other) |
-| [projects/uix/using/section-backgrounds.md](/projects/uix/using/section-backgrounds) | [Content reviewed · Difference reviewed](/en/projects/uix/using/section-backgrounds) | [Content reviewed](/fr/projects/uix/using/section-backgrounds) |
+| [projects/uix/using/other.md](/projects/uix/using/other) | [Content reviewed](/en/projects/uix/using/other) | [Content reviewed](/fr/projects/uix/using/other) |
+| [projects/uix/using/section-backgrounds.md](/projects/uix/using/section-backgrounds) | [Content reviewed](/en/projects/uix/using/section-backgrounds) | [Content reviewed](/fr/projects/uix/using/section-backgrounds) |
 | [projects/uix/using/templates.md](/projects/uix/using/templates) | [Content reviewed · Difference reviewed](/en/projects/uix/using/templates) | [Content reviewed](/fr/projects/uix/using/templates) |
 | [projects/uix/using/themes.md](/projects/uix/using/themes) | [Content reviewed · Difference reviewed](/en/projects/uix/using/themes) | [Content reviewed](/fr/projects/uix/using/themes) |
 | [projects/uix/using/view-backgrounds.md](/projects/uix/using/view-backgrounds) | [Content reviewed · Difference reviewed](/en/projects/uix/using/view-backgrounds) | [Content reviewed](/fr/projects/uix/using/view-backgrounds) |

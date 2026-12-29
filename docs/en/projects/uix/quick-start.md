@@ -3,7 +3,7 @@ title: Quick Start
 description: Get started using UI eXtension for Home Assistant.
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **10.1.0**, revision [519932d](https://github.com/Lint-Free-Technology/uix/commit/519932d1c0d7f90a870f90e78cd2e4c42b28b921), reviewed 2026-12-29. Stable baseline on this site: **10.1.0**. Requires Home Assistant 2026.12.0 or later. Earlier beta availability notices describe introduction dates; these features are now stable. Markup adapted; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # Quick Start
 
@@ -77,4 +77,4 @@ element:
 
 ![First UIX Forge](/projects/uix/assets/page-assets/quick-start/basic-first-forge.gif)
 
-Editorial release guidance (16 December 2026): use stable **UIX 10.0.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.
+Editorial release guidance (29 December 2026): use stable **UIX 10.1.0** with **Home Assistant 2026.12.0 or later**. Follow the [upgrade checklist](./index#upgrade-10-0-0), including administrator-only configuration management, private-value/include review, HA restart, UIX reload and checks with the intended administrator and non-administrator users.

@@ -3,6 +3,8 @@ title: Spark Background
 description: "Découvrez le spark background de UIX Forge : ajoutez derrière un élément une couleur, une image, une vidéo ou un flux vidéo en direct."
 icon: material/image-outline
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/sparks/background.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # :material-image-outline: Spark Background
 
 Le spark `background` ajoute un arrière-plan stylisé derrière un élément cible créé avec [UIX Forge](../index.md). Le conteneur d'arrière-plan utilise `z-index: -1` pour s'afficher sous les éléments frères sans modifier la mise en page.

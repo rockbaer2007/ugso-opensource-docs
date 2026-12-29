@@ -4,6 +4,11 @@ description: État de la documentation UIX française.
 ---
 # État de la traduction
 
+## master · 29.12.2026 · 519932d · UIX 10.1.0
+
+Les **70 pages canoniques** et la navigation de `docs/mkdocs.yml` ont été comparées à `master 519932d`. Les sources sont identiques à celles de la [version stable UIX 10.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0), publiée aujourd’hui. Par rapport à la base signalée `eec3155`, onze pages et la navigation changent : Alert, temps relatif, sources multimédias, formatage des modèles et superposition des verrous. Depuis notre dernier instantané vérifié `cd57527`, seul `using/themes.md` ajoute `uix-marketplace` ; les 69 autres pages et tous les exemples de code restent identiques. DE/EN/FR, références, versions et pieds de page sont actualisés. Les anciennes fonctions d’aperçu sont désormais stables ; les conseils de sécurité et de mise à jour sont conservés. [Comparaison des sources](/projects/uix/source-audit-20261229-1010.json). Vérifications des sources, exemples, liens de langues, navigation et compilation ; aucun nouveau test d’exécution HA ni certification linguistique indépendante. Les sections datées suivantes sont historiques.
+
+
 ## dev · 24.12.2026 · cd57527
 
 [`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Superposition de verrou : `--uix-lock-z-index` vaut désormais `3` au lieu de `10` afin de rester sous l’en-tête HA et la barre latérale dans le même contexte d’empilement. Ajout des conseils pour le contenu de carte superposé et la normalisation des sorties numériques des modèles Broker/stratégie rendus une seule fois. Quatre pages canoniques diffèrent de `923e897` : [Forge](./forge/forge), [Lock](./forge/sparks/lock), [directives Broker](./broker/directives) et [modèles](./using/templates). Les 66 autres pages et tous les exemples de code restent inchangés. Instantané de développement avec manifeste 10.1.0-beta.8, sans garantie de présence dans un tag bêta publié. Base stable toujours 10.0.0. Aucun nouveau test d’exécution HA.

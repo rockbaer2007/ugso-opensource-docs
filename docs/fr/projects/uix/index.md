@@ -1,6 +1,8 @@
 ---
 title: À propos
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/index.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # UI eXtension pour Home Assistant
 
 ## Passer à 10.0.0 {#upgrade-10-0-0}
@@ -14,13 +16,13 @@ La [version de sécurité 10.0.0](https://github.com/Lint-Free-Technology/uix/re
 5. Déplacer les codes privés vers [`secure_locks`](./forge/sparks/lock#define-secure-locks), où `!secret` est permis. Les `locks` frontend et [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) ne rendent pas les valeurs privées. Vérifier et, si nécessaire, remplacer les identifiants potentiellement divulgués.
 6. **Redémarrer Home Assistant**, recharger la configuration UIX modifiée, puis contrôler tableaux de bord et verrous avec les comptes administrateur et non administrateur prévus. Un verrou UIX ne remplace pas les autorisations HA.
 
-Les messages du navigateur vers le journal HA sont aussi [limités et nettoyés](./debugging/index). **Alert et le temps relatif restent des fonctions d’aperçu à partir de 10.1.0-beta.0**, pas de la version stable 10.0.0.
+Les messages du navigateur vers le journal HA sont aussi [limités et nettoyés](./debugging/index). **Alert, le temps relatif, les sources multimédias et le style du Marketplace sont inclus dans la version stable UIX 10.1.0.**
 
 ::: warning Mise à jour de sécurité UIX 10.0.0
-Effectuez une sauvegarde et consultez les [notes de version](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) sur la sécurité YAML et les verrous sécurisés. Le temps relatif et Alert sont disponibles à partir de **10.1.0-beta.0** seulement.
+Effectuez une sauvegarde et consultez les [notes de version](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) sur la sécurité YAML et les verrous sécurisés. Le temps relatif et Alert font désormais partie de la version stable **10.1.0**.
 :::
 
-> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. La base est la version stable [`UIX 10.0.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0), révision [`25e1f32`](https://github.com/Lint-Free-Technology/uix/commit/25e1f32be29c729b7cccba23b3de83df09834adc). **Home Assistant 2026.12.0 ou ultérieur est requis.**
+> Cette traduction française est maintenue par UGSo Software. La documentation anglaise reste la référence. Base : version stable [`UIX 10.1.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0), révision [`eeed5e1`](https://github.com/Lint-Free-Technology/uix/commit/eeed5e18284c4211a6792414b0e6f76eb9475bcd). **Home Assistant 2026.12.0 ou ultérieur est requis.** Les 70 pages sources de `master 519932d` ont été comparées le 29/12/2026 ; elles sont identiques à celles de la version stable.
 
 ![light-logo-icon](./assets/images/mixed.png)
 

@@ -2,6 +2,8 @@
 title: Styliser les panneaux intégrés dans un frame (expérimental)
 description: Activer le style UIX dans les frames pris en charge des applications et des panneaux personnalisés.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/extras/style-frame-panels.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Styliser les panneaux intégrés dans un frame (expérimental)
 
 Par défaut, UIX n'injecte pas de styles dans le contenu des frames. Activez ce réglage expérimental pour exécuter le moteur interne de UIX dans les frames de même origine des applications et des panneaux personnalisés pris en charge. Le style de l'élément hôte avec `uix-app` et `uix-panel-custom` n'est pas affecté par cette option.

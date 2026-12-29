@@ -2,6 +2,8 @@
 title: Styliser les panneaux d'applications et d'Ingress
 description: Styliser avec UIX les panneaux d'applications et d'Ingress de Home Assistant.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/using/apps.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Styliser les panneaux d'applications et d'Ingress
 
 Home Assistant affiche chaque page d'application ou d'Ingress dans un élément `<ha-panel-app>`. Utilisez la clé de thème `uix-app` ou `uix-app-yaml` pour styliser la racine Shadow DOM ouverte de ce panneau.

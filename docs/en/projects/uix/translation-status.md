@@ -4,6 +4,11 @@ description: Scope of canonical UIX documentation updates reviewed in German, En
 ---
 # Translation status
 
+## master · 29.12.2026 · 519932d · UIX 10.1.0
+
+All **70 canonical pages** and the navigation in `docs/mkdocs.yml` were compared with `master 519932d`. The sources are identical to today’s [stable UIX 10.1.0 release](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0). Compared with the notified base `eec3155`, eleven source pages and navigation changed, including Alert, relative-time context, media sources, template formatting and lock overlays. Since our last reviewed snapshot `cd57527`, only `using/themes.md` adds `uix-marketplace`; the other 69 pages and all code examples are unchanged. DE/EN/FR, source notices, versions and footers are updated. Previously preview-only features are now stable; security and upgrade guidance is preserved. [Source audit](/projects/uix/source-audit-20261229-1010.json). Checks cover sources, examples, language links, navigation and build; no new HA runtime test or independent linguistic certification. The following dated sections are historical records.
+
+
 ## dev · 24.12.2026 · cd57527
 
 [`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Lock overlay: `--uix-lock-z-index` now defaults to `3` instead of `10`, keeping it below the HA header and sidebar within the same stacking context. Added guidance for overlapping card content and normalization of numeric-looking output in one-shot Broker/strategy templates. Four canonical pages differ from `923e897`: [Forge](./forge/forge), [Lock](./forge/sparks/lock), [Broker directives](./broker/directives) and [Templates](./using/templates). The other 66 pages and all code examples are unchanged. Development snapshot with package manifest 10.1.0-beta.8, not a guarantee of inclusion in a published beta tag. Stable baseline remains 10.0.0. No new HA runtime test.

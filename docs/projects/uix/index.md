@@ -1,6 +1,8 @@
 ---
 title: Übersicht
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/index.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 29.12.2026, `master 519932d`, stabile Version **10.1.0**. Home Assistant ab **2026.12.0**.
+
 # UI eXtension für Home Assistant
 
 ## Upgrade auf 10.0.0 {#upgrade-10-0-0}
@@ -14,17 +16,17 @@ Das [Sicherheitsrelease 10.0.0](https://github.com/Lint-Free-Technology/uix/rele
 5. Private Sperrcodes nach [`secure_locks`](./forge/sparks/lock#define-secure-locks) verschieben. Dort ist `!secret` erlaubt. Frontend-`locks` und [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) halten Werte nicht geheim. Möglicherweise offengelegte Zugangsdaten prüfen und gegebenenfalls ändern.
 6. Nach dem Update **Home Assistant neu starten**, geänderte UIX-Konfiguration neu laden und Dashboards/Sperren mit den vorgesehenen Administrator- und Nichtadministrator-Konten prüfen. Eine UIX-Sperre ersetzt keine HA-Berechtigungen.
 
-Browser-Meldungen an das HA-Protokoll sind außerdem [begrenzt und bereinigt](./debugging/index). **Alert und relative Zeit bleiben Vorschaufunktionen ab 10.1.0-beta.0**, keine Funktionen des stabilen Releases 10.0.0.
+Browser-Meldungen an das HA-Protokoll sind außerdem [begrenzt und bereinigt](./debugging/index). **Alert, relative Zeit, Medienquellen und Marketplace-Styling sind in der stabilen UIX 10.1.0 enthalten.**
 
 ::: warning Sicherheitsupdate UIX 10.0.0
-Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) zu YAML-Sicherheit und sicheren Sperren. Die Vorschaufunktionen relative Zeit und Alert sind erst ab **10.1.0-beta.0** verfügbar.
+Bitte aktualisieren und vorher sichern. Lies die [Versionshinweise](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0) zu YAML-Sicherheit und sicheren Sperren. Die früheren Vorschaufunktionen relative Zeit und Alert gehören jetzt zur stabilen **10.1.0**.
 :::
 
 > **Unabhängige Übersetzung**
 > Diese Dokumentation ist eine unabhängige deutsche Übersetzung und wird von UGSo Software gepflegt. Sie ist nicht die offizielle Dokumentation des UIX-Projekts. Maßgeblich bleibt die englische Originaldokumentation unter https://uix.lf.technology/.
 >
-> Basis ist GitHub-Release [`v10.0.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0). Benötigt **Home Assistant 2026.12.0 oder neuer**. Original-Repository [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), Release-Stand [`25e1f32`](https://github.com/Lint-Free-Technology/uix/commit/25e1f32be29c729b7cccba23b3de83df09834adc).
-> Am 16.12.2026 mit allen 69 Dokumentationsseiten des stabilen Releases `v10.0.0`, Revision `25e1f32`, verglichen. Getrennt gekennzeichnete Vorschau aus `dev a36e175` bleibt zusätzlich dokumentiert. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
+> Basis ist GitHub-Release [`v10.1.0`](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0), Revision [`eeed5e1`](https://github.com/Lint-Free-Technology/uix/commit/eeed5e18284c4211a6792414b0e6f76eb9475bcd). Benötigt **Home Assistant 2026.12.0 oder neuer**.
+> Am 29.12.2026 mit allen **70** Quellseiten aus `master 519932d` abgeglichen. Die Quellen des stabilen Releases 10.1.0 sind identisch. Einzelheiten und Prüfgrenzen stehen im [Übersetzungsstatus](./translation-status).
 >
 > Vielen Dank an das UIX-Projekt für die durchdachte Umsetzung und die sehr gute englische Originaldokumentation, auf der diese deutsche Arbeitsfassung basiert.
 >
@@ -73,4 +75,4 @@ Der beste Einstieg ist der [Schnellstart](./quick-start). Dort findest du Instal
 - [FAQ](./faq)
 
 > **Stand dieser deutschen Doku**
-> Aktueller stabiler Quellenabgleich: 16.12.2026, UIX 10.0.0 / `25e1f32`. Die zusätzlich dokumentierte Vorschau `a36e175` ist ausdrücklich abgegrenzt. Bei Unklarheiten gilt die englische Originaldokumentation. Frühere Abgleiche sind historische Prüfstände.
+> Aktueller stabiler Quellenabgleich: 29.12.2026, UIX **10.1.0**, `master 519932d`. Frühere Prüfstände sind im Übersetzungsstatus historisch dokumentiert. Maßgeblich bleibt die englische Originaldokumentation.

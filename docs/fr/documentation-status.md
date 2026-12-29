@@ -6,7 +6,7 @@ aside: false
 
 # État des traductions de la documentation
 
-DE / EN / FR · 2026-12-20
+DE / EN / FR · 2026-12-29
 
 Toutes les pages de référence allemandes disposent désormais de contenu en anglais et en français. Les 128 pages provisoires ont été remplacées et les 20 pages françaises manquantes ajoutées.
 
@@ -20,7 +20,7 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 | EN | 264 | 0 | 0 | 6 |
 | FR | 264 | 0 | 0 | 1 |
 
-**Comparaison technique du 2026-12-20 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
+**Comparaison technique du 2026-12-29 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
 
 Les ajouts ont été réalisés avec une aide à la traduction et vérifiés techniquement par rapport à la source allemande : code, identifiants, tableaux et images. Quatorze autres lacunes ont été comblées par des références complémentaires, en conservant les pages et liens existants. Il ne s’agit pas d’une certification linguistique complète. Les points à examiner comprennent aussi des résumés volontairement différents et des versions historiques.
@@ -190,14 +190,14 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/uix/concepts/application.md](/projects/uix/concepts/application) | [Contenu vérifié · Différence examinée](/en/projects/uix/concepts/application) | [Contenu vérifié · Différence examinée](/fr/projects/uix/concepts/application) |
 | [projects/uix/concepts/context.md](/projects/uix/concepts/context) | [Contenu vérifié](/en/projects/uix/concepts/context) | [Contenu vérifié](/fr/projects/uix/concepts/context) |
 | [projects/uix/concepts/dom.md](/projects/uix/concepts/dom) | [Contenu vérifié · Différence examinée](/en/projects/uix/concepts/dom) | [Contenu vérifié](/fr/projects/uix/concepts/dom) |
-| [projects/uix/concepts/index.md](/projects/uix/concepts/) | [Contenu vérifié · Différence examinée](/en/projects/uix/concepts/) | [Contenu vérifié](/fr/projects/uix/concepts/) |
+| [projects/uix/concepts/index.md](/projects/uix/concepts/) | [Contenu vérifié](/en/projects/uix/concepts/) | [Contenu vérifié](/fr/projects/uix/concepts/) |
 | [projects/uix/contributing.md](/projects/uix/contributing) | [Contenu vérifié · Différence examinée](/en/projects/uix/contributing) | [Contenu vérifié · Différence examinée](/fr/projects/uix/contributing) |
 | [projects/uix/debugging/cache.md](/projects/uix/debugging/cache) | [Contenu vérifié · Différence examinée](/en/projects/uix/debugging/cache) | [Contenu vérifié · Différence examinée](/fr/projects/uix/debugging/cache) |
-| [projects/uix/debugging/cards.md](/projects/uix/debugging/cards) | [Contenu vérifié · Différence examinée](/en/projects/uix/debugging/cards) | [Contenu vérifié](/fr/projects/uix/debugging/cards) |
+| [projects/uix/debugging/cards.md](/projects/uix/debugging/cards) | [Contenu vérifié](/en/projects/uix/debugging/cards) | [Contenu vérifié](/fr/projects/uix/debugging/cards) |
 | [projects/uix/debugging/index.md](/projects/uix/debugging/) | [Contenu vérifié · Différence examinée](/en/projects/uix/debugging/) | [Contenu vérifié](/fr/projects/uix/debugging/) |
 | [projects/uix/debugging/templates.md](/projects/uix/debugging/templates) | [Contenu vérifié · Différence examinée](/en/projects/uix/debugging/templates) | [Contenu vérifié](/fr/projects/uix/debugging/templates) |
-| [projects/uix/developers/cards.md](/projects/uix/developers/cards) | [Contenu vérifié · Différence examinée](/en/projects/uix/developers/cards) | [Contenu vérifié](/fr/projects/uix/developers/cards) |
-| [projects/uix/developers/index.md](/projects/uix/developers/) | [Contenu vérifié · Différence examinée](/en/projects/uix/developers/) | [Contenu vérifié](/fr/projects/uix/developers/) |
+| [projects/uix/developers/cards.md](/projects/uix/developers/cards) | [Contenu vérifié](/en/projects/uix/developers/cards) | [Contenu vérifié](/fr/projects/uix/developers/cards) |
+| [projects/uix/developers/index.md](/projects/uix/developers/) | [Contenu vérifié](/en/projects/uix/developers/) | [Contenu vérifié](/fr/projects/uix/developers/) |
 | [projects/uix/developers/themes.md](/projects/uix/developers/themes) | [Contenu vérifié · Différence examinée](/en/projects/uix/developers/themes) | [Contenu vérifié](/fr/projects/uix/developers/themes) |
 | [projects/uix/extras/always-patch-ha-card.md](/projects/uix/extras/always-patch-ha-card) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/always-patch-ha-card) | [Contenu vérifié · Différence examinée](/fr/projects/uix/extras/always-patch-ha-card) |
 | [projects/uix/extras/custom-sidebar-panels.md](/projects/uix/extras/custom-sidebar-panels) | [Contenu vérifié · Points à examiner](/en/projects/uix/extras/custom-sidebar-panels) | [Contenu vérifié](/fr/projects/uix/extras/custom-sidebar-panels) |
@@ -205,10 +205,10 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/uix/extras/disable-entity-picture-image-override.md](/projects/uix/extras/disable-entity-picture-image-override) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/disable-entity-picture-image-override) | [Contenu vérifié · Différence examinée](/fr/projects/uix/extras/disable-entity-picture-image-override) |
 | [projects/uix/extras/disable-icon-styling.md](/projects/uix/extras/disable-icon-styling) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/disable-icon-styling) | [Contenu vérifié · Différence examinée](/fr/projects/uix/extras/disable-icon-styling) |
 | [projects/uix/extras/frontend-states-throttling.md](/projects/uix/extras/frontend-states-throttling) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/frontend-states-throttling) | [Contenu vérifié · Différence examinée](/fr/projects/uix/extras/frontend-states-throttling) |
-| [projects/uix/extras/hash-template-variable-updates.md](/projects/uix/extras/hash-template-variable-updates) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/hash-template-variable-updates) | [Contenu vérifié](/fr/projects/uix/extras/hash-template-variable-updates) |
+| [projects/uix/extras/hash-template-variable-updates.md](/projects/uix/extras/hash-template-variable-updates) | [Contenu vérifié](/en/projects/uix/extras/hash-template-variable-updates) | [Contenu vérifié](/fr/projects/uix/extras/hash-template-variable-updates) |
 | [projects/uix/extras/index.md](/projects/uix/extras/) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/) | [Contenu vérifié · Différence examinée](/fr/projects/uix/extras/) |
 | [projects/uix/extras/style-custom-panels.md](/projects/uix/extras/style-custom-panels) | [Contenu vérifié](/en/projects/uix/extras/style-custom-panels) | [Contenu vérifié](/fr/projects/uix/extras/style-custom-panels) |
-| [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/style-frame-panels) | [Contenu vérifié](/fr/projects/uix/extras/style-frame-panels) |
+| [projects/uix/extras/style-frame-panels.md](/projects/uix/extras/style-frame-panels) | [Contenu vérifié](/en/projects/uix/extras/style-frame-panels) | [Contenu vérifié](/fr/projects/uix/extras/style-frame-panels) |
 | [projects/uix/extras/uix-actions.md](/projects/uix/extras/uix-actions) | [Contenu vérifié · Différence examinée](/en/projects/uix/extras/uix-actions) | [Contenu vérifié](/fr/projects/uix/extras/uix-actions) |
 | [projects/uix/faq.md](/projects/uix/faq) | [Contenu vérifié · Différence examinée](/en/projects/uix/faq) | [Contenu vérifié · Différence examinée](/fr/projects/uix/faq) |
 | [projects/uix/forge/forge.md](/projects/uix/forge/forge) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/forge) | [Contenu vérifié](/fr/projects/uix/forge/forge) |
@@ -232,24 +232,24 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/uix/forge/sparks/overlay-icon.md](/projects/uix/forge/sparks/overlay-icon) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/overlay-icon) | [Contenu vérifié](/fr/projects/uix/forge/sparks/overlay-icon) |
 | [projects/uix/forge/sparks/search.md](/projects/uix/forge/sparks/search) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/search) | [Contenu vérifié](/fr/projects/uix/forge/sparks/search) |
 | [projects/uix/forge/sparks/state-badge.md](/projects/uix/forge/sparks/state-badge) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/state-badge) | [Contenu vérifié](/fr/projects/uix/forge/sparks/state-badge) |
-| [projects/uix/forge/sparks/theme.md](/projects/uix/forge/sparks/theme) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/theme) | [Contenu vérifié](/fr/projects/uix/forge/sparks/theme) |
+| [projects/uix/forge/sparks/theme.md](/projects/uix/forge/sparks/theme) | [Contenu vérifié](/en/projects/uix/forge/sparks/theme) | [Contenu vérifié](/fr/projects/uix/forge/sparks/theme) |
 | [projects/uix/forge/sparks/tile-icon.md](/projects/uix/forge/sparks/tile-icon) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/tile-icon) | [Contenu vérifié · Différence examinée](/fr/projects/uix/forge/sparks/tile-icon) |
 | [projects/uix/forge/sparks/tooltip.md](/projects/uix/forge/sparks/tooltip) | [Contenu vérifié · Différence examinée](/en/projects/uix/forge/sparks/tooltip) | [Contenu vérifié · Différence examinée](/fr/projects/uix/forge/sparks/tooltip) |
-| [projects/uix/guides.md](/projects/uix/guides) | [Contenu vérifié · Différence examinée](/en/projects/uix/guides) | [Contenu vérifié](/fr/projects/uix/guides) |
+| [projects/uix/guides.md](/projects/uix/guides) | [Contenu vérifié](/en/projects/uix/guides) | [Contenu vérifié](/fr/projects/uix/guides) |
 | [projects/uix/index.md](/projects/uix/) | [Contenu vérifié · Différence examinée](/en/projects/uix/) | [Contenu vérifié](/fr/projects/uix/) |
-| [projects/uix/license.md](/projects/uix/license) | [Contenu vérifié · Différence examinée](/en/projects/uix/license) | [Contenu vérifié](/fr/projects/uix/license) |
+| [projects/uix/license.md](/projects/uix/license) | [Contenu vérifié](/en/projects/uix/license) | [Contenu vérifié](/fr/projects/uix/license) |
 | [projects/uix/quick-start.md](/projects/uix/quick-start) | [Contenu vérifié · Différence examinée](/en/projects/uix/quick-start) | [Contenu vérifié · Différence examinée](/fr/projects/uix/quick-start) |
 | [projects/uix/translation-status.md](/projects/uix/translation-status) | [Contenu vérifié · Différence examinée](/en/projects/uix/translation-status) | [Contenu vérifié · Différence examinée](/fr/projects/uix/translation-status) |
-| [projects/uix/using/apps.md](/projects/uix/using/apps) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/apps) | [Contenu vérifié](/fr/projects/uix/using/apps) |
+| [projects/uix/using/apps.md](/projects/uix/using/apps) | [Contenu vérifié](/en/projects/uix/using/apps) | [Contenu vérifié](/fr/projects/uix/using/apps) |
 | [projects/uix/using/cards.md](/projects/uix/using/cards) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/cards) | [Contenu vérifié · Différence examinée](/fr/projects/uix/using/cards) |
-| [projects/uix/using/custom-panels.md](/projects/uix/using/custom-panels) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/custom-panels) | [Contenu vérifié](/fr/projects/uix/using/custom-panels) |
+| [projects/uix/using/custom-panels.md](/projects/uix/using/custom-panels) | [Contenu vérifié](/en/projects/uix/using/custom-panels) | [Contenu vérifié](/fr/projects/uix/using/custom-panels) |
 | [projects/uix/using/custom-sidebar-panels.md](/projects/uix/using/custom-sidebar-panels) | [Contenu vérifié](/en/projects/uix/using/custom-sidebar-panels) | [Contenu vérifié](/fr/projects/uix/using/custom-sidebar-panels) |
-| [projects/uix/using/entities.md](/projects/uix/using/entities) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/entities) | [Contenu vérifié](/fr/projects/uix/using/entities) |
-| [projects/uix/using/icons.md](/projects/uix/using/icons) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/icons) | [Contenu vérifié](/fr/projects/uix/using/icons) |
+| [projects/uix/using/entities.md](/projects/uix/using/entities) | [Contenu vérifié](/en/projects/uix/using/entities) | [Contenu vérifié](/fr/projects/uix/using/entities) |
+| [projects/uix/using/icons.md](/projects/uix/using/icons) | [Contenu vérifié](/en/projects/uix/using/icons) | [Contenu vérifié](/fr/projects/uix/using/icons) |
 | [projects/uix/using/images.md](/projects/uix/using/images) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/images) | [Contenu vérifié](/fr/projects/uix/using/images) |
 | [projects/uix/using/index.md](/projects/uix/using/) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/) | [Contenu vérifié](/fr/projects/uix/using/) |
-| [projects/uix/using/other.md](/projects/uix/using/other) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/other) | [Contenu vérifié](/fr/projects/uix/using/other) |
-| [projects/uix/using/section-backgrounds.md](/projects/uix/using/section-backgrounds) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/section-backgrounds) | [Contenu vérifié](/fr/projects/uix/using/section-backgrounds) |
+| [projects/uix/using/other.md](/projects/uix/using/other) | [Contenu vérifié](/en/projects/uix/using/other) | [Contenu vérifié](/fr/projects/uix/using/other) |
+| [projects/uix/using/section-backgrounds.md](/projects/uix/using/section-backgrounds) | [Contenu vérifié](/en/projects/uix/using/section-backgrounds) | [Contenu vérifié](/fr/projects/uix/using/section-backgrounds) |
 | [projects/uix/using/templates.md](/projects/uix/using/templates) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/templates) | [Contenu vérifié](/fr/projects/uix/using/templates) |
 | [projects/uix/using/themes.md](/projects/uix/using/themes) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/themes) | [Contenu vérifié](/fr/projects/uix/using/themes) |
 | [projects/uix/using/view-backgrounds.md](/projects/uix/using/view-backgrounds) | [Contenu vérifié · Différence examinée](/en/projects/uix/using/view-backgrounds) | [Contenu vérifié](/fr/projects/uix/using/view-backgrounds) |

@@ -2,7 +2,7 @@
 description: Wie UIX-Kontexte das Verhalten in bestimmten Bereichen der Home-Assistant-Oberfläche festlegen.
 ---
 
-> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/concepts/context.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 15.12.2026. Stabile Basis **10.0.0**, Vorschau **10.1.0-beta.0** ausdrücklich gekennzeichnet. Home Assistant ab **2026.12.0**.
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/concepts/context.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 29.12.2026, `master 519932d`, stabile Version **10.1.0**. Home Assistant ab **2026.12.0**.
 
 # UIX-Kontexte
 
@@ -18,8 +18,8 @@ Ein Kontext gilt auch unterhalb seines Hosts. Der Kontext einer Ansicht erreicht
 
 ## Kontext für relative Zeit {#relative-time-context}
 
-::: info Vorschau
-Verfügbar ab **10.1.0-beta.0**, nicht in der stabilen 10.0.0.
+::: info Stabil seit 10.1.0
+In der stabilen **10.1.0** enthalten; eingeführt in **10.1.0-beta.0**.
 :::
 
 `relative_time` ändert die Darstellungsform relativer Zeitangaben. Dieses Ansichts-Theme fordert kurze statt standardmäßig langer Angaben für Karten, Zeilen und Badges an:

@@ -4,6 +4,11 @@ description: Status der deutschen UIX-Dokumentation gegenüber der englischen Or
 ---
 # Übersetzungsstatus
 
+## master · 29.12.2026 · 519932d · UIX 10.1.0
+
+Alle **70 kanonischen Seiten** sowie die Navigation aus `docs/mkdocs.yml` wurden mit `master 519932d` abgeglichen. Die Quellen sind identisch mit dem heute veröffentlichten [stabilen UIX 10.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0). Gegenüber der gemeldeten Basis `eec3155` sind elf Quellseiten und die Navigation geändert, darunter Alert, relative Zeit, Medienquellen, Template-Formatierung und Sperr-Overlay. Gegenüber unserem letzten geprüften Stand `cd57527` ergänzt ausschließlich `using/themes.md` den Schlüssel `uix-marketplace`; die übrigen 69 Seiten und alle Codebeispiele sind unverändert. DE/EN/FR, Quellenhinweise, Versionen und Footer sind aktualisiert. Die bisher als Vorschau gekennzeichneten Funktionen gehören jetzt zum stabilen Release; Sicherheits- und Upgrade-Hinweise bleiben erhalten. [Quellenvergleich](/projects/uix/source-audit-20261229-1010.json). Geprüft werden Quellen, Beispiele, Sprachverweise, Navigation und Build; keine neue HA-Laufzeitprüfung und keine unabhängige sprachliche Zertifizierung. Die folgenden datierten Abschnitte sind historische Prüfstände.
+
+
 ## dev · 24.12.2026 · cd57527
 
 [`cd57527`](https://github.com/Lint-Free-Technology/uix/commit/cd575278a135f228e2974b498233967023137d17) — Sperr-Overlay: Standardwert von `--uix-lock-z-index` jetzt `3` statt `10`, damit es im selben Stapelkontext unter HA-Kopfzeile und Seitenleiste bleibt. Hinweise zur Anpassung bei überlagerndem Karteninhalt und zur Normalisierung zahlenähnlicher Ausgaben bei einmalig gerenderten Broker-/Strategie-Templates ergänzt. Gegenüber `923e897` sind vier kanonische Seiten geändert: [Forge](./forge/forge), [Lock](./forge/sparks/lock), [Broker-Direktiven](./broker/directives) und [Templates](./using/templates). Die übrigen 66 Seiten und sämtliche Codebeispiele bleiben unverändert. Entwicklungsstand mit Paketmanifest 10.1.0-beta.8, keine Zusage für einen veröffentlichten Beta-Tag. Stabile Basis weiterhin 10.0.0. Keine neue HA-Laufzeitprüfung.

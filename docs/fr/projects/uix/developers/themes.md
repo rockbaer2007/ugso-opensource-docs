@@ -1,6 +1,8 @@
 ---
 description: Informations pour les développeurs de thèmes et d'intégrations.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/developers/themes.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Développeurs - Thèmes et intégrations
 
 Si vous utilisez UI eXtension dans un thème, **n'incluez aucune partie de l'intégration UI eXtension dans votre thème**. Invitez toujours les utilisateurs à installer l'intégration en suivant le [guide de démarrage rapide de UI eXtension](../quick-start.md).

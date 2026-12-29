@@ -2,12 +2,12 @@
 title: Spark Alert
 description: Cartes et badges d’alerte avec états, noms, icônes et couleurs personnalisables.
 ---
-> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/a36e175ee1326afbc848e13cf061e0b82026da35/docs/source/forge/sparks/alert.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 15/12/2026. Base stable **10.0.0**, aperçu **10.1.0-beta.0** explicitement indiqué. Home Assistant **2026.12.0** minimum.
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/forge/sparks/alert.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
 
 # Spark Alert
 
-::: info Aperçu 10.1.0-beta.0
-Ce spark n’est pas encore inclus dans la version stable UIX 10.0.0.
+::: info Stable depuis 10.1.0 (introduit dans 10.1.0-beta.0)
+Ce spark est inclus dans la version stable **UIX 10.1.0**.
 :::
 
 Le spark `alert` crée une carte ou un badge d’alerte avec les composants natifs Tile/Badge. Utilisez une carte ou un badge Forge vide, sans `element`. Il accepte les entités de tous les domaines, des états d’alerte configurables, noms, icônes, couleurs, actions et une pulsation facultative. Une condition `active` est également possible sans entité.

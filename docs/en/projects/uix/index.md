@@ -2,7 +2,7 @@
 title: About
 ---
 
-> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `dev` / **10.1.0-beta.0**, revision [a36e175](https://github.com/Lint-Free-Technology/uix/commit/a36e175ee1326afbc848e13cf061e0b82026da35), reviewed 2026-12-15. Stable baseline on this site: **10.0.0**. Requires Home Assistant 2026.12.0 or later. Markup adapted; Alert and relative-time context are preview features in 10.1.0-beta.0; the [original documentation](https://uix.lf.technology/) remains authoritative.
+> Adapted from the canonical English UIX documentation by [Lint-Free-Technology/uix](https://github.com/Lint-Free-Technology/uix), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: `master` / **10.1.0**, revision [519932d](https://github.com/Lint-Free-Technology/uix/commit/519932d1c0d7f90a870f90e78cd2e4c42b28b921), reviewed 2026-12-29. Stable baseline on this site: **10.1.0**. Requires Home Assistant 2026.12.0 or later. Earlier beta availability notices describe introduction dates; these features are now stable. Markup adapted; the [original documentation](https://uix.lf.technology/) remains authoritative.
 
 # UI eXtension for Home Assistant
 
@@ -40,4 +40,4 @@ The [10.0.0 security release](https://github.com/Lint-Free-Technology/uix/releas
 5. Move private codes to [`secure_locks`](./forge/sparks/lock#define-secure-locks), where `!secret` is supported. Frontend `locks` and [`!uix_param`](./forge/foundries#parameters-in-a-separate-file) do not keep values secret. Review potentially exposed credentials and change them where appropriate.
 6. **Restart Home Assistant**, reload changed UIX configuration and check dashboards/locks with the intended administrator and non-administrator accounts. UIX locks do not replace HA permissions.
 
-Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert and relative-time context remain preview features from 10.1.0-beta.0**, not stable 10.0.0 features.
+Browser messages sent to the HA log are also [limited and sanitized](./debugging/index). **Alert, relative-time context, media sources and marketplace styling are included in stable UIX 10.1.0.** Earlier beta availability notices identify when each feature was introduced.

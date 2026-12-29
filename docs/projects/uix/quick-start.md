@@ -2,9 +2,11 @@
 title: Schnellstart
 description: Einstieg in UI eXtension für Home Assistant.
 ---
+> Übersetzt und redaktionell geprüft anhand der [englischen UIX-Dokumentation](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/quick-start.md) von Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Abgleich: 29.12.2026, `master 519932d`, stabile Version **10.1.0**. Home Assistant ab **2026.12.0**.
+
 # Schnellstart
 
-Stabile Basis ist **UIX 10.0.0**, benötigt wird **Home Assistant 2026.12.0 oder neuer**. Siehe [Release 10.0.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.0.0).
+Stabile Basis ist **UIX 10.1.0**, benötigt wird **Home Assistant 2026.12.0 oder neuer**. Siehe [Release 10.1.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v10.1.0).
 
 Vor einem Update die [Upgrade-Checkliste](./index#upgrade-10-0-0) durchgehen: Foundry- und Broker-Verwaltung benötigen jetzt Administratorrechte; private Werte und Include-Pfade müssen geprüft werden. Danach HA neu starten, geänderte UIX-Konfiguration neu laden und mit den vorgesehenen Administrator- und Nichtadministrator-Konten kontrollieren.
 

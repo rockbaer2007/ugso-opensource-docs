@@ -2,6 +2,8 @@
 title: Utiliser UIX
 description: Découvrez comment utiliser UI eXtension pour styliser les éléments de votre interface Home Assistant.
 ---
+> Traduction et révision éditoriale de la [documentation anglaise UIX](https://github.com/Lint-Free-Technology/uix/blob/519932d1c0d7f90a870f90e78cd2e4c42b28b921/docs/source/using/index.md) de Lint-Free-Technology/uix, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Vérification : 29/12/2026, `master 519932d`, version stable **10.1.0**. Home Assistant **2026.12.0** minimum.
+
 # Utiliser UIX Styling pour Home Assistant
 
 UIX Styling permet de personnaliser avec du CSS presque tous les éléments visibles de l’interface Home Assistant : cartes, lignes, badges, icônes, images, sections, vues et variables de thème.

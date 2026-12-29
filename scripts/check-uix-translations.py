@@ -88,7 +88,7 @@ def main():
                 raise SystemExit(f"Translation changed since the recorded review: {locale}/{path}")
         result.append(item)
     if len(result) != 70:
-        raise SystemExit("Expected 69 stable pages and the Alert preview page")
+        raise SystemExit("Expected all 70 stable UIX 10.1.0 source pages")
     if args.write:
         RECORD.write_text(json.dumps({
             "reviewed_at": date.fromisoformat(args.review_date).isoformat() if args.review_date else date.today().isoformat(),
