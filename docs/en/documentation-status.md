@@ -16,9 +16,9 @@ Every Markdown content page was inventoried, excluding these three generated rep
 
 | Language | Existing pages | Missing pages | Placeholders | Open review findings |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 264 | 0 | 0 | 0 |
-| EN | 264 | 0 | 0 | 6 |
-| FR | 264 | 0 | 0 | 1 |
+| DE | 265 | 0 | 0 | 0 |
+| EN | 265 | 0 | 0 | 6 |
+| FR | 265 | 0 | 0 | 1 |
 
 **Technical comparison of 2026-12-29:** Existing assessments are bound to current file hashes; changes require another review. Actual gaps and contradictions are corrected, while intentional differences in version history and editorial structure have recorded explanations. The table shows outstanding findings; raw automatic signals remain in the JSON report. “0 open” means reviewed and classified, not word-for-word identity. [Recorded assessments](/documentation-review.json).
 
@@ -31,7 +31,7 @@ The complete JSON report records paths, SHA-256 hashes, version differences, str
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Extended comparison of 2026-11-20: 192 EN and 226 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
+**Extended comparison of 2026-11-20: 193 EN and 227 FR pages.** Every file previously labelled only “Content present” was technically compared in full against its reference: versions, code blocks, technical identifiers and links. Differences were individually classified; automatic language screening was followed by corrections to the English prose found in French pages. **“Technically compared” is not a full linguistic or sentence-by-sentence content approval.** “Difference reviewed” retains the earlier structural assessment. “Recheck required” appears when either file changes. [Scope and individual assessments](/documentation-content-review.json).
 
 Corrections include English prose left in French UIX concepts, macros, themes and camera backgrounds, a JavaScript syntax error in the developer example, seven anchor links and two video links. The Lock Spark active:false fallback is clarified in DE/FR. Examples, media and existing anchors are preserved.
 
@@ -41,8 +41,8 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 
 | Language | Reviewed | Pending |
 | --- | ---: | ---: |
-| EN | 260 | 4 |
-| FR | 260 | 4 |
+| EN | 261 | 4 |
+| FR | 261 | 4 |
 
 ## Complete page inventory
 
@@ -180,6 +180,7 @@ Corrections include English prose left in French UIX concepts, macros, themes an
 | [projects/rf-mqtt-manager/index.md](/projects/rf-mqtt-manager/) | [Content reviewed](/en/projects/rf-mqtt-manager/) | [Content reviewed](/fr/projects/rf-mqtt-manager/) |
 | [projects/sidebar-colors/index.md](/projects/sidebar-colors/) | [Content reviewed](/en/projects/sidebar-colors/) | [Content reviewed](/fr/projects/sidebar-colors/) |
 | [projects/sidebar-manager/index.md](/projects/sidebar-manager/) | [Content reviewed](/en/projects/sidebar-manager/) | [Content reviewed](/fr/projects/sidebar-manager/) |
+| [projects/uix-beta-11/index.md](/projects/uix-beta-11/) | [Content reviewed](/en/projects/uix-beta-11/) | [Content reviewed](/fr/projects/uix-beta-11/) |
 | [projects/uix/broker/broker.md](/projects/uix/broker/broker) | [Content reviewed](/en/projects/uix/broker/broker) | [Content reviewed](/fr/projects/uix/broker/broker) |
 | [projects/uix/broker/directives.md](/projects/uix/broker/directives) | [Content reviewed · Difference reviewed](/en/projects/uix/broker/directives) | [Content reviewed · Difference reviewed](/fr/projects/uix/broker/directives) |
 | [projects/uix/broker/examples.md](/projects/uix/broker/examples) | [Content reviewed · Difference reviewed](/en/projects/uix/broker/examples) | [Content reviewed · Difference reviewed](/fr/projects/uix/broker/examples) |

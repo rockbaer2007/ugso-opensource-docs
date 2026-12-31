@@ -67,6 +67,9 @@ jobs:
       - name: UIX-Sicherheitsbanner und Migration prüfen
         run: python scripts/check-uix-security.py
 
+      - name: Getrennte UIX-Beta und unveränderte stabile Anleitung prüfen
+        run: python scripts/check-uix-beta.py --built
+
       - name: GitHub-Pages-Artefakt hochladen
         uses: actions/upload-pages-artifact@v4
         with:

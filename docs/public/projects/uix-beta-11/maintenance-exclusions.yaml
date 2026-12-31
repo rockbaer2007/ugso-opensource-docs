@@ -1,0 +1,8 @@
+# Foundry: maintenance-exclusions
+forge:
+  sparks:
+    - type: entities
+      id: excluded_from_maintenance
+      filter:
+        include:
+          - label: excluded_from_maintenance

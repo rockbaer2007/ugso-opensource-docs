@@ -1,13 +1,33 @@
 {
   "reviewed_at": "2026-12-17",
-  "scope_pages": 528,
+  "scope_pages": 530,
   "coverage": {
-    "en": 260,
-    "fr": 260
+    "en": 261,
+    "fr": 261
   },
   "scope": "Current inventory including the new UIX Alert page in EN/FR; only listed pages have an editorial review. Earlier pending items remain pending.",
   "limitations": "Reference-based editorial content review, not legal certification, a new upstream-release audit or an application runtime test.",
   "pages": [
+    {
+      "source": "projects/uix-beta-11/index.md",
+      "target": "en/projects/uix-beta-11/index.md",
+      "locale": "en",
+      "assessment": "Compared the separate beta supplement against DE and the frozen UIX beta sources: stable 10.1.0 remains current; tools and native hidden-entity fields require HA 2027.1.0; removed throttling APIs and Home Summary Spark are explicitly distinguished from the native card. Shared source snippets, Forge/context/template details and standalone-panel limitations match.",
+      "method": "Machine-assisted editorial comparison of the complete localized supplement and its frozen canonical examples; beta source record and rendered links checked separately. No independent linguistic certification or runtime test.",
+      "reviewed_at": "2026-12-31",
+      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+      "target_sha256": "5d962b2ad8eb9ba009eead28535a97a6b1f2023eb17d40cc325d86e1d5879623"
+    },
+    {
+      "source": "projects/uix-beta-11/index.md",
+      "target": "fr/projects/uix-beta-11/index.md",
+      "locale": "fr",
+      "assessment": "Compared the separate beta supplement against DE and the frozen UIX beta sources: stable 10.1.0 remains current; tools and native hidden-entity fields require HA 2027.1.0; removed throttling APIs and Home Summary Spark are explicitly distinguished from the native card. Shared source snippets, Forge/context/template details and standalone-panel limitations match.",
+      "method": "Machine-assisted editorial comparison of the complete localized supplement and its frozen canonical examples; beta source record and rendered links checked separately. No independent linguistic certification or runtime test.",
+      "reviewed_at": "2026-12-31",
+      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+      "target_sha256": "cb4bbed602a9ddb43688c94f404b44e7545f5160503eaf122065b8408ec5ee6a"
+    },
     {
       "source": "projects/mqtt-distributor/index.md",
       "target": "en/projects/mqtt-distributor/index.md",

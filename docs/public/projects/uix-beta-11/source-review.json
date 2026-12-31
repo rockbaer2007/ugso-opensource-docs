@@ -1,0 +1,125 @@
+{
+  "version": "11.0.0-beta.0",
+  "channel": "prerelease",
+  "reviewed_at": "2026-12-31",
+  "source_tag": "v11.0.0-beta.0",
+  "source_revision": "d72400150a2b198ce55c7ac9d1eafde98dc84059",
+  "notification_revisions": [
+    "b4b1d04d0fb81ff668153801249ef374d7e80159",
+    "f59864e10e800548faaa9aaa68133032239d0753"
+  ],
+  "stable_version": "10.1.0",
+  "stable_source_guard": "d6b77aec595cf134475e17ea7ccfbb0b0a8dfc5b6b862ee9b4e946e05e0f88a9",
+  "integration_minimum_home_assistant_version": "2027.1.0.dev0",
+  "minimum_ha_for_tools_and_hidden_entities": "2027.1.0",
+  "scope": "Localized changes/migration supplement, not a complete duplicate of unchanged stable documentation or a runtime test.",
+  "pages": [
+    {
+      "path": "docs/source/concepts/application.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "e65eeecc0d1ce54188af9718ce16237fa282562e5641b1b279ce0d163168a916"
+    },
+    {
+      "path": "docs/source/concepts/context.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "5d6a575d0eefd14cfb485a16098176b3eec911f7b1e3f6b0752f112f81edbf2b"
+    },
+    {
+      "path": "docs/source/extras/frontend-states-throttling.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "b623aa3b4de9bd1c069d9af4f1a6969655e027718f51b1c525c229ece4990971"
+    },
+    {
+      "path": "docs/source/extras/index.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "f33491701f71f16c2c8ae876d5f0cfedf7070844215c3bf8f6203ec16e5b0942"
+    },
+    {
+      "path": "docs/source/extras/uix-tools.md",
+      "change": "A",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "164f53888cbfc1bc6c477ab7fa7fd8c9bf6e0ad1325cac40d5913a4ce5873320"
+    },
+    {
+      "path": "docs/source/faq.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "a751d1c6ada6a154cc86cd83f46318c0884eabf9f96193f4dc39f053c283a22a"
+    },
+    {
+      "path": "docs/source/forge/forge.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "4cc526adeb40b272cbe30337c0bb916933b55edb3e3971466ab153c44f03e742"
+    },
+    {
+      "path": "docs/source/forge/foundries.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "08b3a8a9d0c7acb52d64db84af08725b4bb697ae1d98e704748960c3f24203da"
+    },
+    {
+      "path": "docs/source/forge/index.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "4b67b55f9e60889ee5e40f19f492625f71bb9cc7159a6ee65dcd8dba0259ac87"
+    },
+    {
+      "path": "docs/source/forge/sparks/config.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "33a24c0de18f6648d67f801941e64c2526ef9c05b32643dad4a4ffb5396de87b"
+    },
+    {
+      "path": "docs/source/forge/sparks/entities.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "077d11a34a3433593d6d0a55c3eb3bb25b862455d6a0758d61bc9f6eaa1df21d"
+    },
+    {
+      "path": "docs/source/forge/sparks/home-summary.md",
+      "change": "D",
+      "source_ref": "519932d1",
+      "sha256": "d5c1a017f5194855b701dc50257542f7e49266eab7ff4147a9e3ddda08053859"
+    },
+    {
+      "path": "docs/source/forge/sparks/index.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "0f4eadbe625fdc32bc1831e2ab30ff6575f45d94c6f889fda85dd11cb8ad5e63"
+    },
+    {
+      "path": "docs/source/using/templates.md",
+      "change": "M",
+      "source_ref": "v11.0.0-beta.0",
+      "sha256": "1cd484f5f4a0bef52ef87162cd86a14daa847300cba9d721b463589a392e2d9b"
+    }
+  ],
+  "navigation": {
+    "path": "docs/mkdocs.yml",
+    "sha256": "c8d6fb6b65b79a971cb56dac731fb8d6782c787922d2abe0b9795d5b99f1c086"
+  },
+  "examples": {
+    "maintenance-exclusions.yaml": {
+      "canonical_page": "forge/sparks/config.md",
+      "sha256": "0af1c2856a74be19dbb64e8aec59ded4aa4fb9cc3069297bda575780154b7562"
+    },
+    "filtered-home.yaml": {
+      "canonical_page": "forge/sparks/config.md",
+      "sha256": "28b110c511b9ba7ba30e52acb67dc37d46a16f97f8de73943ec97a1506110aac"
+    },
+    "entity-name.yaml": {
+      "canonical_page": "concepts/context.md",
+      "sha256": "7a85841577ada5db53fef5a5c876e777753b584bfd1473e5fa2116523b128db6"
+    }
+  },
+  "locales": {
+    "projects/uix-beta-11": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+    "en/projects/uix-beta-11": "5d962b2ad8eb9ba009eead28535a97a6b1f2023eb17d40cc325d86e1d5879623",
+    "fr/projects/uix-beta-11": "cb4bbed602a9ddb43688c94f404b44e7545f5160503eaf122065b8408ec5ee6a"
+  }
+}

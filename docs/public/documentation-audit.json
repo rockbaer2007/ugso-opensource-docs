@@ -2,11 +2,11 @@
   "reviewed_at": "2026-12-29",
   "hash_format": "SHA-256 of UTF-8 text with normalized LF line endings",
   "scope": "All Markdown pages, excluding these generated reports. Structural and technical inventory, not a sentence-by-sentence translation certification or an upstream-release audit.",
-  "source_pages": 264,
+  "source_pages": 265,
   "summary": {
     "de": {
-      "content-present": 264,
-      "existing_pages": 264,
+      "content-present": 265,
+      "existing_pages": 265,
       "unmatched_pages": 0,
       "review_signals": 0,
       "reviewed_findings": 0,
@@ -15,23 +15,23 @@
       "open_review_signals": 0
     },
     "en": {
-      "content-present": 264,
-      "existing_pages": 264,
+      "content-present": 265,
+      "existing_pages": 265,
       "unmatched_pages": 0,
       "review_signals": 55,
       "reviewed_findings": 74,
-      "technically_compared": 192,
-      "content_reviewed": 260,
+      "technically_compared": 193,
+      "content_reviewed": 261,
       "open_review_signals": 6
     },
     "fr": {
-      "content-present": 264,
-      "existing_pages": 264,
+      "content-present": 265,
+      "existing_pages": 265,
       "unmatched_pages": 0,
       "review_signals": 29,
       "reviewed_findings": 47,
-      "technically_compared": 226,
-      "content_reviewed": 260,
+      "technically_compared": 227,
+      "content_reviewed": 261,
       "open_review_signals": 1
     }
   },
@@ -12394,6 +12394,92 @@
             "status": "content-reviewed",
             "reviewed_at": "2026-11-20",
             "assessment": "Full DE/EN/FR pages read: personalcopy versusassignedreadonly versusenforcedglobal, adminediting/refresh, visibilitynotaccesscontrol, minimumHAversusMarketplacegate, explicit modulevsdashboardresource, iframeprivacy and historicaltests agree. Found contradictory oldbackup paragraph; inspected local sidebar-preferences.js parseBackup/makeBackup: v2 includes layout/colors/nativepanelOrder/hiddenPanels, v1layoutonly. Correct currentbackup description in all3withoutchangingcode orclaimingnewHAchecks."
+          }
+        }
+      }
+    },
+    {
+      "source": "projects/uix-beta-11/index.md",
+      "locales": {
+        "de": {
+          "path": "projects/uix-beta-11/index.md",
+          "status": "content-present",
+          "sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+          "words": 1402,
+          "headings": 14,
+          "examples": 0,
+          "versions": [
+            "10.1.0",
+            "11.0.0-beta.0",
+            "2026.12.0",
+            "2027.1.0"
+          ],
+          "unresolved_local_references": []
+        },
+        "en": {
+          "path": "en/projects/uix-beta-11/index.md",
+          "status": "content-present",
+          "sha256": "5d962b2ad8eb9ba009eead28535a97a6b1f2023eb17d40cc325d86e1d5879623",
+          "words": 1423,
+          "headings": 14,
+          "examples": 0,
+          "versions": [
+            "10.1.0",
+            "11.0.0-beta.0",
+            "2026.12.0",
+            "2027.1.0"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "content_review": {
+            "status": "technically-compared",
+            "reviewed_at": "2026-12-31",
+            "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
+            "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification."
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-31",
+            "assessment": "Compared the separate beta supplement against DE and the frozen UIX beta sources: stable 10.1.0 remains current; tools and native hidden-entity fields require HA 2027.1.0; removed throttling APIs and Home Summary Spark are explicitly distinguished from the native card. Shared source snippets, Forge/context/template details and standalone-panel limitations match."
+          }
+        },
+        "fr": {
+          "path": "fr/projects/uix-beta-11/index.md",
+          "status": "content-present",
+          "sha256": "cb4bbed602a9ddb43688c94f404b44e7545f5160503eaf122065b8408ec5ee6a",
+          "words": 1667,
+          "headings": 14,
+          "examples": 0,
+          "versions": [
+            "10.1.0",
+            "11.0.0-beta.0",
+            "2026.12.0",
+            "2027.1.0"
+          ],
+          "unresolved_local_references": [],
+          "review_signals": {
+            "versions_only_in_de": [],
+            "versions_only_in_translation": [],
+            "fewer_examples": false,
+            "substantially_shorter": false,
+            "fewer_headings": false
+          },
+          "content_review": {
+            "status": "technically-compared",
+            "reviewed_at": "2026-12-31",
+            "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
+            "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification."
+          },
+          "semantic_review": {
+            "status": "content-reviewed",
+            "reviewed_at": "2026-12-31",
+            "assessment": "Compared the separate beta supplement against DE and the frozen UIX beta sources: stable 10.1.0 remains current; tools and native hidden-entity fields require HA 2027.1.0; removed throttling APIs and Home Summary Spark are explicitly distinguished from the native card. Shared source snippets, Forge/context/template details and standalone-panel limitations match."
           }
         }
       }

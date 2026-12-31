@@ -16,9 +16,9 @@ Toutes les pages de contenu Markdown ont été inventoriées, à l’exclusion d
 
 | Langue | Pages existantes | Pages absentes | Textes provisoires | Points restant à examiner |
 | --- | ---: | ---: | ---: | ---: |
-| DE | 264 | 0 | 0 | 0 |
-| EN | 264 | 0 | 0 | 6 |
-| FR | 264 | 0 | 0 | 1 |
+| DE | 265 | 0 | 0 | 0 |
+| EN | 265 | 0 | 0 | 6 |
+| FR | 265 | 0 | 0 | 1 |
 
 **Comparaison technique du 2026-12-29 :** les évaluations sont liées aux empreintes actuelles des fichiers ; toute modification exige une nouvelle revue. Les lacunes et contradictions sont corrigées, tandis que les différences voulues d’historique et de structure sont justifiées. Le tableau indique les points encore ouverts ; le JSON conserve les signaux automatiques bruts. « 0 restant » signifie examiné et classé, pas une identité mot à mot. [Évaluations documentées](/documentation-review.json).
 
@@ -31,7 +31,7 @@ Le rapport JSON complet contient, pour chaque page, les chemins, empreintes SHA-
 
 [UIX DE](/projects/uix/translation-status) · [UIX EN](/en/projects/uix/translation-status) · [UIX FR](/fr/projects/uix/translation-status)
 
-**Comparaison étendue du 20 novembre 2026 : 192 pages EN et 226 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
+**Comparaison étendue du 20 novembre 2026 : 193 pages EN et 227 pages FR.** Tous les fichiers auparavant marqués uniquement « Contenu présent » ont été comparés intégralement à leur référence sur le plan technique : versions, blocs de code, identifiants et liens. Les différences ont été classées individuellement ; la détection automatique de langue a été suivie de la correction des passages anglais trouvés dans les pages françaises. **« Comparaison technique effectuée » ne constitue pas une validation linguistique complète ni une vérification du contenu phrase par phrase.** « Différence examinée » conserve l’évaluation structurelle antérieure. « À revérifier » apparaît dès qu’un des fichiers change. [Périmètre et évaluations](/documentation-content-review.json).
 
 Corrections : passages anglais dans les concepts, macros, thèmes et arrière-plans caméra UIX français, erreur de syntaxe JavaScript dans l’exemple développeur, sept liens d’ancrage et deux liens vidéo. La règle de repli active:false du spark Lock est précisée en DE/FR. Les exemples, médias et ancres existants sont conservés.
 
@@ -41,8 +41,8 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 
 | Langue | Vérifié | Restant |
 | --- | ---: | ---: |
-| EN | 260 | 4 |
-| FR | 260 | 4 |
+| EN | 261 | 4 |
+| FR | 261 | 4 |
 
 ## Inventaire complet des pages
 
@@ -180,6 +180,7 @@ Corrections : passages anglais dans les concepts, macros, thèmes et arrière-pl
 | [projects/rf-mqtt-manager/index.md](/projects/rf-mqtt-manager/) | [Contenu vérifié](/en/projects/rf-mqtt-manager/) | [Contenu vérifié](/fr/projects/rf-mqtt-manager/) |
 | [projects/sidebar-colors/index.md](/projects/sidebar-colors/) | [Contenu vérifié](/en/projects/sidebar-colors/) | [Contenu vérifié](/fr/projects/sidebar-colors/) |
 | [projects/sidebar-manager/index.md](/projects/sidebar-manager/) | [Contenu vérifié](/en/projects/sidebar-manager/) | [Contenu vérifié](/fr/projects/sidebar-manager/) |
+| [projects/uix-beta-11/index.md](/projects/uix-beta-11/) | [Contenu vérifié](/en/projects/uix-beta-11/) | [Contenu vérifié](/fr/projects/uix-beta-11/) |
 | [projects/uix/broker/broker.md](/projects/uix/broker/broker) | [Contenu vérifié](/en/projects/uix/broker/broker) | [Contenu vérifié](/fr/projects/uix/broker/broker) |
 | [projects/uix/broker/directives.md](/projects/uix/broker/directives) | [Contenu vérifié · Différence examinée](/en/projects/uix/broker/directives) | [Contenu vérifié · Différence examinée](/fr/projects/uix/broker/directives) |
 | [projects/uix/broker/examples.md](/projects/uix/broker/examples) | [Contenu vérifié · Différence examinée](/en/projects/uix/broker/examples) | [Contenu vérifié · Différence examinée](/fr/projects/uix/broker/examples) |

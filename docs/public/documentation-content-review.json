@@ -1,8 +1,8 @@
 {
   "reviewed_at": "2026-12-17",
   "coverage": {
-    "en": 192,
-    "fr": 226
+    "en": 193,
+    "fr": 227
   },
   "scope": "408 locale files previously displayed only as Content present. Full-file structural/technical comparison: versions, fenced examples, inline identifiers and Markdown external reference differences; manual triage of all reported differences; local page/image resolution and targeted prose language screening. Built HTML references, anchors, images and downloads are checked by check-content-review.py --built.",
   "limitations": [
@@ -12,6 +12,40 @@
     "Previously reviewed structural differences retain their independent assessments."
   ],
   "pages": [
+    {
+      "source": "projects/uix-beta-11/index.md",
+      "target": "en/projects/uix-beta-11/index.md",
+      "locale": "en",
+      "reviewed_at": "2026-12-31",
+      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+      "target_sha256": "5d962b2ad8eb9ba009eead28535a97a6b1f2023eb17d40cc325d86e1d5879623",
+      "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
+      "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "difference_assessment": [],
+      "corrections": null
+    },
+    {
+      "source": "projects/uix-beta-11/index.md",
+      "target": "fr/projects/uix-beta-11/index.md",
+      "locale": "fr",
+      "reviewed_at": "2026-12-31",
+      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
+      "target_sha256": "cb4bbed602a9ddb43688c94f404b44e7545f5160503eaf122065b8408ec5ee6a",
+      "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
+      "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
+      "differences": {
+        "missing_inline": [],
+        "missing_external": [],
+        "nonidentical_source_code_blocks": 0
+      },
+      "difference_assessment": [],
+      "corrections": null
+    },
     {
       "source": "blog/beitragsvorlage.md",
       "target": "en/blog/post-template.md",

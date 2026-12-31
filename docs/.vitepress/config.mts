@@ -1307,6 +1307,21 @@ const sidebarFr = {
   ]
 }
 
+for (const [locale, sidebar] of [['de', sidebarDe], ['en', sidebarEn], ['fr', sidebarFr]] as const) {
+  const prefix = locale === 'de' ? '' : `/${locale}`
+  const versions = {
+    text: 'UIX',
+    items: [
+      { text: { de: '10.1.0 – aktuell stabil', en: '10.1.0 – current stable', fr: '10.1.0 – stable actuelle' }[locale], link: `${prefix}/projects/uix/` },
+      { text: '11.0.0-beta.0 – Beta', link: `${prefix}/projects/uix-beta-11/` }
+    ]
+  }
+  const targets = sidebar as Record<string, typeof versions[]>
+  if (targets[`${prefix}/projects/uix/`]) targets[`${prefix}/projects/uix/`].unshift(versions)
+  else targets[`${prefix}/projects/uix/`] = [versions]
+  targets[`${prefix}/projects/uix-beta-11/`] = [versions]
+}
+
 const navDe = reorganizeNavigation('de', sourceNavDe, sidebarDe)
 const navEn = reorganizeNavigation('en', sourceNavEn, sidebarEn)
 const navFr = reorganizeNavigation('fr', sourceNavFr, sidebarFr)
@@ -1356,6 +1371,12 @@ export default defineConfig({
     const links: HeadConfig[] = [
       ['link', { rel: 'canonical', href: canonicalHref(pageData.relativePath) }]
     ]
+    if (/^(?:(en|fr)\/)?projects\/uix-beta-11\//.test(pageData.relativePath)) {
+      for (const language of ['de', 'en', 'fr']) {
+        links.push(['link', { rel: 'alternate', hreflang: language,
+          href: canonicalHref(`${language === 'de' ? '' : language + '/'}projects/uix-beta-11/index.md`) }])
+      }
+    }
     const uixPage = pageData.relativePath.match(/^(?:(en|fr)\/)?projects\/uix\/(.*)$/)
     if (uixPage) {
       const relativeSource = uixPage[2] === 'extras/style-custom-panels.md' ? 'extras/style-frame-panels.md'

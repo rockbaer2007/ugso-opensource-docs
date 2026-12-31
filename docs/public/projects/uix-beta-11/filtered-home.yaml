@@ -1,0 +1,62 @@
+title: Filtered Home
+views: []
+strategy:
+  type: custom:uix-forge
+  foundry: maintenance-exclusions
+  forge:
+    mold: strategy
+    sparks:
+      - type: entities
+        id: excluded_from_maintenance
+        path: /maintenance_hidden_entities
+      - type: config
+        patches:
+          - op: wrap_strategy
+            select:
+              in: /views
+              match:
+                strategy:
+                  type: home-overview
+              path: /strategy
+            value:
+              forge:
+                mold: strategy
+                sparks:
+                  - type: config
+                    patches:
+                      - op: wrap_card
+                        all: cards
+                        where:
+                          type: home-summary
+                          summary: maintenance
+                        value:
+                          forge:
+                            mold: card
+                          element:
+                            tap_action:
+                              action: navigate
+                              navigation_path: /filtered-home/maintenance
+          - op: append
+            path: /views
+            value:
+              title: Maintenance
+              path: maintenance
+              subview: true
+              strategy:
+                type: custom:uix-forge
+                foundry: maintenance-exclusions
+                forge:
+                  mold: strategy
+                  sparks:
+                    - type: config
+                      patches:
+                        - op: remove_matching
+                          all: cards
+                          where:
+                            entity:
+                              $in_entities: excluded_from_maintenance
+                element:
+                  type: maintenance
+  element:
+    type: home
+    maintenance_hidden_entities: []

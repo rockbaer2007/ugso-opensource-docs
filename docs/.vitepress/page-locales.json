@@ -1979,6 +1979,21 @@
     "EN": "/en/projects/sidebar-manager/",
     "FR": "/fr/projects/sidebar-manager/"
   },
+  "/projects/uix-beta-11/": {
+    "DE": "/projects/uix-beta-11/",
+    "EN": "/en/projects/uix-beta-11/",
+    "FR": "/fr/projects/uix-beta-11/"
+  },
+  "/en/projects/uix-beta-11/": {
+    "DE": "/projects/uix-beta-11/",
+    "EN": "/en/projects/uix-beta-11/",
+    "FR": "/fr/projects/uix-beta-11/"
+  },
+  "/fr/projects/uix-beta-11/": {
+    "DE": "/projects/uix-beta-11/",
+    "EN": "/en/projects/uix-beta-11/",
+    "FR": "/fr/projects/uix-beta-11/"
+  },
   "/projects/uix/broker/broker": {
     "DE": "/projects/uix/broker/broker",
     "EN": "/en/projects/uix/broker/broker",
