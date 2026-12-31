@@ -70,6 +70,9 @@ jobs:
       - name: Getrennte UIX-Beta und unveränderte stabile Anleitung prüfen
         run: python scripts/check-uix-beta.py --built
 
+      - name: Archivierte Editoren und aktuelle Pro-Ausgabe prüfen
+        run: python scripts/check-editor-lifecycle.py --built
+
       - name: GitHub-Pages-Artefakt hochladen
         uses: actions/upload-pages-artifact@v4
         with:

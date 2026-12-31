@@ -454,22 +454,22 @@
       "source": "projects-mqtt/index.md",
       "locale": "en",
       "target": "en/projects-mqtt/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
-      "target_sha256": "f1069462f0076bbdda1777412c0ecd49f0504333b1e6970c3d7daefdfbe8fdd8",
+      "source_sha256": "99342b6a6ab0d91f39494e8132b93297806f426da6d3f3fb734e381997700a60",
+      "target_sha256": "775bb4074e8463ce683fa6766b208785839c369a518168ad6b6c647e229eb093",
       "revalidated_at": "2026-12-01"
     },
     {
       "source": "projects-mqtt/index.md",
       "locale": "fr",
       "target": "fr/projects-mqtt/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Central-repo/per-app packaging, seven legacy app summaries, three frontend/Supervisor distinctions, safe MQTT retained-topic behavior, archived individual repos and Parcel discontinuation agree. Historical version snapshots now explicit and HA Logic Studio Pro successor added in all languages; no claim that old table versions are current releases. Added Festtags row checked in DE/EN/FR: five schedules, GIF and 30 animated flakes in Chrome, localized link; other rows unchanged. Added MariaDB Hygiene Manager 0.1.13 row checked against DE/EN/FR: original development by Andreas Felsch / Raketenschnecke, UGSo extensions, SQLite read-only verification and installation transfer. Other rows unchanged. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
-      "target_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
+      "source_sha256": "99342b6a6ab0d91f39494e8132b93297806f426da6d3f3fb734e381997700a60",
+      "target_sha256": "520efc817965ff430725a8e28b1742ea7ed7f8a04b93f0e83a955f2ee44c7158",
       "revalidated_at": "2026-12-01"
     },
     {
@@ -1196,21 +1196,21 @@
       "source": "projects/blocks-for-ha/index.md",
       "locale": "en",
       "target": "en/projects/blocks-for-ha/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read and compared DE/EN/FR overview and history: empty-start backups and cancellation, typed connections, native HA execution rather than ioBroker runtime, import append AND semantics versus confirmed replacement, 1 MB/single-automation limits, local language and package labels, script wait/error propagation, migration and keyboard focus boundaries agree. Updated misleading current 0.1.47 version to documented 0.1.66, removed obsolete catalogue total, qualified historical pending sensor/comment/action-selection statements against implemented 0.1.44/59/62 changes. Historical development table remains explicitly version-bound; no new HA execution or accessibility test claimed.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Read and compared DE/EN/FR overview and history: empty-start backups and cancellation, typed connections, native HA execution rather than ioBroker runtime, import append AND semantics versus confirmed replacement, 1 MB/single-automation limits, local language and package labels, script wait/error propagation, migration and keyboard focus boundaries agree. Updated misleading current 0.1.47 version to documented 0.1.66, removed obsolete catalogue total, qualified historical pending sensor/comment/action-selection statements against implemented 0.1.44/59/62 changes. Historical development table remains explicitly version-bound; no new HA execution or accessibility test claimed. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "73040de636d40ce557b2d1881521673ee8b88856098c0d96bb6b4b314389a78f",
-      "target_sha256": "cb5c299de3dfbfda4e67f1c0a683fd50bde935f839974fb8e5b6a6bc6bcf498a"
+      "source_sha256": "dcf4b76fd734b02b5e695f770895e454f72153be9ead04419a6f365667134d4e",
+      "target_sha256": "26322103cdfe0242131b550241431469b9c84d62a505304ab675c5e90bf4f8d4"
     },
     {
       "source": "projects/blocks-for-ha/index.md",
       "locale": "fr",
       "target": "fr/projects/blocks-for-ha/index.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Read and compared DE/EN/FR overview and history: empty-start backups and cancellation, typed connections, native HA execution rather than ioBroker runtime, import append AND semantics versus confirmed replacement, 1 MB/single-automation limits, local language and package labels, script wait/error propagation, migration and keyboard focus boundaries agree. Updated misleading current 0.1.47 version to documented 0.1.66, removed obsolete catalogue total, qualified historical pending sensor/comment/action-selection statements against implemented 0.1.44/59/62 changes. Historical development table remains explicitly version-bound; no new HA execution or accessibility test claimed.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Read and compared DE/EN/FR overview and history: empty-start backups and cancellation, typed connections, native HA execution rather than ioBroker runtime, import append AND semantics versus confirmed replacement, 1 MB/single-automation limits, local language and package labels, script wait/error propagation, migration and keyboard focus boundaries agree. Updated misleading current 0.1.47 version to documented 0.1.66, removed obsolete catalogue total, qualified historical pending sensor/comment/action-selection statements against implemented 0.1.44/59/62 changes. Historical development table remains explicitly version-bound; no new HA execution or accessibility test claimed. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "73040de636d40ce557b2d1881521673ee8b88856098c0d96bb6b4b314389a78f",
-      "target_sha256": "71e8d23b0dd18b2dbae8dbb35fd2028c5d42ffeeab3e55ed64863abc2973cea9"
+      "source_sha256": "dcf4b76fd734b02b5e695f770895e454f72153be9ead04419a6f365667134d4e",
+      "target_sha256": "3bcba7be3e7ef0240fb2aeda1eb86b4df1ef777d2e464a6930479b00c9d3d304"
     },
     {
       "source": "projects/blocks-for-ha/system-template.md",
@@ -5464,21 +5464,21 @@
       "source": "sammlung/ha-apps.md",
       "locale": "en",
       "target": "en/collection/ha-apps.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Six app rows and historical versions, foundation Logic Studio versus experimental Blocks for HA, archived Parcel alternative, MQTT-client capabilities/settings preservation and shared add-on repository agree. These are historical feature rows, not a new latest-release/runtime assertion.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Six app rows and historical versions, foundation Logic Studio versus experimental Blocks for HA, archived Parcel alternative, MQTT-client capabilities/settings preservation and shared add-on repository agree. These are historical feature rows, not a new latest-release/runtime assertion. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "aeca4aff4a98f30a7b84921fd8b1467a8b2f392f0ad171e1b24da8d52f895183",
-      "target_sha256": "377f262aebd3be2aebbdaa01a2bf821f3659ba8f8229af70b87be06f7cf1851c"
+      "source_sha256": "c572e7f86014d5c561039904d636402de4e5ac0942557878b02b9b3fc08b856b",
+      "target_sha256": "f0db9343c17a541af5a37522e2b1082c9fed8e43aee7f007f30bf11250e5bed1"
     },
     {
       "source": "sammlung/ha-apps.md",
       "locale": "fr",
       "target": "fr/collection/ha-apps.md",
-      "reviewed_at": "2026-11-20",
-      "assessment": "Six app rows and historical versions, foundation Logic Studio versus experimental Blocks for HA, archived Parcel alternative, MQTT-client capabilities/settings preservation and shared add-on repository agree. These are historical feature rows, not a new latest-release/runtime assertion.",
+      "reviewed_at": "2026-12-31",
+      "assessment": "Six app rows and historical versions, foundation Logic Studio versus experimental Blocks for HA, archived Parcel alternative, MQTT-client capabilities/settings preservation and shared add-on repository agree. These are historical feature rows, not a new latest-release/runtime assertion. Lifecycle review 2026-12-31: original UGSo Logic Studio and Blocks for HA archived/deprecated; status-package and editor versions distinguished; Pro explicitly current. Original technical examples and Pro section preserved.",
       "method": "Complete prose, metadata and section-by-section meaning compared with the German reference; prerequisites, limits, example purpose and historical test scope retained. Code preservation covered by the separate technical review.",
-      "source_sha256": "aeca4aff4a98f30a7b84921fd8b1467a8b2f392f0ad171e1b24da8d52f895183",
-      "target_sha256": "3fdcdd427ed5ec26991de8f7ff328ece8210ef99f9aec5adbd5785454901136e"
+      "source_sha256": "c572e7f86014d5c561039904d636402de4e5ac0942557878b02b9b3fc08b856b",
+      "target_sha256": "43def3093f260195520305efd132811676e2c75feb0ce14d9513c7a2eb1afe0e"
     },
     {
       "source": "sammlung/ha-automation-exporter/index.md",

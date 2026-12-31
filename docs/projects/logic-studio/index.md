@@ -1,8 +1,14 @@
 ---
-title: Logic Studio
+title: HA Logic Studio Pro und archivierter Vorgänger
 description: HA Logic Studio Pro 0.1.162 · Rezeptbibliothek und Projektversionen.
 ---
-# <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> Logic Studio
+# <img class="package-icon" src="/images/logic-studio/icon.svg" width="40" height="40" alt=""> HA Logic Studio Pro {#logic-studio}
+
+**HA Logic Studio Pro bleibt aktuell.** [Zur aktuellen Pro-Dokumentation](#ha-logic-studio-pro). Archiviert ist das ursprüngliche **UGSo Logic Studio**: Statuspaket **0.1.13**, Editor **0.1.12**, `stage: deprecated`. Es wird nicht weiterentwickelt. Bestehende Projekte, Einstellungen und Exporte bleiben nutzbar; keine automatische Migration oder Abschaltung.
+
+## UGSo Logic Studio – Archiv {#ugso-logic-studio-archive}
+
+Die folgenden Angaben und Testberichte beschreiben den historischen Entwicklungsstand des ursprünglichen Editors.
 
 **0.1.12 – öffentliches Testupdate, 8. November 2026.** Oberfläche und Dokumentation sind jetzt **DE/EN/FR**. Logic Studio ist eine eigene HA-App für grafische Funktionspläne, unabhängig von Grafik Visual Studio und Blocks for HA. Die React-Flow-Zeichenfläche mit eigenen Bausteinen, typgeprüften Verbindungen, Zoom und MiniMap bleibt erhalten; Bibliotheken und Lizenzen sind lokal enthalten.
 
@@ -12,7 +18,7 @@ Zuerst auf einem Testsystem installieren und vorher ein vollständiges Backup er
 
 [GitHub-Testrelease und ZIP](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/releases/tag/logic-studio-v0.1.12) · [Quellcode im Sammel-Repository](https://github.com/rockbaer2007/ugso-ha-mqtt-addons/tree/master/logic_studio)
 
-## HA Logic Studio Pro
+## HA Logic Studio Pro – aktuell {#ha-logic-studio-pro}
 
 ### Rezeptbibliothek und Projektversionen · 0.1.162
 

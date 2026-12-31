@@ -134,8 +134,8 @@
       "source": "projects-mqtt/index.md",
       "target": "fr/projects-mqtt/index.md",
       "mode": "replace",
-      "source_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
-      "target_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
+      "source_sha256": "99342b6a6ab0d91f39494e8132b93297806f426da6d3f3fb734e381997700a60",
+      "target_sha256": "520efc817965ff430725a8e28b1742ea7ed7f8a04b93f0e83a955f2ee44c7158",
       "source_code_blocks": 1,
       "target_code_blocks": 1,
       "source_table_rows": 16,
@@ -1157,12 +1157,12 @@
       "source": "sammlung/ha-apps.md",
       "target": "fr/collection/ha-apps.md",
       "mode": "replace",
-      "source_sha256": "aeca4aff4a98f30a7b84921fd8b1467a8b2f392f0ad171e1b24da8d52f895183",
-      "target_sha256": "3fdcdd427ed5ec26991de8f7ff328ece8210ef99f9aec5adbd5785454901136e",
+      "source_sha256": "c572e7f86014d5c561039904d636402de4e5ac0942557878b02b9b3fc08b856b",
+      "target_sha256": "43def3093f260195520305efd132811676e2c75feb0ce14d9513c7a2eb1afe0e",
       "source_code_blocks": 1,
       "target_code_blocks": 1,
-      "source_table_rows": 8,
-      "target_table_rows": 8
+      "source_table_rows": 9,
+      "target_table_rows": 9
     },
     {
       "source": "sammlung/ha-automation-exporter/index.md",

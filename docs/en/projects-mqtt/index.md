@@ -1,5 +1,7 @@
 # UGSo HA Apps
 
+**Project status:** The original **UGSo Logic Studio** and **Blocks for HA** are archived / deprecated. Their guides and existing projects are preserved. **HA Logic Studio Pro remains current.**
+
 The shared repository is the central publishing location for all UGSo Software Home Assistant apps: MQTT apps, Grafik Visual Studio, Blocks for HA and future projects. Each app has its own subdirectory, version and documentation. The existing repository URL is retained.
 
 ## UGSo HA Apps and other projects
@@ -10,12 +12,12 @@ Version numbers below identify earlier documented feature snapshots, not automat
 | --- | --- |
 | [UGSo MariaDB Hygiene Manager](/en/projects/mariadb-hygiene-manager/) | 0.1.13: MariaDB extension of RS DB Hygiene Manager. Fundamental development by Andreas Felsch / Raketenschnecke; UGSo extended and adapted it. SQLite read-only verification, load controls and local-to-repository App transfer documented. |
 | [Festtags-Card-Editor](/en/projects/festtags-card-editor/) | 0.1.12: five Christmas schedules, observance sensors, own images/GIFs and snowfall with pixel diameter. GIF and 30 animated particles confirmed in Chrome; DE/EN/FR docs. |
-| [HA Logic Studio Pro](/en/projects/logic-studio/#ha-logic-studio-pro) | Shared environment with function plans, Rules, Blocks A, Blocks JS, JavaScript, TypeScript and HA-YAML, plus project management and runtime. Logic Studio and Blocks for HA provide the foundations for this development. |
-| <img class="package-icon" src="/images/logic-studio/icon.svg" width="32" height="32" alt="" aria-hidden="true"> [Logic Studio](/en/projects/logic-studio/) | 0.1.12: DE/EN/FR interface, saved language, shortcuts and block help. Tested on the [PC (64) test system](/en/collection/test-systems#testsystem-pc) including app restart; plan and export preserved. |
+| [HA Logic Studio Pro](/en/projects/logic-studio/#ha-logic-studio-pro) | **Current.** Shared environment with function plans, Rules, Blocks A, Blocks JS, JavaScript, TypeScript and HA-YAML, plus project management and runtime. |
+| <img class="package-icon" src="/images/logic-studio/icon.svg" width="32" height="32" alt="" aria-hidden="true"> [UGSo Logic Studio (archived)](/en/projects/logic-studio/#ugso-logic-studio-archive) | **Archived / deprecated.** Status package 0.1.13, editor 0.1.12. No further development; existing projects, settings and exports remain usable. |
 | <img class="package-icon" src="/images/packages/projects-dashboard-user-manager.png" width="32" height="32" alt="" aria-hidden="true"> [Dashboard User Manager](/en/projects/dashboard-user-manager/) | 0.1.4: user checkbox columns, bulk/individual assignments, automatic DE/EN/FR interface and dashboard backup before saving. |
 | <img class="package-icon" src="/images/packages/projects-callmebot.png" width="32" height="32" alt="" aria-hidden="true"> [CallMeBot Whatsapp](/en/projects/callmebot/) | Experimental HA App 0.1.4: recipient profiles, WhatsApp texts via MQTT, DE/EN/FR and matching Blockly blocks. |
 | <img class="package-icon" src="/images/packages/projects-callmebot-signal.png" width="32" height="32" alt="" aria-hidden="true"> [CallMeBot Signal](/en/projects/callmebot-signal/) | Experimental HA app 0.1.0: Signal texts, phone/UUID profiles, separate MQTT namespace and Blockly profile selection in DE/EN/FR. |
-| <img class="package-icon" src="/images/packages/projects-blocks-for-ha.png" width="32" height="32" alt="" aria-hidden="true"> [Blocks for HA](/en/projects/blocks-for-ha/) | Experimental HA app 0.1.3: visual Blocks for native automations, YAML import/export and extensible branches; editor through HA ingress. |
+| <img class="package-icon" src="/images/packages/projects-blocks-for-ha.png" width="32" height="32" alt="" aria-hidden="true"> [Blocks for HA (archived)](/en/projects/blocks-for-ha/) | **Archived / deprecated.** Status package 0.1.67, editor 0.1.66. No further development; existing projects and exports remain usable. |
 | <img class="package-icon" src="/images/packages/projects-grafik-visual-studio.png" width="32" height="32" alt="" aria-hidden="true"> [Grafik Visual Studio](/en/projects/grafik-visual-studio/) | Graphical editor and runtime for HA visualizations. |
 
 These projects live in the same repository as the MQTT apps below.

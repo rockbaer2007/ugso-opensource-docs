@@ -1,6 +1,7 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
 import { atlasLocaleTargets } from './atlas-locales'
 import { reorganizeNavigation } from './navigation'
+import { markEditorLifecycle } from './project-lifecycle'
 
 const siteBaseUrl = 'https://opensource.ugso-software.de'
 
@@ -1321,6 +1322,10 @@ for (const [locale, sidebar] of [['de', sidebarDe], ['en', sidebarEn], ['fr', si
   else targets[`${prefix}/projects/uix/`] = [versions]
   targets[`${prefix}/projects/uix-beta-11/`] = [versions]
 }
+
+markEditorLifecycle('de', sidebarDe)
+markEditorLifecycle('en', sidebarEn)
+markEditorLifecycle('fr', sidebarFr)
 
 const navDe = reorganizeNavigation('de', sourceNavDe, sidebarDe)
 const navEn = reorganizeNavigation('en', sourceNavEn, sidebarEn)

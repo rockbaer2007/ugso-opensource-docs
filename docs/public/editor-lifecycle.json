@@ -1,0 +1,107 @@
+{
+  "reviewed_at": "2026-12-31",
+  "documentation_baseline": "df84546a8815d6e8ca5e60cc32baa3b74a3fd302",
+  "app_repository": "https://github.com/rockbaer2007/ugso-ha-mqtt-addons",
+  "app_revision": "2a3dde5d949b63d5f085752b17d5d1bef8e10fc0",
+  "scope": "Lifecycle labels only. Existing code examples, images and Pro section preserved at this publication; no HA installation or runtime test.",
+  "apps": {
+    "logic_studio": {
+      "name": "UGSo Logic Studio (Archiv)",
+      "stage": "deprecated",
+      "app_version_at_archive": "0.1.13",
+      "editor_version_at_archive": "0.1.12",
+      "slug": "logic_studio"
+    },
+    "blocks_for_ha": {
+      "name": "Blocks for HA (Archiv)",
+      "stage": "deprecated",
+      "app_version_at_archive": "0.1.67",
+      "editor_version_at_archive": "0.1.66",
+      "slug": "blocks_for_ha"
+    },
+    "ha_logic_studio_pro": {
+      "name": "HA Logic Studio Pro",
+      "stage": "stable",
+      "app_version_at_archive": "0.1.162",
+      "editor_version_at_archive": "0.1.162",
+      "slug": "ha_logic_studio_pro"
+    }
+  },
+  "preservation_at_archive": {
+    "en/collection/ha-apps.md": {
+      "before_sha256": "377f262aebd3be2aebbdaa01a2bf821f3659ba8f8229af70b87be06f7cf1851c",
+      "after_sha256": "f0db9343c17a541af5a37522e2b1082c9fed8e43aee7f007f30bf11250e5bed1",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "en/projects-mqtt/index.md": {
+      "before_sha256": "f1069462f0076bbdda1777412c0ecd49f0504333b1e6970c3d7daefdfbe8fdd8",
+      "after_sha256": "775bb4074e8463ce683fa6766b208785839c369a518168ad6b6c647e229eb093",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "en/projects/blocks-for-ha/index.md": {
+      "before_sha256": "cb5c299de3dfbfda4e67f1c0a683fd50bde935f839974fb8e5b6a6bc6bcf498a",
+      "after_sha256": "26322103cdfe0242131b550241431469b9c84d62a505304ab675c5e90bf4f8d4",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "en/projects/logic-studio/index.md": {
+      "before_sha256": "0adfcae7bd5a3f68d582ba19ecf79895d0dce84acf88465676190c2d90658802",
+      "after_sha256": "4f1d7262fce00bcd97847eef633c81539c2afd296ac7b1606261f668e1845c79",
+      "code_examples_unchanged": true,
+      "images_unchanged": true,
+      "pro_section_preserved_at_archive": "1b44de161adee89d0e4408285582b3f717aa5d77887bc3cb72c3a8324fe1edf5"
+    },
+    "fr/collection/ha-apps.md": {
+      "before_sha256": "3fdcdd427ed5ec26991de8f7ff328ece8210ef99f9aec5adbd5785454901136e",
+      "after_sha256": "43def3093f260195520305efd132811676e2c75feb0ce14d9513c7a2eb1afe0e",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "fr/projects-mqtt/index.md": {
+      "before_sha256": "c187af4613b1c85867e6978c47f25a6ea92e6e379c6212c9c30b397346ec18f9",
+      "after_sha256": "520efc817965ff430725a8e28b1742ea7ed7f8a04b93f0e83a955f2ee44c7158",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "fr/projects/blocks-for-ha/index.md": {
+      "before_sha256": "71e8d23b0dd18b2dbae8dbb35fd2028c5d42ffeeab3e55ed64863abc2973cea9",
+      "after_sha256": "3bcba7be3e7ef0240fb2aeda1eb86b4df1ef777d2e464a6930479b00c9d3d304",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "fr/projects/logic-studio/index.md": {
+      "before_sha256": "80be51f658e747468076747f5280fc820d01e5e8ba4541aaeb986889e8b274c8",
+      "after_sha256": "b14a9122c422ac0f271516cbac7341502bd2f96fbc60211b50c8c4800d5ca789",
+      "code_examples_unchanged": true,
+      "images_unchanged": true,
+      "pro_section_preserved_at_archive": "8774d6f805ddf1be6f624d68b7cc5c0032930094463e2db5eb62810348c1cf9d"
+    },
+    "projects-mqtt/index.md": {
+      "before_sha256": "0b84cd77c6c5a88a0ece70cf0ce89e8aee6d08b16d24495f86dec3a321a4d80e",
+      "after_sha256": "99342b6a6ab0d91f39494e8132b93297806f426da6d3f3fb734e381997700a60",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "projects/blocks-for-ha/index.md": {
+      "before_sha256": "73040de636d40ce557b2d1881521673ee8b88856098c0d96bb6b4b314389a78f",
+      "after_sha256": "dcf4b76fd734b02b5e695f770895e454f72153be9ead04419a6f365667134d4e",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    },
+    "projects/logic-studio/index.md": {
+      "before_sha256": "ba146ef1042c19e628c640e4b567d5c5038e7fb8699873e908bbb2c4d839e24e",
+      "after_sha256": "722d76ee41ba89caf0dbb93c0c3de5a2ef78005f9c9a9f106e4c165335cb072e",
+      "code_examples_unchanged": true,
+      "images_unchanged": true,
+      "pro_section_preserved_at_archive": "bc7c4ba25205069c8bf6941eb27b519ebbb707b98f48c3c6ed898ef940fed3b1"
+    },
+    "sammlung/ha-apps.md": {
+      "before_sha256": "aeca4aff4a98f30a7b84921fd8b1467a8b2f392f0ad171e1b24da8d52f895183",
+      "after_sha256": "c572e7f86014d5c561039904d636402de4e5ac0942557878b02b9b3fc08b856b",
+      "code_examples_unchanged": true,
+      "images_unchanged": true
+    }
+  }
+}

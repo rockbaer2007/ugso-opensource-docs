@@ -1,9 +1,13 @@
 ---
-title: Blocks for HA
-description: Créer visuellement des automatisations Home Assistant avec Blockly, YAML et Jinja.
+title: Blocks for HA – archive
+description: Guide archivé de Blocks for HA. Les projets et exports existants sont conservés.
 ---
 
-# Blocks for HA
+# Blocks for HA – archive {#blocks-for-ha}
+
+::: warning Archivé / deprecated
+Le développement de Blocks for HA est arrêté. **Paquet de statut 0.1.67, éditeur 0.1.66**, `stage: deprecated`. Ce guide reste une archive ; les mentions « Nouveau » et les rapports de test sont historiques. Les projets, réglages et exports existants restent utilisables. Aucune migration, suppression ou mise hors service automatiques. [HA Logic Studio Pro](../logic-studio/#ha-logic-studio-pro) reste actuel.
+:::
 
 Nouveau en **0.1.66** : textes d’exemple inutiles supprimés dans toutes les catégories, notamment MQTT, objets, listes, conversions et valeurs de remplacement. Réponses Assist et texte Jinja vides sur une ligne. Séparateurs, structures JSON valides, réglages techniques et valeurs des projets existants conservés.
 

@@ -8,6 +8,7 @@ import { atlasLocaleTargets } from '../atlas-locales'
 import { uixLocaleTargets } from '../uix-locales'
 import pageLocales from '../page-locales.json'
 import UixSecurityBanner from './UixSecurityBanner.vue'
+import ProjectLifecycleBanner from './ProjectLifecycleBanner.vue'
 import uixMetadata from '../../public/projects/uix/uix-docs.json'
 
 declare global {
@@ -270,7 +271,7 @@ const UgsoLayout = defineComponent({
 
     return () =>
       h(DefaultTheme.Layout, null, {
-        'doc-before': () => h(UixSecurityBanner),
+        'doc-before': () => [h(UixSecurityBanner), h(ProjectLifecycleBanner)],
         'doc-after': () =>
           /^\/(?:(?:en|fr)\/)?projects\/uix\//.test(route.path)
             ? (() => {

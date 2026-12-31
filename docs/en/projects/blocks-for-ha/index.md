@@ -1,8 +1,12 @@
 ---
-title: Blocks for HA
-description: Create native Home Assistant automations with visual Blocks.
+title: Blocks for HA – archive
+description: Archived Blocks for HA guide. Existing projects and exports are preserved.
 ---
-# Blocks for HA
+# Blocks for HA – archive {#blocks-for-ha}
+
+::: warning Archived / deprecated
+Blocks for HA is no longer developed. **Status package 0.1.67, editor 0.1.66**, `stage: deprecated`. The following guide remains as an archive; “New in” notices and test reports are historical. Existing projects, settings and exports remain usable. There is no automatic migration, deletion or shutdown. [HA Logic Studio Pro](../logic-studio/#ha-logic-studio-pro) remains current.
+:::
 
 New in **0.1.66**: unnecessary sample text removed across all categories, including MQTT, objects, lists, conversions and fallbacks. Assist responses and literal Jinja text start empty with single-line inputs. Separators, valid JSON structures and technical settings remain, as do existing project values.
 
