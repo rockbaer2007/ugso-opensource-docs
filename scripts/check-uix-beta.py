@@ -15,9 +15,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'docs/public/projects/uix-beta-11'
 RECORD = PUBLIC / 'source-review.json'
-VERSION = '11.0.0-beta.2'
+VERSION = '11.0.0-beta.3'
 TAG = 'v' + VERSION
-REVISION = 'a451d3e9dcd81716b150240aca4f8d4e0500d733'
+REVISION = '0380f8449ca153a50e9de77d17dbb1277c058c2b'
 LOCK_PAGES = ('docs/source/broker/directives.md', 'docs/source/forge/forge.md', 'docs/source/forge/sparks/lock.md')
 STABLE = 'e4534ac1'
 PREFIXES = ('projects/uix-beta-11', 'en/projects/uix-beta-11', 'fr/projects/uix-beta-11')
@@ -48,7 +48,9 @@ def write(repo):
                     'docs/public/projects/uix'], check=True, stdout=subprocess.DEVNULL)
     PUBLIC.mkdir(parents=True, exist_ok=True)
     revision = git(repo, 'rev-parse', TAG + '^{commit}').decode().strip()
-    assert revision == REVISION, 'The beta.2 tag no longer matches the reviewed release.'
+    assert revision == REVISION, 'The beta.3 tag no longer matches the reviewed release.'
+    previous_delta = git(repo, 'diff', '--name-only', 'v11.0.0-beta.2', TAG, '--', 'docs/source', 'docs/mkdocs.yml').decode().splitlines()
+    assert not previous_delta, 'Review new canonical page/navigation changes before publishing.'
     delta = git(repo, 'diff', '--name-only', 'v11.0.0-beta.0', TAG, '--', 'docs/source').decode().splitlines()
     assert delta == list(LOCK_PAGES)
     changed = git(repo, 'diff', '--name-status', '519932d1', TAG, '--', 'docs/source').decode().splitlines()
@@ -81,12 +83,18 @@ def write(repo):
         'source_tag': TAG, 'source_revision': revision,
         'notification_revisions': ['b4b1d04d0fb81ff668153801249ef374d7e80159', 'f59864e10e800548faaa9aaa68133032239d0753',
                                    '5ba507e3b97cbbf3638af24ffad78a7f941328f1', '29cfe67c82c354a765982797fe088b929e70cf05'],
-        'previous_supplement': '11.0.0-beta.0',
-        'changed_since_previous': delta,
+        'previous_supplement': '11.0.0-beta.2',
+        'changed_since_previous': previous_delta,
+        'changed_since_beta0': delta,
+        'runtime_fix_revision': '7032a97548a781f529c988bc0f2e290dbfad905a',
+        'runtime_sources': [
+            {'path': path, 'source_ref': TAG, 'sha256': digest(git(repo, 'show', f'{TAG}:{path}'))}
+            for path in ('src/helpers/hass.ts', 'src/ll-custom-actions.ts')
+        ],
         'release_notes': [
             {'tag': tag, 'source': 'CHANGELOG.md', 'sha256': digest(git(repo, 'show', f'{tag}:CHANGELOG.md')),
              'url': 'https://github.com/Lint-Free-Technology/uix/releases/tag/' + tag}
-            for tag in ('v11.0.0-beta.1', TAG)
+            for tag in ('v11.0.0-beta.1', 'v11.0.0-beta.2', TAG)
         ],
         'stable_version': '10.1.0', 'stable_source_guard': stable_hash(),
         'integration_minimum_home_assistant_version': json.loads(git(repo, 'show', f'{TAG}:hacs.json'))['homeassistant'],
@@ -109,11 +117,12 @@ def write(repo):
             for kind in ('source', 'target'):
                 page[kind + '_sha256'] = digest((ROOT / 'docs' / page[kind]).read_bytes().replace(b'\r\n', b'\n'))
             page['reviewed_at'] = '2027-01-02'
-            page['revalidation_note'] = ('Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; '
-                'policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; '
-                'all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. '
-                'Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. '
-                'Previous migration sections/examples and entire stable 10.1.0 tree preserved.')
+            note = ('Reviewed beta.3 at 0380f84 and runtime fix 7032a97: state subscriptions apply only to custom popover cards; '
+                'closing stops them, direct removal stops them at the next update, and a failing card does not block other consumers. '
+                'Older plain-state HA handling retained. No canonical page/navigation change from beta.2; all four examples and the entire '
+                'stable 10.1.0 tree preserved. Upstream regression tests and test HA version distinguished from local runtime evidence.')
+            if note not in page.get('revalidation_note', ''):
+                page['revalidation_note'] = (page.get('revalidation_note', '') + ' ' + note).strip()
         path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
@@ -135,7 +144,10 @@ def verify(built):
     record = json.loads(RECORD.read_text(encoding='utf-8'))
     assert record['version'] == VERSION and record['channel'] == 'prerelease'
     assert record['source_tag'] == TAG and record['source_revision'] == REVISION
-    assert record['changed_since_previous'] == list(LOCK_PAGES)
+    assert record['previous_supplement'] == '11.0.0-beta.2' and record['changed_since_previous'] == []
+    assert record['changed_since_beta0'] == list(LOCK_PAGES)
+    assert record['runtime_fix_revision'] == '7032a97548a781f529c988bc0f2e290dbfad905a'
+    assert {source['path'] for source in record['runtime_sources']} == {'src/helpers/hass.ts', 'src/ll-custom-actions.ts'}
     assert len(record['pages']) == 16
     assert record['stable_version'] == '10.1.0'
     assert record['integration_minimum_home_assistant_version'] == '2027.1.0.dev0'
@@ -152,7 +164,8 @@ def verify(built):
               'maintenance_hidden_entities', 'climate_hidden_entities', 'light_hidden_entities',
               'hidden_entities', 'ha-skeleton-overlay', 'request: [device, entity]',
               'panel.globalTheme', 'card_mod', 'forge.grid_options', 'CC BY 4.0',
-              '5ba507e', '29cfe67', 'a451d3e', 'uix_locks', 'secure_locks: conditional',
+              '5ba507e', '29cfe67', '0380f84', '7032a97', 'popover', 'type: custom:…', 'hass.states', '2027.1.0b0',
+              'uix_locks', 'secure_locks: conditional',
               'uix-broker-ready', 'debug: true', 'ha-list-item-button',
               'startup lock detached; retrying anchor', 'startup lock recovered',
               'startup lock recovery skipped', 'startup lock recovery incomplete']
@@ -173,13 +186,14 @@ def verify(built):
             assert 'path: /maintenance_hidden_entities' in visible and 'request: [device]' in visible
             assert "is_state('input_boolean.test_boolean', 'on')" in visible
             assert 'startup lock recovery incomplete' in visible and 'UIX ' + VERSION in visible
+            assert '7032a97' in visible and 'hass.states' in visible
             canonical = 'https://opensource.ugso-software.de/' + prefix + '/'
             assert any(item.get('rel') == 'canonical' and item.get('href') == canonical for item in page.links)
             for language, target in zip(('de', 'en', 'fr'), PREFIXES):
                 assert any(item.get('hreflang') == language and item.get('href') == 'https://opensource.ugso-software.de/' + target + '/' for item in page.links)
     for path in ('docs/.vitepress/config.mts', 'docs/.vitepress/navigation.ts'):
         text = (ROOT / path).read_text(encoding='utf-8')
-        assert VERSION + ' – Beta' in text and '11.0.0-beta.0 – Beta' not in text
+        assert VERSION + ' – Beta' in text and '11.0.0-beta.2 – Beta' not in text
     if built:
         spec = importlib.util.spec_from_file_location('content_review', ROOT / 'scripts/check-content-review.py')
         checker = importlib.util.module_from_spec(spec)

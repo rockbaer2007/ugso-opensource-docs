@@ -1,20 +1,34 @@
 {
-  "version": "11.0.0-beta.2",
+  "version": "11.0.0-beta.3",
   "channel": "prerelease",
   "reviewed_at": "2027-01-02",
-  "source_tag": "v11.0.0-beta.2",
-  "source_revision": "a451d3e9dcd81716b150240aca4f8d4e0500d733",
+  "source_tag": "v11.0.0-beta.3",
+  "source_revision": "0380f8449ca153a50e9de77d17dbb1277c058c2b",
   "notification_revisions": [
     "b4b1d04d0fb81ff668153801249ef374d7e80159",
     "f59864e10e800548faaa9aaa68133032239d0753",
     "5ba507e3b97cbbf3638af24ffad78a7f941328f1",
     "29cfe67c82c354a765982797fe088b929e70cf05"
   ],
-  "previous_supplement": "11.0.0-beta.0",
-  "changed_since_previous": [
+  "previous_supplement": "11.0.0-beta.2",
+  "changed_since_previous": [],
+  "changed_since_beta0": [
     "docs/source/broker/directives.md",
     "docs/source/forge/forge.md",
     "docs/source/forge/sparks/lock.md"
+  ],
+  "runtime_fix_revision": "7032a97548a781f529c988bc0f2e290dbfad905a",
+  "runtime_sources": [
+    {
+      "path": "src/helpers/hass.ts",
+      "source_ref": "v11.0.0-beta.3",
+      "sha256": "4b83b68946e305888766cf808ab476b96a9cba151a96d24363eefe222b0983ed"
+    },
+    {
+      "path": "src/ll-custom-actions.ts",
+      "source_ref": "v11.0.0-beta.3",
+      "sha256": "3508a72e7c0eefa5d42b948f3bb8bf033415131a389fc761beb4d387949dc791"
+    }
   ],
   "release_notes": [
     {
@@ -28,6 +42,12 @@
       "source": "CHANGELOG.md",
       "sha256": "feda1c1b35810feb6d3f852959ad904c2f623961cd3d649303bd999465b61379",
       "url": "https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2"
+    },
+    {
+      "tag": "v11.0.0-beta.3",
+      "source": "CHANGELOG.md",
+      "sha256": "8ccf10f3c846ac34291e70946b7459f89b1055150db124d34e46f0f8863a51a2",
+      "url": "https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.3"
     }
   ],
   "stable_version": "10.1.0",
@@ -39,73 +59,73 @@
     {
       "path": "docs/source/broker/directives.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "ea1176d95d44c272127eade597cc3e1e4ba6f3db75431661fdfd33c04eac8022"
     },
     {
       "path": "docs/source/concepts/application.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "e65eeecc0d1ce54188af9718ce16237fa282562e5641b1b279ce0d163168a916"
     },
     {
       "path": "docs/source/concepts/context.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "5d6a575d0eefd14cfb485a16098176b3eec911f7b1e3f6b0752f112f81edbf2b"
     },
     {
       "path": "docs/source/extras/frontend-states-throttling.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "b623aa3b4de9bd1c069d9af4f1a6969655e027718f51b1c525c229ece4990971"
     },
     {
       "path": "docs/source/extras/index.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "f33491701f71f16c2c8ae876d5f0cfedf7070844215c3bf8f6203ec16e5b0942"
     },
     {
       "path": "docs/source/extras/uix-tools.md",
       "change": "A",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "164f53888cbfc1bc6c477ab7fa7fd8c9bf6e0ad1325cac40d5913a4ce5873320"
     },
     {
       "path": "docs/source/faq.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "a751d1c6ada6a154cc86cd83f46318c0884eabf9f96193f4dc39f053c283a22a"
     },
     {
       "path": "docs/source/forge/forge.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "075e528e9911216c91e34af6278c430530e73974982499f509b8a563811e425e"
     },
     {
       "path": "docs/source/forge/foundries.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "08b3a8a9d0c7acb52d64db84af08725b4bb697ae1d98e704748960c3f24203da"
     },
     {
       "path": "docs/source/forge/index.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "4b67b55f9e60889ee5e40f19f492625f71bb9cc7159a6ee65dcd8dba0259ac87"
     },
     {
       "path": "docs/source/forge/sparks/config.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "33a24c0de18f6648d67f801941e64c2526ef9c05b32643dad4a4ffb5396de87b"
     },
     {
       "path": "docs/source/forge/sparks/entities.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "077d11a34a3433593d6d0a55c3eb3bb25b862455d6a0758d61bc9f6eaa1df21d"
     },
     {
@@ -117,19 +137,19 @@
     {
       "path": "docs/source/forge/sparks/index.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "0f4eadbe625fdc32bc1831e2ab30ff6575f45d94c6f889fda85dd11cb8ad5e63"
     },
     {
       "path": "docs/source/forge/sparks/lock.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "15e9a6a45ee6f74078363a0f99243986d421f566c76e892474d97355f4c5d019"
     },
     {
       "path": "docs/source/using/templates.md",
       "change": "M",
-      "source_ref": "v11.0.0-beta.2",
+      "source_ref": "v11.0.0-beta.3",
       "sha256": "1cd484f5f4a0bef52ef87162cd86a14daa847300cba9d721b463589a392e2d9b"
     }
   ],
@@ -156,8 +176,8 @@
     }
   },
   "locales": {
-    "projects/uix-beta-11": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
-    "en/projects/uix-beta-11": "193dd6f9a03ebff5d969ee2128adfeb37020c8e99a090d35b909f4a50329bf5a",
-    "fr/projects/uix-beta-11": "2ad2344a4122c469f021efc483a8a031b7ef916f4cac3d95f432b3012eac3c37"
+    "projects/uix-beta-11": "804ec873fd04ff37e3b2fbfd8b27019b8176bbfa77af37413fd14f66595916fe",
+    "en/projects/uix-beta-11": "10383a221673e5e8aaab38d4d50c95f5d7d00da4ca8b414ec831a04dffdf5416",
+    "fr/projects/uix-beta-11": "0cbaefbb8689a6ec4e01946c73febc6bc787fa47bb23d3cf9107ddec2bef42a8"
   }
 }

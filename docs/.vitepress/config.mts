@@ -1314,7 +1314,7 @@ for (const [locale, sidebar] of [['de', sidebarDe], ['en', sidebarEn], ['fr', si
     text: 'UIX',
     items: [
       { text: { de: '10.1.0 – aktuell stabil', en: '10.1.0 – current stable', fr: '10.1.0 – stable actuelle' }[locale], link: `${prefix}/projects/uix/` },
-      { text: '11.0.0-beta.2 – Beta', link: `${prefix}/projects/uix-beta-11/` }
+      { text: '11.0.0-beta.3 – Beta', link: `${prefix}/projects/uix-beta-11/` }
     ]
   }
   const targets = sidebar as Record<string, typeof versions[]>

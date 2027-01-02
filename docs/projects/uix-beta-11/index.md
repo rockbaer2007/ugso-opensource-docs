@@ -1,19 +1,19 @@
 ---
-title: UIX 11.0.0-beta.2 – Änderungen und Migration
+title: UIX 11.0.0-beta.3 – Änderungen und Migration
 description: Getrennte Beta-Ergänzung zur weiterhin aktuellen stabilen UIX-10.1.0-Anleitung.
 ---
 
-# UIX 11.0.0-beta.2 – Beta-Ergänzung
+# UIX 11.0.0-beta.3 – Beta-Ergänzung
 
 ::: warning Vorabversion, keine stabile Upgrade-Empfehlung
-**Aktuelle stabile Version: UIX 10.1.0.** Die [stabile Anleitung](../uix/) bleibt erhalten. Diese getrennte Ergänzung beschreibt **UIX 11.0.0-beta.2**, einschließlich der bisherigen Änderungen aus `b4b1d04` und `f59864e` sowie der Sperren-Ergänzungen aus `5ba507e` und `29cfe67`. Die neuen UIX Tools und nativen Hidden-Entity-Felder erfordern **Home Assistant 2027.1.0 oder neuer**. Ihre Verfügbarkeit darf nicht auf die stabile 10.1.0-Anleitung mit HA ab 2026.12.0 übertragen werden.
+**Aktuelle stabile Version: UIX 10.1.0.** Die [stabile Anleitung](../uix/) bleibt erhalten. Diese getrennte Ergänzung beschreibt **UIX 11.0.0-beta.3**, einschließlich der bisherigen Änderungen aus `b4b1d04` und `f59864e` sowie der Sperren-Ergänzungen aus `5ba507e` und `29cfe67`. Die neuen UIX Tools und nativen Hidden-Entity-Felder erfordern **Home Assistant 2027.1.0 oder neuer**. Ihre Verfügbarkeit darf nicht auf die stabile 10.1.0-Anleitung mit HA ab 2026.12.0 übertragen werden.
 :::
 
 Dies ist eine versionierte Änderungs- und Migrationsreferenz, keine Kopie aller unveränderten Grundlagen. Die verlinkten stabilen Kapitel bleiben Grundlagenreferenzen für 10.1.0; die hier beschriebenen Ersetzungen gelten für die Beta. Diese Veröffentlichung verändert keine Home-Assistant-Installation und testet keine Geräte.
 
 ## Quellen und Sprachen
 
-Abgleich: **02.01.2027**. Grundlage ist die Dokumentation im [Release 11.0.0-beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2), eingefroren auf `a451d3e`. Die Sperren-Dokumentation enthält die Änderungen aus `5ba507e` und `29cfe67`; die bereits beschriebenen Migrationen aus beta.0 bleiben erhalten. Die Manifest-Versionsnummer in früheren Entwicklungscommits lautete noch 10.1.0; sie macht diese Änderungen nicht zu stabilen 10.1-Funktionen. Diese Seite ist ausdrücklich auf beta.2 begrenzt und folgt nicht automatisch dem aktuellen `dev`-Branch.
+Abgleich: **02.01.2027**. Grundlage ist das [Release 11.0.0-beta.3](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.3), eingefroren auf `0380f84`. Die kanonischen Dokumentationsseiten sind gegenüber beta.2 unverändert; hinzu kommt die Popover-Korrektur aus `7032a97`. Die Sperren-Ergänzungen aus `5ba507e` und `29cfe67` sowie die bisherigen Migrationen und Beispiele bleiben erhalten. Die Manifest-Versionsnummer in früheren Entwicklungscommits lautete noch 10.1.0; sie macht diese Änderungen nicht zu stabilen 10.1-Funktionen. Diese Seite ist ausdrücklich auf beta.3 begrenzt und folgt nicht automatisch dem aktuellen `dev`-Branch.
 
 [DE](/projects/uix-beta-11/) · [EN](/en/projects/uix-beta-11/) · [FR](/fr/projects/uix-beta-11/) · [Quellen- und Beispielnachweis](/projects/uix-beta-11/source-review.json)
 
@@ -35,8 +35,17 @@ Die Release-Anforderung lautet **Home Assistant 2027.1.0 dev/beta oder neuer** (
 | Templates | Panelkontext wird bei globalem Theme-Wechsel und lokalisiertem Titel aktualisiert. |
 | Sichere Sperren | Backend-Änderungen an `active` werden übernommen; fehlende Abonnements werden erneut aufgebaut. |
 | Broker / Sidebar | Begrenzte Wiederherstellung ersetzter Startziele für `uix-broker-ready`; neue Diagnosemeldungen. |
+| Popovers | Custom Cards erhalten unter HA 2027.1 weiterhin aktuelle Entitätszustände. |
 
 Bereits im Release beta.0 aufgeführte Korrekturen betreffen `hass`-Updates in App-Frames, lokale Themes unter HA 2027.1, doppelte Karten-Styles durch Skeleton-Overlays, sofort fehlschlagende Reload-Schaltflächen für Forge/Broker/Locks sowie die Entitätszustands-Abonnements von Tile-Icons im Broker. Der [historische Releasebericht beta.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) bleibt die Referenz für diese früheren Fehlerkorrekturen.
+
+## Ergänzung in beta.3: aktuelle Custom Cards in Popovers
+
+[Beta.3](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.3) behebt mit [7032a97](https://github.com/Lint-Free-Technology/uix/commit/7032a97548a781f529c988bc0f2e290dbfad905a) veraltete Zustandsanzeigen von Custom Cards in einem UIX-`popover` unter HA 2027.1. Dort ändert sich das Root-`hass`-Objekt nicht mehr bei jeder Entitätsänderung. UIX versorgt die betroffenen Karten deshalb zusätzlich über ein Zustandsabonnement mit aktuellen Werten.
+
+Das zusätzliche Abonnement gilt nur für Karten mit `type: custom:…`; native Karten nutzen ihren eigenen Frontend-Kontext. Es endet beim Schließen des Popovers. Wird eine Karte direkt entfernt, endet es beim nächsten Zustandsupdate. Ein Fehler einer Custom Card blockiert die Updates anderer Karten nicht. Bei älteren HA-Versionen mit gewöhnlicher `hass.states`-Eigenschaft greift weiterhin die bisherige Übergabe.
+
+Es sind keine neuen YAML-Optionen oder geänderten HA-Mindestanforderungen erforderlich. Die Migrationen und vier kanonischen YAML-Beispiele bleiben unverändert. Die im Original ergänzten Regressionstests und die Umstellung seiner Testversion auf HA 2027.1.0b0 sind keine hier ausgeführten HA-Laufzeittests.
 
 ## Ergänzungen in beta.1 und beta.2
 
@@ -149,4 +158,4 @@ Bei Karten berücksichtigt der Platzhalter verfügbare `forge.grid_options`; ung
 
 Vor einem Beta-Update HA-Konfiguration und Dashboard-YAML sichern. Eigene Drosselungsaktionen und Home-Summary-Sparks erfassen und anhand dieser Migration anpassen. Die neuen HA-Felder nicht auf einem älteren Frontend als wirksam voraussetzen. Eine Aktualisierung auf Beta ist eine eigene Entscheidung; diese Dokumentation führt sie nicht aus.
 
-Die Beta-Navigation ersetzt den entfernten Home-Summary-Spark-Verweis durch diese Migration und ergänzt UIX Tools. Die stabile Navigation behält die alten, dort gültigen Kapitel. Alle 16 betroffenen Quellseiten und die Navigationsänderung sind im [Quellennachweis](/projects/uix-beta-11/source-review.json) zugeordnet. Die drei seit beta.0 geänderten Sperren-Kapitel und die Release-Korrekturen aus beta.1/beta.2 sind dort zusätzlich ausgewiesen. Unveränderte Grundbegriffe sind in der [stabilen Referenz](../uix/) nachzulesen; Versionsentfernungen und neue Voraussetzungen richten sich für die Beta nach dieser Seite.
+Die Beta-Navigation ersetzt den entfernten Home-Summary-Spark-Verweis durch diese Migration und ergänzt UIX Tools. Die stabile Navigation behält die alten, dort gültigen Kapitel. Alle 16 betroffenen Quellseiten und die Navigationsänderung sind im [Quellennachweis](/projects/uix-beta-11/source-review.json) zugeordnet. Die drei seit beta.0 geänderten Sperren-Kapitel, die Release-Korrekturen aus beta.1/beta.2/beta.3 und die Quellcode-Nachweise zur Popover-Korrektur sind dort zusätzlich ausgewiesen. Unveränderte Grundbegriffe sind in der [stabilen Referenz](../uix/) nachzulesen; Versionsentfernungen und neue Voraussetzungen richten sich für die Beta nach dieser Seite.

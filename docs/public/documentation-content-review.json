@@ -17,8 +17,8 @@
       "target": "en/projects/uix-beta-11/index.md",
       "locale": "en",
       "reviewed_at": "2027-01-02",
-      "source_sha256": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
-      "target_sha256": "193dd6f9a03ebff5d969ee2128adfeb37020c8e99a090d35b909f4a50329bf5a",
+      "source_sha256": "804ec873fd04ff37e3b2fbfd8b27019b8176bbfa77af37413fd14f66595916fe",
+      "target_sha256": "10383a221673e5e8aaab38d4d50c95f5d7d00da4ca8b414ec831a04dffdf5416",
       "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
       "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
       "differences": {
@@ -28,15 +28,15 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved."
+      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved. Reviewed beta.3 at 0380f84 and runtime fix 7032a97: state subscriptions apply only to custom popover cards; closing stops them, direct removal stops them at the next update, and a failing card does not block other consumers. Older plain-state HA handling retained. No canonical page/navigation change from beta.2; all four examples and the entire stable 10.1.0 tree preserved. Upstream regression tests and test HA version distinguished from local runtime evidence."
     },
     {
       "source": "projects/uix-beta-11/index.md",
       "target": "fr/projects/uix-beta-11/index.md",
       "locale": "fr",
       "reviewed_at": "2027-01-02",
-      "source_sha256": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
-      "target_sha256": "2ad2344a4122c469f021efc483a8a031b7ef916f4cac3d95f432b3012eac3c37",
+      "source_sha256": "804ec873fd04ff37e3b2fbfd8b27019b8176bbfa77af37413fd14f66595916fe",
+      "target_sha256": "0cbaefbb8689a6ec4e01946c73febc6bc787fa47bb23d3cf9107ddec2bef42a8",
       "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
       "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
       "differences": {
@@ -46,7 +46,7 @@
       },
       "difference_assessment": [],
       "corrections": null,
-      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved."
+      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved. Reviewed beta.3 at 0380f84 and runtime fix 7032a97: state subscriptions apply only to custom popover cards; closing stops them, direct removal stops them at the next update, and a failing card does not block other consumers. Older plain-state HA handling retained. No canonical page/navigation change from beta.2; all four examples and the entire stable 10.1.0 tree preserved. Upstream regression tests and test HA version distinguished from local runtime evidence."
     },
     {
       "source": "blog/beitragsvorlage.md",

@@ -1,19 +1,19 @@
 ---
-title: UIX 11.0.0-beta.2 – changes and migration
+title: UIX 11.0.0-beta.3 – changes and migration
 description: Separate beta supplement alongside the preserved current stable UIX 10.1.0 guide.
 ---
 
-# UIX 11.0.0-beta.2 – beta supplement
+# UIX 11.0.0-beta.3 – beta supplement
 
 ::: warning Prerelease, not a stable upgrade recommendation
-**Current stable version: UIX 10.1.0.** The [stable guide](../uix/) remains available. This separate supplement describes **UIX 11.0.0-beta.2**, including earlier changes from `b4b1d04` and `f59864e` and the lock additions from `5ba507e` and `29cfe67`. The new UIX Tools and native hidden-entity fields require **Home Assistant 2027.1.0 or later**. Their availability must not be attributed to the stable 10.1.0 guide supporting HA from 2026.12.0.
+**Current stable version: UIX 10.1.0.** The [stable guide](../uix/) remains available. This separate supplement describes **UIX 11.0.0-beta.3**, including earlier changes from `b4b1d04` and `f59864e` and the lock additions from `5ba507e` and `29cfe67`. The new UIX Tools and native hidden-entity fields require **Home Assistant 2027.1.0 or later**. Their availability must not be attributed to the stable 10.1.0 guide supporting HA from 2026.12.0.
 :::
 
 This is a versioned changes and migration reference, rather than a copy of every unchanged concept. Links to stable chapters remain references for 10.1.0; replacements described here apply to the beta. Publishing this guide changes no Home Assistant installation and tests no devices.
 
 ## Sources and languages
 
-Reviewed **2 January 2027**, against the documentation in [release 11.0.0-beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2), frozen at `a451d3e`. The lock documentation includes `5ba507e` and `29cfe67`; the migrations already described for beta.0 are retained. Earlier development commits still had 10.1.0 in the integration manifest; that does not make these changes stable 10.1 features. This page is explicitly limited to beta.2 and does not automatically follow the current `dev` branch.
+Reviewed **2 January 2027**, against [release 11.0.0-beta.3](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.3), frozen at `0380f84`. Canonical documentation pages are unchanged from beta.2; the new addition is the popover fix in `7032a97`. Lock additions from `5ba507e` and `29cfe67` and the existing migrations and examples are retained. Earlier development commits still had 10.1.0 in the integration manifest; that does not make these changes stable 10.1 features. This page is explicitly limited to beta.3 and does not automatically follow the current `dev` branch.
 
 [DE](/projects/uix-beta-11/) · [EN](/en/projects/uix-beta-11/) · [FR](/fr/projects/uix-beta-11/) · [Source and example record](/projects/uix-beta-11/source-review.json)
 
@@ -35,8 +35,17 @@ The release requires **Home Assistant 2027.1.0 dev/beta or later** (`hacs.json`:
 | Templates | Refresh panel context on global theme and localized title changes. |
 | Secure locks | Receive backend changes to `active` and retry missing subscriptions. |
 | Broker / Sidebar | Limited recovery of replaced startup targets for `uix-broker-ready`; new diagnostic messages. |
+| Popovers | Custom cards continue receiving current entity states on HA 2027.1. |
 
 Fixes already listed in beta.0 cover `hass` updates in app frames, local themes on HA 2027.1, duplicate card styling through skeleton overlays, immediately failing Forge/Broker/Locks reload buttons, and Broker tile icons subscribing to entity states. The [historical beta.0 release notes](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) remain the reference for these earlier fixes.
+
+## Addition in beta.3: current custom cards in popovers
+
+[Beta.3](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.3) fixes stale custom-card state displays inside a UIX `popover` on HA 2027.1 through [7032a97](https://github.com/Lint-Free-Technology/uix/commit/7032a97548a781f529c988bc0f2e290dbfad905a). The root `hass` object no longer changes with every entity state update there. UIX therefore also supplies affected cards with current values through a state subscription.
+
+The additional subscription applies only to cards with `type: custom:…`; native cards use their own frontend context. It ends when the popover closes. If a card is removed directly, it ends on the next state update. A failing custom card does not block updates for other cards. Older HA versions with an ordinary `hass.states` property continue using the existing delivery mechanism.
+
+No new YAML options or changed minimum HA requirements are needed. The migrations and four canonical YAML examples remain unchanged. The added upstream regression tests and the change of its test version to HA 2027.1.0b0 are not HA runtime tests performed for this publication.
 
 ## Additions in beta.1 and beta.2
 
@@ -149,4 +158,4 @@ For cards, the placeholder uses available `forge.grid_options`; unresolved optio
 
 Before a beta upgrade, back up HA configuration and dashboard YAML. Identify custom throttle actions and Home Summary Sparks and adapt them using this migration. Do not assume the new HA fields work on an older frontend. Choosing a beta upgrade is a separate action; this documentation does not perform it.
 
-Beta navigation replaces the removed Home Summary Spark link with this migration and adds UIX Tools. Stable navigation retains the chapters valid for that version. All 16 affected source pages and the navigation change are mapped in the [source record](/projects/uix-beta-11/source-review.json). It also identifies the three lock chapters changed since beta.0 and the beta.1/beta.2 release fixes. Unchanged concepts remain in the [stable reference](../uix/); beta removals and new requirements are described on this page.
+Beta navigation replaces the removed Home Summary Spark link with this migration and adds UIX Tools. Stable navigation retains the chapters valid for that version. All 16 affected source pages and the navigation change are mapped in the [source record](/projects/uix-beta-11/source-review.json). It also identifies the three lock chapters changed since beta.0, the beta.1/beta.2/beta.3 release fixes and the source-code records for the popover fix. Unchanged concepts remain in the [stable reference](../uix/); beta removals and new requirements are described on this page.

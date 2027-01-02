@@ -12416,15 +12416,16 @@
         "de": {
           "path": "projects/uix-beta-11/index.md",
           "status": "content-present",
-          "sha256": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
-          "words": 1246,
-          "headings": 17,
+          "sha256": "804ec873fd04ff37e3b2fbfd8b27019b8176bbfa77af37413fd14f66595916fe",
+          "words": 1448,
+          "headings": 18,
           "examples": 0,
           "versions": [
             "10.1.0",
             "11.0.0-beta.0",
             "11.0.0-beta.1",
             "11.0.0-beta.2",
+            "11.0.0-beta.3",
             "2026.12.0",
             "2027.1.0"
           ],
@@ -12433,15 +12434,16 @@
         "en": {
           "path": "en/projects/uix-beta-11/index.md",
           "status": "content-present",
-          "sha256": "193dd6f9a03ebff5d969ee2128adfeb37020c8e99a090d35b909f4a50329bf5a",
-          "words": 1267,
-          "headings": 17,
+          "sha256": "10383a221673e5e8aaab38d4d50c95f5d7d00da4ca8b414ec831a04dffdf5416",
+          "words": 1485,
+          "headings": 18,
           "examples": 0,
           "versions": [
             "10.1.0",
             "11.0.0-beta.0",
             "11.0.0-beta.1",
             "11.0.0-beta.2",
+            "11.0.0-beta.3",
             "2026.12.0",
             "2027.1.0"
           ],
@@ -12468,15 +12470,16 @@
         "fr": {
           "path": "fr/projects/uix-beta-11/index.md",
           "status": "content-present",
-          "sha256": "2ad2344a4122c469f021efc483a8a031b7ef916f4cac3d95f432b3012eac3c37",
-          "words": 1469,
-          "headings": 17,
+          "sha256": "0cbaefbb8689a6ec4e01946c73febc6bc787fa47bb23d3cf9107ddec2bef42a8",
+          "words": 1725,
+          "headings": 18,
           "examples": 0,
           "versions": [
             "10.1.0",
             "11.0.0-beta.0",
             "11.0.0-beta.1",
             "11.0.0-beta.2",
+            "11.0.0-beta.3",
             "2026.12.0",
             "2027.1.0"
           ],

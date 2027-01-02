@@ -82,7 +82,7 @@ export function reorganizeNavigation(
     ] },
     { text: 'UIX', items: [
       { text: { de: '10.1.0 – aktuell stabil', en: '10.1.0 – current stable', fr: '10.1.0 – stable actuelle' }[locale], link: `${prefix}/projects/uix/` },
-      { text: '11.0.0-beta.2 – Beta', link: `${prefix}/projects/uix-beta-11/` },
+      { text: '11.0.0-beta.3 – Beta', link: `${prefix}/projects/uix-beta-11/` },
       { text: { de: 'Englisches Original', en: 'Canonical English documentation', fr: 'Documentation anglaise originale' }[locale], link: 'https://uix.lf.technology/', target: '_blank', rel: 'noopener noreferrer' }
     ] },
     { text: 'UGSo Software', link: 'https://www.ugso-software.de/' },
