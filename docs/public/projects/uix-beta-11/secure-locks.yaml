@@ -1,0 +1,14 @@
+uix_locks:
+  household:
+    code: !secret household_lock_code
+    admins: true
+    retry_delay: 2s
+    max_retries: 3
+    max_retries_delay: 30s
+  guest:
+    users: [Guest]
+    code: !secret guest_lock_code
+  conditional:
+    code: !secret household_lock_code
+    admins: true
+    active: "{{ is_state('input_boolean.test_boolean', 'on') }}"

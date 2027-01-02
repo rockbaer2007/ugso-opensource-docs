@@ -1,19 +1,19 @@
 ---
-title: UIX 11.0.0-beta.0 – changes and migration
+title: UIX 11.0.0-beta.2 – changes and migration
 description: Separate beta supplement alongside the preserved current stable UIX 10.1.0 guide.
 ---
 
-# UIX 11.0.0-beta.0 – beta supplement
+# UIX 11.0.0-beta.2 – beta supplement
 
 ::: warning Prerelease, not a stable upgrade recommendation
-**Current stable version: UIX 10.1.0.** The [stable guide](../uix/) remains available. This separate supplement describes **UIX 11.0.0-beta.0**, particularly changes from `b4b1d04` and `f59864e`. The new UIX Tools and native hidden-entity fields require **Home Assistant 2027.1.0 or later**. Their availability must not be attributed to the stable 10.1.0 guide supporting HA from 2026.12.0.
+**Current stable version: UIX 10.1.0.** The [stable guide](../uix/) remains available. This separate supplement describes **UIX 11.0.0-beta.2**, including earlier changes from `b4b1d04` and `f59864e` and the lock additions from `5ba507e` and `29cfe67`. The new UIX Tools and native hidden-entity fields require **Home Assistant 2027.1.0 or later**. Their availability must not be attributed to the stable 10.1.0 guide supporting HA from 2026.12.0.
 :::
 
 This is a versioned changes and migration reference, rather than a copy of every unchanged concept. Links to stable chapters remain references for 10.1.0; replacements described here apply to the beta. Publishing this guide changes no Home Assistant installation and tests no devices.
 
 ## Sources and languages
 
-Reviewed **31 December 2026**, against the documentation in [release 11.0.0-beta.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0). The affected documentation files in that tag are identical to `f59864e`. Earlier development commits still had 10.1.0 in the integration manifest; that does not make these changes stable 10.1 features.
+Reviewed **2 January 2027**, against the documentation in [release 11.0.0-beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2), frozen at `a451d3e`. The lock documentation includes `5ba507e` and `29cfe67`; the migrations already described for beta.0 are retained. Earlier development commits still had 10.1.0 in the integration manifest; that does not make these changes stable 10.1 features. This page is explicitly limited to beta.2 and does not automatically follow the current `dev` branch.
 
 [DE](/projects/uix-beta-11/) · [EN](/en/projects/uix-beta-11/) · [FR](/fr/projects/uix-beta-11/) · [Source and example record](/projects/uix-beta-11/source-review.json)
 
@@ -33,8 +33,36 @@ The release requires **Home Assistant 2027.1.0 dev/beta or later** (`hacs.json`:
 | Name context | Tile name parts are formatted separately from HA 2027.1. |
 | Forge | Loading placeholders, badge preview, Spark target retries and footer layout. |
 | Templates | Refresh panel context on global theme and localized title changes. |
+| Secure locks | Receive backend changes to `active` and retry missing subscriptions. |
+| Broker / Sidebar | Limited recovery of replaced startup targets for `uix-broker-ready`; new diagnostic messages. |
 
-Other fixes listed in the beta release cover `hass` updates in app frames, local themes on HA 2027.1, duplicate card styling through skeleton overlays, immediately failing Forge/Broker/Locks reload buttons, and Broker tile icons subscribing to entity states. The [complete release notes](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) remain the reference for these fixes.
+Fixes already listed in beta.0 cover `hass` updates in app frames, local themes on HA 2027.1, duplicate card styling through skeleton overlays, immediately failing Forge/Broker/Locks reload buttons, and Broker tile icons subscribing to entity states. The [historical beta.0 release notes](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) remain the reference for these earlier fixes.
+
+## Additions in beta.1 and beta.2
+
+[Beta.1](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.1) fixes a console error and empty states when entity name context applies to an Entities card. [Beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2) allows the Map overview to register image callbacks again after a disconnect and fixes secure locks and sidebar targets. The listed migration of Node regressions to Home Assistant tests concerns tests in the original project; it is not an HA test performed for this publication.
+
+### `active`: frontend Boolean or secure backend template
+
+For inline frontend `locks`, `active` must be a Boolean. **Only the Boolean value `false` deactivates an entry.** A template string is not evaluated there and is treated as active. For a template-dependent lock, define a secure policy under `uix_locks` and reference it with `secure_locks`; do not combine `locks` and `secure_locks` on the same lock.
+
+This complete canonical example defines `conditional` among other policies. Reference it from a Forge or Broker lock directive using `secure_locks: conditional`:
+
+<<< @/public/projects/uix-beta-11/secure-locks.yaml
+
+The HA template runs on the backend without access to Forge `config`, element or DOM variables. On HA state changes, the backend re-evaluates the template and informs connected overlays when the access decision changes. A temporarily unlocked overlay applies the changed decision after its unlock interval ends. The Forge Lock Spark also receives these policy changes.
+
+If the overlay cannot subscribe to updates, it stays blocked while UIX retries. After restoring the subscription, UIX checks the current policy and updates the overlay. This interface guard still does not replace HA permissions; Home Assistant controls authorization for the underlying actions.
+
+### Broker: replaced startup targets and diagnostics
+
+For a lock applied by `uix-broker-ready` with an explicit directive `anchor`, Broker briefly retries the anchor when its target is replaced, for example as the sidebar finishes loading. This applies only to locks **without directive rules and without `for`**. Other directives in the same interaction are not executed again.
+
+With `debug: true` on the interaction, `startup lock detached; retrying anchor` and `startup lock recovered` indicate the start and success of recovery. `startup lock recovery skipped` and `startup lock recovery incomplete` mean that recovery did not attach an overlay.
+
+For an `ha-list-item-button` target, UIX makes overflow visible while the lock is attached, allowing an offset icon to extend beyond the row. When the last lock is removed, UIX restores the previous inline overflow settings unless another customization has changed them in the meantime.
+
+Sources in the frozen beta.2 tag: [Broker directives](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/broker/directives.md), [Forge](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/forge/forge.md), [Lock Spark](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/forge/sparks/lock.md).
 
 ## UIX Tools
 
@@ -121,4 +149,4 @@ For cards, the placeholder uses available `forge.grid_options`; unresolved optio
 
 Before a beta upgrade, back up HA configuration and dashboard YAML. Identify custom throttle actions and Home Summary Sparks and adapt them using this migration. Do not assume the new HA fields work on an older frontend. Choosing a beta upgrade is a separate action; this documentation does not perform it.
 
-Beta navigation replaces the removed Home Summary Spark link with this migration and adds UIX Tools. Stable navigation retains the chapters valid for that version. All 14 affected source pages and the navigation change are mapped in the [source record](/projects/uix-beta-11/source-review.json). Unchanged concepts remain in the [stable reference](../uix/); beta removals and new requirements are described on this page.
+Beta navigation replaces the removed Home Summary Spark link with this migration and adds UIX Tools. Stable navigation retains the chapters valid for that version. All 16 affected source pages and the navigation change are mapped in the [source record](/projects/uix-beta-11/source-review.json). It also identifies the three lock chapters changed since beta.0 and the beta.1/beta.2 release fixes. Unchanged concepts remain in the [stable reference](../uix/); beta removals and new requirements are described on this page.

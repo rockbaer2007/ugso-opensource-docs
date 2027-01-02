@@ -1,19 +1,19 @@
 ---
-title: UIX 11.0.0-beta.0 – changements et migration
+title: UIX 11.0.0-beta.2 – changements et migration
 description: Complément bêta séparé, avec conservation du guide UIX 10.1.0, version stable actuelle.
 ---
 
-# UIX 11.0.0-beta.0 – complément bêta
+# UIX 11.0.0-beta.2 – complément bêta
 
 ::: warning Préversion, pas une recommandation de mise à jour stable
-**Version stable actuelle : UIX 10.1.0.** Le [guide stable](../uix/) reste disponible. Ce complément séparé décrit **UIX 11.0.0-beta.0**, notamment les changements de `b4b1d04` et `f59864e`. Les nouveaux UIX Tools et champs natifs d’entités masquées exigent **Home Assistant 2027.1.0 ou ultérieur**. Leur disponibilité ne doit pas être attribuée au guide stable 10.1.0, prévu pour HA à partir de 2026.12.0.
+**Version stable actuelle : UIX 10.1.0.** Le [guide stable](../uix/) reste disponible. Ce complément séparé décrit **UIX 11.0.0-beta.2**, avec les changements précédents de `b4b1d04` et `f59864e` et les ajouts sur les verrous de `5ba507e` et `29cfe67`. Les nouveaux UIX Tools et champs natifs d’entités masquées exigent **Home Assistant 2027.1.0 ou ultérieur**. Leur disponibilité ne doit pas être attribuée au guide stable 10.1.0, prévu pour HA à partir de 2026.12.0.
 :::
 
 Il s’agit d’une référence versionnée des changements et de la migration, pas d’une copie de tous les principes inchangés. Les liens vers les chapitres stables restent des références pour 10.1.0 ; les remplacements décrits ici concernent la bêta. Cette publication ne modifie aucune installation Home Assistant et ne teste aucun appareil.
 
 ## Sources et langues
 
-Vérification du **31 décembre 2026**, à partir de la documentation de la [version 11.0.0-beta.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0). Les fichiers concernés de ce tag sont identiques à `f59864e`. Le manifeste de l’intégration indiquait encore 10.1.0 dans les commits de développement antérieurs ; cela ne rend pas ces changements stables dans 10.1.
+Vérification du **2 janvier 2027**, à partir de la documentation de la [version 11.0.0-beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2), figée sur `a451d3e`. La documentation des verrous comprend `5ba507e` et `29cfe67` ; les migrations déjà décrites pour beta.0 sont conservées. Le manifeste de l’intégration indiquait encore 10.1.0 dans les anciens commits de développement ; cela ne rend pas ces changements stables dans 10.1. Cette page se limite explicitement à beta.2 et ne suit pas automatiquement la branche `dev` actuelle.
 
 [DE](/projects/uix-beta-11/) · [EN](/en/projects/uix-beta-11/) · [FR](/fr/projects/uix-beta-11/) · [Relevé des sources et exemples](/projects/uix-beta-11/source-review.json)
 
@@ -33,8 +33,36 @@ La version exige **Home Assistant 2027.1.0 dev/bêta ou ultérieur** (`hacs.json
 | Contexte des noms | Parties des noms de tuiles formatées séparément à partir de HA 2027.1. |
 | Forge | Espaces de chargement, aperçu des badges, nouvelles recherches des cibles Spark et disposition du footer. |
 | Modèles | Actualisation du contexte du panneau lors d’un changement de thème global ou de titre localisé. |
+| Verrous sécurisés | Réception des changements backend de `active` et nouvelles tentatives d’abonnement. |
+| Broker / Sidebar | Récupération limitée des cibles de démarrage remplacées pour `uix-broker-ready` ; nouveaux messages de diagnostic. |
 
-Les autres corrections annoncées concernent les mises à jour `hass` dans les frames d’applications, les thèmes locaux sous HA 2027.1, les styles de carte appliqués deux fois avec les overlays skeleton, les boutons de rechargement Forge/Broker/Locks échouant immédiatement et les abonnements des icônes de tuiles Broker aux états des entités. Les [notes de version complètes](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) restent la référence pour ces corrections.
+Les corrections déjà annoncées pour beta.0 concernent les mises à jour `hass` dans les frames d’applications, les thèmes locaux sous HA 2027.1, les styles de carte appliqués deux fois avec les overlays skeleton, les boutons de rechargement Forge/Broker/Locks échouant immédiatement et les abonnements des icônes de tuiles Broker aux états des entités. Les [notes historiques de beta.0](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.0) restent la référence pour ces corrections antérieures.
+
+## Ajouts de beta.1 et beta.2
+
+[Beta.1](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.1) corrige une erreur de console et des états vides lorsque le contexte du nom d’entité s’applique à une carte Entities. [Beta.2](https://github.com/Lint-Free-Technology/uix/releases/tag/v11.0.0-beta.2) permet à la vue Map de réenregistrer ses callbacks d’images après une déconnexion et corrige les verrous sécurisés et les cibles de la barre latérale. La migration des tests de régression Node vers des tests Home Assistant concerne les tests du projet original ; elle ne constitue pas un test HA effectué pour cette publication.
+
+### `active` : booléen frontend ou modèle backend sécurisé
+
+Pour les `locks` frontend en ligne, `active` doit être un booléen. **Seule la valeur booléenne `false` désactive une entrée.** Une chaîne de modèle n’y est pas évaluée et est considérée comme active. Pour un verrou dépendant d’un modèle, définir une politique sécurisée sous `uix_locks` et la référencer avec `secure_locks` ; ne pas combiner `locks` et `secure_locks` sur le même verrou.
+
+Cet exemple canonique complet définit notamment `conditional`. Le référencer depuis une Forge ou une directive de verrou Broker avec `secure_locks: conditional` :
+
+<<< @/public/projects/uix-beta-11/secure-locks.yaml
+
+Le modèle HA s’exécute sur le backend sans accès aux variables Forge `config`, d’élément ou DOM. Lors des changements d’état HA, le backend réévalue le modèle et informe les overlays connectés si la décision d’accès change. Un overlay temporairement déverrouillé applique la nouvelle décision après la fin de son intervalle de déverrouillage. Le Lock Spark de Forge reçoit également ces changements de politique.
+
+Si l’overlay ne peut pas s’abonner aux mises à jour, il reste bloqué pendant les nouvelles tentatives de UIX. Après le rétablissement de l’abonnement, UIX vérifie la politique actuelle et actualise l’overlay. Cette protection de l’interface ne remplace toujours pas les permissions HA ; Home Assistant contrôle l’autorisation des actions sous-jacentes.
+
+### Broker : cibles de démarrage remplacées et diagnostic
+
+Pour un verrou appliqué par `uix-broker-ready` avec un `anchor` explicite dans la directive, Broker recherche brièvement l’ancre à nouveau si sa cible est remplacée, par exemple à la fin du chargement de la barre latérale. Cela concerne uniquement les verrous **sans règles de directive et sans `for`**. Les autres directives de la même interaction ne sont pas exécutées à nouveau.
+
+Avec `debug: true` sur l’interaction, `startup lock detached; retrying anchor` et `startup lock recovered` indiquent le début et la réussite de la récupération. `startup lock recovery skipped` et `startup lock recovery incomplete` signifient qu’aucun overlay n’a été attaché par cette récupération.
+
+Pour une cible `ha-list-item-button`, UIX rend l’overflow visible pendant la présence du verrou, afin qu’une icône décalée puisse dépasser la ligne. Après le retrait du dernier verrou, UIX rétablit les anciens réglages inline d’overflow, sauf si une autre personnalisation les a modifiés entre-temps.
+
+Sources du tag beta.2 figé : [directives Broker](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/broker/directives.md), [Forge](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/forge/forge.md), [Lock Spark](https://github.com/Lint-Free-Technology/uix/blob/v11.0.0-beta.2/docs/source/forge/sparks/lock.md).
 
 ## UIX Tools
 
@@ -121,4 +149,4 @@ Pour les cartes, l’espace réservé utilise les `forge.grid_options` disponibl
 
 Avant une mise à jour bêta, sauvegardez la configuration HA et le YAML des tableaux de bord. Recensez vos actions de limitation et Home Summary Sparks, puis adaptez-les avec cette migration. Ne supposez pas que les nouveaux champs HA fonctionnent sur un ancien frontend. Le choix d’une mise à jour bêta reste une action séparée ; cette documentation ne l’exécute pas.
 
-La navigation bêta remplace le lien du Home Summary Spark supprimé par cette migration et ajoute UIX Tools. La navigation stable conserve les chapitres valides pour cette version. Les 14 pages sources concernées et la modification de navigation figurent dans le [relevé des sources](/projects/uix-beta-11/source-review.json). Les principes inchangés restent dans la [référence stable](../uix/) ; les suppressions et nouvelles exigences de la bêta sont décrites ici.
+La navigation bêta remplace le lien du Home Summary Spark supprimé par cette migration et ajoute UIX Tools. La navigation stable conserve les chapitres valides pour cette version. Les 16 pages sources concernées et la modification de navigation figurent dans le [relevé des sources](/projects/uix-beta-11/source-review.json). Il indique aussi les trois chapitres sur les verrous modifiés depuis beta.0 et les corrections des versions beta.1/beta.2. Les principes inchangés restent dans la [référence stable](../uix/) ; les suppressions et nouvelles exigences de la bêta sont décrites ici.

@@ -15,7 +15,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'docs/public/projects/uix-beta-11'
 RECORD = PUBLIC / 'source-review.json'
-TAG = 'v11.0.0-beta.0'
+VERSION = '11.0.0-beta.2'
+TAG = 'v' + VERSION
+REVISION = 'a451d3e9dcd81716b150240aca4f8d4e0500d733'
+LOCK_PAGES = ('docs/source/broker/directives.md', 'docs/source/forge/forge.md', 'docs/source/forge/sparks/lock.md')
 STABLE = 'e4534ac1'
 PREFIXES = ('projects/uix-beta-11', 'en/projects/uix-beta-11', 'fr/projects/uix-beta-11')
 
@@ -45,23 +48,27 @@ def write(repo):
                     'docs/public/projects/uix'], check=True, stdout=subprocess.DEVNULL)
     PUBLIC.mkdir(parents=True, exist_ok=True)
     revision = git(repo, 'rev-parse', TAG + '^{commit}').decode().strip()
-    assert not git(repo, 'diff', '--name-only', 'f59864e', TAG, '--', 'docs/source').strip()
-    changed = git(repo, 'diff', '--name-status', '519932d1', 'f59864e', '--', 'docs/source').decode().splitlines()
+    assert revision == REVISION, 'The beta.2 tag no longer matches the reviewed release.'
+    delta = git(repo, 'diff', '--name-only', 'v11.0.0-beta.0', TAG, '--', 'docs/source').decode().splitlines()
+    assert delta == list(LOCK_PAGES)
+    changed = git(repo, 'diff', '--name-status', '519932d1', TAG, '--', 'docs/source').decode().splitlines()
     pages = []
     for line in changed:
         status, path = line.split('\t')
         ref = '519932d1' if status == 'D' else TAG
         raw = git(repo, 'show', f'{ref}:{path}')
         pages.append({'path': path, 'change': status, 'source_ref': ref, 'sha256': digest(raw)})
-    assert len(pages) == 14
+    assert len(pages) == 16
     blocks = lambda text: re.findall(r'(?ms)^```yaml\n(.*?)^```', text)
     config = git(repo, 'show', f'{TAG}:docs/source/forge/sparks/config.md').decode()
     context = git(repo, 'show', f'{TAG}:docs/source/concepts/context.md').decode()
+    locks = git(repo, 'show', f'{TAG}:docs/source/forge/sparks/lock.md').decode()
     examples = {}
     for name, source, needle, text in [
         ('maintenance-exclusions.yaml', 'forge/sparks/config.md', '# Foundry: maintenance-exclusions', config),
         ('filtered-home.yaml', 'forge/sparks/config.md', 'title: Filtered Home\n', config),
         ('entity-name.yaml', 'concepts/context.md', 'request: [device]\n', context),
+        ('secure-locks.yaml', 'forge/sparks/lock.md', '  conditional:\n', locks),
     ]:
         matches = [block for block in blocks(text) if needle in block
                    and (name != 'entity-name.yaml' or block.startswith('entity_name:\n'))]
@@ -70,9 +77,17 @@ def write(repo):
         (PUBLIC / name).write_bytes(raw)
         examples[name] = {'canonical_page': source, 'sha256': digest(raw)}
     record = {
-        'version': '11.0.0-beta.0', 'channel': 'prerelease', 'reviewed_at': '2026-12-31',
+        'version': VERSION, 'channel': 'prerelease', 'reviewed_at': '2027-01-02',
         'source_tag': TAG, 'source_revision': revision,
-        'notification_revisions': ['b4b1d04d0fb81ff668153801249ef374d7e80159', 'f59864e10e800548faaa9aaa68133032239d0753'],
+        'notification_revisions': ['b4b1d04d0fb81ff668153801249ef374d7e80159', 'f59864e10e800548faaa9aaa68133032239d0753',
+                                   '5ba507e3b97cbbf3638af24ffad78a7f941328f1', '29cfe67c82c354a765982797fe088b929e70cf05'],
+        'previous_supplement': '11.0.0-beta.0',
+        'changed_since_previous': delta,
+        'release_notes': [
+            {'tag': tag, 'source': 'CHANGELOG.md', 'sha256': digest(git(repo, 'show', f'{tag}:CHANGELOG.md')),
+             'url': 'https://github.com/Lint-Free-Technology/uix/releases/tag/' + tag}
+            for tag in ('v11.0.0-beta.1', TAG)
+        ],
         'stable_version': '10.1.0', 'stable_source_guard': stable_hash(),
         'integration_minimum_home_assistant_version': json.loads(git(repo, 'show', f'{TAG}:hacs.json'))['homeassistant'],
         'minimum_ha_for_tools_and_hidden_entities': '2027.1.0',
@@ -93,6 +108,12 @@ def write(repo):
         for page in found:
             for kind in ('source', 'target'):
                 page[kind + '_sha256'] = digest((ROOT / 'docs' / page[kind]).read_bytes().replace(b'\r\n', b'\n'))
+            page['reviewed_at'] = '2027-01-02'
+            page['revalidation_note'] = ('Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; '
+                'policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; '
+                'all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. '
+                'Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. '
+                'Previous migration sections/examples and entire stable 10.1.0 tree preserved.')
         path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
@@ -112,7 +133,10 @@ class Built(HTMLParser):
 
 def verify(built):
     record = json.loads(RECORD.read_text(encoding='utf-8'))
-    assert record['version'] == '11.0.0-beta.0' and record['channel'] == 'prerelease'
+    assert record['version'] == VERSION and record['channel'] == 'prerelease'
+    assert record['source_tag'] == TAG and record['source_revision'] == REVISION
+    assert record['changed_since_previous'] == list(LOCK_PAGES)
+    assert len(record['pages']) == 16
     assert record['stable_version'] == '10.1.0'
     assert record['integration_minimum_home_assistant_version'] == '2027.1.0.dev0'
     assert stable_hash() == record['stable_source_guard'], 'Stable UIX content changed; review preservation before publishing.'
@@ -127,7 +151,11 @@ def verify(built):
               'setThrottleOverride()', 'hassThrottleEnable', 'hassThrottleMs',
               'maintenance_hidden_entities', 'climate_hidden_entities', 'light_hidden_entities',
               'hidden_entities', 'ha-skeleton-overlay', 'request: [device, entity]',
-              'panel.globalTheme', 'card_mod', 'forge.grid_options', 'CC BY 4.0']
+              'panel.globalTheme', 'card_mod', 'forge.grid_options', 'CC BY 4.0',
+              '5ba507e', '29cfe67', 'a451d3e', 'uix_locks', 'secure_locks: conditional',
+              'uix-broker-ready', 'debug: true', 'ha-list-item-button',
+              'startup lock detached; retrying anchor', 'startup lock recovered',
+              'startup lock recovery skipped', 'startup lock recovery incomplete']
     for prefix, stable_title in zip(PREFIXES, ['Aktuelle stabile Version: UIX 10.1.0',
                                              'Current stable version: UIX 10.1.0',
                                              'Version stable actuelle : UIX 10.1.0']):
@@ -135,18 +163,23 @@ def verify(built):
         raw = path.read_bytes().replace(b'\r\n', b'\n')
         assert digest(raw) == record['locales'][prefix], (prefix, 'supplement needs review')
         text = raw.decode()
-        assert stable_title in text and 'UIX 11.0.0-beta.0' in text
+        assert stable_title in text and 'UIX ' + VERSION in text
         assert all(token in text for token in common), prefix
-        assert text.count('<<< @/public/projects/uix-beta-11/') == 3, prefix
+        assert text.count('<<< @/public/projects/uix-beta-11/') == 4, prefix
         if built:
             page = Built(ROOT / 'docs/.vitepress/dist' / prefix / 'index.html')
             visible = ''.join(page.text)
             assert stable_title in visible and '2027.1.0.dev0' in visible
             assert 'path: /maintenance_hidden_entities' in visible and 'request: [device]' in visible
+            assert "is_state('input_boolean.test_boolean', 'on')" in visible
+            assert 'startup lock recovery incomplete' in visible and 'UIX ' + VERSION in visible
             canonical = 'https://opensource.ugso-software.de/' + prefix + '/'
             assert any(item.get('rel') == 'canonical' and item.get('href') == canonical for item in page.links)
             for language, target in zip(('de', 'en', 'fr'), PREFIXES):
                 assert any(item.get('hreflang') == language and item.get('href') == 'https://opensource.ugso-software.de/' + target + '/' for item in page.links)
+    for path in ('docs/.vitepress/config.mts', 'docs/.vitepress/navigation.ts'):
+        text = (ROOT / path).read_text(encoding='utf-8')
+        assert VERSION + ' – Beta' in text and '11.0.0-beta.0 – Beta' not in text
     if built:
         spec = importlib.util.spec_from_file_location('content_review', ROOT / 'scripts/check-content-review.py')
         checker = importlib.util.module_from_spec(spec)

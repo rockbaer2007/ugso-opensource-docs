@@ -16,9 +16,9 @@
       "source": "projects/uix-beta-11/index.md",
       "target": "en/projects/uix-beta-11/index.md",
       "locale": "en",
-      "reviewed_at": "2026-12-31",
-      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
-      "target_sha256": "5d962b2ad8eb9ba009eead28535a97a6b1f2023eb17d40cc325d86e1d5879623",
+      "reviewed_at": "2027-01-02",
+      "source_sha256": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
+      "target_sha256": "193dd6f9a03ebff5d969ee2128adfeb37020c8e99a090d35b909f4a50329bf5a",
       "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
       "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
       "differences": {
@@ -27,15 +27,16 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved."
     },
     {
       "source": "projects/uix-beta-11/index.md",
       "target": "fr/projects/uix-beta-11/index.md",
       "locale": "fr",
-      "reviewed_at": "2026-12-31",
-      "source_sha256": "acccdf5639fb99020f82b746010b95ace483a0e3cb4da3df958d65fcfe51fd88",
-      "target_sha256": "cb4bbed602a9ddb43688c94f404b44e7545f5160503eaf122065b8408ec5ee6a",
+      "reviewed_at": "2027-01-02",
+      "source_sha256": "08c60f5f6f249b313df289d840722b5f17416c7a037f57de8f0d33294d4d48f5",
+      "target_sha256": "2ad2344a4122c469f021efc483a8a031b7ef916f4cac3d95f432b3012eac3c37",
       "assessment": "Full-file technical comparison of version boundaries, removed APIs, native HA fields, shared canonical snippet references and local links. Beta source hashes and rendered code are verified by check-uix-beta.py.",
       "language_scope": "Machine-assisted localized editorial review, not independent linguistic certification.",
       "differences": {
@@ -44,7 +45,8 @@
         "nonidentical_source_code_blocks": 0
       },
       "difference_assessment": [],
-      "corrections": null
+      "corrections": null,
+      "revalidation_note": "Reviewed beta.2 at a451d3e and both canonical notifications: frontend Boolean versus backend active templates; policy subscriptions, deferred decisions during unlock, fail-closed retry; anchor recovery limited to startup locks without rules/for; all four diagnostic strings and conditional overflow restoration. Canonical example identical across locales. Beta.1 name-context fix, beta.2 Map callback fix and upstream test-only migration distinguished from local runtime evidence. Previous migration sections/examples and entire stable 10.1.0 tree preserved."
     },
     {
       "source": "blog/beitragsvorlage.md",
